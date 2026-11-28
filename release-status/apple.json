@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-27T21:06:16Z",
-  "run_id": "46068033596",
+  "checked_at": "2026-11-28T19:56:09Z",
+  "run_id": "46183707967",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -131,25 +131,25 @@
           "version": "1.0.1",
           "build": "19",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.0.1",
           "build": "18",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.0.1",
           "build": "17",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.0",
