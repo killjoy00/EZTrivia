@@ -4,10 +4,13 @@ public enum QuestionBank {
     /// Every question in the app, assembled from the hand-authored seed files
     /// and the flag catalog. No question text is ever repeated, and no question
     /// appears at more than one difficulty.
-    public static let all: [TriviaQuestion] = buildAll(useV4Questions: false)
+    public static let all: [TriviaQuestion] = buildAll(edition: .current)
 
-    /// A shared EZ4 code must keep picking the questions its sender played.
-    static let friendV4 = buildAll(useV4Questions: true)
+    /// A shared code must keep picking the questions its sender played.
+    static let friendV4 = buildAll(edition: .ez4)
+    static let friendV5 = buildAll(edition: .ez5)
+
+    private enum BankEdition { case current, ez4, ez5 }
 
     /// The pre-expansion bank for Daily v2 and EZ3 Friend Challenges.
     /// Authored questions are append-only within a tier, which also preserves IDs.
@@ -36,12 +39,18 @@ public enum QuestionBank {
     }()
 
     private static func seedID(
-        _ category: TriviaCategory, _ difficulty: TriviaDifficulty, _ offset: Int, useV4Questions: Bool = false
+        _ category: TriviaCategory, _ difficulty: TriviaDifficulty, _ offset: Int, edition: BankEdition = .current
     ) -> String {
-        // An already-seen ordinal from the previous edition must never be
-        // mistaken for a new or re-leveled question.
-        let edition = !useV4Questions && (category == .wordplay || category == .technology) ? "v5-" : ""
-        return "\(category.rawValue)-\(difficulty.rawValue)-\(edition)\(offset + 1)"
+        let prefix = "\(category.rawValue)-\(difficulty.rawValue)-"
+        let originalID = "\(prefix)\(offset + 1)"
+        if edition != .ez4, category == .wordplay || category == .technology {
+            return "\(prefix)v5-\(offset + 1)"
+        }
+        // Seen-question tracking distinguishes revised rows from their originals.
+        if edition == .current, FriendChallengeV5Archive.originals[originalID] != nil {
+            return "\(prefix)v6-\(offset + 1)"
+        }
+        return originalID
     }
 
     /// The prompt shown for every flag question.
@@ -70,22 +79,24 @@ public enum QuestionBank {
         (.technology, TechnologyQuestions.seeds)
     ]
 
-    private static func buildAll(useV4Questions: Bool) -> [TriviaQuestion] {
+    private static func buildAll(edition: BankEdition) -> [TriviaQuestion] {
         var questions: [TriviaQuestion] = []
         questions.reserveCapacity(5_001)
 
         for (category, seeds) in seedsByCategory {
             let selected: CategorySeeds
-            switch (useV4Questions, category) {
-            case (true, .wordplay): selected = WordplayQuestionsV4.seeds
-            case (true, .technology): selected = TechnologyQuestionsV4.seeds
+            switch (edition, category) {
+            case (.ez4, .wordplay): selected = WordplayQuestionsV4.seeds
+            case (.ez4, .technology): selected = TechnologyQuestionsV4.seeds
             default: selected = seeds
             }
             for difficulty in TriviaDifficulty.allCases {
-                for (offset, seed) in selected[difficulty].enumerated() {
+                for (offset, authored) in selected[difficulty].enumerated() {
+                    let id = seedID(category, difficulty, offset, edition: edition)
+                    let seed = edition == .current ? authored : FriendChallengeV5Archive.originals[id] ?? authored
                     questions.append(
                         TriviaQuestion(
-                            id: seedID(category, difficulty, offset, useV4Questions: useV4Questions),
+                            id: id,
                             category: category,
                             prompt: seed.prompt,
                             difficulty: difficulty,

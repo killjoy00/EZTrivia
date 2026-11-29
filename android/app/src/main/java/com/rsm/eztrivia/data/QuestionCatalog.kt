@@ -17,6 +17,7 @@ private data class CatalogPayload(
     val schemaVersion: Int,
     val questions: List<QuestionPayload>,
     val friendV4Questions: List<QuestionPayload>,
+    val friendV5Questions: List<QuestionPayload>,
 )
 
 @Serializable
@@ -37,9 +38,14 @@ object QuestionCatalog {
     class Bank internal constructor(
         val questions: List<TriviaQuestion>,
         private val friendV4Questions: List<TriviaQuestion>,
+        private val friendV5Questions: List<TriviaQuestion>,
     ) {
         fun forFriendChallenge(version: Int): List<TriviaQuestion> =
-            if (version == FriendChallenge.FIRST_EXPANDED_CODE_VERSION) friendV4Questions else questions
+            when (version) {
+                FriendChallenge.FIRST_EXPANDED_CODE_VERSION -> friendV4Questions
+                FriendChallenge.REVISED_CATEGORIES_CODE_VERSION -> friendV5Questions
+                else -> questions
+            }
     }
 
     private val json = Json { ignoreUnknownKeys = false }
@@ -78,12 +84,21 @@ object QuestionCatalog {
         val payload = json.decodeFromString<CatalogPayload>(rawJson)
         require(payload.schemaVersion == 1) { "Unsupported question catalog schema: ${payload.schemaVersion}" }
         val current = payload.questions.map { it.toQuestion() }
-        val originals = payload.friendV4Questions.associate { it.id to it.toQuestion() }
-        val version4 = current.map { question ->
-            val legacyId = question.id.replace("-v5-", "-")
+        val version5 = restore(current, "-v6-", payload.friendV5Questions)
+        val version4 = restore(version5, "-v5-", payload.friendV4Questions)
+        return Bank(current, version4, version5)
+    }
+
+    private fun restore(
+        bank: List<TriviaQuestion>,
+        edition: String,
+        archive: List<QuestionPayload>,
+    ): List<TriviaQuestion> {
+        val originals = archive.associate { it.id to it.toQuestion() }
+        return bank.map { question ->
+            val legacyId = question.id.replace(edition, "-")
             if (legacyId == question.id) question else originals.getValue(legacyId)
         }
-        return Bank(current, version4)
     }
 
     private fun QuestionPayload.toQuestion() = TriviaQuestion(

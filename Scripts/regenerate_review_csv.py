@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "QuestionReview.csv"
 QUESTIONS_DIR = ROOT / "Sources" / "EZTriviaCore" / "Questions"
 BANK_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionBank.swift"
+ARCHIVE_PATH = BANK_PATH.with_name("FriendChallengeV5Archive.swift")
 MODELS_PATH = ROOT / "Sources" / "EZTriviaCore" / "Models.swift"
 METADATA_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionReviewMetadata.swift"
 
@@ -225,10 +226,21 @@ def sequence_of(question_id: str) -> int:
         return 0
 
 
+def parse_friend_v5_archive() -> dict[str, dict]:
+    """Frozen seeds keyed by the original question IDs."""
+    source = ARCHIVE_PATH.read_text(encoding="utf-8")
+    ids = re.findall(r'^\s*"([\w-]+)": QuestionSeed\(', source, re.M)
+    seeds = parse_seed_block(source, ARCHIVE_PATH.name, "archive")
+    if len(set(ids)) != len(seeds) or len(ids) != len(seeds):
+        sys.exit(f"{ARCHIVE_PATH.name} has missing or duplicated question IDs")
+    return dict(zip(ids, seeds))
+
+
 def build_text_rows() -> list[list[str]]:
     categories = parse_category_order()
     wiring = parse_seed_wiring()
     metadata = parse_metadata()
+    archive = parse_friend_v5_archive()
 
     rows = []
     for raw_value, title in categories:
@@ -239,7 +251,10 @@ def build_text_rows() -> list[list[str]]:
         for tier_title in ("Easy", "Medium", "Hard"):
             for offset, seed in enumerate(tiers[tier_title], start=1):
                 edition = "v5-" if raw_value in ("wordplay", "technology") else ""
-                question_id = f"{raw_value}-{tier_title.lower()}-{edition}{offset}"
+                prefix = f"{raw_value}-{tier_title.lower()}-"
+                if f"{prefix}{offset}" in archive:
+                    edition = "v6-"
+                question_id = f"{prefix}{edition}{offset}"
                 source, verified, review = metadata.get(question_id, ("", "", ""))
                 rows.append(
                     [

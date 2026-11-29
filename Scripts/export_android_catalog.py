@@ -22,9 +22,9 @@ import re
 from pathlib import Path
 
 if __package__:
-    from .regenerate_review_csv import parse_seeds
+    from .regenerate_review_csv import parse_friend_v5_archive, parse_seeds
 else:
-    from regenerate_review_csv import parse_seeds
+    from regenerate_review_csv import parse_friend_v5_archive, parse_seeds
 
 CATEGORY_ORDER = [
     "football",
@@ -169,6 +169,22 @@ def friend_v4_questions() -> list[dict[str, object]]:
     return questions
 
 
+def friend_v5_questions() -> list[dict[str, object]]:
+    questions = []
+    for question_id, seed in parse_friend_v5_archive().items():
+        category, difficulty, _ = question_id.rsplit("-", 2)
+        questions.append({
+            "id": question_id,
+            "category": category,
+            "difficulty": difficulty,
+            "prompt": seed["prompt"],
+            "answers": seed["answers"],
+            "correctAnswerIndex": seed["correct"],
+            "explanation": seed["explanation"],
+        })
+    return questions
+
+
 def convert(input_path: Path, flag_catalog_path: Path) -> dict[str, object]:
     questions: list[dict[str, object]] = []
     seen_ids: set[str] = set()
@@ -246,7 +262,16 @@ def convert(input_path: Path, flag_catalog_path: Path) -> dict[str, object]:
     questions.sort(key=bank_sort_key)
     for question in flag_questions:
         question.pop("_flagOrder", None)
-    return {"schemaVersion": 1, "questions": questions, "friendV4Questions": friend_v4_questions()}
+    previous = friend_v5_questions()
+    legacy_ids = {str(q["id"]).replace("-v6-", "-") for q in questions if "-v6-" in str(q["id"])}
+    if legacy_ids != {q["id"] for q in previous}:
+        raise SystemExit("EZ5 archive does not match the revised question IDs")
+    return {
+        "schemaVersion": 1,
+        "questions": questions,
+        "friendV4Questions": friend_v4_questions(),
+        "friendV5Questions": previous,
+    }
 
 
 def main() -> None:
