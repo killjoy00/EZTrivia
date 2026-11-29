@@ -22,9 +22,9 @@ import re
 from pathlib import Path
 
 if __package__:
-    from .regenerate_review_csv import parse_friend_v5_archive, parse_seeds
+    from .regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, parse_friend_archive, parse_seeds
 else:
-    from regenerate_review_csv import parse_friend_v5_archive, parse_seeds
+    from regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, parse_friend_archive, parse_seeds
 
 CATEGORY_ORDER = [
     "football",
@@ -169,10 +169,10 @@ def friend_v4_questions() -> list[dict[str, object]]:
     return questions
 
 
-def friend_v5_questions() -> list[dict[str, object]]:
+def archived_questions(path: Path) -> list[dict[str, object]]:
     questions = []
-    for question_id, seed in parse_friend_v5_archive().items():
-        category, difficulty, _ = question_id.rsplit("-", 2)
+    for question_id, seed in parse_friend_archive(path).items():
+        category, difficulty, *_ = question_id.split("-")
         questions.append({
             "id": question_id,
             "category": category,
@@ -262,15 +262,22 @@ def convert(input_path: Path, flag_catalog_path: Path) -> dict[str, object]:
     questions.sort(key=bank_sort_key)
     for question in flag_questions:
         question.pop("_flagOrder", None)
-    previous = friend_v5_questions()
-    legacy_ids = {str(q["id"]).replace("-v6-", "-") for q in questions if "-v6-" in str(q["id"])}
-    if legacy_ids != {q["id"] for q in previous}:
+    version6 = archived_questions(ARCHIVE_V6_PATH)
+    version5 = archived_questions(ARCHIVE_V5_PATH)
+    revised_slots = {str(q["id"]).replace("-v7-", "-") for q in questions if "-v7-" in str(q["id"])}
+    archived_slots = {re.sub(r"-v[56]-", "-", str(q["id"])) for q in version6}
+    if revised_slots != archived_slots or len(archived_slots) != len(version6):
+        raise SystemExit("EZ6 archive does not match the revised question IDs")
+    version6_ids = {str(q["id"]) for q in version6}
+    version6_ids.update(str(q["id"]) for q in questions if "-v7-" not in str(q["id"]))
+    if {q.replace("-v6-", "-") for q in version6_ids if "-v6-" in q} != {q["id"] for q in version5}:
         raise SystemExit("EZ5 archive does not match the revised question IDs")
     return {
         "schemaVersion": 1,
         "questions": questions,
         "friendV4Questions": friend_v4_questions(),
-        "friendV5Questions": previous,
+        "friendV5Questions": version5,
+        "friendV6Questions": version6,
     }
 
 

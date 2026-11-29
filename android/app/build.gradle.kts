@@ -146,6 +146,7 @@ val generateQuestionCatalog = tasks.register<Exec>("generateQuestionCatalog") {
     inputs.file(exporter)
     inputs.file(repositoryRoot.resolve("Scripts/regenerate_review_csv.py"))
     inputs.file(repositoryRoot.resolve("Sources/EZTriviaCore/FriendChallengeV5Archive.swift"))
+    inputs.file(repositoryRoot.resolve("Sources/EZTriviaCore/FriendChallengeV6Archive.swift"))
     inputs.file(repositoryRoot.resolve("Sources/EZTriviaCore/Questions/WordplayQuestions.swift"))
     inputs.file(repositoryRoot.resolve("Sources/EZTriviaCore/Questions/TechnologyQuestions.swift"))
     outputs.file(generatedCatalog)

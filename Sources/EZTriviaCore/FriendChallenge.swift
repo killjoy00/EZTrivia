@@ -8,10 +8,11 @@ import Foundation
 /// creates a fresh random seed that the result code carries to the other player.
 public struct FriendChallenge: Sendable, Equatable {
     public static let questionCount = 10
-    public static let codeVersion = 6
+    public static let codeVersion = 7
     static let originalCodeVersion = 3
     static let firstExpandedCodeVersion = 4
     static let revisedCategoriesCodeVersion = 5
+    static let recalibratedExpansionCodeVersion = 6
     // Keep the order fixed for each code version.
     public static let categoryRoster: [TriviaCategory] = DailyChallenge.categoryRoster + [.wordplay, .technology]
 
@@ -44,6 +45,7 @@ public struct FriendChallenge: Sendable, Equatable {
         case ...originalCodeVersion: selectedBank = bank ?? QuestionBank.original
         case firstExpandedCodeVersion: selectedBank = bank ?? QuestionBank.friendV4
         case revisedCategoriesCodeVersion: selectedBank = bank ?? QuestionBank.friendV5
+        case recalibratedExpansionCodeVersion: selectedBank = bank ?? QuestionBank.friendV6
         default: selectedBank = bank ?? QuestionBank.all
         }
         var generator = SeededGenerator(seed: seed ^ 0x4652_4945_4E44_2121)
@@ -79,7 +81,7 @@ public struct FriendChallenge: Sendable, Equatable {
 
 /// The compact hand-off between the challenger and the recipient.
 ///
-/// Format: `EZ6-XXXX-XXXX-XXXX-XXXX-XXX`
+/// Format: `EZ7-XXXX-XXXX-XXXX-XXXX-XXX`
 ///
 /// The body is Crockford Base32 so it avoids the most easily confused letters
 /// and remains practical to dictate or type. It contains a 64-bit seed, the
