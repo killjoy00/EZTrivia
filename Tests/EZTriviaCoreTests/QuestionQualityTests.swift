@@ -4,6 +4,53 @@ import Testing
 
 private let newCategories: Set<TriviaCategory> = [.literature, .art, .mythology, .videoGames, .wordplay, .technology]
 
+@Test func answerLengthDoesNotGiveAwayExpansionQuestions() {
+    let originalIDs = Set(QuestionBank.original.map(\.id))
+    for category in DailyChallenge.categoryRoster where category != .flags {
+        for difficulty in TriviaDifficulty.allCases {
+            let pool = QuestionBank.all.filter { $0.category == category && $0.difficulty == difficulty }
+            let additions = pool.filter { !originalIDs.contains($0.id) }
+            for (name, questions) in [("all", pool), ("expansion", additions)] {
+                for useWords in [false, true] {
+                    for chooseLongest in [false, true] {
+                        let expected = questions.reduce(0.0) { total, question in
+                            let lengths = question.answers.map {
+                                useWords ? $0.split(whereSeparator: \.isWhitespace).count : $0.count
+                            }
+                            let extreme = chooseLongest ? lengths.max() : lengths.min()
+                            guard lengths[question.correctAnswerIndex] == extreme else { return total }
+                            return total + 1 / Double(lengths.count { $0 == extreme })
+                        } / Double(questions.count)
+                        #expect(expected <= 0.30 + 1e-10,
+                                "\(category.title) / \(difficulty.title) / \(name), words: \(useWords), longest: \(chooseLongest): \(expected)")
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Test func expansionScoreChoicesDoNotGiveAwayTheCenterOption() {
+    let originalIDs = Set(QuestionBank.original.map(\.id))
+    for category in [TriviaCategory.basketball, .soccer] {
+        let questions = QuestionBank.all.filter { $0.category == category && !originalIDs.contains($0.id) }
+        let chances: [Double] = questions.compactMap { question in
+            let scores = question.answers.map { option in
+                option.split(separator: "–", omittingEmptySubsequences: false).compactMap { Int($0) }
+            }
+            guard scores.allSatisfy({ $0.count == 2 }) else { return nil }
+            let totalDistances = scores.map { option in
+                scores.reduce(0) { $0 + abs(option[0] - $1[0]) + abs(option[1] - $1[1]) }
+            }
+            guard let smallest = totalDistances.min(),
+                  totalDistances[question.correctAnswerIndex] == smallest else { return 0 }
+            return 1 / Double(totalDistances.count { $0 == smallest })
+        }
+        let result = chances.isEmpty ? 0 : chances.reduce(0, +) / Double(chances.count)
+        #expect(result <= 0.30, "\(category.title): score choices reward guessing the central score")
+    }
+}
+
 @Test func calibratedPoolsDoNotRewardPickingTheShortestAnswer() {
     for category in [TriviaCategory.wordplay, .technology] {
         for difficulty in TriviaDifficulty.allCases {

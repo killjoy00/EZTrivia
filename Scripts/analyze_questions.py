@@ -33,7 +33,7 @@ ANSWER_COLUMNS = ("answer_a", "answer_b", "answer_c", "answer_d")
 # Mirrors QuestionQualityTests.swift so the report and the build agree on what
 # "too biased" means. Changing a threshold here without changing it there makes
 # this tool lie about whether CI would pass.
-POOL_LONGEST_LIMIT = 0.35
+POOL_LONGEST_LIMIT = 0.30
 CONSPICUOUS_POOL_LIMIT = 10
 CONSPICUOUS_RATE_LIMIT = 0.09
 KEYED_ANSWER_REPEAT_LIMIT = 3
