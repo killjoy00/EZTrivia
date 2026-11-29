@@ -18,6 +18,7 @@ private data class CatalogPayload(
     val questions: List<QuestionPayload>,
     val friendV4Questions: List<QuestionPayload>,
     val friendV5Questions: List<QuestionPayload>,
+    val friendV6Questions: List<QuestionPayload> = emptyList(),
 )
 
 @Serializable
@@ -39,9 +40,12 @@ object QuestionCatalog {
         val questions: List<TriviaQuestion>,
         private val friendV4Questions: List<TriviaQuestion>,
         private val friendV5Questions: List<TriviaQuestion>,
+        val dailyQuestions: List<TriviaQuestion>,
     ) {
         fun forFriendChallenge(version: Int): List<TriviaQuestion> =
             when (version) {
+                FriendChallenge.ORIGINAL_CODE_VERSION,
+                FriendChallenge.RECALIBRATED_EXPANSION_CODE_VERSION -> dailyQuestions
                 FriendChallenge.FIRST_EXPANDED_CODE_VERSION -> friendV4Questions
                 FriendChallenge.REVISED_CATEGORIES_CODE_VERSION -> friendV5Questions
                 else -> questions
@@ -49,6 +53,7 @@ object QuestionCatalog {
     }
 
     private val json = Json { ignoreUnknownKeys = false }
+    private val questionEdition = Regex("-v[0-9]+-")
 
     // Reading and decoding the bundled catalog is too much work for a frame.
     // The `produceState` composable runs its block on the
@@ -84,9 +89,10 @@ object QuestionCatalog {
         val payload = json.decodeFromString<CatalogPayload>(rawJson)
         require(payload.schemaVersion == 1) { "Unsupported question catalog schema: ${payload.schemaVersion}" }
         val current = payload.questions.map { it.toQuestion() }
-        val version5 = restore(current, "-v6-", payload.friendV5Questions)
+        val version6 = restore(current, "-v7-", payload.friendV6Questions)
+        val version5 = restore(version6, "-v6-", payload.friendV5Questions)
         val version4 = restore(version5, "-v5-", payload.friendV4Questions)
-        return Bank(current, version4, version5)
+        return Bank(current, version4, version5, version6)
     }
 
     private fun restore(
@@ -94,7 +100,7 @@ object QuestionCatalog {
         edition: String,
         archive: List<QuestionPayload>,
     ): List<TriviaQuestion> {
-        val originals = archive.associate { it.id to it.toQuestion() }
+        val originals = archive.associate { it.id.replace(questionEdition, "-") to it.toQuestion() }
         return bank.map { question ->
             val legacyId = question.id.replace(edition, "-")
             if (legacyId == question.id) question else originals.getValue(legacyId)

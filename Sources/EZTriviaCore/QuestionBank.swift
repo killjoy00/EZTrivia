@@ -9,12 +9,13 @@ public enum QuestionBank {
     /// A shared code must keep picking the questions its sender played.
     static let friendV4 = buildAll(edition: .ez4)
     static let friendV5 = buildAll(edition: .ez5)
+    static let friendV6 = buildAll(edition: .ez6)
 
-    private enum BankEdition { case current, ez4, ez5 }
+    private enum BankEdition { case current, ez4, ez5, ez6 }
 
     /// The pre-expansion bank for Daily v2 and EZ3 Friend Challenges.
-    /// Authored questions are append-only within a tier, which also preserves IDs.
-    static let original = all.filter { question in
+    /// Daily v2 and EZ3 retain the original slots, text, and answer order.
+    static let original = friendV6.filter { question in
         guard DailyChallenge.categoryRoster.contains(question.category) else { return false }
         if question.category == .flags { return true }
         let lastOrdinal = question.difficulty == .hard ? 40 : 50
@@ -43,14 +44,26 @@ public enum QuestionBank {
     ) -> String {
         let prefix = "\(category.rawValue)-\(difficulty.rawValue)-"
         let originalID = "\(prefix)\(offset + 1)"
-        if edition != .ez4, category == .wordplay || category == .technology {
-            return "\(prefix)v5-\(offset + 1)"
+        let versionSixID: String
+        if category == .wordplay || category == .technology {
+            versionSixID = "\(prefix)v5-\(offset + 1)"
+        } else if FriendChallengeV5Archive.originals[originalID] != nil {
+            versionSixID = "\(prefix)v6-\(offset + 1)"
+        } else {
+            versionSixID = originalID
         }
-        // Seen-question tracking distinguishes revised rows from their originals.
-        if edition == .current, FriendChallengeV5Archive.originals[originalID] != nil {
-            return "\(prefix)v6-\(offset + 1)"
+        switch edition {
+        case .ez4:
+            return originalID
+        case .ez5:
+            return category == .wordplay || category == .technology ? versionSixID : originalID
+        case .ez6:
+            return versionSixID
+        case .current:
+            // Seen-question tracking distinguishes revised rows from their originals.
+            return FriendChallengeV6Archive.originals[versionSixID] == nil
+                ? versionSixID : "\(prefix)v7-\(offset + 1)"
         }
-        return originalID
     }
 
     /// The prompt shown for every flag question.
@@ -93,7 +106,14 @@ public enum QuestionBank {
             for difficulty in TriviaDifficulty.allCases {
                 for (offset, authored) in selected[difficulty].enumerated() {
                     let id = seedID(category, difficulty, offset, edition: edition)
-                    let seed = edition == .current ? authored : FriendChallengeV5Archive.originals[id] ?? authored
+                    let seed: QuestionSeed
+                    if edition == .current || (edition == .ez4 && (category == .wordplay || category == .technology)) {
+                        seed = authored
+                    } else {
+                        let versionSixID = seedID(category, difficulty, offset, edition: .ez6)
+                        let versionSixSeed = FriendChallengeV6Archive.originals[versionSixID] ?? authored
+                        seed = FriendChallengeV5Archive.originals[id] ?? versionSixSeed
+                    }
                     questions.append(
                         TriviaQuestion(
                             id: id,

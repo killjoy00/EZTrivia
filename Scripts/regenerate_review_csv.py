@@ -32,7 +32,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "QuestionReview.csv"
 QUESTIONS_DIR = ROOT / "Sources" / "EZTriviaCore" / "Questions"
 BANK_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionBank.swift"
-ARCHIVE_PATH = BANK_PATH.with_name("FriendChallengeV5Archive.swift")
+ARCHIVE_V5_PATH = BANK_PATH.with_name("FriendChallengeV5Archive.swift")
+ARCHIVE_V6_PATH = BANK_PATH.with_name("FriendChallengeV6Archive.swift")
 MODELS_PATH = ROOT / "Sources" / "EZTriviaCore" / "Models.swift"
 METADATA_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionReviewMetadata.swift"
 
@@ -226,13 +227,13 @@ def sequence_of(question_id: str) -> int:
         return 0
 
 
-def parse_friend_v5_archive() -> dict[str, dict]:
-    """Frozen seeds keyed by the original question IDs."""
-    source = ARCHIVE_PATH.read_text(encoding="utf-8")
+def parse_friend_archive(path: Path) -> dict[str, dict]:
+    """Frozen seeds keyed by the question IDs in that edition."""
+    source = path.read_text(encoding="utf-8")
     ids = re.findall(r'^\s*"([\w-]+)": QuestionSeed\(', source, re.M)
-    seeds = parse_seed_block(source, ARCHIVE_PATH.name, "archive")
+    seeds = parse_seed_block(source, path.name, "archive")
     if len(set(ids)) != len(seeds) or len(ids) != len(seeds):
-        sys.exit(f"{ARCHIVE_PATH.name} has missing or duplicated question IDs")
+        sys.exit(f"{path.name} has missing or duplicated question IDs")
     return dict(zip(ids, seeds))
 
 
@@ -240,7 +241,8 @@ def build_text_rows() -> list[list[str]]:
     categories = parse_category_order()
     wiring = parse_seed_wiring()
     metadata = parse_metadata()
-    archive = parse_friend_v5_archive()
+    archive_v5 = parse_friend_archive(ARCHIVE_V5_PATH)
+    archive_v6 = parse_friend_archive(ARCHIVE_V6_PATH)
 
     rows = []
     for raw_value, title in categories:
@@ -252,9 +254,11 @@ def build_text_rows() -> list[list[str]]:
             for offset, seed in enumerate(tiers[tier_title], start=1):
                 edition = "v5-" if raw_value in ("wordplay", "technology") else ""
                 prefix = f"{raw_value}-{tier_title.lower()}-"
-                if f"{prefix}{offset}" in archive:
+                if f"{prefix}{offset}" in archive_v5:
                     edition = "v6-"
                 question_id = f"{prefix}{edition}{offset}"
+                if question_id in archive_v6:
+                    question_id = f"{prefix}v7-{offset}"
                 source, verified, review = metadata.get(question_id, ("", "", ""))
                 rows.append(
                     [

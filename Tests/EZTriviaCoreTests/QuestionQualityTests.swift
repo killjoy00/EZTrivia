@@ -4,13 +4,19 @@ import Testing
 
 private let newCategories: Set<TriviaCategory> = [.literature, .art, .mythology, .videoGames, .wordplay, .technology]
 
-@Test func answerLengthDoesNotGiveAwayExpansionQuestions() {
-    let originalIDs = Set(QuestionBank.original.map(\.id))
-    for category in DailyChallenge.categoryRoster where category != .flags {
+private func slotID(_ id: String) -> String {
+    id.replacingOccurrences(of: "-v[0-9]+-", with: "-", options: .regularExpression)
+}
+
+@Test func answerLengthDoesNotGiveAwayQuestions() {
+    let originalSlots = Set(QuestionBank.original.map { slotID($0.id) })
+    for category in TriviaCategory.allCases where category != .flags {
         for difficulty in TriviaDifficulty.allCases {
             let pool = QuestionBank.all.filter { $0.category == category && $0.difficulty == difficulty }
-            let additions = pool.filter { !originalIDs.contains($0.id) }
-            for (name, questions) in [("all", pool), ("expansion", additions)] {
+            let originals = pool.filter { originalSlots.contains(slotID($0.id)) }
+            let additions = pool.filter { !originalSlots.contains(slotID($0.id)) }
+            for (name, questions) in [("all", pool), ("original", originals), ("expansion", additions)]
+            where !questions.isEmpty {
                 for useWords in [false, true] {
                     for chooseLongest in [false, true] {
                         let expected = questions.reduce(0.0) { total, question in
@@ -31,9 +37,11 @@ private let newCategories: Set<TriviaCategory> = [.literature, .art, .mythology,
 }
 
 @Test func expansionScoreChoicesDoNotGiveAwayTheCenterOption() {
-    let originalIDs = Set(QuestionBank.original.map(\.id))
-    for category in [TriviaCategory.basketball, .soccer] {
-        let questions = QuestionBank.all.filter { $0.category == category && !originalIDs.contains($0.id) }
+    let originalSlots = Set(QuestionBank.original.map { slotID($0.id) })
+    for category in [TriviaCategory.basketball, .football, .soccer] {
+        let questions = QuestionBank.all.filter {
+            $0.category == category && !originalSlots.contains(slotID($0.id))
+        }
         let chances: [Double] = questions.compactMap { question in
             let scores = question.answers.map { option in
                 option.split(separator: "–", omittingEmptySubsequences: false).compactMap { Int($0) }
@@ -48,23 +56,6 @@ private let newCategories: Set<TriviaCategory> = [.literature, .art, .mythology,
         }
         let result = chances.isEmpty ? 0 : chances.reduce(0, +) / Double(chances.count)
         #expect(result <= 0.30, "\(category.title): score choices reward guessing the central score")
-    }
-}
-
-@Test func calibratedPoolsDoNotRewardPickingTheShortestAnswer() {
-    for category in [TriviaCategory.wordplay, .technology] {
-        for difficulty in TriviaDifficulty.allCases {
-            let pool = QuestionBank.all.filter { $0.category == category && $0.difficulty == difficulty }
-            let expectedCorrect = pool.reduce(0.0) { total, question in
-                let lengths = question.answers.map(\.count)
-                guard let shortest = lengths.min(), lengths[question.correctAnswerIndex] == shortest else {
-                    return total
-                }
-                return total + 1.0 / Double(lengths.count { $0 == shortest })
-            }
-            #expect(expectedCorrect / Double(pool.count) <= 0.30,
-                    "\(category.title) / \(difficulty.title) gives away too many answers by length")
-        }
     }
 }
 

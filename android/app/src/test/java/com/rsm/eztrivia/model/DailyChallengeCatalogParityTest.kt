@@ -22,7 +22,7 @@ class DailyChallengeCatalogParityTest {
             File("app/build/generated/questionCatalog/questions.json"),
         ).firstOrNull(File::isFile)
         requireNotNull(catalogFile) { "generated Android question catalog was not found" }
-        return QuestionCatalog.decode(catalogFile.readText())
+        return QuestionCatalog.decodeBank(catalogFile.readText()).dailyQuestions
     }
 
     @Test

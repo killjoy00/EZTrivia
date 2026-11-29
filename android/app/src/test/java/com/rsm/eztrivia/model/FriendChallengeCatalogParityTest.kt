@@ -53,6 +53,8 @@ class FriendChallengeCatalogParityTest {
         assertEquals(11_351_914_185_910_230_660UL, fingerprint(42UL, 5))
         assertEquals(18_290_496_141_305_883_765UL, fingerprint(1UL, 6))
         assertEquals(6_256_223_075_382_763_740UL, fingerprint(42UL, 6))
+        assertEquals(15_635_232_645_197_671_768UL, fingerprint(1UL, 7))
+        assertEquals(15_282_565_444_618_600_821UL, fingerprint(42UL, 7))
     }
 
     @Test

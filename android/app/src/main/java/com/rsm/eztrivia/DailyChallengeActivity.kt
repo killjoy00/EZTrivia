@@ -111,7 +111,7 @@ private fun DailyChallengeEntry(
     val store = remember(context.applicationContext) { PlayerStateStore(context.applicationContext) }
     val playerState by store.state.collectAsState()
     val catalogResult by produceState<Result<List<TriviaQuestion>>?>(initialValue = null) {
-        value = runCatching { QuestionCatalog.load(context) }
+        value = runCatching { QuestionCatalog.loadBank(context).dailyQuestions }
     }
 
     Surface(modifier = Modifier.fillMaxSize()) {
