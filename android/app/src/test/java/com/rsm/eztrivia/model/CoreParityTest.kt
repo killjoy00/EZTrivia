@@ -55,7 +55,9 @@ class CoreParityTest {
             targetScore = 8,
             targetPoints = 1_350,
         )
-        assertEquals("EZ8-FXQ5-TK1V-58CG-G81A-6FC", code.displayString)
+        assertEquals("EZ9-FXQ5-TK1V-58CG-G81A-6WA", code.displayString)
+        val version8Code = "EZ8-FXQ5-TK1V-58CG-G81A-6FC"
+        assertEquals(version8Code, FriendChallengeCode.parse(version8Code)?.displayString)
         val version7Code = "EZ7-FXQ5-TK1V-58CG-G81A-6EM"
         assertEquals(version7Code, FriendChallengeCode.parse(version7Code)?.displayString)
         val version6Code = "EZ6-FXQ5-TK1V-58CG-G81A-6BZ"
