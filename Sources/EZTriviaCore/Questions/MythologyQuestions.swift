@@ -166,9 +166,9 @@ enum MythologyQuestions {
         QuestionSeed("Which mythological figure is linked to Mercy?",
                      ["Badageon", "Omoikane", "Ev İyesi", "Guan Yin"], 3,
                      "Guan Yin is associated with Mercy in myth or legend.", sourceURL: "https://www.wikidata.org/wiki/Q715162"),
-        QuestionSeed("What did the Greeks hide inside the wooden horse they left outside Troy?",
-                     ["A statue", "Letters", "Treasure", "Soldiers"], 3,
-                     "Greek soldiers hid inside the horse and emerged after the Trojans brought it into the city.", sourceURL: "https://www.britannica.com/topic/myth"),
+        QuestionSeed("What kind of beast did Heracles defeat at Nemea?",
+                     ["A lion", "A wolf", "A bull", "A bear"], 0,
+                     "As his first labor, Heracles overcame the Nemean lion and took its hide.", sourceURL: "https://www.britannica.com/topic/Heracles"),
         QuestionSeed("What animal rescues the captive lion by chewing through the net in Aesop’s fable?",
                      ["A rabbit", "A tortoise", "A mouse", "A crow"], 2,
                      "The mouse repays the lion’s earlier kindness by chewing through the ropes.", sourceURL: "https://www.britannica.com/topic/myth"),
@@ -214,9 +214,9 @@ enum MythologyQuestions {
         QuestionSeed("In the Robin Hood legend, what forest is the band’s usual refuge?",
                      ["Black Forest", "Sherwood Forest", "Epping Forest", "New Forest"], 1,
                      "The band of outlaws is associated with Sherwood Forest near Nottingham.", sourceURL: "https://www.britannica.com/topic/myth"),
-        QuestionSeed("In Greek myth, what does Ariadne give Theseus to defeat the Labyrinth’s confusing passageways?",
-                     ["A magic shield", "A wooden sword", "A golden apple", "A thread"], 3,
-                     "Ariadne’s thread lets Theseus retrace the path he used to enter.", sourceURL: "https://www.britannica.com/topic/myth"),
+        QuestionSeed("Which time of day does the Greek goddess Eos personify?",
+                     ["Midnight", "Sunset", "Noon", "Dawn"], 3,
+                     "In Greek poetry, Eos brings the first light of a new day.", sourceURL: "https://www.theoi.com/Titan/Eos.html"),
         QuestionSeed("Who is named as a father of Baal?",
                      ["Kuru", "Anu", "El", "Tau"], 2,
                      "One recorded account names El as the father of Baal.", sourceURL: "https://www.wikidata.org/wiki/Q590467"),
@@ -301,9 +301,9 @@ enum MythologyQuestions {
         QuestionSeed("Which figure is named as a mother of Sobek?",
                      ["Neith", "Theia", "Louhi", "Perse"], 0,
                      "In a recorded account, Neith is the mother of Sobek.", sourceURL: "https://www.wikidata.org/wiki/Q146313"),
-        QuestionSeed("What did the Norse god Týr place in Fenrir’s mouth as a pledge when the wolf was bound?",
-                     ["His sword", "A feather", "His hand", "A silver ring"], 2,
-                     "Fenrir demanded a pledge and bit off Týr’s hand after discovering he could not break the binding.", sourceURL: "https://www.britannica.com/topic/Tyr"),
+        QuestionSeed("What animals pull the Norse goddess Freyja's chariot?",
+                     ["Cats", "Goats", "Boars", "Wolves"], 0,
+                     "In the Prose Edda, Freyja rides in a chariot pulled by two cats.", sourceURL: "https://historiska.se/en/explore-history/history-hub/freyja-goddess-of-fertility-and-war/"),
     ]
 
     static let medium: [QuestionSeed] = [
@@ -610,9 +610,9 @@ enum MythologyQuestions {
     ]
 
     static let hard: [QuestionSeed] = [
-        QuestionSeed("Whose severed head advised Odin from a well?",
-                     ["Mimir", "Kvasir", "Vafthrudnir", "Hoenir"], 0,
-                     "Mimir's preserved head gave Odin counsel, and Odin gave an eye to drink from Mimir's well."),
+        QuestionSeed("Whose severed head does Odin preserve for counsel in Ynglinga saga?",
+                     ["Mímir", "Kvasir", "Hoenir", "Vafthrudnir"], 0,
+                     "Odin preserves Mímir's head with herbs and uses magic so it can speak and reveal hidden things.", sourceURL: "https://vsnr.org/wp-content/uploads/2021/11/Heimskringla-I-revised.pdf"),
         QuestionSeed("How many legs does Odin's horse Sleipnir have?",
                      ["Six", "Eight", "Ten", "Twelve"], 1,
                      "Sleipnir, Odin's horse, has eight legs and can travel between the Norse worlds."),

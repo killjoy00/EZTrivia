@@ -22,9 +22,9 @@ import re
 from pathlib import Path
 
 if __package__:
-    from .regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, parse_friend_archive, parse_seeds
+    from .regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, parse_friend_archive, parse_seeds
 else:
-    from regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, parse_friend_archive, parse_seeds
+    from regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, parse_friend_archive, parse_seeds
 
 CATEGORY_ORDER = [
     "football",
@@ -262,22 +262,24 @@ def convert(input_path: Path, flag_catalog_path: Path) -> dict[str, object]:
     questions.sort(key=bank_sort_key)
     for question in flag_questions:
         question.pop("_flagOrder", None)
-    version6 = archived_questions(ARCHIVE_V6_PATH)
-    version5 = archived_questions(ARCHIVE_V5_PATH)
-    revised_slots = {str(q["id"]).replace("-v7-", "-") for q in questions if "-v7-" in str(q["id"])}
-    archived_slots = {re.sub(r"-v[56]-", "-", str(q["id"])) for q in version6}
-    if revised_slots != archived_slots or len(archived_slots) != len(version6):
-        raise SystemExit("EZ6 archive does not match the revised question IDs")
-    version6_ids = {str(q["id"]) for q in version6}
-    version6_ids.update(str(q["id"]) for q in questions if "-v7-" not in str(q["id"]))
-    if {q.replace("-v6-", "-") for q in version6_ids if "-v6-" in q} != {q["id"] for q in version5}:
-        raise SystemExit("EZ5 archive does not match the revised question IDs")
+    archives = {}
+    current_ids = {str(question["id"]) for question in questions}
+    for edition, archive_path in ((7, ARCHIVE_V7_PATH), (6, ARCHIVE_V6_PATH), (5, ARCHIVE_V5_PATH)):
+        archive = archived_questions(archive_path)
+        revision = f"-v{edition + 1}-"
+        revised_ids = {question_id for question_id in current_ids if revision in question_id}
+        revised_slots = {question_id.replace(revision, "-") for question_id in revised_ids}
+        archive_ids = {str(question["id"]) for question in archive}
+        archive_slots = {re.sub(r"-v[0-9]+-", "-", question_id) for question_id in archive_ids}
+        if revised_slots != archive_slots or len(archive_slots) != len(archive):
+            raise SystemExit(f"EZ{edition} archive does not match the revised question IDs")
+        current_ids = (current_ids - revised_ids) | archive_ids
+        archives[f"friendV{edition}Questions"] = archive
     return {
         "schemaVersion": 1,
         "questions": questions,
         "friendV4Questions": friend_v4_questions(),
-        "friendV5Questions": version5,
-        "friendV6Questions": version6,
+        **archives,
     }
 
 

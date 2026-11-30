@@ -307,9 +307,9 @@ enum ScienceQuestions {
     ]
 
     static let medium: [QuestionSeed] = [
-        QuestionSeed("What is the chemical symbol for potassium?",
-                     ["P", "Pt", "K", "Po"], 2,
-                     "K comes from kalium, the Latin name derived from the Arabic for potash."),
+        QuestionSeed("Which lab technique separates ink pigments by letting a solvent carry them up paper?",
+                     ["Vacuum filtration", "Fractional distillation", "Centrifugation", "Paper chromatography"], 3,
+                     "The pigments travel different distances because they interact differently with the paper and solvent.", sourceURL: "https://www.britannica.com/science/paper-chromatography"),
         QuestionSeed("How long does light from the Sun take to reach Earth?",
                      ["About 8 seconds", "About 8 minutes", "About 8 hours", "About 8 days"], 1,
                      "Roughly eight minutes and twenty seconds at Earth's average distance."),
@@ -368,8 +368,8 @@ enum ScienceQuestions {
                      ["Meiosis", "Mitosis", "Osmosis", "Diffusion"], 1,
                      "Meiosis is the different process that produces sex cells."),
         QuestionSeed("Which particle was discovered at CERN in 2012?",
-                     ["The electron neutrino", "The Higgs boson", "The quark", "The positron"], 1,
-                     "Its discovery confirmed the mechanism that gives elementary particles mass."),
+                     ["The electron neutrino", "The quark", "The Higgs boson", "The positron"], 2,
+                     "The discovery confirmed the existence of the Higgs field, which gives mass to particles such as electrons.", sourceURL: "https://home.cern/science/physics/higgs-boson"),
         QuestionSeed("What is the hottest planet in the solar system?",
                      ["Mercury", "Venus", "Mars", "Jupiter"], 1,
                      "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect."),

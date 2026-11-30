@@ -34,6 +34,7 @@ QUESTIONS_DIR = ROOT / "Sources" / "EZTriviaCore" / "Questions"
 BANK_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionBank.swift"
 ARCHIVE_V5_PATH = BANK_PATH.with_name("FriendChallengeV5Archive.swift")
 ARCHIVE_V6_PATH = BANK_PATH.with_name("FriendChallengeV6Archive.swift")
+ARCHIVE_V7_PATH = BANK_PATH.with_name("FriendChallengeV7Archive.swift")
 MODELS_PATH = ROOT / "Sources" / "EZTriviaCore" / "Models.swift"
 METADATA_PATH = ROOT / "Sources" / "EZTriviaCore" / "QuestionReviewMetadata.swift"
 
@@ -243,6 +244,7 @@ def build_text_rows() -> list[list[str]]:
     metadata = parse_metadata()
     archive_v5 = parse_friend_archive(ARCHIVE_V5_PATH)
     archive_v6 = parse_friend_archive(ARCHIVE_V6_PATH)
+    archive_v7 = parse_friend_archive(ARCHIVE_V7_PATH)
 
     rows = []
     for raw_value, title in categories:
@@ -259,6 +261,8 @@ def build_text_rows() -> list[list[str]]:
                 question_id = f"{prefix}{edition}{offset}"
                 if question_id in archive_v6:
                     question_id = f"{prefix}v7-{offset}"
+                if question_id in archive_v7:
+                    question_id = f"{prefix}v8-{offset}"
                 source, verified, review = metadata.get(question_id, ("", "", ""))
                 rows.append(
                     [
