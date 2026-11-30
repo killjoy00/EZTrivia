@@ -19,6 +19,7 @@ private data class CatalogPayload(
     val friendV4Questions: List<QuestionPayload>,
     val friendV5Questions: List<QuestionPayload>,
     val friendV6Questions: List<QuestionPayload> = emptyList(),
+    val friendV7Questions: List<QuestionPayload> = emptyList(),
 )
 
 @Serializable
@@ -41,6 +42,7 @@ object QuestionCatalog {
         private val friendV4Questions: List<TriviaQuestion>,
         private val friendV5Questions: List<TriviaQuestion>,
         val dailyQuestions: List<TriviaQuestion>,
+        private val friendV7Questions: List<TriviaQuestion>,
     ) {
         fun forFriendChallenge(version: Int): List<TriviaQuestion> =
             when (version) {
@@ -48,6 +50,7 @@ object QuestionCatalog {
                 FriendChallenge.RECALIBRATED_EXPANSION_CODE_VERSION -> dailyQuestions
                 FriendChallenge.FIRST_EXPANDED_CODE_VERSION -> friendV4Questions
                 FriendChallenge.REVISED_CATEGORIES_CODE_VERSION -> friendV5Questions
+                FriendChallenge.REVIEWED_CATALOG_CODE_VERSION -> friendV7Questions
                 else -> questions
             }
     }
@@ -89,10 +92,11 @@ object QuestionCatalog {
         val payload = json.decodeFromString<CatalogPayload>(rawJson)
         require(payload.schemaVersion == 1) { "Unsupported question catalog schema: ${payload.schemaVersion}" }
         val current = payload.questions.map { it.toQuestion() }
-        val version6 = restore(current, "-v7-", payload.friendV6Questions)
+        val version7 = restore(current, "-v8-", payload.friendV7Questions)
+        val version6 = restore(version7, "-v7-", payload.friendV6Questions)
         val version5 = restore(version6, "-v6-", payload.friendV5Questions)
         val version4 = restore(version5, "-v5-", payload.friendV4Questions)
-        return Bank(current, version4, version5, version6)
+        return Bank(current, version4, version5, version6, version7)
     }
 
     private fun restore(

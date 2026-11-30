@@ -44,7 +44,9 @@ import Testing
     )
     let decoded = FriendChallengeCode(original.displayString)
 
-    #expect(original.displayString == "EZ7-FXQ5-TK1V-58CG-G81A-6EM")
+    #expect(original.displayString == "EZ8-FXQ5-TK1V-58CG-G81A-6FC")
+    let version7Code = "EZ7-FXQ5-TK1V-58CG-G81A-6EM"
+    #expect(FriendChallengeCode(version7Code)?.displayString == version7Code)
     let version6Code = "EZ6-FXQ5-TK1V-58CG-G81A-6BZ"
     #expect(FriendChallengeCode(version6Code)?.displayString == version6Code)
     let version5Code = "EZ5-FXQ5-TK1V-58CG-G81A-6K1"
@@ -81,6 +83,10 @@ import Testing
         == 15_635_232_645_197_671_768)
     #expect(catalogFingerprint(FriendChallenge.challenge(for: 42, version: 7).questions)
         == 15_282_565_444_618_600_821)
+    #expect(catalogFingerprint(FriendChallenge.challenge(for: 1, version: 8).questions)
+        == 15_635_232_645_197_671_768)
+    #expect(catalogFingerprint(FriendChallenge.challenge(for: 42, version: 8).questions)
+        == 8_553_357_353_658_927_531)
 }
 
 @Test func friendChallengeVersionOwnsAnExplicitCategoryRoster() {
