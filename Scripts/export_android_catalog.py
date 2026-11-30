@@ -22,9 +22,9 @@ import re
 from pathlib import Path
 
 if __package__:
-    from .regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, parse_friend_archive, parse_seeds
+    from .regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, ARCHIVE_V8_PATH, parse_friend_archive, parse_seeds
 else:
-    from regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, parse_friend_archive, parse_seeds
+    from regenerate_review_csv import ARCHIVE_V5_PATH, ARCHIVE_V6_PATH, ARCHIVE_V7_PATH, ARCHIVE_V8_PATH, parse_friend_archive, parse_seeds
 
 CATEGORY_ORDER = [
     "football",
@@ -264,7 +264,7 @@ def convert(input_path: Path, flag_catalog_path: Path) -> dict[str, object]:
         question.pop("_flagOrder", None)
     archives = {}
     current_ids = {str(question["id"]) for question in questions}
-    for edition, archive_path in ((7, ARCHIVE_V7_PATH), (6, ARCHIVE_V6_PATH), (5, ARCHIVE_V5_PATH)):
+    for edition, archive_path in ((8, ARCHIVE_V8_PATH), (7, ARCHIVE_V7_PATH), (6, ARCHIVE_V6_PATH), (5, ARCHIVE_V5_PATH)):
         archive = archived_questions(archive_path)
         revision = f"-v{edition + 1}-"
         revised_ids = {question_id for question_id in current_ids if revision in question_id}

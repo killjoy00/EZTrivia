@@ -11,8 +11,9 @@ public enum QuestionBank {
     static let friendV5 = buildAll(edition: .ez5)
     static let friendV6 = buildAll(edition: .ez6)
     static let friendV7 = buildAll(edition: .ez7)
+    static let friendV8 = buildAll(edition: .ez8)
 
-    private enum BankEdition { case current, ez4, ez5, ez6, ez7 }
+    private enum BankEdition { case current, ez4, ez5, ez6, ez7, ez8 }
 
     /// The pre-expansion bank for Daily v2 and EZ3 Friend Challenges.
     /// Daily v2 and EZ3 retain the original slots, text, and answer order.
@@ -55,6 +56,8 @@ public enum QuestionBank {
         }
         let versionSevenID = FriendChallengeV6Archive.originals[versionSixID] == nil
             ? versionSixID : "\(prefix)v7-\(offset + 1)"
+        let versionEightID = FriendChallengeV7Archive.originals[versionSevenID] == nil
+            ? versionSevenID : "\(prefix)v8-\(offset + 1)"
         switch edition {
         case .ez4:
             return originalID
@@ -64,10 +67,12 @@ public enum QuestionBank {
             return versionSixID
         case .ez7:
             return versionSevenID
+        case .ez8:
+            return versionEightID
         case .current:
             // Seen-question tracking distinguishes revised rows from their originals.
-            return FriendChallengeV7Archive.originals[versionSevenID] == nil
-                ? versionSevenID : "\(prefix)v8-\(offset + 1)"
+            return FriendChallengeV8Archive.originals[versionEightID] == nil
+                ? versionEightID : "\(prefix)v9-\(offset + 1)"
         }
     }
 
@@ -115,11 +120,16 @@ public enum QuestionBank {
                     if edition == .current || (edition == .ez4 && (category == .wordplay || category == .technology)) {
                         seed = authored
                     } else {
-                        let versionSevenID = seedID(category, difficulty, offset, edition: .ez7)
-                        let versionSevenSeed = FriendChallengeV7Archive.originals[versionSevenID] ?? authored
-                        if edition == .ez7 {
-                            seed = versionSevenSeed
-                        } else {
+                        let versionEightID = seedID(category, difficulty, offset, edition: .ez8)
+                        let versionEightSeed = FriendChallengeV8Archive.originals[versionEightID] ?? authored
+                        switch edition {
+                        case .ez8:
+                            seed = versionEightSeed
+                        case .ez7:
+                            seed = FriendChallengeV7Archive.originals[id] ?? versionEightSeed
+                        default:
+                            let versionSevenID = seedID(category, difficulty, offset, edition: .ez7)
+                            let versionSevenSeed = FriendChallengeV7Archive.originals[versionSevenID] ?? versionEightSeed
                             let versionSixID = seedID(category, difficulty, offset, edition: .ez6)
                             let versionSixSeed = FriendChallengeV6Archive.originals[versionSixID] ?? versionSevenSeed
                             seed = FriendChallengeV5Archive.originals[id] ?? versionSixSeed

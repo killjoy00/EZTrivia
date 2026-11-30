@@ -307,9 +307,9 @@ enum ScienceQuestions {
     ]
 
     static let medium: [QuestionSeed] = [
-        QuestionSeed("Which lab technique separates ink pigments by letting a solvent carry them up paper?",
+        QuestionSeed("What technique separates soluble dyes in marker ink as a liquid moves up a strip of paper?",
                      ["Vacuum filtration", "Fractional distillation", "Centrifugation", "Paper chromatography"], 3,
-                     "The pigments travel different distances because they interact differently with the paper and solvent.", sourceURL: "https://www.britannica.com/science/paper-chromatography"),
+                     "Paper chromatography separates dyes as they travel different distances with the liquid on the paper.", sourceURL: "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/acs-kids-zone-color-quest.pdf"),
         QuestionSeed("How long does light from the Sun take to reach Earth?",
                      ["About 8 seconds", "About 8 minutes", "About 8 hours", "About 8 days"], 1,
                      "Roughly eight minutes and twenty seconds at Earth's average distance."),
