@@ -161,60 +161,29 @@ jobs:
       - name: Core tests
         run: swift test
 
-      # Archive SIGNED. An earlier revision archived unsigned to conserve
-      # certificates, on the theory that export alone could sign everything --
-      # it cannot. xcodebuild's re-sign pass at export only swaps the outer
-      # app binary's signature; it does not sign nested framework binaries
-      # that were never signed in the first place. Two vendored binary
-      # frameworks (GoogleMobileAds, UserMessagingPlatform) reached the
-      # archive unsigned and Apple rejected the upload outright:
-      #
-      #   Invalid Signature. Code failed to satisfy specified code
-      #   requirement(s). The file at path ".../GoogleMobileAds.framework/
-      #   GoogleMobileAds" is not properly signed.
-      #
-      # Signing has to happen at archive time so every embedded binary gets
-      # signed, not just the app.
-      #
-      # ENABLE_PREVIEWS is off for the Release configuration (see
-      # EZTrivia.xcodeproj/project.pbxproj) because it was the suspected cause
-      # of an earlier archive failure that asked for an "iOS App Development"
-      # certificate during what should have been a pure distribution archive:
-      #
-      #   Choose a certificate to revoke. Your account has reached the
-      #   maximum number of certificates.
-      #
-      # SwiftUI Previews is a development-time feature and has no reason to
-      # be enabled in a Release archive regardless of whether it was the
-      # actual cause.
-      #
-      # -allowProvisioningUpdates still mints a fresh distribution certificate
-      # on every run, because each GitHub runner starts with an empty
-      # keychain and Apple never returns an existing certificate's private
-      # key. If this starts hitting the certificate cap again, the fix is to
-      # generate one certificate once, store it as a repository secret, and
-      # import it into the runner's keychain instead of creating a new one
-      # each run -- not to go back to archiving unsigned.
-      - name: Archive
+      # Use local ad-hoc signatures for the archive, including embedded frameworks.
+      # As in the Star/Run release, Xcode uses Apple cloud-managed distribution
+      # signing on export, so a clean runner needs no development certificate.
+      # Unsigned vendored frameworks have failed App Store validation before.
+      - name: Archive with local signatures
         env:
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
-          set -o pipefail
+          set -euo pipefail
           xcodebuild archive \
             -project EZTrivia.xcodeproj \
             -scheme EZTrivia \
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/EZTrivia.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath ~/private_keys/AuthKey_${ASC_KEY_ID}.p8 \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY=- \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             2>&1 | tee /tmp/archive.log | xcbeautify
+          app="$RUNNER_TEMP/EZTrivia.xcarchive/Products/Applications/EZTrivia.app"
+          codesign --verify --deep --strict "$app"
 
       # Archiving is the slow, credential-dependent half. Keep it even if
       # export/upload below fails, so a retry does not repeat it.
@@ -249,6 +218,7 @@ jobs:
           <plist version="1.0"><dict>
             <key>method</key><string>app-store-connect</string>
             <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
             <key>uploadSymbols</key><true/>
             <key>destination</key><string>upload</string>
           </dict></plist>
