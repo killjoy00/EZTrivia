@@ -2,7 +2,7 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "reviewed-question-quality-fixes-20261130",
+  "releaseReason": "reviewed-question-quality-fixes-signing-retry-20261130",
   "audit": "QuestionReview.csv",
   "description": "TestFlight build with 100 reviewed trivia fixes, including stronger Wordplay clues and more varied Basketball and Video Games questions.",
   "version": "1.4.1"
