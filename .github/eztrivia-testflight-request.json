@@ -2,8 +2,8 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "question-catalog-editorial-corrections-20261126",
+  "releaseReason": "reviewed-question-quality-fixes-20261130",
   "audit": "QuestionReview.csv",
-  "description": "TestFlight build for the expanded 5,001-question catalog with repeated facts replaced and reviewed question errors corrected.",
+  "description": "TestFlight build with 100 reviewed trivia fixes, including stronger Wordplay clues and more varied Basketball and Video Games questions.",
   "version": "1.4.1"
 }
