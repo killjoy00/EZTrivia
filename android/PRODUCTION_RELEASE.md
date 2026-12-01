@@ -4,6 +4,12 @@ Package: `com.rsm.eztrivia`
 
 This document records the safe path from an already accepted Google Play Internal Testing build to Production. The repository must not upload or promote a build that contains Google's sample AdMob IDs.
 
+## Internal Testing builds
+
+Request a build in a reviewed PR that changes `.github/eztrivia-android-release-request.json`. Set `app` to `EZTrivia`, `package` to `com.rsm.eztrivia`, and `track` to `internal`. Include the full `source_sha` of the reviewed commit already on `main`, the next `version_code` as a string, `version_name`, and one line of `release_notes`.
+
+The PR validates the request without signing or publishing. After the request merges into `main`, the **Android Play Internal Release** workflow checks the live Play version codes, signs and uploads the pinned source, and checks whether Play reports the release as published on Internal Testing. The same workflow also supports manual dispatch on `main`.
+
 ## Automated Production promotion
 
 The manual-only **Android Play Production Promotion** workflow uses the existing `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON` service account and Android Publisher v3. It does **not** build or upload a new AAB.
