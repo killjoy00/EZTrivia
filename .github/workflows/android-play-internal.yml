@@ -27,10 +27,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: android-play-internal-release
-  cancel-in-progress: false
-
 jobs:
   request:
     name: Validate Android release request
@@ -91,6 +87,9 @@ jobs:
 
   publish:
     needs: request
+    concurrency:
+      group: eztrivia-android-internal-publish
+      cancel-in-progress: false
     name: Build and publish Internal Testing release
     if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
