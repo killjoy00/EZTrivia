@@ -1,0 +1,60 @@
+name: EZ Trivia Android build 13 Production preflight
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/eztrivia-play-v13-production-preflight.yml']
+
+permissions: {}
+
+jobs:
+  preflight:
+    if: github.repository == 'killjoy00/EZTrivia' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    permissions:
+      actions: write
+    steps:
+      - name: Run guarded Production audit and validation for build 13
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/android-play-production.yml/dispatches"
+          evidence=$(mktemp -d)
+          trap 'rm -rf "$evidence"' EXIT
+
+          for mode in audit validate; do
+            jq -n --arg mode "$mode" '{ref:"main",return_run_details:true,inputs:{mode:$mode,version_code:"13",confirm_production:"false"}}' \
+              | gh api --method POST "$endpoint" --input - --jq '.workflow_run_id' > "$evidence/run-id"
+            run_id=$(cat "$evidence/run-id")
+            [[ "$run_id" =~ ^[1-9][0-9]*$ ]]
+            run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run_id"
+            printf 'Build 13 %s: %s\n' "$mode" "$run_url"
+            printf -- '- Build 13 %s: %s\n' "$mode" "$run_url" >> "$GITHUB_STEP_SUMMARY"
+
+            for attempt in $(seq 1 120); do
+              state=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq 'if .status == "completed" then .conclusion else .status end')
+              case "$state" in
+                success) break ;;
+                queued|pending|requested|waiting|in_progress)
+                  [[ "$attempt" != 120 ]] || { echo 'Timed out waiting for preflight.' >&2; exit 1; }
+                  sleep 15 ;;
+                *) echo "Production $mode ended with $state. See $run_url." >&2; exit 1 ;;
+              esac
+            done
+
+            gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
+              --name eztrivia-play-production-candidate --dir "$evidence/$mode"
+            jq -e --arg mode "$mode" '
+              .packageName == "com.rsm.eztrivia" and .mode == $mode
+              and .candidateVersionCode == 13 and .promotable == true
+              and .committed == false and .validated == ($mode == "validate")
+            ' "$evidence/$mode/play-production-candidate.json" >/dev/null || {
+              echo "Production $mode did not clear the checks for build 13. See $run_url." >&2
+              exit 1
+            }
+          done
+
+          echo 'Google Play validated the Production edit for build 13. The edit was discarded.'
