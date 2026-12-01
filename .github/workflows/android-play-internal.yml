@@ -1,6 +1,14 @@
 name: Android Play Internal Release
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/eztrivia-android-release-request.json']
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/android-play-internal.yml'
+      - '.github/eztrivia-android-release-request.json'
   workflow_dispatch:
     inputs:
       version_code:
@@ -24,16 +32,79 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  request:
+    name: Validate Android release request
+    runs-on: ubuntu-latest
+    outputs:
+      source_sha: ${{ steps.request.outputs.source_sha }}
+      version_code: ${{ steps.request.outputs.version_code }}
+      version_name: ${{ steps.request.outputs.version_name }}
+      release_notes: ${{ steps.request.outputs.release_notes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Resolve reviewed source and release inputs
+        id: request
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == 'workflow_dispatch' ]]; then
+            printf 'source_sha=%s\n' "$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          request='.github/eztrivia-android-release-request.json'
+          if [[ "$GITHUB_EVENT_NAME" == 'pull_request' && ! -f "$request" ]]; then
+            echo 'No Android release requested.'
+            exit 0
+          fi
+          jq -e '
+            .app == "EZTrivia" and .package == "com.rsm.eztrivia" and .track == "internal"
+            and ([.source_sha, .version_code, .version_name, .release_notes] | all(type == "string"))
+          ' "$request" >/dev/null || { echo 'Invalid EZ Trivia Internal Testing request.' >&2; exit 1; }
+
+          source_sha="$(jq -r '.source_sha' "$request")"
+          version_code="$(jq -r '.version_code' "$request")"
+          version_name="$(jq -r '.version_name' "$request")"
+          jq -e '[.source_sha, .version_code, .version_name, .release_notes] |
+            all(explode | all(. >= 32 and . != 127))' "$request" >/dev/null
+          release_notes="$(jq -r '.release_notes' "$request")"
+          [[ "$source_sha" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$version_code" =~ ^[1-9][0-9]{0,9}$ ]]
+          (( version_code <= 2100000000 ))
+          [[ "$version_name" =~ ^[0-9][A-Za-z0-9.+_-]{0,31}$ ]]
+          [[ -n "${release_notes//[[:space:]]/}" && "${#release_notes}" -le 500 ]]
+          git merge-base --is-ancestor "$source_sha" "$BASE_SHA" || {
+            echo 'Android source must already be merged into main.' >&2
+            exit 1
+          }
+          {
+            printf 'source_sha=%s\n' "$source_sha"
+            printf 'version_code=%s\n' "$version_code"
+            printf 'version_name=%s\n' "$version_name"
+            printf 'release_notes=%s\n' "$release_notes"
+          } >> "$GITHUB_OUTPUT"
+          echo "Reviewed EZ Trivia Internal Testing request for $version_name (code $version_code) from $source_sha."
+
   publish:
+    needs: request
     name: Build and publish Internal Testing release
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     env:
+      RELEASE_VERSION_CODE: ${{ github.event_name == 'workflow_dispatch' && inputs.version_code || needs.request.outputs.version_code }}
+      RELEASE_VERSION_NAME: ${{ github.event_name == 'workflow_dispatch' && inputs.version_name || needs.request.outputs.version_name }}
       ANDROID_ADMOB_APP_ID: ca-app-pub-1217971050094766~1085041409
       ANDROID_ADMOB_BANNER_ID: ca-app-pub-1217971050094766/1190439457
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.request.outputs.source_sha }}
+          persist-credentials: false
 
       - uses: actions/setup-java@v5
         with:
@@ -46,8 +117,8 @@ jobs:
 
       - name: Validate inputs, release configuration, and signing secrets
         env:
-          VERSION_CODE: ${{ inputs.version_code }}
-          VERSION_NAME: ${{ inputs.version_name }}
+          VERSION_CODE: ${{ env.RELEASE_VERSION_CODE }}
+          VERSION_NAME: ${{ env.RELEASE_VERSION_NAME }}
           KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PLAY_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
@@ -139,8 +210,8 @@ jobs:
         env:
           ANDROID_UPLOAD_KEYSTORE_PATH: ${{ runner.temp }}/eztrivia-upload.p12
           ANDROID_UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
-          EZTRIVIA_VERSION_CODE: ${{ inputs.version_code }}
-          EZTRIVIA_VERSION_NAME: ${{ inputs.version_name }}
+          EZTRIVIA_VERSION_CODE: ${{ env.RELEASE_VERSION_CODE }}
+          EZTRIVIA_VERSION_NAME: ${{ env.RELEASE_VERSION_NAME }}
         run: |
           set -euo pipefail
           gradle bundleRelease --stacktrace
@@ -179,10 +250,41 @@ jobs:
 
       - name: Prepare Play release notes
         env:
-          RELEASE_NOTES: ${{ inputs.release_notes }}
+          RELEASE_NOTES: ${{ github.event_name == 'workflow_dispatch' && inputs.release_notes || needs.request.outputs.release_notes }}
         run: |
           mkdir -p "$RUNNER_TEMP/play-notes"
           printf '%s\n' "$RELEASE_NOTES" > "$RUNNER_TEMP/play-notes/whatsnew-en-US"
+
+      - name: Authenticate for Play track readback
+        if: github.event_name == 'push'
+        id: play_auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+
+      - name: Check current Play version codes
+        if: github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+          VERSION_CODE: ${{ env.RELEASE_VERSION_CODE }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from Scripts.portfolio_play_status import APPS, TRACKS, collect, reader
+
+          get = reader(os.environ['GOOGLE_PLAY_ACCESS_TOKEN'])
+          proposed = int(os.environ['VERSION_CODE'])
+          for track in TRACKS:
+              status = collect(APPS['ez-trivia'], track, get)
+              if status['result'] != 'ok':
+                  raise SystemExit(f'Could not verify the {track} track before release.')
+              observed = [int(code) for release in status['releases'] for code in release['codes']]
+              if observed and proposed <= max(observed):
+                  raise SystemExit(f'Requested code {proposed} must exceed the current {track} code {max(observed)}.')
+          PY
 
       - name: Publish to Google Play Internal Testing
         uses: r0adkll/upload-google-play@v1.1.5
@@ -192,7 +294,7 @@ jobs:
           releaseFiles: android/app/build/outputs/bundle/release/app-release.aab
           track: internal
           status: completed
-          releaseName: EZ Trivia ${{ inputs.version_name }} (v${{ inputs.version_code }})
+          releaseName: EZ Trivia ${{ env.RELEASE_VERSION_NAME }} (v${{ env.RELEASE_VERSION_CODE }})
           whatsNewDirectory: ${{ runner.temp }}/play-notes
           mappingFile: android/app/build/outputs/mapping/release/mapping.txt
           debugSymbols: ${{ runner.temp }}/release-native-debug-symbols.zip
@@ -200,7 +302,7 @@ jobs:
       - name: Archive release outputs
         uses: actions/upload-artifact@v4
         with:
-          name: eztrivia-play-v${{ inputs.version_code }}
+          name: eztrivia-play-v${{ env.RELEASE_VERSION_CODE }}
           path: |
             android/app/build/outputs/bundle/release/app-release.aab
             android/app/build/outputs/mapping/release/mapping.txt
@@ -209,3 +311,28 @@ jobs:
             ${{ runner.temp }}/release-aab-native-contents.txt
           if-no-files-found: error
           retention-days: 30
+
+      - name: Verify Internal Testing publication
+        if: github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+          VERSION_CODE: ${{ env.RELEASE_VERSION_CODE }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import time
+          from Scripts.portfolio_play_status import APPS, collect, reader
+
+          get = reader(os.environ['GOOGLE_PLAY_ACCESS_TOKEN'])
+          code = os.environ['VERSION_CODE']
+          deadline = time.monotonic() + 120
+          while True:
+              status = collect(APPS['ez-trivia'], 'internal', get)
+              if any(r['state'] == 'PUBLISHED' and code in r['codes'] for r in status['releases']):
+                  print(f'Google Play reports code {code} PUBLISHED on Internal Testing.')
+                  break
+              if time.monotonic() >= deadline:
+                  print(f'::notice::Upload succeeded. Play has not yet confirmed Internal Testing publication of code {code}.')
+                  break
+              time.sleep(15)
+          PY
