@@ -1,4 +1,4 @@
-name: EZ Trivia Android build 13 Production preflight
+name: EZ Trivia Android build 13 Production request
 
 on:
   push:
@@ -11,50 +11,38 @@ jobs:
   preflight:
     if: github.repository == 'killjoy00/EZTrivia' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 10
     permissions:
       actions: write
     steps:
-      - name: Run guarded Production audit and validation for build 13
+      - name: Request the validated build 13 Production promotion
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/android-play-production.yml/dispatches"
+          validated_run=46769198984
           evidence=$(mktemp -d)
           trap 'rm -rf "$evidence"' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$validated_run" | jq -e '
+            .event == "workflow_dispatch" and .head_branch == "main"
+            and .path == ".github/workflows/android-play-production.yml"
+            and .status == "completed" and .conclusion == "success"
+            and .head_sha == "5f43026633e25e2c4bb4979e9fd07b3b70f3928f"
+          ' >/dev/null
+          gh run download "$validated_run" --repo "$GITHUB_REPOSITORY" \
+            --name eztrivia-play-production-candidate --dir "$evidence"
+          jq -e '
+            .packageName == "com.rsm.eztrivia" and .mode == "validate"
+            and .candidateVersionCode == 13 and .highestInternalCompletedVersionCode == 13
+            and .promotable == true and .validated == true and .committed == false
+          ' "$evidence/play-production-candidate.json" >/dev/null
 
-          for mode in audit validate; do
-            jq -n --arg mode "$mode" '{ref:"main",return_run_details:true,inputs:{mode:$mode,version_code:"13",confirm_production:"false"}}' \
-              | gh api --method POST "$endpoint" --input - --jq '.workflow_run_id' > "$evidence/run-id"
-            run_id=$(cat "$evidence/run-id")
-            [[ "$run_id" =~ ^[1-9][0-9]*$ ]]
-            run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run_id"
-            printf 'Build 13 %s: %s\n' "$mode" "$run_url"
-            printf -- '- Build 13 %s: %s\n' "$mode" "$run_url" >> "$GITHUB_STEP_SUMMARY"
-
-            for attempt in $(seq 1 120); do
-              state=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq 'if .status == "completed" then .conclusion else .status end')
-              case "$state" in
-                success) break ;;
-                queued|pending|requested|waiting|in_progress)
-                  [[ "$attempt" != 120 ]] || { echo 'Timed out waiting for preflight.' >&2; exit 1; }
-                  sleep 15 ;;
-                *) echo "Production $mode ended with $state. See $run_url." >&2; exit 1 ;;
-              esac
-            done
-
-            gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
-              --name eztrivia-play-production-candidate --dir "$evidence/$mode"
-            jq -e --arg mode "$mode" '
-              .packageName == "com.rsm.eztrivia" and .mode == $mode
-              and .candidateVersionCode == 13 and .promotable == true
-              and .committed == false and .validated == ($mode == "validate")
-            ' "$evidence/$mode/play-production-candidate.json" >/dev/null || {
-              echo "Production $mode did not clear the checks for build 13. See $run_url." >&2
-              exit 1
-            }
-          done
-
-          echo 'Google Play validated the Production edit for build 13. The edit was discarded.'
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/android-play-production.yml/dispatches"
+          jq -n '{ref:"main",return_run_details:true,inputs:{mode:"promote",version_code:"13",confirm_production:"true"}}' \
+            | gh api --method POST "$endpoint" --input - --jq '.workflow_run_id' > "$evidence/run-id"
+          run_id=$(cat "$evidence/run-id")
+          [[ "$run_id" =~ ^[1-9][0-9]*$ ]]
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run_id"
+          printf 'Build 13 Production promotion requested: %s\n' "$run_url"
+          printf -- '- Build 13 Production promotion: %s\n' "$run_url" >> "$GITHUB_STEP_SUMMARY"
