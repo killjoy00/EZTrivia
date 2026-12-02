@@ -1,9 +1,10 @@
 {
   "enabled": true,
-  "source_sha": "80b033c4a84695888494d59818e583f68e88b78e",
-  "version_code": "15",
+  "source_sha": "879700b3838e40856942c0c8a7a37a3abce774a2",
+  "version_code": "16",
   "version_name": "1.5",
-  "release_notes": "Redesigned campaign bosses, 60 enemy formations, the Hijacker build engine, updated Hangar bonuses, and a smoother difficulty progression from Ion Storm to Solar Foundry.",
+  "release_notes": "Android banner advertising candidate for menu and run results, with consent and privacy controls.",
   "publish_internal": true,
-  "release_status": "draft"
+  "release_status": "draft",
+  "admob_candidate": true
 }
