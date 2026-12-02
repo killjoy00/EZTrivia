@@ -86,6 +86,7 @@ jobs:
             PUBLISH="$(jq -r '.publish_internal // false | tostring' "$request")"
             # Older requests have no status and keep releasing to internal testers.
             RELEASE_STATUS="$(jq -r '.release_status // "completed"' "$request")"
+            ADMOB_CANDIDATE="$(jq -r 'if has("admob_candidate") then .admob_candidate | tostring else "false" end' "$request")"
           else
             SOURCE_SHA="$DISPATCH_SHA"
             VERSION_CODE="$DISPATCH_CODE"
@@ -93,6 +94,7 @@ jobs:
             RELEASE_NOTES="$DISPATCH_NOTES"
             PUBLISH="$DISPATCH_PUBLISH"
             RELEASE_STATUS="$DISPATCH_STATUS"
+            ADMOB_CANDIDATE=false
           fi
           [[ "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::Source must be a 40-hex SHA"; exit 1; }
           [[ "$VERSION_CODE" =~ ^[1-9][0-9]*$ ]] || { echo "::error::version_code must be a positive integer"; exit 1; }
@@ -100,6 +102,10 @@ jobs:
           [[ "$VERSION_NAME" =~ ^[0-9][A-Za-z0-9.+_-]{0,31}$ ]] || { echo "::error::Invalid version_name"; exit 1; }
           [[ "$PUBLISH" == 'true' || "$PUBLISH" == 'false' ]] || { echo "::error::publish_internal must be boolean"; exit 1; }
           [[ "$RELEASE_STATUS" == 'completed' || "$RELEASE_STATUS" == 'draft' ]] || { echo "::error::release_status must be completed or draft"; exit 1; }
+          [[ "$ADMOB_CANDIDATE" == true || "$ADMOB_CANDIDATE" == false ]] || { echo "::error::admob_candidate must be boolean"; exit 1; }
+          if [[ "$ADMOB_CANDIDATE" == true ]]; then
+            [[ "$RELEASE_STATUS" == draft && "$PUBLISH" == true ]] || { echo "::error::AdMob candidate is internal draft only"; exit 1; }
+          fi
           [[ -n "$RELEASE_NOTES" && ${#RELEASE_NOTES} -le 500 && "$RELEASE_NOTES" != *$'\n'* ]] || {
             echo "::error::Release notes must be a single line of at most 500 characters"
             exit 1
@@ -121,6 +127,7 @@ jobs:
             echo "release_notes=$RELEASE_NOTES"
             echo "publish_internal=$PUBLISH"
             echo "release_status=$RELEASE_STATUS"
+            echo "admob_candidate=$ADMOB_CANDIDATE"
           } >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-java@v4
@@ -156,9 +163,57 @@ jobs:
             -storetype PKCS12 -storepass "$KEY_PASSWORD" -alias upload >/dev/null
           chmod 600 "$RUNNER_TEMP/starrun-upload.p12"
 
+      - name: Check live version allocator for AdMob candidate
+        if: steps.approved.outputs.admob_candidate == 'true'
+        id: playauth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Reject already-used Android version codes
+        if: steps.approved.outputs.admob_candidate == 'true'
+        env:
+          PLAY_TOKEN: ${{ steps.playauth.outputs.access_token }}
+          CODE: ${{ steps.approved.outputs.version_code }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.rsm.starrun/edits
+          auth="Authorization: Bearer $PLAY_TOKEN"
+          edit="$(curl -fsS -X POST -H "$auth" -H "Content-Type: application/json" -d '{}' "$base" | jq -er .id)"
+          trap 'curl -fsS -X DELETE -H "$auth" "$base/$edit" >/dev/null || true' EXIT
+          curl -fsS -H "$auth" "$base/$edit/bundles" > "$RUNNER_TEMP/starrun-bundles.json"
+          curl -fsS -H "$auth" "$base/$edit/tracks" > "$RUNNER_TEMP/starrun-tracks.json"
+          max="$(jq -s '[.[0].bundles[]?.versionCode, (.[1].tracks[]?.releases[]?.versionCodes[]? | tonumber)] | max // 0' "$RUNNER_TEMP/starrun-bundles.json" "$RUNNER_TEMP/starrun-tracks.json")"
+          (( CODE > max )) || { echo "::error::Requested code $CODE must exceed current Play code $max"; exit 1; }
+          echo "Requested code $CODE exceeds live maximum $max."
+
+      - name: Configure real Android ad inventory for INTERNAL DRAFT only
+        if: steps.approved.outputs.admob_candidate == 'true'
+        working-directory: starrun
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("data/admob_android.json")
+          cfg = json.loads(p.read_text())
+          assert cfg["enabled"] is False, "Expected disabled-by-default reviewed source"
+          assert cfg["app_id"] == "ca-app-pub-1217971050094766~2989728940"
+          assert cfg["banner_unit_id"] == "ca-app-pub-1217971050094766/9035603405"
+          cfg["enabled"] = True
+          cfg["test_mode"] = False
+          p.write_text(json.dumps(cfg, indent=2) + "\\n")
+          PY
+          echo "Real Android inventory selected only for the approved draft artifact; not a rollout."
+
       - name: Build signed StarRun Android App Bundle
         working-directory: starrun
         env:
+          STARRUN_ANDROID_ADMOB_TEST_MODE: '0'
           STARRUN_ANDROID_VERSION_CODE: ${{ steps.approved.outputs.version_code }}
           STARRUN_ANDROID_VERSION_NAME: ${{ steps.approved.outputs.version_name }}
           GODOT_ANDROID_KEYSTORE_RELEASE_PATH: ${{ runner.temp }}/starrun-upload.p12
@@ -170,6 +225,25 @@ jobs:
           bash tools/android-export.sh
           jarsigner -verify build/android/StarRun.aab
 
+      - name: Verify exact candidate manifest and record Android advertising ID permission
+        if: steps.approved.outputs.admob_candidate == 'true'
+        working-directory: starrun
+        shell: bash
+        run: |
+          set -euo pipefail
+          manifest="$RUNNER_TEMP/starrun-android-export/compiled-AndroidManifest.xml"
+          test -s "$manifest"
+          grep -Fq 'ca-app-pub-1217971050094766~2989728940' "$manifest"
+          if grep -Fq 'com.google.android.gms.permission.AD_ID' "$manifest"; then
+            echo "AD_ID permission present: Play Advertising ID declaration required."
+          else
+            echo "AD_ID permission absent: review SDK ID use and corresponding declaration."
+          fi
+          if grep -Fq 'ca-app-pub-3940256099942544' "$manifest"; then
+            echo "::error::Google demo inventory found in signed candidate"; exit 1
+          fi
+          jq -e '.enabled == true and .test_mode == false and .banner_unit_id == "ca-app-pub-1217971050094766/9035603405"' data/admob_android.json >/dev/null
+
       - name: Archive signed Play candidate and original launcher mark
         uses: actions/upload-artifact@v4
         with:
@@ -177,6 +251,7 @@ jobs:
           path: |
             starrun/build/android/StarRun.aab
             starrun/assets/android-icon.png
+            ${{ runner.temp }}/starrun-android-export/compiled-AndroidManifest.xml
           if-no-files-found: error
           retention-days: 30
 
@@ -212,6 +287,7 @@ jobs:
           CODE: ${{ steps.approved.outputs.version_code }}
           PUBLISH: ${{ steps.approved.outputs.publish_internal }}
           STATUS: ${{ steps.approved.outputs.release_status }}
+          ADMOB_CANDIDATE: ${{ steps.approved.outputs.admob_candidate }}
         run: |
           echo "## Star/Run Android Play candidate" >> "$GITHUB_STEP_SUMMARY"
           echo "- Source SHA: $SHA (must be on StarRun main)" >> "$GITHUB_STEP_SUMMARY"
@@ -219,6 +295,7 @@ jobs:
           echo "- Target: Google Play Internal Testing ONLY" >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload requested: $PUBLISH" >> "$GITHUB_STEP_SUMMARY"
           echo "- Release status: $STATUS (draft = uploaded, not rolled out to testers)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- AdMob candidate mode: $ADMOB_CANDIDATE (real IDs, internal draft only)" >> "$GITHUB_STEP_SUMMARY"
           echo "- No production track modifications are possible in this workflow." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Delete temporary upload keystore
