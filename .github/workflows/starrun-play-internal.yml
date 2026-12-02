@@ -186,7 +186,7 @@ jobs:
           trap 'curl -fsS -X DELETE -H "$auth" "$base/$edit" >/dev/null || true' EXIT
           curl -fsS -H "$auth" "$base/$edit/bundles" > "$RUNNER_TEMP/starrun-bundles.json"
           curl -fsS -H "$auth" "$base/$edit/tracks" > "$RUNNER_TEMP/starrun-tracks.json"
-          max="$(jq -s '[.[0].bundles[]?.versionCode, (.[1].tracks[]?.releases[]?.versionCodes[]? | tonumber)] | max // 0' "$RUNNER_TEMP/starrun-bundles.json" "$RUNNER_TEMP/starrun-tracks.json")"
+          max="$(jq -s '[(.[0].bundles[]?.versionCode | tonumber), (.[1].tracks[]?.releases[]?.versionCodes[]? | tonumber)] | max // 0' "$RUNNER_TEMP/starrun-bundles.json" "$RUNNER_TEMP/starrun-tracks.json")"
           (( CODE > max )) || { echo "::error::Requested code $CODE must exceed current Play code $max"; exit 1; }
           echo "Requested code $CODE exceeds live maximum $max."
 
@@ -206,7 +206,7 @@ jobs:
           assert cfg["banner_unit_id"] == "ca-app-pub-1217971050094766/9035603405"
           cfg["enabled"] = True
           cfg["test_mode"] = False
-          p.write_text(json.dumps(cfg, indent=2) + "\\n")
+          p.write_text(json.dumps(cfg, indent=2) + "\n")
           PY
           echo "Real Android inventory selected only for the approved draft artifact; not a rollout."
 
