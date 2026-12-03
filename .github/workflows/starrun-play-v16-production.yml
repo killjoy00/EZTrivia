@@ -1,4 +1,4 @@
-name: StarRun build 16 Production promotion
+name: StarRun build 16 Production review submission
 on:
   push:
     branches: [main]
@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/starrun-play-v16-production.yml'
       - 'Scripts/promote_starrun_v16.py'
+      - 'Scripts/submit_starrun_v16_review.py'
 
 permissions:
   contents: read
@@ -23,6 +24,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python Scripts/promote_starrun_v16.py --self-test
+      - run: python Scripts/submit_starrun_v16_review.py --self-test
 
   production:
     if: github.event_name == 'push' && github.repository == 'killjoy00/EZTrivia' && github.ref == 'refs/heads/main'
@@ -76,15 +78,15 @@ jobs:
           credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           access_token_scopes: https://www.googleapis.com/auth/androidpublisher
           create_credentials_file: false
-      - name: Validate then commit exact owner-authorized Production update
+      - name: Submit the exact pending Production release for review
         env:
           GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-          CONFIRM_STARRUN_V16_PRODUCTION: 'true'
-        run: python Scripts/promote_starrun_v16.py --artifact "$RUNNER_TEMP/starrun-production-v16.aab" --output "$RUNNER_TEMP/starrun-production-v16.json"
+          CONFIRM_STARRUN_V16_REVIEW: 'true'
+        run: python Scripts/submit_starrun_v16_review.py --artifact "$RUNNER_TEMP/starrun-production-v16.aab" --output "$RUNNER_TEMP/starrun-production-v16.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: starrun-production-v16-evidence
+          name: starrun-production-v16-review-evidence
           path: ${{ runner.temp }}/starrun-production-v16.json
           if-no-files-found: warn
           retention-days: 30
