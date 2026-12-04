@@ -175,7 +175,9 @@ jobs:
           echo "Generated Info.plist version: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$ULTTTT_BUILD"
 
-      - name: Archive with Apple-managed signing
+      # Local ad-hoc archive, then Apple cloud distribution signing on export.
+      # Mirrors the existing StarRun release workflow; avoids new development certificates.
+      - name: Archive with local ad-hoc signing
         working-directory: ultttt
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -189,12 +191,10 @@ jobs:
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/UltimateTTT.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
             CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY=- \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
             CURRENT_PROJECT_VERSION="$ULTTTT_BUILD" \
             MARKETING_VERSION="$ULTTTT_VERSION" \
             INFOPLIST_KEY_ITSAppUsesNonExemptEncryption=NO \
@@ -223,6 +223,21 @@ jobs:
           echo "Production iOS AdMob app ID and banner verified in signed archive."
           codesign --verify --deep --strict "$app"
           echo "Signed, pinned iOS archive identity verified."
+
+      - name: Report bundled privacy declarations
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, plistlib, json
+          app = pathlib.Path(os.environ["RUNNER_TEMP"]) / "UltimateTTT.xcarchive/Products/Applications/UltimateTTT.app"
+          manifests = list(app.rglob("PrivacyInfo.xcprivacy"))
+          if not manifests:
+              raise SystemExit("No bundled privacy manifests found")
+          for p in sorted(manifests):
+              with p.open("rb") as f:
+                  d = plistlib.load(f)
+              print(str(p.relative_to(app)))
+              print(json.dumps({k: d[k] for k in ("NSPrivacyTracking", "NSPrivacyTrackingDomains", "NSPrivacyCollectedDataTypes", "NSPrivacyAccessedAPITypes") if k in d}, indent=2))
+          PY
 
       - name: Preserve signed archive on failure
         if: failure()
