@@ -35,7 +35,7 @@ jobs:
           assert r["appName"]=="Ultimate Tic/Tac/Toe"
           assert r["target"]=="testflight"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["version"]=="1.0"
+          assert r["version"]=="1.0.1"
           print("sha="+r["sha"])
           print("version="+r["version"])
           PY
@@ -48,7 +48,7 @@ jobs:
           path: ultttt
           persist-credentials: false
 
-      - name: Confirm exact release source and no live ads
+      - name: Confirm exact release source and production iOS ads
         working-directory: ultttt
         env:
           APPROVED_SHA: ${{ steps.approved.outputs.sha }}
@@ -59,15 +59,17 @@ jobs:
           grep -Fq 'PRODUCT_BUNDLE_IDENTIFIER: com.killjoy00.ultttt' project.yml
           grep -Fq 'CFBundleDisplayName: Ultimate Tic/Tac/Toe' project.yml
           grep -Fq "MARKETING_VERSION: \"$RELEASE_VERSION\"" project.yml
-          grep -Fq 'GADApplicationIdentifier: ca-app-pub-3940256099942544~1458002511' project.yml
-          grep -Fq 'ca-app-pub-3940256099942544/2435281174' UltimateTTTApp/AdSupport.swift
+          grep -Fq 'GADApplicationIdentifier: ca-app-pub-1217971050094766~9485110257' project.yml
+          grep -Fq 'ca-app-pub-1217971050094766/6048216099' UltimateTTTApp/AdSupport.swift
           python3 - <<'PY'
           import json
           r=json.load(open("docs/app-store/en-US.json"))
           assert r["appName"]=="Ultimate Tic/Tac/Toe"
           assert r["bundleID"]=="com.killjoy00.ultttt"
-          assert r["version"]=="1.0"
-          print("Release identity, draft version and test ads confirmed.")
+          assert r["version"]=="1.0.1"
+          source=open("UltimateTTTApp/AdSupport.swift").read()
+          assert '#else\n    private let bannerUnitID = "ca-app-pub-1217971050094766/6048216099"\n    #endif' in source
+          print("Release identity, version and production banner configuration confirmed.")
           PY
 
       - name: Select Xcode 27
@@ -210,8 +212,15 @@ jobs:
           echo "Archive CFBundleShortVersionString: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")"
           echo "Archive CFBundleVersion: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$ULTTTT_BUILD"
-          test "$(/usr/libexec/PlistBuddy -c 'Print :GADApplicationIdentifier' "$plist")" = "ca-app-pub-3940256099942544~1458002511"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :GADApplicationIdentifier' "$plist")" = "ca-app-pub-1217971050094766~9485110257"
           test "$(/usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' "$plist")" = false
+          executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$plist")"
+          test -f "$app/$executable"
+          grep -aFq 'ca-app-pub-1217971050094766/6048216099' "$app/$executable"
+          if grep -aFq 'ca-app-pub-3940256099942544/2435281174' "$app/$executable"; then
+            echo "::error::Sample banner found in signed Release executable"; exit 1
+          fi
+          echo "Production iOS AdMob app ID and banner verified in signed archive."
           codesign --verify --deep --strict "$app"
           echo "Signed, pinned iOS archive identity verified."
 
