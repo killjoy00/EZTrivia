@@ -32,3 +32,6 @@ class StoreStatusTests(unittest.TestCase):
             validate(doc)
 if __name__=="__main__":
     unittest.main()
+
+# Exact source identity of the new Capacitor app.
+assert APPS["deep-trouble"] == "com.rsm.underpressure"

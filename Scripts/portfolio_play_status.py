@@ -10,7 +10,7 @@ import urllib.request
 from pathlib import Path
 
 APPS={"ez-trivia":"com.rsm.eztrivia","ultimate-ttt":"com.killjoy00.ultttt",
-      "star-run":"com.rsm.starrun","ministry":"org.killjoy00.ministry"}
+      "star-run":"com.rsm.starrun","ministry":"org.killjoy00.ministry", "deep-trouble":"com.rsm.underpressure"}
 TRACKS=("production","internal")
 STATES={"UNSPECIFIED","DRAFT","NOT_SENT_FOR_REVIEW","IN_REVIEW","APPROVED_NOT_PUBLISHED","NOT_APPROVED","PUBLISHED"}
 PREFIX="RELEASE_LIFECYCLE_STATE_"

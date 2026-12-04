@@ -13,7 +13,8 @@ from pathlib import Path
 
 APPS = {"ez-trivia":"com.rsm.eztrivia","ultimate-ttt":"com.killjoy00.ultttt",
         "star-run":"com.rsm.starrun","ministry":"org.killjoy00.ministry",
-        "starport":"pro.starport.story","stuffy-land":"pro.stuffyland.stories"}
+        "starport":"pro.starport.story","stuffy-land":"pro.stuffyland.stories",
+        "deep-trouble":"com.rsm.underpressure"}
 VERSION = re.compile(r"[0-9]+(?:\.[0-9]+){0,3}")
 STAMP = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z")
 RESOURCE = re.compile(r"[A-Za-z0-9_-]+")
