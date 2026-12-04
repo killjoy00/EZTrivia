@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "sha": "215697c61d659a71e741b2deca1580f8184947e6",
-  "version": "1.0",
+  "sha": "b9845e80086538f3dd49c11da5ed544a408865f9",
+  "version": "1.0.1",
   "target": "testflight",
-  "note": "No-IAP launch: Remove Ads deferred and hidden; updated board contrast retained. For physical device and App Review QA."
+  "note": "Post-approval iOS advertising correction: production AdMob app and banner IDs; unchanged consent gating and existing Remove Ads behavior."
 }
