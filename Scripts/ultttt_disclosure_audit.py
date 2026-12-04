@@ -72,6 +72,18 @@ for url in (ROOT, POLICY, CHOICES, SUPPORT):
         urls_ok=False
         print("Public URL check failed",url)
 
+# Verify the public seller record separately from Apple's draft and Google verification.
+try:
+    ads = requests.get("https://killjoy00.github.io/app-ads.txt", headers={"User-Agent":"Google-adstxt"}, timeout=20)
+    expected_line = "google.com, pub-1217971050094766, DIRECT, f08c47fec0942fa0"
+    print("Public app-ads.txt", ads.status_code, "publisher line present", expected_line in ads.text.splitlines())
+except requests.RequestException:
+    print("Public app-ads.txt check failed")
+builds = get(f"/apps/{APP_ID}/builds", {"limit":15,"sort":"-uploadedDate"}, optional=True)
+if builds:
+    for build in builds.get("data",[]):
+        report("Apple build",build["attributes"],["version","processingState","uploadedDate","expired"])
+
 infos = rows(f"/apps/{APP_ID}/appInfos", {"limit":30})
 for info in infos:
     a = info["attributes"]
@@ -98,6 +110,7 @@ for ver in versions:
     state=a.get("appStoreState") or a.get("appVersionState")
     version=a.get("versionString")
     print("iOS version", version, state)
+    if version == "1.01": print("Version mismatch: the prepared binary is 1.0.1, not 1.01; correct the draft version number before attaching the build.")
     if version not in ("1.0","1.0.1"): continue
     locs=rows(f"/appStoreVersions/{ver['id']}/appStoreVersionLocalizations",{"limit":50})
     for loc in locs:
