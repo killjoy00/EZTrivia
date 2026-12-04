@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T14:59:07Z",
-  "run_id": "47132993137",
+  "checked_at": "2026-12-04T17:58:29Z",
+  "run_id": "47392664555",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -67,25 +67,25 @@
           "version": "1.1.2",
           "build": "30",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.1.2",
           "build": "29",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.1.1",
           "build": "28",
           "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
+          "internal": "EXPIRED",
+          "external": "EXPIRED",
+          "expired": true
         },
         {
           "version": "1.1.0",
@@ -284,6 +284,14 @@
       "result": "ok",
       "builds": [
         {
+          "version": "1.0.1",
+          "build": "100012",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
           "version": "1.0",
           "build": "100010",
           "processing": "VALID",
@@ -318,8 +326,12 @@
       ],
       "versions": [
         {
+          "version": "1.0.1",
+          "state": "PREPARE_FOR_SUBMISSION"
+        },
+        {
           "version": "1.0",
-          "state": "WAITING_FOR_REVIEW"
+          "state": "READY_FOR_DISTRIBUTION"
         }
       ]
     },
@@ -724,6 +736,17 @@
           "expired": false
         }
       ],
+      "versions": [
+        {
+          "version": "1.0",
+          "state": "PREPARE_FOR_SUBMISSION"
+        }
+      ]
+    },
+    "deep-trouble": {
+      "bundle": "com.rsm.underpressure",
+      "result": "ok",
+      "builds": [],
       "versions": [
         {
           "version": "1.0",
