@@ -1,0 +1,90 @@
+name: StarRun build 17 Production promotion and review
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/starrun-play-v17-production.yml']
+  pull_request:
+    paths:
+      - '.github/workflows/starrun-play-v17-production.yml'
+      - 'Scripts/promote_starrun_v17.py'
+
+permissions:
+  contents: read
+concurrency:
+  group: starrun-play-internal
+  cancel-in-progress: false
+
+jobs:
+  validate-guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python Scripts/promote_starrun_v17.py --self-test
+
+  production:
+    if: github.event_name == 'push' && github.repository == 'killjoy00/EZTrivia' && github.ref == 'refs/heads/main'
+    needs: validate-guards
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact successful signed upload and download its artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          run=47190607466
+          artifact=15768377015
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" | jq -e '
+            .event == "push" and .head_branch == "main"
+            and .path == ".github/workflows/starrun-play-internal.yml"
+            and .status == "completed" and .conclusion == "success"
+            and .head_sha == "6f80b64319941140781adebf3bc38e8e2b27d300"
+          ' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact" | jq -e '
+            .name == "starrun-play-17-18" and .expired == false
+            and .workflow_run.id == 47190607466
+            and .digest == "sha256:fea0f93522ee3d79a92c38acfaaf36ac3058c96a0296bfc5eec3427022ad6110"
+          ' >/dev/null
+          mkdir -p "$RUNNER_TEMP/starrun-v17"
+          gh run download "$run" --repo "$GITHUB_REPOSITORY" --name starrun-play-17-18 --dir "$RUNNER_TEMP/starrun-v17"
+          mapfile -t aabs < <(find "$RUNNER_TEMP/starrun-v17" -type f -name StarRun.aab)
+          [[ ${#aabs[@]} == 1 ]]
+          mapfile -t manifests < <(find "$RUNNER_TEMP/starrun-v17" -type f -name compiled-AndroidManifest.xml)
+          [[ ${#manifests[@]} == 1 ]]
+          grep -Fq 'ca-app-pub-1217971050094766~2989728940' "${manifests[0]}"
+          grep -Fq 'com.google.android.gms.permission.AD_ID' "${manifests[0]}"
+          ! grep -Fq 'ca-app-pub-3940256099942544' "${manifests[0]}"
+          mv "${aabs[0]}" "$RUNNER_TEMP/starrun-production-v17.aab"
+          jq -e '.version_code == "17" and .source_sha == "c70c9210731de5b658913d0471cc082b903329e0" and .admob_candidate == true and .release_status == "draft"' .github/starrun-android-release-request.json >/dev/null
+          echo "Exact signed version 17 artifact and real AdMob manifest confirmed."
+      - name: Authenticate existing Play publisher account
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Promote and submit exact build 17 for review
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CONFIRM_STARRUN_V17_PRODUCTION: 'true'
+        run: python Scripts/promote_starrun_v17.py --artifact "$RUNNER_TEMP/starrun-production-v17.aab" --output "$RUNNER_TEMP/starrun-production-v17.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: starrun-production-v17-evidence
+          path: ${{ runner.temp }}/starrun-production-v17.json
+          if-no-files-found: warn
+          retention-days: 30
