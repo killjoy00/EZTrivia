@@ -21,3 +21,5 @@ class PlayStatusTests(unittest.TestCase):
             validate(doc)
 if __name__=="__main__":
     unittest.main()
+
+assert APPS["deep-trouble"] == "com.rsm.underpressure"
