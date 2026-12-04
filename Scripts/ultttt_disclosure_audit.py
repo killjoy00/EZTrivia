@@ -79,7 +79,7 @@ try:
     print("Public app-ads.txt", ads.status_code, "publisher line present", expected_line in ads.text.splitlines())
 except requests.RequestException:
     print("Public app-ads.txt check failed")
-builds = get(f"/apps/{APP_ID}/builds", {"limit":15,"sort":"-uploadedDate"}, optional=True)
+builds = get("/builds", {"filter[app]":APP_ID,"limit":15,"sort":"-uploadedDate"}, optional=True)
 if builds:
     for build in builds.get("data",[]):
         report("Apple build",build["attributes"],["version","processingState","uploadedDate","expired"])
@@ -103,6 +103,20 @@ for info in infos:
             repair("ageRatingDeclarations",rec,{"advertising":True})
 
 versions = rows(f"/apps/{APP_ID}/appStoreVersions", {"limit":30})
+# Owner created 1.01 while the approved 1.0.1 TestFlight binary is queued.
+# Correct only that exact editable draft, with no attached build or competing 1.0.1 record.
+ios = [v for v in versions if v["attributes"].get("platform")=="IOS"]
+mistyped = [v for v in ios if v["attributes"].get("versionString")=="1.01"]
+if len(mistyped)==1 and not any(v["attributes"].get("versionString")=="1.0.1" for v in ios):
+    draft=mistyped[0]
+    state=draft["attributes"].get("appStoreState") or draft["attributes"].get("appVersionState")
+    if state=="PREPARE_FOR_SUBMISSION":
+        linked=get(f"/appStoreVersions/{draft['id']}/relationships/build",optional=True)
+        if linked is not None and "data" in linked and linked["data"] is None:
+            repair("appStoreVersions",draft,{"versionString":"1.0.1"})
+            versions=rows(f"/apps/{APP_ID}/appStoreVersions", {"limit":30})
+        else:
+            print("Manual draft version correction required: unable to prove no attached build.")
 found_draft=False
 for ver in versions:
     a=ver["attributes"]
@@ -133,4 +147,4 @@ else:
     if not usage.get("data"): print("API returned zero usage rows; confirm in App Store Connect.")
     state=get(f"/apps/{APP_ID}/appDataUsagesPublishState",optional=True)
     if state: print("Privacy publication state",json.dumps(state.get("data",{}).get("attributes",{})))
-print("Audit complete. No nutrition label changes, new version creation, build submission or certificate revocation.")
+print("Audit complete. No nutrition label changes, new version creation, build submission or certificate revocation. Only the exact empty mistyped draft may be corrected.")
