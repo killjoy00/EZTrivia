@@ -2,8 +2,8 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "20c2d4b3e7d6ada8c7677733a9b3dda208eb01b0",
+  "sha": "e71aed0d970414a358b898bdeebc8112b2e0ebac",
   "version": "1.0",
   "target": "upload-and-attach-draft",
-  "reason": "Owner explicitly requested an iOS build uploaded to the existing App Store Connect app and completion of editable listing fields. No App Review submission or public release."
+  "reason": "Owner explicitly requested an iOS build uploaded to the existing App Store Connect app and completion of editable listing fields. No App Review submission or public release. Correct adventure smoke-test fixture on page initialization; same gameplay candidate."
 }
