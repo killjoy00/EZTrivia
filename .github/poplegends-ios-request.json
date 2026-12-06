@@ -2,8 +2,8 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "7257ae568f00321d421990c19557dc5be3be7395",
+  "sha": "536f985246e7d0c10aa487a9f9096e2d2d8682c8",
   "version": "1.0",
   "target": "upload-and-attach-draft",
-  "reason": "Owner requested an additional arcade-first gameplay and UI pass. Package real incoming bubble rows, miss-based pressure, guardian ward objectives and distinct attacks, impact feedback, persistent lateral aiming, and simplified menus without the in-game app icon. Refresh automated screenshots, upload and attach the iOS 1.0 draft candidate only; do not submit or publicly release."
+  "reason": "Owner requested an additional arcade-first gameplay and UI pass. Package real incoming bubble rows, miss-based pressure, guardian ward objectives and distinct attacks, impact feedback, persistent lateral aiming, and simplified menus without the in-game app icon. Refresh automated screenshots, upload and attach the iOS 1.0 draft candidate only; do not submit or publicly release. Visual assertion updated for the new concise callouts."
 }
