@@ -1,10 +1,12 @@
 {
   "repository": "killjoy00/underpressure",
-  "source_sha": "9c96c9aed6e194f35afeb1a15c9f63a98c085680",
+  "source_sha": "a9526507f4973df9bbf05403f621b1e6c6197a83",
   "bundle": "com.rsm.underpressure",
   "package": "com.rsm.underpressure",
   "sku": "underpressure-ios",
   "version": "1.0",
   "target": "build-only",
-  "network_mode": "offline-practice"
+  "network_mode": "online",
+  "origin": "https://deep-trouble-multiplayer.killjoy00.workers.dev",
+  "backend_sha": "9c96c9aed6e194f35afeb1a15c9f63a98c085680"
 }

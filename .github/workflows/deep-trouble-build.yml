@@ -5,6 +5,7 @@ on:
       - '.github/workflows/deep-trouble-build.yml'
       - '.github/deep-trouble-build-request.json'
       - 'Scripts/deep_trouble_build.py'
+      - 'Scripts/test_deep_trouble_build.py'
   push:
     branches: [main]
     paths:
@@ -22,10 +23,14 @@ jobs:
       sha: ${{ steps.request.outputs.sha }}
       version: ${{ steps.request.outputs.version }}
       build: ${{ steps.request.outputs.build }}
+      origin: ${{ steps.request.outputs.origin }}
+      network_mode: ${{ steps.request.outputs.network_mode }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Test build-request and network-mode guards
+        run: python3 -m unittest discover -s Scripts -p 'test_deep_trouble_build.py'
       - id: request
         run: python3 Scripts/deep_trouble_build.py approve
       - uses: actions/checkout@v4
@@ -39,7 +44,8 @@ jobs:
         working-directory: deep-trouble
         env:
           SHA: ${{ steps.request.outputs.sha }}
-          GAME_API_URL: ""
+          BACKEND_SHA: ${{ steps.request.outputs.backend_sha }}
+          GAME_API_URL: ${{ steps.request.outputs.origin }}
         run: |
           set -euo pipefail
           git merge-base --is-ancestor "$SHA" HEAD
@@ -47,17 +53,31 @@ jobs:
           test "$(git rev-parse HEAD)" = "$SHA"
           test "$(jq -r .appId capacitor.config.json)" = com.rsm.underpressure
           test "$(jq -r .appName capacitor.config.json)" = "Under Pressure: Deep Trouble"
+          if [ -n "$BACKEND_SHA" ]; then
+            git merge-base --is-ancestor "$BACKEND_SHA" HEAD
+            git diff --quiet "$BACKEND_SHA" HEAD -- edge/worker.mjs edge/room.mjs src/match.mjs
+          fi
+      - name: Verify deployment pin matches the approved request
+        run: python3 Scripts/deep_trouble_build.py validate-backend
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Exact source tests and offline asset build
+      - name: Exact source tests and asset build
         working-directory: deep-trouble
         env:
-          GAME_API_URL: ""
+          GAME_API_URL: ${{ steps.request.outputs.origin }}
         run: |
           npm test
           npm run build:mobile
-          grep -Fx 'export const onlineEndpoint="";' dist/runtime-config.js
+      - name: Verify generated runtime configuration
+        run: python3 Scripts/deep_trouble_build.py check-runtime
+      - name: Live three-client smoke before enabling networked candidate
+        if: steps.request.outputs.network_mode == 'online'
+        working-directory: deep-trouble
+        env:
+          GAME_API_URL: ${{ steps.request.outputs.origin }}
+          EXPECTED_SHA: ${{ steps.request.outputs.backend_sha }}
+        run: node scripts/edge-live-smoke.mjs
   android:
     needs: approve
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -65,7 +85,7 @@ jobs:
     timeout-minutes: 60
     env:
       BUILD_NUMBER: ${{ needs.approve.outputs.build }}
-      GAME_API_URL: ""
+      GAME_API_URL: ${{ needs.approve.outputs.origin }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -149,7 +169,7 @@ jobs:
     timeout-minutes: 90
     env:
       BUILD_NUMBER: ${{ needs.approve.outputs.build }}
-      GAME_API_URL: ""
+      GAME_API_URL: ${{ needs.approve.outputs.origin }}
     steps:
       - uses: actions/checkout@v4
         with:
