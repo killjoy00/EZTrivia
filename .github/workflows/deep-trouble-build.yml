@@ -1,0 +1,258 @@
+name: Deep Trouble signed build candidates (no store upload)
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/deep-trouble-build.yml'
+      - '.github/deep-trouble-build-request.json'
+      - 'Scripts/deep_trouble_build.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/deep-trouble-build-request.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deep-trouble-build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  approve:
+    runs-on: ubuntu-24.04
+    outputs:
+      sha: ${{ steps.request.outputs.sha }}
+      version: ${{ steps.request.outputs.version }}
+      build: ${{ steps.request.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: request
+        run: python3 Scripts/deep_trouble_build.py approve
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/underpressure
+          ref: main
+          fetch-depth: 0
+          path: deep-trouble
+          persist-credentials: false
+      - name: Verify exact reviewed source on main and run tests
+        working-directory: deep-trouble
+        env:
+          SHA: ${{ steps.request.outputs.sha }}
+          GAME_API_URL: ""
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$SHA" HEAD
+          git checkout --detach "$SHA"
+          test "$(git rev-parse HEAD)" = "$SHA"
+          test "$(jq -r .appId capacitor.config.json)" = com.rsm.underpressure
+          test "$(jq -r .appName capacitor.config.json)" = "Under Pressure: Deep Trouble"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Exact source tests and offline asset build
+        working-directory: deep-trouble
+        env:
+          GAME_API_URL: ""
+        run: |
+          npm test
+          npm run build:mobile
+          grep -Fx 'export const onlineEndpoint="";' dist/runtime-config.js
+  android:
+    needs: approve
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      BUILD_NUMBER: ${{ needs.approve.outputs.build }}
+      GAME_API_URL: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/underpressure
+          ref: ${{ needs.approve.outputs.sha }}
+          path: deep-trouble
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build exact Android source
+        working-directory: deep-trouble
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund
+          npm run native:android
+          node scripts/brand-native.mjs android
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Set candidate version
+        run: python3 Scripts/deep_trouble_build.py android-prepare
+      - name: Compile release bundle with bounded Maven retry
+        working-directory: deep-trouble/android
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            log="$RUNNER_TEMP/deep-trouble-gradle-$attempt.log"
+            if ./gradlew --no-daemon bundleRelease 2>&1 | tee "$log"; then exit 0; fi
+            if ! grep -Eq 'Received status code (429|503)|Too Many Requests' "$log" || [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep "$((30 * attempt))"
+          done
+      - name: Acquire existing pinned bundle inspection tool
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar \
+            -o "$RUNNER_TEMP/bundletool.jar"
+      - name: Sign with existing shared upload key; no Play API edit
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$KEYSTORE_B64" && test -n "$KEY_PASSWORD"
+          key="$RUNNER_TEMP/deep-trouble-upload.p12"
+          trap 'rm -f "$key"' EXIT
+          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$key"
+          keytool -list -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -alias upload >/dev/null
+          mkdir -p candidate-android
+          aab=deep-trouble/android/app/build/outputs/bundle/release/app-release.aab
+          test -s "$aab"
+          jarsigner -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD \
+            -signedjar candidate-android/deep-trouble.aab "$aab" upload
+          jarsigner -verify -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -strict candidate-android/deep-trouble.aab upload
+          echo "Verified AAB signature against existing shared upload key (Play app key registration not verified)."
+      - name: Inspect exact compiled manifest and web assets
+        run: |
+          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle=candidate-android/deep-trouble.aab
+          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle=candidate-android/deep-trouble.aab > "$RUNNER_TEMP/deep-trouble-manifest.xml"
+          python3 Scripts/deep_trouble_build.py android-verify candidate-android/deep-trouble.aab "$RUNNER_TEMP/deep-trouble-manifest.xml"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deep-trouble-android-signed-candidate-${{ needs.approve.outputs.build }}
+          path: candidate-android/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Report limits
+        run: |
+          echo 'Android candidate only: Play access and complete live version allocator are unverified; no upload or edit.' >> "$GITHUB_STEP_SUMMARY"
+  ios:
+    needs: approve
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: xcode-27
+    timeout-minutes: 90
+    env:
+      BUILD_NUMBER: ${{ needs.approve.outputs.build }}
+      GAME_API_URL: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/underpressure
+          ref: ${{ needs.approve.outputs.sha }}
+          path: deep-trouble
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: '27'
+      - name: Prepare exact iOS source with existing branding
+        working-directory: deep-trouble
+        run: |
+          set -euo pipefail
+          sdk="$(xcrun --sdk iphoneos --show-sdk-version)"
+          test "${{ needs.approve.outputs.version }}" = 1.0
+          test "${sdk%%.*}" -ge 27
+          npm install --no-audit --no-fund
+          npm run native:ios
+          node scripts/brand-native.mjs ios
+          # Apple icons cannot contain an alpha channel.
+          find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' -type f -print0 | while IFS= read -r -d '' icon; do
+            sips -s format jpeg -s formatOptions best "$icon" --out "$RUNNER_TEMP/deep-trouble-icon.jpg" >/dev/null
+            sips -s format png "$RUNNER_TEMP/deep-trouble-icon.jpg" --out "$icon" >/dev/null
+          done
+          python3 - <<'PY'
+          import pathlib, plistlib, os
+          p = pathlib.Path("ios/App/App/Info.plist")
+          d = plistlib.loads(p.read_bytes())
+          d.update(CFBundleShortVersionString="1.0", CFBundleVersion=os.environ["BUILD_NUMBER"])
+          p.write_bytes(plistlib.dumps(d))
+          PY
+      - name: Apple GET-only identity and version preflight
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/deep-trouble-asc"
+          "$RUNNER_TEMP/deep-trouble-asc/bin/pip" install --quiet "PyJWT[crypto]"
+          "$RUNNER_TEMP/deep-trouble-asc/bin/python" Scripts/deep_trouble_build.py preflight
+      - name: Archive and export signed IPA locally (destination export, never upload)
+        working-directory: deep-trouble
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$ASC_KEY_ID" && test -n "$ASC_ISSUER_ID" && test -n "$ASC_KEY_P8" && test -n "$APPLE_TEAM_ID"
+          key="$RUNNER_TEMP/deep-trouble-AuthKey.p8"
+          export KEY_PATH="$key"
+          trap 'rm -f "$key"' EXIT
+          python3 - <<'PY'
+          import base64, os, pathlib, textwrap, plistlib
+          raw = os.environ["ASC_KEY_P8"].replace("\r", "").strip().replace("\\n", "\n")
+          if "BEGIN PRIVATE KEY" not in raw:
+              try:
+                  decoded = base64.b64decode(raw).decode()
+                  if "BEGIN PRIVATE KEY" in decoded: raw = decoded
+              except (ValueError, UnicodeError):
+                  pass
+          if "BEGIN PRIVATE KEY" not in raw:
+              raw = "-----BEGIN PRIVATE KEY-----\n" + "\n".join(textwrap.wrap("".join(raw.split()), 64)) + "\n-----END PRIVATE KEY-----\n"
+          pathlib.Path(os.environ["KEY_PATH"]).write_text(raw)
+          p = pathlib.Path(os.environ["RUNNER_TEMP"]) / "DeepTroubleExport.plist"
+          p.write_bytes(plistlib.dumps({"method": "app-store-connect", "teamID": os.environ["APPLE_TEAM_ID"], "signingStyle": "automatic", "destination": "export", "manageAppVersionAndBuildNumber": False}))
+          PY
+          openssl pkey -in "$key" -noout 2>/dev/null
+          xcodebuild archive -project ios/App/App.xcodeproj -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/DeepTrouble.xcarchive" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY=- AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            MARKETING_VERSION=1.0 CURRENT_PROJECT_VERSION="$BUILD_NUMBER" TARGETED_DEVICE_FAMILY="1,2"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/DeepTrouble.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/DeepTroubleExport.plist" -exportPath "$RUNNER_TEMP/DeepTroubleExport" \
+            -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+      - name: Verify exported distribution signature, identity and assets
+        run: |
+          set -euo pipefail
+          mkdir -p candidate-ios "$RUNNER_TEMP/deep-trouble-unzip"
+          set -- "$RUNNER_TEMP/DeepTroubleExport/"*.ipa
+          test "$#" -eq 1 && test -s "$1"
+          cp "$1" candidate-ios/deep-trouble.ipa
+          unzip -q candidate-ios/deep-trouble.ipa -d "$RUNNER_TEMP/deep-trouble-unzip"
+          set -- "$RUNNER_TEMP/deep-trouble-unzip/Payload/"*.app
+          test "$#" -eq 1 && test -d "$1"
+          codesign --verify --deep --strict "$1"
+          codesign -dv --verbose=4 "$1" 2>&1 | grep -q '^Authority=Apple Distribution:'
+          python3 Scripts/deep_trouble_build.py ios-verify candidate-ios/deep-trouble.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deep-trouble-ios-signed-candidate-${{ needs.approve.outputs.build }}
+          path: candidate-ios/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Report limits
+        run: |
+          echo 'iOS distribution IPA built only; not uploaded, processed, or available in TestFlight.' >> "$GITHUB_STEP_SUMMARY"
