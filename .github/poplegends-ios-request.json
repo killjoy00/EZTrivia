@@ -2,8 +2,8 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "e71aed0d970414a358b898bdeebc8112b2e0ebac",
+  "sha": "589b4e47e3ec3e27d85a65de0eaf9452410d72d5",
   "version": "1.0",
   "target": "upload-and-attach-draft",
-  "reason": "Owner explicitly requested an iOS build uploaded to the existing App Store Connect app and completion of editable listing fields. No App Review submission or public release. Correct adventure smoke-test fixture on page initialization; same gameplay candidate."
+  "reason": "Owner requested implementation of all first-round UX feedback: new icon, native no-zoom and portrait lock, launcher-origin touch control, multi-shot tutorial with one draft, animated opening, simplified home and stable gameplay layout. Replace the 1.0 draft build and capture updated listing screenshots; no public release or review submission."
 }
