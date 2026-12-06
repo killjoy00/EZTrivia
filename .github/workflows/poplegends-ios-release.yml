@@ -52,7 +52,7 @@ jobs:
           import json
           c=json.load(open("capacitor.config.json"))
           assert c["appId"]=="com.rsm.poplegends" and c["appName"]=="Pop Legends"
-          assert json.load(open("package.json"))["version"]=="0.16.0"
+          assert json.load(open("package.json"))["version"]=="0.17.0"
           assert c["ios"]["zoomEnabled"] is False
           PY
   metadata:
