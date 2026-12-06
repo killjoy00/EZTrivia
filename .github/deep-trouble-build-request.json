@@ -1,0 +1,10 @@
+{
+  "repository": "killjoy00/underpressure",
+  "source_sha": "9c96c9aed6e194f35afeb1a15c9f63a98c085680",
+  "bundle": "com.rsm.underpressure",
+  "package": "com.rsm.underpressure",
+  "sku": "underpressure-ios",
+  "version": "1.0",
+  "target": "build-only",
+  "network_mode": "offline-practice"
+}
