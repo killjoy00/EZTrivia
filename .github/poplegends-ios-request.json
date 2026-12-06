@@ -1,0 +1,9 @@
+{
+  "repository": "killjoy00/Poplegends",
+  "bundleID": "com.rsm.poplegends",
+  "appStoreId": "6843517985",
+  "sha": "20c2d4b3e7d6ada8c7677733a9b3dda208eb01b0",
+  "version": "1.0",
+  "target": "upload-and-attach-draft",
+  "reason": "Owner explicitly requested an iOS build uploaded to the existing App Store Connect app and completion of editable listing fields. No App Review submission or public release."
+}
