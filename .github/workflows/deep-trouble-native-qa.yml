@@ -1,0 +1,106 @@
+name: Deep Trouble native startup acceptance (no store upload)
+on:
+  pull_request:
+    paths: ['.github/workflows/deep-trouble-native-qa.yml', 'Scripts/deep_trouble_android_qa.sh', 'Scripts/deep_trouble_ios_qa.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Fetch exact signed online candidate from the shared build
+        uses: actions/download-artifact@v4
+        with:
+          name: deep-trouble-android-signed-candidate-100501
+          run-id: 47717713729
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/deep-trouble-signed
+      - name: Confirm signed artifact receipt and convert to QA APK
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/deep-trouble-signed"
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          r=json.loads(pathlib.Path("build-receipt.json").read_text())
+          assert r["identity"]=="com.rsm.underpressure" and r["version"]=="1.0" and r["build"]=="100501"
+          assert r["platform"]=="android" and r["target"]=="build-only" and r["store_upload"] is False
+          assert r["source_sha"]=="a9526507f4973df9bbf05403f621b1e6c6197a83"
+          assert r["backend_sha"]=="9c96c9aed6e194f35afeb1a15c9f63a98c085680"
+          assert r["network_mode"]=="online" and r["origin"]=="https://deep-trouble-multiplayer.killjoy00.workers.dev"
+          assert hashlib.sha256(pathlib.Path("deep-trouble.aab").read_bytes()).hexdigest()==r["sha256"]
+          PY
+          curl --fail --silent --show-error -L --retry 3 "https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar" -o "$RUNNER_TEMP/bundletool.jar"
+          keytool -genkeypair -keystore "$RUNNER_TEMP/deep-trouble-qa.jks" -storepass android -keypass android -alias qa -dname "CN=Deep Trouble QA" -keyalg RSA -keysize 2048 -validity 30
+          java -jar "$RUNNER_TEMP/bundletool.jar" build-apks --bundle=deep-trouble.aab --output="$RUNNER_TEMP/deep-trouble-smoke.apks" --mode=universal --ks="$RUNNER_TEMP/deep-trouble-qa.jks" --ks-key-alias=qa --ks-pass=pass:android --key-pass=pass:android
+          unzip -p "$RUNNER_TEMP/deep-trouble-smoke.apks" universal.apk > "$RUNNER_TEMP/deep-trouble-smoke.apk"
+          test -s "$RUNNER_TEMP/deep-trouble-smoke.apk"
+          rm "$RUNNER_TEMP/deep-trouble-qa.jks"
+      - name: Enable KVM on ephemeral runner
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Launch exact candidate code in native Android WebView
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none -no-metrics
+          disable-animations: true
+          script: bash Scripts/deep_trouble_android_qa.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-trouble-android-native-qa-100501
+          path: ${{ runner.temp }}/deep-trouble-android-qa/
+          if-no-files-found: warn
+          retention-days: 14
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 40
+    env:
+      GAME_API_URL: https://deep-trouble-multiplayer.killjoy00.workers.dev
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/underpressure
+          ref: a9526507f4973df9bbf05403f621b1e6c6197a83
+          path: deep-trouble
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build networked iOS simulator app from exact candidate source
+        working-directory: deep-trouble
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = a9526507f4973df9bbf05403f621b1e6c6197a83
+          npm install --no-audit --no-fund
+          npm run native:ios
+          node scripts/brand-native.mjs ios
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath ios-build CODE_SIGNING_ALLOWED=NO build
+      - name: Launch in actual iPhone simulator and capture
+        working-directory: deep-trouble
+        run: bash ../Scripts/deep_trouble_ios_qa.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-trouble-ios-native-qa-100501
+          path: ${{ runner.temp }}/deep-trouble-ios-qa/
+          if-no-files-found: warn
+          retention-days: 14
