@@ -15,17 +15,46 @@ ROOT = pathlib.Path(".")
 BUNDLE = "com.rsm.underpressure"
 SKU = "underpressure-ios"
 VERSION = "1.0"
+LIVE_ORIGIN = "https://deep-trouble-multiplayer.killjoy00.workers.dev"
 REQUEST = ROOT / ".github/deep-trouble-build-request.json"
 
 def request():
     r = json.loads(REQUEST.read_text())
     expected = {"repository": "killjoy00/underpressure", "bundle": BUNDLE,
                 "package": BUNDLE, "sku": SKU, "version": VERSION,
-                "target": "build-only", "network_mode": "offline-practice"}
-    assert set(r) == set(expected) | {"source_sha"}
+                "target": "build-only"}
     assert all(r[k] == v for k, v in expected.items())
     assert re.fullmatch(r"[0-9a-f]{40}", r["source_sha"])
+    keys = set(expected) | {"source_sha", "network_mode"}
+    if r["network_mode"] == "online":
+        assert set(r) == keys | {"origin", "backend_sha"}
+        assert r["origin"] == LIVE_ORIGIN
+        assert re.fullmatch(r"[0-9a-f]{40}", r["backend_sha"])
+    else:
+        assert r["network_mode"] == "offline-practice" and set(r) == keys
     return r
+
+def endpoint(r):
+    return r["origin"] if r["network_mode"] == "online" else ""
+
+def runtime_config(r):
+    return ('export const nativeBuild=true;\nexport const onlineEndpoint=' +
+            json.dumps(endpoint(r), separators=(",", ":")) + ';\n').encode()
+
+def verify_pin(r, pin):
+    assert r["network_mode"] == "online"
+    assert pin["origin"] == r["origin"] and pin["source_sha"] == r["backend_sha"]
+    assert re.fullmatch(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", pin["deployment_version"])
+
+def validate_backend():
+    r = request()
+    if r["network_mode"] == "online":
+        verify_pin(r, json.loads((ROOT / "deep-trouble/edge/live-release.json").read_text()))
+    print("Validated request network mode: " + r["network_mode"])
+
+def check_runtime():
+    assert (ROOT / "deep-trouble/dist/runtime-config.js").read_bytes() == runtime_config(request())
+
 
 def build_number():
     n = 100000 + int(os.environ["GITHUB_RUN_NUMBER"]) * 100 + int(os.environ["GITHUB_RUN_ATTEMPT"])
@@ -38,6 +67,9 @@ def approve():
         f.write("sha=" + r["source_sha"] + "\n")
         f.write("version=" + VERSION + "\n")
         f.write("build=" + build_number() + "\n")
+        f.write("origin=" + endpoint(r) + "\n")
+        f.write("network_mode=" + r["network_mode"] + "\n")
+        f.write("backend_sha=" + r.get("backend_sha", "") + "\n")
 
 def preflight():
     # Apple: require exact bundle, SKU, editable version, and unallocated build.
@@ -77,7 +109,7 @@ def android_prepare():
 
 def verify_assets(z, prefix):
     expected = (ROOT / "deep-trouble/dist/runtime-config.js").read_bytes()
-    assert expected == b'export const nativeBuild=true;\nexport const onlineEndpoint="";\n'
+    assert expected == runtime_config(request())
     assert z.read(prefix + "runtime-config.js") == expected
     for name in ("index.html", "app.js", "scene.js", "match.mjs"):
         assert z.read(prefix + name) == (ROOT / "deep-trouble/dist" / name).read_bytes()
@@ -89,6 +121,7 @@ def receipt(path, platform, version_state):
            "build": os.environ["BUILD_NUMBER"], "platform": platform,
            "network_mode": r["network_mode"], "target": r["target"],
            "store_upload": False, "version_state": version_state,
+           "origin": endpoint(r), "backend_sha": r.get("backend_sha"),
            "artifact": p.name, "bytes": p.stat().st_size,
            "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
     p.with_name("build-receipt.json").write_text(json.dumps(out, indent=2) + "\n")
@@ -124,5 +157,6 @@ def ios_verify(ipa):
 
 if __name__ == "__main__":
     commands = {"approve": approve, "preflight": preflight, "android-prepare": android_prepare,
-                "android-verify": android_verify, "ios-verify": ios_verify}
+                "android-verify": android_verify, "ios-verify": ios_verify,
+                "validate-backend": validate_backend, "check-runtime": check_runtime}
     commands[sys.argv[1]](*sys.argv[2:])
