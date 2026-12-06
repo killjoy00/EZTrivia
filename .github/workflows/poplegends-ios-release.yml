@@ -52,7 +52,8 @@ jobs:
           import json
           c=json.load(open("capacitor.config.json"))
           assert c["appId"]=="com.rsm.poplegends" and c["appName"]=="Pop Legends"
-          assert json.load(open("package.json"))["version"]=="0.14.0"
+          assert json.load(open("package.json"))["version"]=="0.15.0"
+          assert c["ios"]["zoomEnabled"] is False
           PY
   metadata:
     needs: approve
@@ -97,20 +98,9 @@ jobs:
           npm run build:mobile
           npx playwright install --with-deps chromium
           npm run test:ui
-      - name: Render original icon from game character art
+      - name: Render the new full-bleed character and bubble icon
         working-directory: poplegends
-        run: |
-          node --input-type=module <<'JS'
-          import {chromium} from "playwright";
-          import {rigPortrait} from "./public/art/hero-rigs.mjs";
-          const browser=await chromium.launch();
-          try{
-            const page=await browser.newPage({viewport:{width:1024,height:1024},deviceScaleFactor:1});
-            await page.setContent('<body style="margin:0;background:#312842"><img style="display:block;width:1024px;height:1024px" src="'+rigPortrait("ember")+'"></body>');
-            await page.locator("img").evaluate(i=>i.decode());
-            await page.screenshot({path:"store-icon.png"});
-          }finally{await browser.close();}
-          JS
+        run: npm run render:icon
       - uses: actions/upload-artifact@v4
         with:
           name: poplegends-store-icon
@@ -285,6 +275,12 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" = "$POP_VERSION"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$POP_BUILD"
           test -f "$app/public/engine.mjs"
+          test -f "$app/public/front-door.css"
+          test -f "$app/public/art/app-icon.svg"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:0' "$plist")" = UIInterfaceOrientationPortrait
+          test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:0' "$plist")" = UIInterfaceOrientationPortrait
+          if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:1' "$plist" >/dev/null 2>&1; then exit 1; fi
+          if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:1' "$plist" >/dev/null 2>&1; then exit 1; fi
           grep -Fq 'configured=false' "$app/public/commerce.mjs"
           grep -Fq 'adsConfigured=false' "$app/public/commerce.mjs"
           codesign --verify --deep --strict "$app"
