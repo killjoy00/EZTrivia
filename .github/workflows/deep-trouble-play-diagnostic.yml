@@ -1,0 +1,54 @@
+name: Deep Trouble Play access diagnosis (GET only)
+on:
+  pull_request:
+    paths: ['Scripts/deep_trouble_play_diagnostic.py', '.github/workflows/deep-trouble-play-diagnostic.yml']
+  push:
+    branches: [main]
+    paths: ['Scripts/deep_trouble_play_diagnostic.py', '.github/workflows/deep-trouble-play-diagnostic.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m py_compile Scripts/deep_trouble_play_diagnostic.py
+      - name: Verify diagnostic redaction and GET-only code
+        run: |
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "Scripts")
+          import deep_trouble_play_diagnostic as d
+          result=d.diagnosis(403,{"error":{"status":"PERMISSION_DENIED","message":"private message","errors":[{"reason":"forbidden"},{"reason":"secret123"}]}})
+          assert result=={"http":403,"status":"PERMISSION_DENIED","reasons":["forbidden"]}
+          assert d.diagnosis(404,{"error":"unexpected"})=={"http":404,"status":None,"reasons":[]}
+          PY
+  diagnose:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher,https://www.googleapis.com/auth/playdeveloperreporting
+          create_credentials_file: false
+      - name: Diagnose only the exact target and known-good control
+        env:
+          PLAY_READ_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/deep_trouble_play_diagnostic.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deep-trouble-play-diagnostic
+          path: ${{ runner.temp }}/deep-trouble-play-diagnostic.json
+          if-no-files-found: error
+          retention-days: 14
