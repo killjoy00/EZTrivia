@@ -127,11 +127,29 @@ elif sys.argv[1]=="screenshots":
             if not ss:ss=create("appScreenshotSets",{"screenshotDisplayType":display},{"appStoreVersionLocalization":rel("appStoreVersionLocalizations",loc["id"])})
             existing=rows("/appScreenshotSets/"+ss["id"]+"/appScreenshots",{"limit":50})
             names={attr(x).get("fileName"):x for x in existing}
-            assert len(existing)+sum(n not in names for n,_ in images)<=10
+            # Replace only the earlier pipeline-owned captures; retain any manually supplied images.
+            # Commit and verify each replacement before deleting its old counterpart.
+            images=[(n.replace("poplegends-"+folder+"-","poplegends-"+folder+"-v016-",1),b) for n,b in images]
+            previous={n:n.replace("-v016-","-",1) for n,_ in images}
+            preserved=[x for x in existing if attr(x).get("fileName") not in set(previous.values())|set(previous)]
+            assert len(preserved)+len(images)<=10,"Not enough screenshot slots without changing manually supplied art"
+            def complete(item_id):
+                for _ in range(24):
+                    item=data("/appScreenshots/"+item_id)
+                    status=attr(item).get("assetDeliveryState",{}).get("state")
+                    if status=="COMPLETE":return
+                    if status=="FAILED":raise RuntimeError("Apple rejected replacement screenshot")
+                    time.sleep(5)
+                raise RuntimeError("Replacement screenshot still processing")
             for name,b in images:
+                existing=rows("/appScreenshotSets/"+ss["id"]+"/appScreenshots",{"limit":50})
+                names={attr(x).get("fileName"):x for x in existing}
+                old=names.get(previous[name])
                 if name in names:
-                    assert attr(names[name]).get("assetDeliveryState",{}).get("state")=="COMPLETE","Existing screenshot processing incomplete"
+                    complete(names[name]["id"])
+                    if old:api("DELETE","/appScreenshots/"+old["id"])
                     continue
+                assert len(existing)<10,"No spare screenshot slot for safe replacement"
                 shot=create("appScreenshots",{"fileName":name,"fileSize":len(b)},{"appScreenshotSet":rel("appScreenshotSets",ss["id"])})
                 ops=attr(shot).get("uploadOperations",[]);assert ops
                 for op in ops:
@@ -139,7 +157,9 @@ elif sys.argv[1]=="screenshots":
                     res=requests.request(op["method"],op["url"],headers={h["name"]:h["value"] for h in op.get("requestHeaders",[])},data=b[off:off+n],timeout=120)
                     if not res.ok:raise RuntimeError("Screenshot binary upload HTTP "+str(res.status_code))
                 api("PATCH","/appScreenshots/"+shot["id"],{"data":{"type":"appScreenshots","id":shot["id"],"attributes":{"uploaded":True,"sourceFileChecksum":hashlib.md5(b).hexdigest()}}})
-                print("Committed",name,flush=True)
+                complete(shot["id"])
+                if old:api("DELETE","/appScreenshots/"+old["id"])
+                print("Committed and verified",name,flush=True)
             for _ in range(18):
                 rows_now=rows("/appScreenshotSets/"+ss["id"]+"/appScreenshots",{"limit":50})
                 states={attr(r).get("fileName"):attr(r).get("assetDeliveryState",{}).get("state") for r in rows_now}
