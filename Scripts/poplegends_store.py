@@ -129,8 +129,8 @@ elif sys.argv[1]=="screenshots":
             names={attr(x).get("fileName"):x for x in existing}
             # Replace only the earlier pipeline-owned captures; retain any manually supplied images.
             # Commit and verify each replacement before deleting its old counterpart.
-            images=[(n.replace("poplegends-"+folder+"-","poplegends-"+folder+"-v016-",1),b) for n,b in images]
-            previous={n:n.replace("-v016-","-",1) for n,_ in images}
+            images=[(n.replace("poplegends-"+folder+"-","poplegends-"+folder+"-v017-",1),b) for n,b in images]
+            previous={n:n.replace("-v017-","-v016-",1) for n,_ in images}
             preserved=[x for x in existing if attr(x).get("fileName") not in set(previous.values())|set(previous)]
             assert len(preserved)+len(images)<=10,"Not enough screenshot slots without changing manually supplied art"
             def complete(item_id):
