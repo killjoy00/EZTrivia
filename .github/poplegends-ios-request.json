@@ -2,8 +2,8 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "589b4e47e3ec3e27d85a65de0eaf9452410d72d5",
+  "sha": "332fb2bc426cb41f0f2dc05eaad9f27deac1a928",
   "version": "1.0",
   "target": "upload-and-attach-draft",
-  "reason": "Owner requested implementation of all first-round UX feedback: new icon, native no-zoom and portrait lock, launcher-origin touch control, multi-shot tutorial with one draft, animated opening, simplified home and stable gameplay layout. Replace the 1.0 draft build and capture updated listing screenshots; no public release or review submission."
+  "reason": "Owner requested implementation of all first-round UX feedback: new icon, native no-zoom and portrait lock, launcher-origin touch control, multi-shot tutorial with one draft, animated opening, simplified home and stable gameplay layout. Replace the 1.0 draft build and capture updated listing screenshots; no public release or review submission. Fix legacy Popocalypse card decoration that intercepted Daily Challenge touches in automated UI checks."
 }
