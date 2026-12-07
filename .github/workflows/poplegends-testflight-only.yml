@@ -28,7 +28,7 @@ jobs:
           assert r["repository"]=="killjoy00/Poplegends"
           assert r["bundleID"]=="com.rsm.poplegends" and r["appStoreId"]=="6843517985"
           assert r["target"]=="testflight-only" and r["version"]=="1.0"
-          assert r["sourceVersion"]=="0.21.0"
+          assert r["sourceVersion"]=="0.22.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -53,7 +53,7 @@ jobs:
           import json
           c=json.load(open("capacitor.config.json"))
           assert c["appId"]=="com.rsm.poplegends" and c["appName"]=="Pop Legends"
-          assert json.load(open("package.json"))["version"]=="0.21.0"
+          assert json.load(open("package.json"))["version"]=="0.22.0"
           assert c["ios"]["zoomEnabled"] is False
           PY
   validate:
@@ -222,6 +222,9 @@ jobs:
           test -f "$app/public/art/cinematics.mjs"
           for asset in app.mjs engine.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
           test -f "$app/public/art/app-icon.svg"
+          # Verify the new painted cast and all offline guardian atlases are shipped byte-for-byte.
+          for asset in art/actor-manifest.mjs art/painted-manifest.mjs art/painted-rigs.mjs art/guardian-atlas-manifest.mjs art/guardian-paintings.mjs art/actors/tansy.webp art/actors/rook.webp art/painted/tansy.webp art/painted/rook.webp; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          for id in thorn slime snow dragon forge golem manta roc mirror sorcerer; do cmp "poplegends/public/art/guardian-atlases/$id.webp" "$app/public/art/guardian-atlases/$id.webp"; done
           test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:0' "$plist")" = UIInterfaceOrientationPortrait
           test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:0' "$plist")" = UIInterfaceOrientationPortrait
           if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:1' "$plist" >/dev/null 2>&1; then exit 1; fi
