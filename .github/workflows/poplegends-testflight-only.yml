@@ -1,0 +1,265 @@
+name: Pop Legends TestFlight only (shared Apple credentials)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/poplegends-testflight-request.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: poplegends-ios-release
+  cancel-in-progress: false
+jobs:
+  approve:
+    runs-on: ubuntu-24.04
+    outputs:
+      sha: ${{ steps.request.outputs.sha }}
+      version: ${{ steps.request.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate reviewed app-specific release request
+        id: request
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json,pathlib,re
+          r=json.loads(pathlib.Path(".github/poplegends-testflight-request.json").read_text())
+          assert r["repository"]=="killjoy00/Poplegends"
+          assert r["bundleID"]=="com.rsm.poplegends" and r["appStoreId"]=="6843517985"
+          assert r["target"]=="testflight-only" and r["version"]=="1.0"
+          assert r["sourceVersion"]=="0.21.0"
+          assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
+          print("sha="+r["sha"])
+          print("version="+r["version"])
+          PY
+      - name: Confirm source is on Pop Legends main
+        uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Poplegends
+          ref: ${{ steps.request.outputs.sha }}
+          path: poplegends
+          fetch-depth: 0
+          persist-credentials: false
+      - working-directory: poplegends
+        env:
+          APPROVED_SHA: ${{ steps.request.outputs.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$APPROVED_SHA"
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$APPROVED_SHA" FETCH_HEAD
+          python3 - <<'PY'
+          import json
+          c=json.load(open("capacitor.config.json"))
+          assert c["appId"]=="com.rsm.poplegends" and c["appName"]=="Pop Legends"
+          assert json.load(open("package.json"))["version"]=="0.21.0"
+          assert c["ios"]["zoomEnabled"] is False
+          PY
+  validate:
+    needs: approve
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Poplegends
+          ref: ${{ needs.approve.outputs.sha }}
+          path: poplegends
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run exact-source software checks
+        working-directory: poplegends
+        run: |
+          npm install --no-audit --no-fund
+          npm test
+          npm run build:mobile
+          npx playwright install --with-deps chromium
+          npm run test:ui
+          node scripts/expedition-ui.mjs
+      - name: Render the new full-bleed character and bubble icon
+        working-directory: poplegends
+        run: npm run render:icon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poplegends-store-icon
+          path: poplegends/store-icon.png
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: poplegends-release-ui-checks
+          path: poplegends/ui-preview/
+          if-no-files-found: ignore
+  ios:
+    needs: [approve,validate]
+    runs-on: xcode-27
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Poplegends
+          ref: ${{ needs.approve.outputs.sha }}
+          path: poplegends
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: "27"
+      - name: Check SDK and build the pinned app without credentials
+        working-directory: poplegends
+        run: |
+          set -euo pipefail
+          sdk="$(xcrun --sdk iphoneos --show-sdk-version)"
+          test "${sdk%%.*}" -ge 27
+          npm install --no-audit --no-fund
+          unset POP_NATIVE_COMMERCE
+          npm run native:ios
+      - uses: actions/download-artifact@v4
+        with:
+          name: poplegends-store-icon
+          path: store-art
+      - name: Set initial store version, display name and universal icon
+        env:
+          POP_VERSION: ${{ needs.approve.outputs.version }}
+        run: |
+          set -euo pipefail
+          echo "POP_VERSION=$POP_VERSION" >> "$GITHUB_ENV"
+          icon_dir=poplegends/ios/App/App/Assets.xcassets/AppIcon.appiconset
+          test -d "$icon_dir"
+          sips -s format jpeg -s formatOptions best store-art/store-icon.png --out "$RUNNER_TEMP/icon.jpg" >/dev/null
+          sips -s format png "$RUNNER_TEMP/icon.jpg" --out "$icon_dir/AppIcon.png" >/dev/null
+          test "$(sips -g pixelWidth "$icon_dir/AppIcon.png" | awk '/pixelWidth/{print $2}')" = 1024
+          test "$(sips -g pixelHeight "$icon_dir/AppIcon.png" | awk '/pixelHeight/{print $2}')" = 1024
+          printf '%s\n' '{"images":[{"filename":"AppIcon.png","idiom":"universal","platform":"ios","size":"1024x1024"}],"info":{"author":"xcode","version":1}}' > "$icon_dir/Contents.json"
+      - name: Check shared Apple signing credentials
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          test -n "$ASC_KEY_ID"
+          test -n "$ASC_ISSUER_ID"
+          test -n "$ASC_KEY_P8"
+          test -n "$APPLE_TEAM_ID"
+          echo "Existing EZTrivia Apple secrets are present."
+
+      - name: Normalize existing App Store Connect API key
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$HOME/private_keys"
+          key="$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8"
+          printf '%s' "$ASC_KEY_P8" | tr -d '\r' > "$key"
+          if ! grep -q 'BEGIN' "$key" && grep -q '\\n' "$key"; then
+            printf '%b' "$(cat "$key")" > "$key.tmp"
+            mv "$key.tmp" "$key"
+          fi
+          if ! grep -q 'BEGIN' "$key" && base64 -D < "$key" > "$key.tmp" 2>/dev/null; then
+            if grep -q 'BEGIN' "$key.tmp"; then mv "$key.tmp" "$key"; else rm -f "$key.tmp"; fi
+          fi
+          if ! grep -q 'BEGIN' "$key"; then
+            body=$(tr -d '\n\r ' < "$key")
+            { echo "-----BEGIN PRIVATE KEY-----"
+              echo "$body" | fold -w 64
+              echo "-----END PRIVATE KEY-----"; } > "$key.tmp"
+            mv "$key.tmp" "$key"
+          fi
+          chmod 600 "$key"
+          openssl pkey -in "$key" -noout 2>/dev/null || {
+            echo "::error::Shared Apple key could not be parsed."
+            exit 1
+          }
+
+      - name: Verify Apple app identity and allocate next build number
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pop-asc"
+          "$RUNNER_TEMP/pop-asc/bin/pip" install --quiet "PyJWT[crypto]" requests
+          "$RUNNER_TEMP/pop-asc/bin/python" Scripts/poplegends_testflight.py allocate
+      - name: Update generated Info.plist
+        working-directory: poplegends
+        run: |
+          python3 - <<'PY'
+          import plistlib,pathlib,os
+          p=pathlib.Path("ios/App/App/Info.plist")
+          d=plistlib.loads(p.read_bytes())
+          d.update(CFBundleDisplayName="Pop Legends",CFBundleShortVersionString=os.environ["POP_VERSION"],CFBundleVersion=os.environ["POP_BUILD"],ITSAppUsesNonExemptEncryption=False)
+          p.write_bytes(plistlib.dumps(d))
+          PY
+      - name: Archive reviewed Pop Legends device build
+        working-directory: poplegends
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          xcodebuild archive -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/PopLegends.xcarchive" DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY=- AD_HOC_CODE_SIGNING_ALLOWED=YES MARKETING_VERSION="$POP_VERSION" CURRENT_PROJECT_VERSION="$POP_BUILD" TARGETED_DEVICE_FAMILY="1,2" 2>&1 | tee "$RUNNER_TEMP/pop-archive.log"
+      - name: Verify archive identity and offline commerce configuration
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/PopLegends.xcarchive/Products/Applications/App.app"
+          plist="$app/Info.plist"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$plist")" = com.rsm.poplegends
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" = "$POP_VERSION"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$POP_BUILD"
+          test -f "$app/public/engine.mjs"
+          test -f "$app/public/front-door.css"
+          test -f "$app/public/art/guardian-rigs.mjs"
+          test -f "$app/public/art/cinematics.mjs"
+          for asset in app.mjs engine.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          test -f "$app/public/art/app-icon.svg"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:0' "$plist")" = UIInterfaceOrientationPortrait
+          test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:0' "$plist")" = UIInterfaceOrientationPortrait
+          if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:1' "$plist" >/dev/null 2>&1; then exit 1; fi
+          if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:1' "$plist" >/dev/null 2>&1; then exit 1; fi
+          grep -Fq 'configured=false' "$app/public/commerce.mjs"
+          grep -Fq 'adsConfigured=false' "$app/public/commerce.mjs"
+          codesign --verify --deep --strict "$app"
+          echo "Archive identity and signature verified"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: poplegends-archive-${{ github.run_number }}
+          path: ${{ runner.temp }}/PopLegends.xcarchive
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Export and upload to App Store Connect using shared Apple signing
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os,plistlib,pathlib
+          p=pathlib.Path(os.environ["RUNNER_TEMP"])/"PopExport.plist"
+          p.write_bytes(plistlib.dumps({"method":"app-store-connect","teamID":os.environ["APPLE_TEAM_ID"],"signingStyle":"automatic","destination":"upload","uploadSymbols":True}))
+          PY
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/PopLegends.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/PopExport.plist" -exportPath "$RUNNER_TEMP/PopExport" -allowProvisioningUpdates -authenticationKeyPath "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tee "$RUNNER_TEMP/pop-upload.log"
+          echo "Uploaded Pop Legends $POP_VERSION build $POP_BUILD; Apple processing may continue." >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify exact processed TestFlight build (read only)
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          "$RUNNER_TEMP/pop-asc/bin/python" Scripts/poplegends_testflight.py verify
+      - name: Remove temporary Apple key
+        if: always()
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+        run: |
+          if [ -n "$ASC_KEY_ID" ]; then rm -f "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8"; fi
