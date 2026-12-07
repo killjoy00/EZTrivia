@@ -1,0 +1,15 @@
+{
+  "target": "testflight-upload-only",
+  "bundle": "com.rsm.underpressure",
+  "sku": "underpressure-ios",
+  "version": "1.0",
+  "build": "100501",
+  "source_sha": "a9526507f4973df9bbf05403f621b1e6c6197a83",
+  "backend_sha": "9c96c9aed6e194f35afeb1a15c9f63a98c085680",
+  "origin": "https://deep-trouble-multiplayer.killjoy00.workers.dev",
+  "build_run": 47717713729,
+  "artifact_id": 16015298811,
+  "artifact_name": "deep-trouble-ios-signed-candidate-100501",
+  "artifact_zip_sha256": "4658646fd82e0659faddbf2f836ad7e0c6fa7b56a43d9b5245c20064c46cea42",
+  "gameplay_qa_run": 47717933821
+}

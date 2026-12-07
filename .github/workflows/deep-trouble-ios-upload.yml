@@ -1,0 +1,178 @@
+name: Deep Trouble 1.0 (100501) iOS QA then TestFlight upload
+on:
+  pull_request:
+    paths:
+      - '.github/deep-trouble-ios-upload-request.json'
+      - '.github/workflows/deep-trouble-ios-upload.yml'
+      - 'Scripts/deep_trouble_ios_upload.py'
+      - 'Scripts/deep_trouble_ios_simulator.sh'
+  push:
+    branches: [main]
+    paths: ['.github/deep-trouble-ios-upload-request.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: deep-trouble-ios-100501-upload
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          bash -n Scripts/deep_trouble_ios_simulator.sh
+          python3 Scripts/deep_trouble_ios_upload.py request
+          python3 -m py_compile Scripts/deep_trouble_ios_upload.py
+          python3 -m unittest discover -s Scripts -p 'test_deep_trouble_build.py'
+          python3 - <<'PY'
+          import json,sys,tempfile,pathlib
+          sys.path.insert(0,"Scripts")
+          from deep_trouble_ios_upload import verify_upload_output
+          with tempfile.TemporaryDirectory() as d:
+              p=pathlib.Path(d)/"result.json"
+              p.write_text(json.dumps({"success-message":"No errors uploading app"}))
+              verify_upload_output(p,0)
+              for value,code in [({"product-errors":[{"message":"error"}]},0),({"success-message":"No errors uploading app","errors":["error"]},0),({"success-message":"No errors uploading app"},1),({},0)]:
+                  p.write_text(json.dumps(value))
+                  try: verify_upload_output(p,code)
+                  except SystemExit: pass
+                  else: raise AssertionError("accepted failed upload")
+          PY
+  simulator:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: macos-26
+    timeout-minutes: 40
+    env:
+      GAME_API_URL: https://deep-trouble-multiplayer.killjoy00.workers.dev
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/underpressure
+          ref: a9526507f4973df9bbf05403f621b1e6c6197a83
+          path: deep-trouble
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch exact signed IPA archive and verify pinned SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/deep-trouble-signed-ios.zip"
+          curl -fsSL --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/killjoy00/EZTrivia/actions/artifacts/16015298811/zip" -o "$archive"
+          printf '%s  %s\n' '4658646fd82e0659faddbf2f836ad7e0c6fa7b56a43d9b5245c20064c46cea42' "$archive" | shasum -a 256 -c -
+          mkdir -p "$RUNNER_TEMP/deep-trouble-signed-ios"
+          unzip -q "$archive" -d "$RUNNER_TEMP/deep-trouble-signed-ios"
+      - name: Rebuild only the simulator counterpart from pinned source
+        working-directory: deep-trouble
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = a9526507f4973df9bbf05403f621b1e6c6197a83
+          npm install --no-audit --no-fund
+          npm run native:ios
+          node scripts/brand-native.mjs ios
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath ios-build CODE_SIGNING_ALLOWED=NO build
+      - name: Verify exact source asset parity against signed candidate
+        run: python3 Scripts/deep_trouble_ios_upload.py verify "$RUNNER_TEMP/deep-trouble-signed-ios" deep-trouble/dist
+      - name: Corrected native iPhone launch and capture
+        working-directory: deep-trouble
+        run: bash ../Scripts/deep_trouble_ios_simulator.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-trouble-ios-simulator-100501
+          path: ${{ runner.temp }}/deep-trouble-ios-simulator/
+          if-no-files-found: warn
+          retention-days: 14
+  upload:
+    needs: [validate, simulator]
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      BUILD_NUMBER: '100501'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch exact signed IPA archive and verify pinned SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/deep-trouble-signed-ios.zip"
+          curl -fsSL --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/killjoy00/EZTrivia/actions/artifacts/16015298811/zip" -o "$archive"
+          printf '%s  %s\n' '4658646fd82e0659faddbf2f836ad7e0c6fa7b56a43d9b5245c20064c46cea42' "$archive" | shasum -a 256 -c -
+          mkdir -p "$RUNNER_TEMP/deep-trouble-signed-ios"
+          unzip -q "$archive" -d "$RUNNER_TEMP/deep-trouble-signed-ios"
+      - name: Verify unchanged candidate and distribution signature
+        run: |
+          set -euo pipefail
+          python3 Scripts/deep_trouble_ios_upload.py verify "$RUNNER_TEMP/deep-trouble-signed-ios"
+          mkdir -p "$RUNNER_TEMP/verify-signed"
+          unzip -q "$RUNNER_TEMP/deep-trouble-signed-ios/deep-trouble.ipa" -d "$RUNNER_TEMP/verify-signed"
+          set -- "$RUNNER_TEMP/verify-signed/Payload/"*.app
+          test "$#" -eq 1 && test -d "$1"
+          codesign --verify --deep --strict "$1"
+          codesign -dv --verbose=4 "$1" 2>&1 | grep -q '^Authority=Apple Distribution:'
+      - name: Install existing Apple GET-only reader dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/deep-trouble-asc"
+          "$RUNNER_TEMP/deep-trouble-asc/bin/pip" install --quiet "PyJWT[crypto]"
+      - name: Verify exact Apple app identity and unused build immediately before upload
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          "$RUNNER_TEMP/deep-trouble-asc/bin/python" Scripts/deep_trouble_ios_upload.py preflight
+      - name: Deliver only the verified IPA to App Store Connect
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$HOME/private_keys"
+          export KEY_PATH="$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8"
+          trap 'rm -f "$KEY_PATH"' EXIT
+          python3 - <<'PY'
+          import base64,os,pathlib,textwrap
+          raw=os.environ["ASC_KEY_P8"].replace("\r","").strip().replace("\\n","\n")
+          if "BEGIN PRIVATE KEY" not in raw:
+              try:
+                  decoded=base64.b64decode(raw).decode()
+                  if "BEGIN PRIVATE KEY" in decoded: raw=decoded
+              except (ValueError,UnicodeError): pass
+          if "BEGIN PRIVATE KEY" not in raw:
+              raw="-----BEGIN PRIVATE KEY-----\n"+"\n".join(textwrap.wrap("".join(raw.split()),64))+"\n-----END PRIVATE KEY-----\n"
+          pathlib.Path(os.environ["KEY_PATH"]).write_text(raw)
+          PY
+          openssl pkey -in "$KEY_PATH" -noout 2>/dev/null
+          rc=0
+          xcrun altool --upload-app --type ios --file "$RUNNER_TEMP/deep-trouble-signed-ios/deep-trouble.ipa" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID" --output-format json > "$RUNNER_TEMP/deep-trouble-delivery.json" 2> "$RUNNER_TEMP/deep-trouble-delivery.stderr" || rc=$?
+          python3 Scripts/deep_trouble_ios_upload.py upload-result "$RUNNER_TEMP/deep-trouble-delivery.json" "$rc"
+      - name: GET-only Apple readback of exact build
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          "$RUNNER_TEMP/deep-trouble-asc/bin/python" Scripts/deep_trouble_ios_upload.py readback
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-trouble-testflight-receipt-100501
+          path: ${{ runner.temp }}/deep-trouble-upload-receipt.json
+          if-no-files-found: warn
+          retention-days: 30
