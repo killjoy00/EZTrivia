@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T20:22:14Z",
-  "run_id": "47697175224",
+  "checked_at": "2026-12-08T01:51:10Z",
+  "run_id": "47965967695",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -746,7 +746,16 @@
     "deep-trouble": {
       "bundle": "com.rsm.underpressure",
       "result": "ok",
-      "builds": [],
+      "builds": [
+        {
+          "version": "1.0",
+          "build": "100501",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        }
+      ],
       "versions": [
         {
           "version": "1.0",
