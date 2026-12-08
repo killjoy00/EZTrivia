@@ -2,9 +2,9 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "e030bd74e7fdfe945b7ca3478f0ae615cc27916c",
-  "sourceVersion": "0.22.0",
+  "sha": "90d29bc154e171e7bc6e99535a2f4575581b7a63",
+  "sourceVersion": "0.22.1",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Owner requested TestFlight-only upload of merged and verified Pop Legends 0.22 artwork/audio and complete painted cast (PRs #5 and #6). Exact main source e030bd74; no public release, review submission, store listing edits or draft attachment."
+  "reason": "Owner requested shooter fundamentals in a new build: immediate local thumb release, exact guide and seating, faster nonblocking feedback, fixed-ceiling feeds, audio and haptics. Exact merged PR #9 source passed all four CI jobs. TestFlight only; no draft attachment, listing changes, review submission or public release. PR #8 excluded."
 }
