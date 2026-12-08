@@ -2,9 +2,9 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "90d29bc154e171e7bc6e99535a2f4575581b7a63",
-  "sourceVersion": "0.22.1",
+  "sha": "5208135b82217f30dc08b2effb3afe1f0c99b73f",
+  "sourceVersion": "0.24.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Owner requested shooter fundamentals in a new build: immediate local thumb release, exact guide and seating, faster nonblocking feedback, fixed-ceiling feeds, audio and haptics. Exact merged PR #9 source passed all four CI jobs. TestFlight only; no draft attachment, listing changes, review submission or public release. PR #8 excluded."
+  "reason": "Owner approved Bubble Flow Director issue #12 through completion: dense connected mixed-color openings, finite deterministic paired reserve, fair ammo, fixed roof, old save and mode isolation. Exact merged PR #13 tree passed all five CI jobs including 2,000 generated boards, paired simulations, 40 complete expeditions across all heroes/worlds and recorded mobile acceptance. TestFlight only; no public release, listing edits, review submission, group assignment or draft attachment. PR #8 excluded."
 }
