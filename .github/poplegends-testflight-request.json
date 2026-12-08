@@ -2,9 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "2f25567e390f2812022dffc43fd0608fe1e297a5",
-  "sourceVersion": "0.25.0",
+  "sha": "1b44d711132b71656bc739df18dae1cbdd317581",
+  "sourceVersion": "0.26.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Adventure Camp PR #14: all five source CI jobs passed, 159/159 rules tests passed, and actual five-tab captures reviewed on 320 and 390 px phones. Merged tree matches tested candidate. TestFlight only; no public release, listing edits, review submission, group assignment or draft attachment. Hold release until owner confirms the TestFlight target."
+  "reason": "Explicit owner authorization to finish 0.26 then issue TestFlight. Integrated Adventure Camp, 20 realm silhouettes, cascade effects, all ten guardian duels, eight hero mastery paths, and compact-screen fix. Hold draft until exact integrated source CI passes, source merges to main and request SHA is pinned to the matching merged tree. TestFlight only; no public release or review submission.",
+  "reviewedTree": "4ec97b05924d0d8adbea5163951cd9a4b867b0bc"
 }
