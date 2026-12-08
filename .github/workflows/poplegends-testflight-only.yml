@@ -28,7 +28,7 @@ jobs:
           assert r["repository"]=="killjoy00/Poplegends"
           assert r["bundleID"]=="com.rsm.poplegends" and r["appStoreId"]=="6843517985"
           assert r["target"]=="testflight-only" and r["version"]=="1.0"
-          assert r["sourceVersion"]=="0.24.0"
+          assert r["sourceVersion"]=="0.25.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -53,7 +53,7 @@ jobs:
           import json
           c=json.load(open("capacitor.config.json"))
           assert c["appId"]=="com.rsm.poplegends" and c["appName"]=="Pop Legends"
-          assert json.load(open("package.json"))["version"]=="0.24.0"
+          assert json.load(open("package.json"))["version"]=="0.25.0"
           assert c["ios"]["zoomEnabled"] is False
           PY
   validate:
@@ -80,6 +80,7 @@ jobs:
           npm run test:ui
           node scripts/expedition-ui.mjs
           node scripts/flow-ui.mjs
+          node scripts/camp-ui.mjs
       - name: Render the new full-bleed character and bubble icon
         working-directory: poplegends
         run: npm run render:icon
@@ -221,7 +222,7 @@ jobs:
           test -f "$app/public/front-door.css"
           test -f "$app/public/art/guardian-rigs.mjs"
           test -f "$app/public/art/cinematics.mjs"
-          for asset in app.mjs engine.mjs flow-director.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          for asset in app.mjs engine.mjs flow-director.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
           test -f "$app/public/art/app-icon.svg"
           # Verify the new painted cast and all offline guardian atlases are shipped byte-for-byte.
           for asset in art/actor-manifest.mjs art/painted-manifest.mjs art/painted-rigs.mjs art/guardian-atlas-manifest.mjs art/guardian-paintings.mjs art/actors/tansy.webp art/actors/rook.webp art/painted/tansy.webp art/painted/rook.webp; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
