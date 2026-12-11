@@ -175,6 +175,15 @@ public struct FriendChallengeCode: Hashable, Codable, Sendable, Identifiable {
     public static func rejectionReason(for rawValue: String) -> RejectionReason? {
         if FriendChallengeCode(rawValue) != nil { return nil }
 
+        // Future versions may need more than one digit. Recognize their
+        // explicit version prefix without accepting or decoding a new format.
+        let explicitPrefix = rawValue.trimmingCharacters(in: .whitespacesAndNewlines)
+            .uppercased().split(separator: "-", maxSplits: 1).first.map(String.init) ?? ""
+        if explicitPrefix.hasPrefix("EZ"), explicitPrefix.count > 3,
+           let version = Int(explicitPrefix.dropFirst(2)), version > FriendChallenge.codeVersion {
+            return .unsupportedVersion(version)
+        }
+
         let compact = normalized(rawValue)
         guard compact.count == prefixLength + bodyLength,
               compact.starts(with: "EZ"),

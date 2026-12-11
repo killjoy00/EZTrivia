@@ -22,4 +22,12 @@ class FriendChallengeLinkTest {
         assertNull(FriendChallengeLink.codeFrom("eztrivia://settings"))
         assertNull(FriendChallengeLink.codeFrom("eztrivia://challenge/not-a-code"))
     }
+
+    @Test
+    fun futureVersionRemainsRejectedWithRecoverableMessage() {
+        val future = "EZ10-FXQ5-TK1V-58CG-G81A-6WA"
+        assertNull(FriendChallengeLink.codeFrom(future))
+        assertEquals(FriendChallengeCode.RejectionReason.UnsupportedVersion(10),
+            FriendChallengeLink.rejectionReason("https://killjoy00.github.io/EZTrivia/challenge.html?code=$future"))
+    }
 }

@@ -187,6 +187,9 @@ import Testing
     let old = code.displayString.replacingOccurrences(of: "EZ9-", with: "EZ2-")
     let oldWeb = "https://killjoy00.github.io/EZTrivia/challenge.html?code=\(old)"
     #expect(FriendChallengeLink.rejectionReason(for: oldWeb) == .unsupportedVersion(2))
+    let future = code.displayString.replacingOccurrences(of: "EZ9-", with: "EZ10-")
+    #expect(FriendChallengeCode(future) == nil)
+    #expect(FriendChallengeLink.rejectionReason(for: "https://killjoy00.github.io/EZTrivia/challenge.html?code=\(future)") == .unsupportedVersion(10))
     let unrelated = URL(string: "https://example.com/challenge?code=\(code.displayString)")!
     #expect(!FriendChallengeLink.recognizes(unrelated))
     #expect(FriendChallengeLink.code(from: unrelated) == nil)

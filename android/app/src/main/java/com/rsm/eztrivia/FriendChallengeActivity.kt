@@ -15,13 +15,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.lifecycle.lifecycleScope
 import com.rsm.eztrivia.data.AppSettingsStore
-import com.rsm.eztrivia.data.PlayerStateStore
-import com.rsm.eztrivia.model.FriendChallengeLink
 import com.rsm.eztrivia.ui.EZTriviaTheme
 import com.rsm.eztrivia.ui.FriendChallengeApp
-import kotlinx.coroutines.launch
 
 class FriendChallengeActivity : ComponentActivity() {
     private var incomingUrl by mutableStateOf<String?>(null)
@@ -57,19 +53,9 @@ class FriendChallengeActivity : ComponentActivity() {
         routeIncomingIntent(intent)
     }
 
-    /**
-     * Resolve the disk-backed attempt record before exposing the URL to Compose.
-     * This closes the cold-start window where StateFlow still carries its empty
-     * initial value even though the same challenge was completed previously.
-     */
+    /** The confirmed Open action awaits disk in FriendChallengeApp. */
     private fun routeIncomingIntent(intent: Intent?) {
-        val rawUrl = intent?.dataString ?: return
-        lifecycleScope.launch {
-            FriendChallengeLink.codeFrom(rawUrl)?.let { code ->
-                PlayerStateStore(applicationContext).persistedFriendChallengeResult(code)
-            }
-            incomingUrl = rawUrl
-        }
+        incomingUrl = intent?.dataString ?: return
     }
 
     private fun returnToPlay() {
