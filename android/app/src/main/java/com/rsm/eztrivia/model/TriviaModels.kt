@@ -93,7 +93,14 @@ object Scoring {
     fun points(question: TriviaQuestion): Int = points(question.difficulty)
 }
 
+data class MissedAnswer(val questionIndex: Int, val question: TriviaQuestion, val selectedIndex: Int)
+
 class TriviaEngine(questions: List<TriviaQuestion>) {
+    private val mutableSelectedAnswers = mutableListOf<Int>()
+    val missedAnswers: List<MissedAnswer> get() = mutableSelectedAnswers.mapIndexedNotNull { index, selected ->
+        val question = questions[index]
+        if (selected == question.correctAnswerIndex) null else MissedAnswer(index, question, selected)
+    }
     val questions: List<TriviaQuestion> = questions.toList()
     var currentIndex: Int = 0
         private set
@@ -123,6 +130,7 @@ class TriviaEngine(questions: List<TriviaQuestion>) {
             score += 1
             points += Scoring.points(question)
         }
+        mutableSelectedAnswers += index
         mutableOutcomes += correct
         return correct
     }

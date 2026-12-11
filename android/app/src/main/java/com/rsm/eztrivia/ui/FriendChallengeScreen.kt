@@ -70,6 +70,7 @@ import com.rsm.eztrivia.model.FriendChallengeCode
 import com.rsm.eztrivia.model.FriendChallengeLink
 import com.rsm.eztrivia.model.RoundSummary
 import com.rsm.eztrivia.model.TriviaEngine
+import com.rsm.eztrivia.model.MissedAnswer
 import com.rsm.eztrivia.model.TriviaQuestion
 import com.rsm.eztrivia.share.ScoreCardContent
 import com.rsm.eztrivia.share.ScoreCardShare
@@ -86,7 +87,7 @@ private sealed interface FriendScreen {
         val invitation: FriendChallengeCode?,
         val questions: List<TriviaQuestion>,
     ) : FriendScreen
-    data class Result(val result: FriendChallengeResult) : FriendScreen
+    data class Result(val result: FriendChallengeResult, val missed: List<MissedAnswer> = emptyList()) : FriendScreen
 }
 
 @Composable
@@ -174,7 +175,7 @@ fun FriendChallengeApp(
                                     createdChallenge = current.invitation == null,
                                     dateMillis = System.currentTimeMillis(),
                                 )
-                                screen = FriendScreen.Result(friendResult)
+                                screen = FriendScreen.Result(friendResult, engine.missedAnswers)
                                 scope.launch {
                                     store.recordFriendChallenge(
                                         result = friendResult,
@@ -187,6 +188,7 @@ fun FriendChallengeApp(
                         is FriendScreen.Result -> FriendChallengeResultScreen(
                             result = current.result,
                             onHome = onBackToPlay,
+                            missed = current.missed,
                         )
                     }
                 },
@@ -383,21 +385,26 @@ private fun FriendChallengeRoundScreen(
     val question = engine.currentQuestion ?: return
     val answered = engine.selectedAnswerIndex != null
 
+    val capturedIndex = engine.currentIndex
+    var reportOpened by remember(engine, capturedIndex) { mutableStateOf(false) }
+
     fun advanceRound() {
-        if (engine.isRoundComplete || engine.selectedAnswerIndex == null) return
+        if (engine.currentIndex != capturedIndex || engine.currentQuestion != question ||
+            engine.isRoundComplete || engine.selectedAnswerIndex == null) return
         val finishing = engine.currentIndex == engine.questions.lastIndex
+        if (!engine.advance()) return
+        revision += 1
         if (finishing) {
             onComplete(engine)
             feedback.roundComplete(settings, view)
         }
-        engine.advance()
-        revision += 1
     }
 
     val autoAdvanceRemaining = rememberAutoAdvanceCountdown(
         questionIndex = engine.currentIndex,
         selectedAnswerIndex = engine.selectedAnswerIndex,
         settings = settings,
+        presentationBlocked = showExitConfirmation || reportOpened,
         onElapsed = ::advanceRound,
     )
 
@@ -471,7 +478,7 @@ private fun FriendChallengeRoundScreen(
                     index = index,
                     selectedIndex = engine.selectedAnswerIndex,
                     onClick = {
-                        if (engine.selectedAnswerIndex == null) {
+                        if (engine.currentIndex == capturedIndex && engine.currentQuestion == question && engine.selectedAnswerIndex == null) {
                             val correct = engine.answer(index)
                             feedback.answer(correct, settings, view)
                             onAnswer(question, correct)
@@ -482,7 +489,7 @@ private fun FriendChallengeRoundScreen(
             }
 
             if (answered) {
-                item { FriendExplanationCard(question, engine.selectedAnswerIndex) }
+                item { FriendExplanationCard(question, engine.selectedAnswerIndex) { reportOpened = true } }
             }
         }
     }
@@ -561,7 +568,7 @@ private fun FriendAnswerButton(
 }
 
 @Composable
-private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?) {
+private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?, onReport: () -> Unit) {
     val correct = selectedIndex == question.correctAnswerIndex
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -571,8 +578,9 @@ private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?)
                 color = if (correct) friendChallengeTint else MaterialTheme.colorScheme.tertiary,
                 fontWeight = FontWeight.Bold,
             )
+            Text("Correct answer: ${question.correctAnswer}", fontWeight = FontWeight.SemiBold)
             Text(question.explanation, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            QuestionReportButton(question, selectedIndex)
+            QuestionReportButton(question, selectedIndex, onBeforeOpen = onReport)
         }
     }
 }
@@ -602,6 +610,7 @@ private fun FriendFlagVisual(visual: String, compact: Boolean) {
 fun FriendChallengeResultScreen(
     result: FriendChallengeResult,
     onHome: () -> Unit,
+    missed: List<MissedAnswer> = emptyList(),
 ) {
     val context = LocalContext.current
     var copied by remember(result.code.attemptId) { mutableStateOf(false) }
@@ -719,8 +728,9 @@ fun FriendChallengeResultScreen(
             },
             modifier = Modifier.fillMaxWidth(),
         ) {
-            Text(if (result.createdChallenge) "Challenge a friend" else "Share result")
+            Text(if (result.createdChallenge) "Challenge a friend" else "Share result with friend")
         }
+        ReviewMissedAnswersButton(missed)
 
         Button(onClick = onHome, modifier = Modifier.fillMaxWidth()) { Text("Back to categories") }
         Spacer(modifier = Modifier.height(8.dp))

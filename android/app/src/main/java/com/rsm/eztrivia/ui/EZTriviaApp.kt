@@ -8,6 +8,8 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -550,21 +552,26 @@ private fun RoundScreen(
         is RoundMode.Category -> categoryColor(mode.category)
     }
 
+    val capturedIndex = engine.currentIndex
+    var reportOpened by remember(engine, capturedIndex) { mutableStateOf(false) }
+
     fun advanceRound() {
-        if (engine.isRoundComplete || engine.selectedAnswerIndex == null) return
+        if (engine.currentIndex != capturedIndex || engine.currentQuestion != question ||
+            engine.isRoundComplete || engine.selectedAnswerIndex == null) return
         val finishing = engine.currentIndex == engine.questions.lastIndex
+        if (!engine.advance()) return
+        revision += 1
         if (finishing) {
             onComplete(mode, engine)
             feedback.roundComplete(settings, view)
         }
-        engine.advance()
-        revision += 1
     }
 
     val autoAdvanceRemaining = rememberAutoAdvanceCountdown(
         questionIndex = engine.currentIndex,
         selectedAnswerIndex = engine.selectedAnswerIndex,
         settings = settings,
+        presentationBlocked = showExitConfirmation || reportOpened,
         onElapsed = ::advanceRound,
     )
 
@@ -654,7 +661,7 @@ private fun RoundScreen(
                     index = index,
                     selectedIndex = engine.selectedAnswerIndex,
                     onClick = {
-                        if (engine.selectedAnswerIndex == null) {
+                        if (engine.currentIndex == capturedIndex && engine.currentQuestion == question && engine.selectedAnswerIndex == null) {
                             val correct = engine.answer(index)
                             feedback.answer(correct, settings, view)
                             onAnswer(question, correct)
@@ -665,7 +672,7 @@ private fun RoundScreen(
             }
 
             if (answered) {
-                item { ExplanationCard(question, engine.selectedAnswerIndex) }
+                item { ExplanationCard(question, engine.selectedAnswerIndex) { reportOpened = true } }
             }
         }
     }
@@ -747,7 +754,7 @@ private fun AnswerButton(
 }
 
 @Composable
-private fun ExplanationCard(question: TriviaQuestion, selectedIndex: Int?) {
+private fun ExplanationCard(question: TriviaQuestion, selectedIndex: Int?, onReport: () -> Unit) {
     val correct = selectedIndex == question.correctAnswerIndex
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(
@@ -760,18 +767,19 @@ private fun ExplanationCard(question: TriviaQuestion, selectedIndex: Int?) {
                 color = if (correct) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.tertiary,
                 fontWeight = FontWeight.Bold,
             )
+            Text("Correct answer: ${question.correctAnswer}", fontWeight = FontWeight.SemiBold)
             Text(
                 question.explanation,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            QuestionReportButton(question, selectedIndex)
+            QuestionReportButton(question, selectedIndex, onBeforeOpen = onReport)
         }
     }
 }
 
 @Composable
-private fun FlagVisual(visual: String, compact: Boolean) {
+internal fun FlagVisual(visual: String, compact: Boolean) {
     val context = LocalContext.current
     val bitmap = remember(visual) { loadFlagBitmap(context, visual) }
     if (bitmap == null) return
@@ -848,6 +856,7 @@ private fun ResultScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .verticalScroll(rememberScrollState())
             .padding(22.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center,
@@ -875,6 +884,7 @@ private fun ResultScreen(
         )
         Spacer(modifier = Modifier.height(10.dp))
         Text(message, textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        ReviewMissedAnswersButton(engine.missedAnswers)
         Spacer(modifier = Modifier.height(24.dp))
         OutlinedButton(
             onClick = {

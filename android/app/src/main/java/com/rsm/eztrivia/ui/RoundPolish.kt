@@ -1,9 +1,14 @@
 package com.rsm.eztrivia.ui
 
 import android.content.Context
+import android.content.ContextWrapper
 import android.view.accessibility.AccessibilityManager
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.DisposableEffect
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.LifecycleOwner
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -46,21 +51,48 @@ fun rememberAutoAdvanceCountdown(
     questionIndex: Int,
     selectedAnswerIndex: Int?,
     settings: AppSettings,
+    presentationBlocked: Boolean = false,
     onElapsed: () -> Unit,
 ): Int? {
     val context = LocalContext.current
     val accessibilityManager = remember(context) {
         context.getSystemService(Context.ACCESSIBILITY_SERVICE) as AccessibilityManager
     }
-    val touchExplorationEnabled = accessibilityManager.isTouchExplorationEnabled
+    var touchExplorationEnabled by remember(accessibilityManager) {
+        mutableStateOf(accessibilityManager.isTouchExplorationEnabled)
+    }
+    DisposableEffect(accessibilityManager) {
+        val listener = AccessibilityManager.TouchExplorationStateChangeListener { enabled -> touchExplorationEnabled = enabled }
+        accessibilityManager.addTouchExplorationStateChangeListener(listener)
+        touchExplorationEnabled = accessibilityManager.isTouchExplorationEnabled
+        onDispose { accessibilityManager.removeTouchExplorationStateChangeListener(listener) }
+    }
+    val owner = remember(context) {
+        generateSequence(context) { current ->
+            (current as? ContextWrapper)?.baseContext?.takeUnless { it === current }
+        }.filterIsInstance<LifecycleOwner>().firstOrNull()
+    }
+    var resumed by remember(owner) {
+        mutableStateOf(owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) == true)
+    }
+    DisposableEffect(owner) {
+        val observer = LifecycleEventObserver { source, _ ->
+            resumed = source.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+        }
+        owner?.lifecycle?.addObserver(observer)
+        resumed = owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) == true
+        onDispose { owner?.lifecycle?.removeObserver(observer) }
+    }
+    val latestBlocked by rememberUpdatedState(presentationBlocked)
     var remaining by remember(
         questionIndex,
         selectedAnswerIndex,
         settings.autoAdvanceEnabled,
         settings.autoAdvanceSeconds,
         touchExplorationEnabled,
+        resumed,
+        presentationBlocked,
     ) { mutableStateOf<Int?>(null) }
-    val latestOnElapsed by rememberUpdatedState(onElapsed)
 
     LaunchedEffect(
         questionIndex,
@@ -68,9 +100,11 @@ fun rememberAutoAdvanceCountdown(
         settings.autoAdvanceEnabled,
         settings.autoAdvanceSeconds,
         touchExplorationEnabled,
+        resumed,
+        presentationBlocked,
     ) {
         val answered = selectedAnswerIndex != null
-        if (!AppSettingsPolicy.autoAdvanceShouldRun(settings, answered, touchExplorationEnabled)) {
+        if (!AppSettingsPolicy.autoAdvanceShouldRun(settings, answered, touchExplorationEnabled, resumed, presentationBlocked)) {
             remaining = null
             return@LaunchedEffect
         }
@@ -79,10 +113,16 @@ fun rememberAutoAdvanceCountdown(
         remaining = seconds
         while (seconds > 0) {
             delay(1_000)
+            if (accessibilityManager.isTouchExplorationEnabled ||
+                owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) != true ||
+                latestBlocked) {
+                remaining = null
+                return@LaunchedEffect
+            }
             seconds -= 1
             remaining = seconds.takeIf { it > 0 }
         }
-        latestOnElapsed()
+        onElapsed()
     }
 
     return remaining

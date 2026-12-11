@@ -174,4 +174,23 @@ class CoreParityTest {
             }
         }
     }
+
+    @Test
+    fun missedReviewKeepsActualSelectionAndPracticeDoesNotChangeOfficialResult() {
+        val question = TriviaQuestion("review", TriviaCategory.SCIENCE, "Test?",
+            TriviaDifficulty.EASY, null, listOf("A", "B", "C", "D"), 1, "B.")
+        val official = TriviaEngine(listOf(question))
+        assertFalse(official.answer(0))
+        assertFalse(official.answer(1))
+        assertTrue(official.advance())
+        assertEquals(1, official.missedAnswers.size)
+        assertEquals(0, official.missedAnswers.single().selectedIndex)
+        assertEquals(question, official.missedAnswers.single().question)
+        val practice = TriviaEngine(official.missedAnswers.map { it.question })
+        assertTrue(practice.answer(1))
+        assertTrue(practice.advance())
+        assertEquals(0, official.score)
+        assertEquals(listOf(false), official.outcomes)
+        assertEquals(1, practice.score)
+    }
 }

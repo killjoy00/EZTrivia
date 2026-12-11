@@ -44,8 +44,10 @@ object AppSettingsPolicy {
         settings: AppSettings,
         answered: Boolean,
         touchExplorationEnabled: Boolean,
+        foreground: Boolean = true,
+        presentationBlocked: Boolean = false,
     ): Boolean =
-        settings.autoAdvanceEnabled && answered && !touchExplorationEnabled
+        settings.autoAdvanceEnabled && answered && !touchExplorationEnabled && foreground && !presentationBlocked
 }
 
 class AppSettingsStore(context: Context) {
