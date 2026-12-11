@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -229,6 +230,8 @@ private fun DailyRoundScreen(
     val answered = engine.selectedAnswerIndex != null
 
     val capturedIndex = engine.currentIndex
+    // New question begins at the prompt; revealing keeps the current scroll.
+    val questionScroll = remember(engine, capturedIndex) { LazyListState() }
     var reportOpened by remember(engine, capturedIndex) { mutableStateOf(false) }
 
     fun advanceRound() {
@@ -279,6 +282,7 @@ private fun DailyRoundScreen(
         },
     ) { innerPadding ->
         LazyColumn(
+            state = questionScroll,
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(horizontal = 18.dp),
             contentPadding = PaddingValues(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(if (answered) 12.dp else 18.dp),

@@ -79,6 +79,9 @@ struct RoundPlayer: View {
                 .readableWidth()
                 .animation(.easeInOut(duration: 0.25), value: engine.selectedAnswerIndex)
             }
+            // A newly presented question always starts at its prompt, even
+            // after scrolling through a long answer/explanation.
+            .id(questionKey)
             .scrollBounceBehavior(.basedOnSize)
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { actionBar }
@@ -262,6 +265,9 @@ struct RoundPlayer: View {
         .buttonStyle(.plain)
         .disabled(engine.selectedAnswerIndex != nil)
         .accessibilityLabel("Answer \(String(UnicodeScalar(65 + index)!)): \(question.answers[index])")
+        .accessibilityValue(!answered ? "" : index == question.correctAnswerIndex
+                            ? "Correct answer" : index == engine.selectedAnswerIndex
+                            ? "Your answer, incorrect" : "Not selected")
     }
 
     private func answerBackground(_ question: TriviaQuestion, index: Int) -> Color {
