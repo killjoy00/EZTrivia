@@ -16,6 +16,13 @@ env:
     -destination generic/platform=iOS
 
 jobs:
+  friend-handoff:
+    name: Friend challenge web handoff
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test scripts/test-friend-handoff.mjs
+
   engine:
     name: Core package
     runs-on: ubuntu-latest
