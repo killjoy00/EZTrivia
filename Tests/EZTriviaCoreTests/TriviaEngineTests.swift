@@ -449,3 +449,38 @@ import Testing
 @Test func flagsWhoseArtworkPrintsTheirNameStayEasy() {
     #expect(FlagCatalog.byCode["YT"]?.difficulty == .easy)
 }
+
+
+@Test func reviewRetainsOriginalSelectionAndPracticeDoesNotMutateOfficialResult() {
+    let question = TriviaQuestion(id: "review", category: .science, prompt: "Test?", answers: ["Wrong", "Right"], correctAnswerIndex: 1, explanation: "Right.")
+    var official = TriviaEngine(questions: [question])
+    #expect(!official.answer(0))
+    #expect(!official.answer(1))
+    let token = official.sessionID
+    #expect(official.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 0))
+    #expect(!official.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 0))
+    #expect(official.missedAnswers.count == 1)
+    #expect(official.missedAnswers.first?.selectedIndex == 0)
+    #expect(official.missedAnswers.first?.question == question)
+    var practice = TriviaEngine(questions: official.missedAnswers.map(\.question))
+    #expect(practice.answer(1))
+    #expect(!practice.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 1))
+    #expect(practice.advance())
+    #expect(official.score == 0)
+    #expect(official.outcomes == [false])
+    #expect(practice.score == 1)
+}
+
+@Test func autoAdvanceRequiresForegroundAndNoAccessibilityOrPresentationBlock() {
+    for enabled in [true, false] {
+        for answered in [true, false] {
+            for voiceOver in [true, false] {
+                for foreground in [true, false] {
+                    for blocked in [true, false] {
+                        #expect(RoundAdvancePolicy.shouldRun(enabled: enabled, answered: answered, voiceOver: voiceOver, foreground: foreground, presentationBlocked: blocked) == (enabled && answered && !voiceOver && foreground && !blocked))
+                    }
+                }
+            }
+        }
+    }
+}

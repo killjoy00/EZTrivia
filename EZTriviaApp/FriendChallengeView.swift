@@ -209,7 +209,7 @@ struct FriendChallengeGameView: View {
     var body: some View {
         Group {
             if let savedResult {
-                FriendChallengeResultView(result: savedResult) { router.popToRoot() }
+                FriendChallengeResultView(result: savedResult, missed: engine.isRoundComplete ? engine.missedAnswers : []) { router.popToRoot() }
             } else if engine.isRoundComplete && !engine.questions.isEmpty {
                 ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
             } else if engine.currentQuestion != nil {
@@ -221,7 +221,8 @@ struct FriendChallengeGameView: View {
                     onAnswer: { correct in
                         if correct { feedback.correct() } else { feedback.wrong() }
                     },
-                    onAdvance: { if engine.isRoundComplete { finishRound() } }
+                    onAdvance: { if engine.isRoundComplete { finishRound() } },
+                    presentationBlocked: showExitConfirmation
                 )
             } else {
                 ProgressView("Preparing challenge…")
@@ -285,6 +286,7 @@ struct FriendChallengeGameView: View {
 
 private struct FriendChallengeResultView: View {
     let result: FriendChallengeResult
+    let missed: [MissedAnswer]
     let finish: () -> Void
     @State private var copied = false
 
@@ -347,11 +349,12 @@ private struct FriendChallengeResultView: View {
                 .frame(maxWidth: .infinity)
                 .cardStyle()
 
+                ReviewMissedAnswersButton(missed: missed)
                 ShareResultButton(
                     message: shareText,
                     headline: shareHeadline,
                     card: shareCard,
-                    label: result.createdChallenge ? "Challenge a friend" : "Share result"
+                    label: result.createdChallenge ? "Challenge a friend" : "Share result with friend"
                 )
                 .font(.headline)
 

@@ -22,6 +22,7 @@ struct GameView: View {
                     total: engine.questions.count,
                     points: engine.points,
                     outcomes: engine.outcomes,
+                    missed: engine.missedAnswers,
                     playAgain: nextRound,
                     // All the way home, not one screen back. dismiss() here
                     // returned the player to the difficulty picker, which is
@@ -38,7 +39,8 @@ struct GameView: View {
                     onAnswer: { correct in
                         if correct { feedback.correct() } else { feedback.wrong() }
                     },
-                    onAdvance: { if engine.isRoundComplete { feedback.roundComplete() } }
+                    onAdvance: { if engine.isRoundComplete { feedback.roundComplete() } },
+                    presentationBlocked: showExitConfirmation
                 )
             }
             else if loadFailed { roundUnavailableView }
@@ -125,6 +127,7 @@ struct QuickPlayView: View {
                     total: engine.questions.count,
                     points: engine.points,
                     outcomes: engine.outcomes,
+                    missed: engine.missedAnswers,
                     categories: Set(engine.questions.map(\.category)),
                     playAgain: nextRound,
                     finish: { router.popToRoot() }
@@ -138,7 +141,8 @@ struct QuickPlayView: View {
                     onAnswer: { correct in
                         if correct { feedback.correct() } else { feedback.wrong() }
                     },
-                    onAdvance: { if engine.isRoundComplete { feedback.roundComplete() } }
+                    onAdvance: { if engine.isRoundComplete { feedback.roundComplete() } },
+                    presentationBlocked: showExitConfirmation
                 )
             } else if loadFailed {
                 ContentUnavailableView {
@@ -216,11 +220,13 @@ private struct ResultView: View {
     let total: Int
     let points: Int
     let outcomes: [Bool]
+    let missed: [MissedAnswer]
     let playAgain: () -> Void
     let finish: () -> Void
     @State private var saved = false
 
     var body: some View {
+        ScrollView {
         VStack(spacing: 22) {
             Spacer()
             Image(systemName: ratio >= 0.8 ? "trophy.fill" : "sparkles")
@@ -231,6 +237,7 @@ private struct ResultView: View {
             Text(RoundSummary.grid(outcomes)).font(.title3).lineLimit(1).minimumScaleFactor(0.5)
             Text(resultMessage).font(.body).foregroundStyle(.secondary).multilineTextAlignment(.center).padding(.horizontal)
             Spacer()
+            ReviewMissedAnswersButton(missed: missed)
             ShareResultButton(message: shareText, headline: shareHeadline, card: shareCard)
                 .font(.headline)
                 .padding(.bottom, 4)
@@ -240,6 +247,7 @@ private struct ResultView: View {
         }
         .padding()
         .readableWidth()
+        }
         .requestReviewIfEarned(
             reviewPrompt,
             score: score,
@@ -305,12 +313,14 @@ private struct QuickPlayResultView: View {
     let total: Int
     let points: Int
     let outcomes: [Bool]
+    let missed: [MissedAnswer]
     let categories: Set<TriviaCategory>
     let playAgain: () -> Void
     let finish: () -> Void
     @State private var saved = false
 
     var body: some View {
+        ScrollView {
         VStack(spacing: 22) {
             Spacer()
             Image(systemName: ratio >= 0.8 ? "shuffle.circle.fill" : "sparkles")
@@ -333,6 +343,7 @@ private struct QuickPlayResultView: View {
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
             Spacer()
+            ReviewMissedAnswersButton(missed: missed)
             ShareResultButton(message: shareText, headline: shareHeadline, card: shareCard)
                 .font(.headline)
                 .padding(.bottom, 4)
@@ -348,6 +359,7 @@ private struct QuickPlayResultView: View {
         }
         .padding()
         .readableWidth()
+        }
         .requestReviewIfEarned(
             reviewPrompt,
             score: score,

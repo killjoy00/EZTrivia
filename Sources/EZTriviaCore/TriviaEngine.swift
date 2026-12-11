@@ -20,7 +20,29 @@ public enum Scoring {
     }
 }
 
+public struct MissedAnswer: Identifiable, Sendable, Equatable {
+    public let id: Int
+    public let question: TriviaQuestion
+    public let selectedIndex: Int
+}
+
+public enum RoundAdvancePolicy {
+    public static func shouldRun(enabled: Bool, answered: Bool, voiceOver: Bool, foreground: Bool, presentationBlocked: Bool) -> Bool {
+        enabled && answered && !voiceOver && foreground && !presentationBlocked
+    }
+}
+
 public struct TriviaEngine: Sendable {
+    public let sessionID = UUID()
+    public private(set) var selectedAnswers: [Int] = []
+
+    /// Exact presentation and actual selection, kept only for this session.
+    public var missedAnswers: [MissedAnswer] {
+        selectedAnswers.enumerated().compactMap { index, selected in
+            let question = questions[index]
+            return selected == question.correctAnswerIndex ? nil : MissedAnswer(id: index, question: question, selectedIndex: selected)
+        }
+    }
     public private(set) var questions: [TriviaQuestion]
     public private(set) var currentIndex = 0
     public private(set) var score = 0
@@ -57,8 +79,16 @@ public struct TriviaEngine: Sendable {
             score += 1
             points += Scoring.points(for: question)
         }
+        selectedAnswers.append(index)
         outcomes.append(correct)
         return correct
+    }
+
+    @discardableResult
+    public mutating func advance(expectedSessionID: UUID, expectedIndex: Int, expectedSelection: Int?) -> Bool {
+        guard sessionID == expectedSessionID, currentIndex == expectedIndex,
+              selectedAnswerIndex == expectedSelection else { return false }
+        return advance()
     }
 
     @discardableResult

@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// The question-and-answers screen, shared by category rounds and the daily
 /// challenge.
@@ -10,6 +11,9 @@ import SwiftUI
 struct RoundPlayer: View {
     @EnvironmentObject private var settings: AppSettings
     @EnvironmentObject private var scores: ScoreStore
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
+    @Environment(\.openURL) private var openURL
     @Binding var engine: TriviaEngine
     let roundKind: TriviaRoundKind
     let tint: Color
@@ -17,9 +21,16 @@ struct RoundPlayer: View {
     let finishTitle: String
     let onAnswer: (Bool) -> Void
     let onAdvance: () -> Void
+    var presentationBlocked = false
+    var recordsQuestionHistory = true
+    var allowsAutoAdvance = true
     @State private var autoAdvanceRemaining: Int?
+    @State private var reportSuppressedQuestion: String?
+
+    private var questionKey: String { "\(engine.sessionID)-\(engine.currentIndex)" }
 
     var body: some View {
+        let taskID = autoAdvanceTaskID
         GeometryReader { proxy in
             ScrollView {
                 VStack(spacing: answered ? 14 : 20) {
@@ -70,8 +81,8 @@ struct RoundPlayer: View {
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { actionBar }
         .animation(.easeInOut(duration: 0.25), value: engine.selectedAnswerIndex)
-        .task(id: autoAdvanceTaskID) {
-            await runAutoAdvanceIfNeeded()
+        .task(id: taskID) {
+            await runAutoAdvanceIfNeeded(taskID)
         }
     }
 
@@ -97,6 +108,8 @@ struct RoundPlayer: View {
             Label(correct ? "Correct!" : "Good try!", systemImage: correct ? "checkmark.seal.fill" : "lightbulb.fill")
                 .font(.headline)
                 .foregroundStyle(correct ? .green : .orange)
+            Text("Correct answer: \(question.answers[question.correctAnswerIndex])")
+                .font(.subheadline.bold())
             Text(question.explanation)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
@@ -105,7 +118,11 @@ struct RoundPlayer: View {
                 selectedAnswerIndex: engine.selectedAnswerIndex
             ) {
                 Divider().padding(.top, 2)
-                Link(destination: reportURL) {
+                Button {
+                    reportSuppressedQuestion = questionKey
+                    autoAdvanceRemaining = nil
+                    openURL(reportURL)
+                } label: {
                     Label("Report this question", systemImage: "exclamationmark.bubble")
                         .font(.caption.bold())
                 }
@@ -119,10 +136,11 @@ struct RoundPlayer: View {
     @ViewBuilder
     private var actionBar: some View {
         if engine.selectedAnswerIndex != nil {
+            let expected = autoAdvanceTaskID
             VStack(spacing: 0) {
                 Divider()
                 Button(actionTitle) {
-                    advanceQuestion()
+                    advanceQuestion(expected: expected)
                 }
                 .font(.headline)
                 .foregroundStyle(.white)
@@ -142,7 +160,7 @@ struct RoundPlayer: View {
 
     private var actionTitle: String {
         let title = engine.currentIndex == engine.questions.count - 1 ? finishTitle : "Next question"
-        guard let autoAdvanceRemaining, autoAdvanceRemaining > 0 else { return title }
+        guard autoAdvanceTaskID.enabled, let autoAdvanceRemaining, autoAdvanceRemaining > 0 else { return title }
         return "\(title) · \(autoAdvanceRemaining)s"
     }
 
@@ -151,36 +169,47 @@ struct RoundPlayer: View {
     /// the next when the player happened to choose the same answer position.
     private var autoAdvanceTaskID: AutoAdvanceTaskID {
         AutoAdvanceTaskID(
+            roundID: engine.sessionID,
             questionIndex: engine.currentIndex,
             selectedAnswerIndex: engine.selectedAnswerIndex,
-            enabled: settings.autoAdvanceEnabled,
+            enabled: RoundAdvancePolicy.shouldRun(
+                enabled: settings.autoAdvanceEnabled && allowsAutoAdvance,
+                answered: answered, voiceOver: voiceOver, foreground: scenePhase == .active,
+                presentationBlocked: presentationBlocked || reportSuppressedQuestion == questionKey
+            ),
             seconds: settings.autoAdvanceSeconds
         )
     }
 
-    private func runAutoAdvanceIfNeeded() async {
-        guard settings.autoAdvanceEnabled, engine.selectedAnswerIndex != nil else {
+    @MainActor
+    private func runAutoAdvanceIfNeeded(_ expected: AutoAdvanceTaskID) async {
+        guard expected.enabled, autoAdvanceTaskID == expected else {
             autoAdvanceRemaining = nil
             return
         }
-
-        var remaining = settings.autoAdvanceSeconds
+        var remaining = expected.seconds
         autoAdvanceRemaining = remaining
         while remaining > 0 {
             do {
                 try await Task.sleep(nanoseconds: 1_000_000_000)
-            } catch {
+            } catch { return }
+            guard !Task.isCancelled, autoAdvanceTaskID == expected,
+                  !UIAccessibility.isVoiceOverRunning,
+                  UIApplication.shared.applicationState == .active else {
+                if autoAdvanceTaskID == expected { autoAdvanceRemaining = nil }
                 return
             }
-            guard !Task.isCancelled, engine.selectedAnswerIndex != nil else { return }
             remaining -= 1
             autoAdvanceRemaining = remaining
         }
-        advanceQuestion()
+        guard !Task.isCancelled, autoAdvanceTaskID == expected else { return }
+        advanceQuestion(expected: expected)
     }
 
-    private func advanceQuestion() {
-        guard engine.advance() else { return }
+    private func advanceQuestion(expected: AutoAdvanceTaskID) {
+        guard engine.advance(expectedSessionID: expected.roundID,
+                             expectedIndex: expected.questionIndex,
+                             expectedSelection: expected.selectedAnswerIndex) else { return }
         autoAdvanceRemaining = nil
         onAdvance()
     }
@@ -199,9 +228,13 @@ struct RoundPlayer: View {
     }
 
     private func answerButton(_ question: TriviaQuestion, index: Int) -> some View {
-        Button {
+        let session = engine.sessionID
+        let questionIndex = engine.currentIndex
+        return Button {
+            guard engine.sessionID == session, engine.currentIndex == questionIndex,
+                  engine.selectedAnswerIndex == nil else { return }
             let wasCorrect = engine.answer(index)
-            scores.recordQuestionAnswer(question, correct: wasCorrect)
+            if recordsQuestionHistory { scores.recordQuestionAnswer(question, correct: wasCorrect) }
             onAnswer(wasCorrect)
         } label: {
             HStack(spacing: 14) {
@@ -244,6 +277,7 @@ struct RoundPlayer: View {
 }
 
 private struct AutoAdvanceTaskID: Hashable {
+    let roundID: UUID
     let questionIndex: Int
     let selectedAnswerIndex: Int?
     let enabled: Bool
@@ -315,5 +349,74 @@ struct QuestionVisual: View {
             // that refers to something they are never told exists.
             .accessibilityElement()
             .accessibilityLabel("Flag image for this question")
+    }
+}
+ 
+/// Review and practice never call official score/history writers.
+struct ReviewMissedAnswersButton: View {
+    let missed: [MissedAnswer]
+    @State private var showing = false
+
+    var body: some View {
+        if !missed.isEmpty {
+            Button("Review missed answers (\(missed.count))") { showing = true }
+                .buttonStyle(.bordered)
+                .sheet(isPresented: $showing) { MissedAnswersReview(missed: missed) }
+        }
+    }
+}
+
+private struct MissedAnswersReview: View {
+    let missed: [MissedAnswer]
+    @Environment(\.dismiss) private var dismiss
+    @State private var practicing = false
+    @State private var retryEngine = TriviaEngine(questions: [])
+
+    var body: some View {
+        NavigationStack {
+            Group {
+                if practicing && !retryEngine.isRoundComplete {
+                    RoundPlayer(engine: $retryEngine, roundKind: .quickPlay, tint: .indigo,
+                                finishTitle: "Finish practice", onAnswer: { _ in }, onAdvance: {},
+                                recordsQuestionHistory: false, allowsAutoAdvance: false)
+                } else if practicing {
+                    VStack(spacing: 20) {
+                        Text("Practice complete").font(.title.bold())
+                        Text("\(retryEngine.score) / \(retryEngine.questions.count)")
+                            .font(.largeTitle.bold())
+                        Text("Your official result is unchanged.").foregroundStyle(.secondary)
+                        Button("Back to review") { practicing = false }.buttonStyle(.borderedProminent)
+                    }.padding()
+                } else {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 18) {
+                            Text("Review your answers, then try the missed questions again. Practice does not affect scores or progress.")
+                                .foregroundStyle(.secondary)
+                            Button("Retry missed questions") {
+                                retryEngine = TriviaEngine(questions: missed.map(\.question))
+                                practicing = true
+                            }.buttonStyle(.borderedProminent)
+                            ForEach(missed) { item in
+                                VStack(alignment: .leading, spacing: 8) {
+                                    Text(item.question.prompt).font(.headline)
+                                    if let visual = item.question.visual {
+                                        QuestionVisual(value: visual, maxHeight: 140)
+                                    }
+                                    Text("Your answer: \(item.question.answers[item.selectedIndex])")
+                                    Text("Correct answer: \(item.question.answers[item.question.correctAnswerIndex])").fontWeight(.semibold)
+                                    Text(item.question.explanation).foregroundStyle(.secondary)
+                                    if let url = QuestionReport.mailURL(for: item.question, selectedAnswerIndex: item.selectedIndex) {
+                                        Link("Report this question", destination: url).font(.caption)
+                                    }
+                                }.frame(maxWidth: .infinity, alignment: .leading).cardStyle()
+                            }
+                        }.padding().readableWidth()
+                    }
+                }
+            }
+            .navigationTitle(practicing ? "Unscored practice" : "Missed answers")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
     }
 }
