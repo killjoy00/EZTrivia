@@ -87,7 +87,7 @@ struct FriendChallengeLobbyView: View {
     /// correctly, so telling its holder to check for a typo sends them looking
     /// for a mistake that is not there.
     private var invalidCodeMessage: String {
-        switch FriendChallengeCode.rejectionReason(for: codeText) {
+        switch FriendChallengeLink.rejectionReason(for: codeText) {
         case .unsupportedVersion(let version) where version > FriendChallenge.codeVersion:
             "Update EZ Trivia to play this challenge."
         case .unsupportedVersion:
@@ -157,7 +157,7 @@ struct FriendChallengeLobbyView: View {
                         playEnteredCode()
                     }
                     .buttonStyle(.borderedProminent)
-                    .disabled(parsedCode == nil)
+                    .disabled(codeText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                 }
                 .cardStyle()
             }
@@ -250,10 +250,14 @@ struct FriendChallengeGameView: View {
             Text("Your attempt is saved only after all ten questions. You can enter the same code again if you leave now.")
         }
         .onAppear {
+            router.visibleFriendAttemptID = attemptID
             guard !started, savedResult == nil else { return }
             started = true
             feedback.prepare()
             engine = TriviaEngine(questions: FriendChallenge.challenge(for: seed, version: version).questions)
+        }
+        .onDisappear {
+            if router.visibleFriendAttemptID == attemptID { router.visibleFriendAttemptID = nil }
         }
     }
 
@@ -328,9 +332,14 @@ private struct FriendChallengeResultView: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                     if result.createdChallenge {
-                        Text("The shared web link opens this exact challenge in EZ Trivia. The code below is a fallback.")
+                        Text("The shared link lets your friend open this exact challenge or install EZ Trivia first. The code is a fallback.")
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
+                            .multilineTextAlignment(.center)
+                    }
+                    if !result.createdChallenge {
+                        Text("Send your result back to the friend who challenged you. The link points to the original challenge.")
+                            .font(.subheadline).foregroundStyle(.secondary)
                             .multilineTextAlignment(.center)
                     }
                     Text(result.code.displayString)

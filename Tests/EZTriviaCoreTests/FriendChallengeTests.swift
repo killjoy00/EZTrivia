@@ -177,3 +177,17 @@ import Testing
     #expect(FriendChallengeCode(legacy.displayString) == nil)
     #expect(legacy.attemptID == "v1-18364758544493064720")
 }
+
+
+@Test func friendLinksIdentifyUnsupportedVersionsAndRejectUnrelatedHosts() {
+    let code = FriendChallengeCode(seed: 42, targetScore: 7, targetPoints: 1_100)
+    let web = URL(string: "https://killjoy00.github.io/EZTrivia/challenge.html?code=\(code.displayString)")!
+    #expect(FriendChallengeLink.code(from: web) == code)
+    #expect(FriendChallengeLink.code(from: FriendChallengeLink.url(for: code)) == code)
+    let old = code.displayString.replacingOccurrences(of: "EZ9-", with: "EZ2-")
+    let oldWeb = "https://killjoy00.github.io/EZTrivia/challenge.html?code=\(old)"
+    #expect(FriendChallengeLink.rejectionReason(for: oldWeb) == .unsupportedVersion(2))
+    let unrelated = URL(string: "https://example.com/challenge?code=\(code.displayString)")!
+    #expect(!FriendChallengeLink.recognizes(unrelated))
+    #expect(FriendChallengeLink.code(from: unrelated) == nil)
+}

@@ -11,6 +11,8 @@ import UIKit
 struct RoundPlayer: View {
     @EnvironmentObject private var settings: AppSettings
     @EnvironmentObject private var scores: ScoreStore
+    @EnvironmentObject private var gameCenter: GameCenterManager
+    @EnvironmentObject private var router: PlayRouter
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
     @Environment(\.openURL) private var openURL
@@ -175,7 +177,7 @@ struct RoundPlayer: View {
             enabled: RoundAdvancePolicy.shouldRun(
                 enabled: settings.autoAdvanceEnabled && allowsAutoAdvance,
                 answered: answered, voiceOver: voiceOver, foreground: scenePhase == .active,
-                presentationBlocked: presentationBlocked || reportSuppressedQuestion == questionKey
+                presentationBlocked: presentationBlocked || router.invitationPresented || gameCenter.authenticationViewController != nil || reportSuppressedQuestion == questionKey
             ),
             seconds: settings.autoAdvanceSeconds
         )
