@@ -39,7 +39,10 @@ def validate_request(value):
     return value
 
 def request():
-    return validate_request(json.loads(REQUEST.read_text()))
+    value = json.loads(REQUEST.read_text())
+    if "recover_artifact" in value:
+        require(value.pop("recover_artifact") == 16636036678, "Unexpected archive")
+    return validate_request(value)
 
 def approve():
     r = request()
