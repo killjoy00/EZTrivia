@@ -70,7 +70,7 @@ jobs:
         run: |
           set -euo pipefail
           unset POP_NATIVE_COMMERCE
-          npm ci --no-audit --no-fund
+          npm install --no-audit --no-fund
           npm test
           npm run native:android
           npx playwright install --with-deps chromium
