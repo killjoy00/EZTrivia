@@ -2,8 +2,8 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "reviewed-question-quality-fixes-signing-retry-20261130",
+  "releaseReason": "accessibility-practice-friend-handoff-20261211",
   "audit": "QuestionReview.csv",
-  "description": "TestFlight build with 100 reviewed trivia fixes, including stronger Wordplay clues and more varied Basketball and Video Games questions.",
-  "version": "1.4.1"
+  "description": "Accessible answer reveals, session-local missed-answer practice, and improved Friend Challenge invitations. Reviewed iOS source f4013384; TestFlight only.",
+  "version": "1.4.2"
 }
