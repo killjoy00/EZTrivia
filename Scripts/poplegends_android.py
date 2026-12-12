@@ -125,8 +125,16 @@ def verify_manifest(root, r):
     app = root.find("application")
     require(app is not None and app.get(NS + "debuggable", "false") == "false", "Release is debuggable")
     require(app.get(NS + "usesCleartextTraffic", "false") == "false", "Cleartext enabled")
-    main = [a for a in app.findall("activity") if a.get(NS + "name", "").endswith(".MainActivity")]
-    require(len(main) == 1 and main[0].get(NS + "screenOrientation") == "portrait", "Main activity orientation mismatch")
+    main = [a for a in app.findall("activity")
+            if a.get(NS + "name", "") in (".MainActivity", PKG + ".MainActivity", "MainActivity")]
+    observed = [(a.get(NS + "name"), a.get(NS + "screenOrientation")) for a in main]
+    # AAPT encodes portrait as enum integer 1; bundletool may print the compiled
+    # value numerically rather than recover the original symbolic string.
+    orientation = main[0].get(NS + "screenOrientation", "") if len(main) == 1 else ""
+    numeric_portrait = bool(re.fullmatch(r"1|0[xX]0*1", orientation))
+    require(len(main) == 1 and (orientation == "portrait" or numeric_portrait),
+            "Main activity orientation mismatch: " + repr(observed))
+    print("Compiled MainActivity portrait orientation verified:", repr(orientation))
     permissions = {p.get(NS + "name") for p in root if p.tag.startswith("uses-permission")}
     allowed = {"android.permission.INTERNET", "android.permission.VIBRATE",
                "android.permission.ACCESS_NETWORK_STATE", PKG + ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"}

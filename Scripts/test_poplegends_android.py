@@ -35,7 +35,9 @@ class FirstUploadTests(unittest.TestCase):
     def test_manifest(self):
         src = '''<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.rsm.poplegends" android:versionCode="1" android:versionName="0.27.0"><uses-sdk android:targetSdkVersion="36"/><uses-permission android:name="android.permission.INTERNET"/><application><activity android:name="com.rsm.poplegends.MainActivity" android:screenOrientation="portrait"/></application></manifest>'''
         verify_manifest(ET.fromstring(src), EXPECTED)
-        for invalid in (src.replace('Version="36"', 'Version="35"'), src.replace("INTERNET", "CAMERA"), src.replace("portrait", "landscape"), src.replace("<application>", '<application android:debuggable="true">')):
+        for value in ("1", "0x1", "0x00000001"):
+            verify_manifest(ET.fromstring(src.replace("portrait", value)), EXPECTED)
+        for invalid in (src.replace("portrait", "0"), src.replace("portrait", "2"), src.replace("portrait", "0x2"), src.replace(' android:screenOrientation="portrait"', ""), src.replace('Version="36"', 'Version="35"'), src.replace("INTERNET", "CAMERA"), src.replace("portrait", "landscape"), src.replace("<application>", '<application android:debuggable="true">')):
             with self.assertRaises(ValueError):
                 verify_manifest(ET.fromstring(invalid), EXPECTED)
 

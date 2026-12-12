@@ -105,6 +105,14 @@ jobs:
           java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle="$bundle"
           java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle="$bundle" > "$RUNNER_TEMP/pop-manifest.xml"
           python3 Scripts/poplegends_android.py verify "$bundle" "$RUNNER_TEMP/pop-manifest.xml"
+      - name: Preserve compiled manifest for diagnosis
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: poplegends-compiled-manifest
+          path: ${{ runner.temp }}/pop-manifest.xml
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: poplegends-android-listing-preview
