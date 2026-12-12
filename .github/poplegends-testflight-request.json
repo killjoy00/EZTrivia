@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "1b44d711132b71656bc739df18dae1cbdd317581",
-  "sourceVersion": "0.26.0",
+  "sha": "e21ca838eb92c29a1f60cef3f3cd049d074857c5",
+  "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Explicit owner authorization to finish 0.26 then issue TestFlight. Integrated Adventure Camp, 20 realm silhouettes, cascade effects, all ten guardian duels, eight hero mastery paths, and compact-screen fix. Hold draft until exact integrated source CI passes, source merges to main and request SHA is pinned to the matching merged tree. TestFlight only; no public release or review submission.",
-  "reviewedTree": "4ec97b05924d0d8adbea5163951cd9a4b867b0bc"
+  "reason": "Owner explicitly requested completion and a new TestFlight build on December 11. Pop Camp, guardian objective/counter and ammunition refinement, hero specialization, all ten Forge capabilities, guardian briefing and compact-phone usability. Exact-head software/native acceptance and matching source-main tree required before request merge. TestFlight only; no public release, review submission, listing changes or group assignment.",
+  "reviewedTree": "6926077dc1fb9a409b0fda5a3597988d1691ce9d"
 }
