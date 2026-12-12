@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -70,12 +71,15 @@ import com.rsm.eztrivia.model.FriendChallengeCode
 import com.rsm.eztrivia.model.FriendChallengeLink
 import com.rsm.eztrivia.model.RoundSummary
 import com.rsm.eztrivia.model.TriviaEngine
+import com.rsm.eztrivia.model.MissedAnswer
 import com.rsm.eztrivia.model.TriviaQuestion
 import com.rsm.eztrivia.share.ScoreCardContent
 import com.rsm.eztrivia.share.ScoreCardShare
 import java.text.NumberFormat
 import kotlin.random.Random
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 
 private val friendChallengeTint = Color(0xFF4F46E5)
 
@@ -86,7 +90,7 @@ private sealed interface FriendScreen {
         val invitation: FriendChallengeCode?,
         val questions: List<TriviaQuestion>,
     ) : FriendScreen
-    data class Result(val result: FriendChallengeResult) : FriendScreen
+    data class Result(val result: FriendChallengeResult, val missed: List<MissedAnswer> = emptyList()) : FriendScreen
 }
 
 @Composable
@@ -104,6 +108,11 @@ fun FriendChallengeApp(
         value = runCatching { QuestionCatalog.loadBank(context) }
     }
     var screen by remember { mutableStateOf<FriendScreen>(FriendScreen.Lobby()) }
+    var pendingInvitation by remember { mutableStateOf<String?>(null) }
+    var opening by remember { mutableStateOf(false) }
+    var openingError by remember { mutableStateOf<String?>(null) }
+    var openingJob by remember { mutableStateOf<Job?>(null) }
+    val sessionResults = remember { mutableMapOf<String, FriendScreen.Result>() }
 
     Surface(modifier = Modifier.fillMaxSize()) {
         when (val result = catalogResult) {
@@ -118,22 +127,52 @@ fun FriendChallengeApp(
                         }
                     }
 
+                    fun cancelOpening() {
+                        openingJob?.cancel()
+                        openingJob = null
+                        opening = false
+                        openingError = null
+                    }
+
                     fun openCode(code: FriendChallengeCode) {
-                        val saved = playerState.friendChallengeResult(code)
-                        if (saved != null) {
-                            screen = FriendScreen.Result(saved)
-                        } else {
-                            startRound(code.seed, code)
+                        if (opening) return
+                        opening = true
+                        openingError = null
+                        openingJob = scope.launch {
+                            try {
+                                // A completed round can be visible before its async write.
+                                // A cold launch must await disk, not sample an empty initial StateFlow.
+                                val local = sessionResults[code.attemptId]
+                                val saved = local?.result ?: store.persistedFriendChallengeResult(code)
+                                    ?: store.current.friendChallengeResult(code)
+                                if (local != null) screen = local
+                                else if (saved != null) screen = FriendScreen.Result(saved)
+                                else startRound(code.seed, code)
+                            } catch (cancelled: CancellationException) {
+                                throw cancelled
+                            } catch (_: Exception) {
+                                openingError = "Could not check your previous attempt. Try again."
+                            } finally {
+                                opening = false
+                            }
                         }
                     }
 
                     LaunchedEffect(incomingUrl) {
                         if (!incomingUrl.isNullOrBlank()) {
                             val code = FriendChallengeLink.codeFrom(incomingUrl)
-                            if (code != null) {
-                                openCode(code)
-                            } else {
-                                screen = FriendScreen.Lobby(incomingUrl)
+                            val current = screen
+                            val sameRound = current is FriendScreen.Round && code != null &&
+                                current.seed == code.seed &&
+                                (current.invitation?.version ?: FriendChallenge.CODE_VERSION) == code.version
+                            val sameResult = current is FriendScreen.Result && code != null &&
+                                current.result.code.attemptId == code.attemptId
+                            if (!sameRound && !sameResult) {
+                                if (current is FriendScreen.Round) pendingInvitation = incomingUrl
+                                else {
+                                    cancelOpening()
+                                    screen = FriendScreen.Lobby(code?.displayString ?: incomingUrl)
+                                }
                             }
                             onIncomingUrlConsumed()
                         }
@@ -152,6 +191,8 @@ fun FriendChallengeApp(
                                 startRound(seed, null)
                             },
                             onOpenChallenge = ::openCode,
+                            opening = opening,
+                            openingError = openingError,
                         )
                         is FriendScreen.Round -> FriendChallengeRoundScreen(
                             questions = current.questions,
@@ -174,7 +215,9 @@ fun FriendChallengeApp(
                                     createdChallenge = current.invitation == null,
                                     dateMillis = System.currentTimeMillis(),
                                 )
-                                screen = FriendScreen.Result(friendResult)
+                                val completed = FriendScreen.Result(friendResult, engine.missedAnswers)
+                                sessionResults[code.attemptId] = completed
+                                screen = completed
                                 scope.launch {
                                     store.recordFriendChallenge(
                                         result = friendResult,
@@ -183,10 +226,27 @@ fun FriendChallengeApp(
                                 }
                             },
                             onExit = { screen = FriendScreen.Lobby() },
+                            invitationBlocked = pendingInvitation != null,
                         )
                         is FriendScreen.Result -> FriendChallengeResultScreen(
                             result = current.result,
                             onHome = onBackToPlay,
+                            missed = current.missed,
+                        )
+                    }
+                    pendingInvitation?.let { incoming ->
+                        val code = FriendChallengeLink.codeFrom(incoming)
+                        AlertDialog(
+                            onDismissRequest = { pendingInvitation = null },
+                            title = { Text("New Friend Challenge") },
+                            text = { Text(if (code != null)
+                                "Target: ${code.targetScore}/10 · ${formatPoints(code.targetPoints)} points. Opening replaces your current unfinished round."
+                                else "This link may be invalid. Leave your current round to check the code?") },
+                            confirmButton = { TextButton(onClick = {
+                                pendingInvitation = null
+                                screen = FriendScreen.Lobby(code?.displayString ?: incoming)
+                            }) { Text("Open invitation") } },
+                            dismissButton = { TextButton(onClick = { pendingInvitation = null }) { Text("Keep playing") } },
                         )
                     }
                 },
@@ -242,6 +302,8 @@ fun FriendChallengeLobbyScreen(
     onBack: () -> Unit,
     onCreateChallenge: () -> Unit,
     onOpenChallenge: (FriendChallengeCode) -> Unit,
+    opening: Boolean = false,
+    openingError: String? = null,
 ) {
     var codeText by remember(initialInput) { mutableStateOf(initialInput.orEmpty()) }
     var triedInvalidCode by remember(initialInput) { mutableStateOf(!initialInput.isNullOrBlank()) }
@@ -272,7 +334,7 @@ fun FriendChallengeLobbyScreen(
         Card(
             modifier = Modifier
                 .fillMaxWidth()
-                .clickable(onClick = onCreateChallenge),
+                .clickable(enabled = !opening, onClick = onCreateChallenge),
         ) {
             Row(
                 modifier = Modifier.padding(18.dp),
@@ -305,6 +367,7 @@ fun FriendChallengeLobbyScreen(
                 Text("Have a challenge link or code?", fontWeight = FontWeight.Bold)
                 OutlinedTextField(
                     value = codeText,
+                    enabled = !opening,
                     onValueChange = {
                         codeText = it
                         triedInvalidCode = false
@@ -347,10 +410,11 @@ fun FriendChallengeLobbyScreen(
                         }
                     },
                     modifier = Modifier.fillMaxWidth(),
-                    enabled = codeText.isNotBlank(),
+                    enabled = codeText.isNotBlank() && !opening,
                 ) {
-                    Text(if (existingResult == null) "Play this challenge" else "View your result")
+                    Text(if (opening) "Checking previous attempt…" else if (existingResult == null) "Play this challenge" else "View your result")
                 }
+                openingError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
             }
         }
     }
@@ -363,6 +427,7 @@ private fun FriendChallengeRoundScreen(
     onAnswer: (TriviaQuestion, Boolean) -> Unit,
     onComplete: (TriviaEngine) -> Unit,
     onExit: () -> Unit,
+    invitationBlocked: Boolean = false,
 ) {
     val engine = remember(questions) { TriviaEngine(questions) }
     val feedback = rememberAppFeedback()
@@ -383,21 +448,28 @@ private fun FriendChallengeRoundScreen(
     val question = engine.currentQuestion ?: return
     val answered = engine.selectedAnswerIndex != null
 
+    val capturedIndex = engine.currentIndex
+    // New question begins at the prompt; revealing keeps the current scroll.
+    val questionScroll = remember(engine, capturedIndex) { LazyListState() }
+    var reportOpened by remember(engine, capturedIndex) { mutableStateOf(false) }
+
     fun advanceRound() {
-        if (engine.isRoundComplete || engine.selectedAnswerIndex == null) return
+        if (engine.currentIndex != capturedIndex || engine.currentQuestion != question ||
+            engine.isRoundComplete || engine.selectedAnswerIndex == null) return
         val finishing = engine.currentIndex == engine.questions.lastIndex
+        if (!engine.advance()) return
+        revision += 1
         if (finishing) {
             onComplete(engine)
             feedback.roundComplete(settings, view)
         }
-        engine.advance()
-        revision += 1
     }
 
     val autoAdvanceRemaining = rememberAutoAdvanceCountdown(
         questionIndex = engine.currentIndex,
         selectedAnswerIndex = engine.selectedAnswerIndex,
         settings = settings,
+        presentationBlocked = showExitConfirmation || reportOpened || invitationBlocked,
         onElapsed = ::advanceRound,
     )
 
@@ -429,6 +501,7 @@ private fun FriendChallengeRoundScreen(
         },
     ) { innerPadding ->
         LazyColumn(
+            state = questionScroll,
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(horizontal = 18.dp),
             contentPadding = PaddingValues(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(if (answered) 12.dp else 18.dp),
@@ -471,7 +544,7 @@ private fun FriendChallengeRoundScreen(
                     index = index,
                     selectedIndex = engine.selectedAnswerIndex,
                     onClick = {
-                        if (engine.selectedAnswerIndex == null) {
+                        if (engine.currentIndex == capturedIndex && engine.currentQuestion == question && engine.selectedAnswerIndex == null) {
                             val correct = engine.answer(index)
                             feedback.answer(correct, settings, view)
                             onAnswer(question, correct)
@@ -482,7 +555,7 @@ private fun FriendChallengeRoundScreen(
             }
 
             if (answered) {
-                item { FriendExplanationCard(question, engine.selectedAnswerIndex) }
+                item { FriendExplanationCard(question, engine.selectedAnswerIndex) { reportOpened = true } }
             }
         }
     }
@@ -561,7 +634,7 @@ private fun FriendAnswerButton(
 }
 
 @Composable
-private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?) {
+private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?, onReport: () -> Unit) {
     val correct = selectedIndex == question.correctAnswerIndex
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -571,8 +644,9 @@ private fun FriendExplanationCard(question: TriviaQuestion, selectedIndex: Int?)
                 color = if (correct) friendChallengeTint else MaterialTheme.colorScheme.tertiary,
                 fontWeight = FontWeight.Bold,
             )
+            Text("Correct answer: ${question.correctAnswer}", fontWeight = FontWeight.SemiBold)
             Text(question.explanation, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            QuestionReportButton(question, selectedIndex)
+            QuestionReportButton(question, selectedIndex, onBeforeOpen = onReport)
         }
     }
 }
@@ -602,6 +676,7 @@ private fun FriendFlagVisual(visual: String, compact: Boolean) {
 fun FriendChallengeResultScreen(
     result: FriendChallengeResult,
     onHome: () -> Unit,
+    missed: List<MissedAnswer> = emptyList(),
 ) {
     val context = LocalContext.current
     var copied by remember(result.code.attemptId) { mutableStateOf(false) }
@@ -719,8 +794,10 @@ fun FriendChallengeResultScreen(
             },
             modifier = Modifier.fillMaxWidth(),
         ) {
-            Text(if (result.createdChallenge) "Challenge a friend" else "Share result")
+            Text(if (result.createdChallenge) "Challenge a friend" else "Share result with friend")
         }
+        if (!result.createdChallenge) Text("Send your result back to the friend who challenged you. The link is the original challenge.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+        ReviewMissedAnswersButton(missed)
 
         Button(onClick = onHome, modifier = Modifier.fillMaxWidth()) { Text("Back to categories") }
         Spacer(modifier = Modifier.height(8.dp))

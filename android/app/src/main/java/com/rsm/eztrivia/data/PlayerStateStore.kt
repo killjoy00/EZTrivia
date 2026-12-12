@@ -311,11 +311,8 @@ class PlayerStateStore(context: Context) {
 
     /** Reads disk-backed state before deciding whether an external challenge is replayable. */
     suspend fun persistedFriendChallengeResult(code: FriendChallengeCode): FriendChallengeResult? {
-        val preferences = dataStore.data
-            .catch { error ->
-                if (error is IOException) emit(emptyPreferences()) else throw error
-            }
-            .first()
+        // Failure is not evidence of an unplayed attempt. Let the caller retry.
+        val preferences = dataStore.data.first()
         return decodeEnvelope(preferences[stateKey], preferences[syncKey])
             .playerState
             .friendChallengeResult(code)

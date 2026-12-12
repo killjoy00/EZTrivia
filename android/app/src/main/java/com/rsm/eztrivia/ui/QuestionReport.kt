@@ -43,10 +43,10 @@ internal fun questionReportDraft(
 }
 
 @Composable
-internal fun QuestionReportButton(question: TriviaQuestion, selectedAnswerIndex: Int?) {
+internal fun QuestionReportButton(question: TriviaQuestion, selectedAnswerIndex: Int?, onBeforeOpen: () -> Unit = {}) {
     val context = LocalContext.current
     HorizontalDivider()
-    TextButton(onClick = { openQuestionReport(context, question, selectedAnswerIndex) }) {
+    TextButton(onClick = { onBeforeOpen(); openQuestionReport(context, question, selectedAnswerIndex) }) {
         Text("Report this question")
     }
 }

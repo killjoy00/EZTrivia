@@ -71,6 +71,12 @@ data class FriendChallengeCode(
 
         fun rejectionReason(rawValue: String): RejectionReason? {
             if (parse(rawValue) != null) return null
+            val explicitPrefix = rawValue.trim().uppercase().substringBefore('-')
+            val futureVersion = explicitPrefix.takeIf { it.startsWith("EZ") && it.length > 3 }
+                ?.drop(2)?.toIntOrNull()
+            if (futureVersion != null && futureVersion > CODE_VERSION) {
+                return RejectionReason.UnsupportedVersion(futureVersion)
+            }
             val compact = normalized(rawValue)
             if (compact.length != PREFIX_LENGTH + BODY_LENGTH || !compact.startsWith("EZ")) {
                 return RejectionReason.Unreadable

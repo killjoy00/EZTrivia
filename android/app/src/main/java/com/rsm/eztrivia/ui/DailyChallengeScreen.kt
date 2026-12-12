@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -64,6 +65,7 @@ import com.rsm.eztrivia.model.DailyChallenge
 import com.rsm.eztrivia.model.DailyStreak
 import com.rsm.eztrivia.model.RoundSummary
 import com.rsm.eztrivia.model.TriviaEngine
+import com.rsm.eztrivia.model.MissedAnswer
 import com.rsm.eztrivia.model.TriviaQuestion
 import com.rsm.eztrivia.share.ScoreCardContent
 import com.rsm.eztrivia.share.ScoreCardShare
@@ -141,6 +143,7 @@ fun DailyChallengeScreen(
     val scope = rememberCoroutineScope()
     var persistedResult by remember(today) { mutableStateOf<DailyResult?>(null) }
     var localResult by remember(today) { mutableStateOf<DailyResult?>(null) }
+    var localMissed by remember(today) { mutableStateOf<List<MissedAnswer>>(emptyList()) }
     var loaded by remember(today) { mutableStateOf(false) }
 
     DailyReminderEffect(
@@ -160,6 +163,7 @@ fun DailyChallengeScreen(
         !loaded -> DailyLoadingScreen()
         result != null -> DailyResultScreen(
             result = result,
+            missed = localMissed,
             streak = DailyStreak.current(playerState.dailyResultsByDay.keys + result.day, result.day),
             onBack = onBack,
             onViewStandings = onViewStandings,
@@ -182,6 +186,7 @@ fun DailyChallengeScreen(
                         outcomes = engine.outcomes,
                         dateMillis = System.currentTimeMillis(),
                     )
+                    localMissed = engine.missedAnswers
                     localResult = completed
                     scope.launch {
                         store.recordDaily(
@@ -224,21 +229,28 @@ private fun DailyRoundScreen(
     val question = engine.currentQuestion ?: return
     val answered = engine.selectedAnswerIndex != null
 
+    val capturedIndex = engine.currentIndex
+    // New question begins at the prompt; revealing keeps the current scroll.
+    val questionScroll = remember(engine, capturedIndex) { LazyListState() }
+    var reportOpened by remember(engine, capturedIndex) { mutableStateOf(false) }
+
     fun advanceRound() {
-        if (engine.isRoundComplete || engine.selectedAnswerIndex == null) return
+        if (engine.currentIndex != capturedIndex || engine.currentQuestion != question ||
+            engine.isRoundComplete || engine.selectedAnswerIndex == null) return
         val finishing = engine.currentIndex == engine.questions.lastIndex
+        if (!engine.advance()) return
+        revision += 1
         if (finishing) {
             onComplete(engine)
             feedback.roundComplete(settings, view)
         }
-        engine.advance()
-        revision += 1
     }
 
     val autoAdvanceRemaining = rememberAutoAdvanceCountdown(
         questionIndex = engine.currentIndex,
         selectedAnswerIndex = engine.selectedAnswerIndex,
         settings = settings,
+        presentationBlocked = showExitConfirmation || reportOpened,
         onElapsed = ::advanceRound,
     )
 
@@ -270,6 +282,7 @@ private fun DailyRoundScreen(
         },
     ) { innerPadding ->
         LazyColumn(
+            state = questionScroll,
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(horizontal = 18.dp),
             contentPadding = PaddingValues(bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(if (answered) 12.dp else 18.dp),
@@ -310,7 +323,7 @@ private fun DailyRoundScreen(
                     index = index,
                     selectedIndex = engine.selectedAnswerIndex,
                     onClick = {
-                        if (engine.selectedAnswerIndex == null) {
+                        if (engine.currentIndex == capturedIndex && engine.currentQuestion == question && engine.selectedAnswerIndex == null) {
                             val correct = engine.answer(index)
                             feedback.answer(correct, settings, view)
                             onAnswer(question, correct)
@@ -320,7 +333,7 @@ private fun DailyRoundScreen(
                 )
             }
 
-            if (answered) item { DailyExplanationCard(question, engine.selectedAnswerIndex) }
+            if (answered) item { DailyExplanationCard(question, engine.selectedAnswerIndex) { reportOpened = true } }
         }
     }
 
@@ -396,7 +409,7 @@ private fun DailyAnswerButton(
 }
 
 @Composable
-private fun DailyExplanationCard(question: TriviaQuestion, selectedIndex: Int?) {
+private fun DailyExplanationCard(question: TriviaQuestion, selectedIndex: Int?, onReport: () -> Unit) {
     val correct = selectedIndex == question.correctAnswerIndex
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -406,8 +419,9 @@ private fun DailyExplanationCard(question: TriviaQuestion, selectedIndex: Int?) 
                 color = if (correct) dailyTint else MaterialTheme.colorScheme.tertiary,
                 fontWeight = FontWeight.Bold,
             )
+            Text("Correct answer: ${question.correctAnswer}", fontWeight = FontWeight.SemiBold)
             Text(question.explanation, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            QuestionReportButton(question, selectedIndex)
+            QuestionReportButton(question, selectedIndex, onBeforeOpen = onReport)
         }
     }
 }
@@ -436,6 +450,7 @@ private fun DailyFlagVisual(visual: String, compact: Boolean) {
 @Composable
 private fun DailyResultScreen(
     result: DailyResult,
+    missed: List<MissedAnswer>,
     streak: Int,
     onBack: () -> Unit,
     onViewStandings: (DailyResult) -> Unit,
@@ -501,6 +516,7 @@ private fun DailyResultScreen(
         ) {
             Text("Share result")
         }
+        ReviewMissedAnswersButton(missed)
         OutlinedButton(onClick = { onViewStandings(result) }, modifier = Modifier.fillMaxWidth()) {
             Text("View Daily leaderboard on Play Games")
         }

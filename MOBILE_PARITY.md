@@ -56,3 +56,12 @@ Automated gate: Swift unit test for all four explicit round kinds, the existing 
 ## Android parity follow-up — implementation branch (November 21, 2026)
 
 The original November 20 comparison above is a historical main-branch snapshot. The Android-only parity work on `feat/android-ios14-parity` brings Daily and Friend cards onto the home screen, reduces bottom navigation to Play/Scores/Settings, adds category best-score tiles, adds contextual per-question reports in all modes, and exposes the native Play Games Daily leaderboard from results. See [Android parity release checklist](android/PARITY_RELEASE.md) for validation and the remaining inline-rank/dark-mode differences. This is not a claim of store rollout or CI success.
+
+
+## December 11 gameplay continuation (implementation branch)
+
+Source changes, not store-installed acceptance: iOS and Android now use an explicit foreground / accessibility / presentation countdown gate, show the correct answer before the explanation, retain actual selected answers for the current session, and provide local unscored retry on completed Quick Play, category, Daily and Friend rounds. Prior results reopened from persistence intentionally have no answer-level review. Incoming Friend links now offer explicit confirmation and repeated opens of the visible attempt are ignored. Catalog versions, weighted scoring, Daily seed, ad placement and release requests are unchanged.
+
+Device acceptance remains open: live VoiceOver/TalkBack state changes, background/foreground and report/system sheets, large text, final-answer double taps, installed/app-absent link handoff, cold-start and repeated links, and official score/progress invariance after practice. Frozen compatibility tests and full native build jobs must pass before treating this branch as review-ready.
+
+The Android open action now awaits the actual disk-backed attempt result and preserves session results while persistence catches up. Incoming future multi-digit versions (e.g. EZ10) are rejected with an update message. The shared challenge landing page provides explicit iOS and Android install paths and an isolated browser-script regression suite; it does not redirect to a store or change store state. The Android instrumentation workflow includes repeated invitation, dialog cancellation and background/resume acceptance. Physical-device, browser/OS handoff and TalkBack/VoiceOver acceptance remain separate from emulator and pure tests.

@@ -59,4 +59,17 @@ class AppSettingsPolicyTest {
             )
         )
     }
+
+    @Test
+    fun countdownPolicyRequiresForegroundAndNoPresentationBlock() {
+        val settings = AppSettings(autoAdvanceEnabled = true)
+        for (foreground in listOf(true, false)) {
+            for (blocked in listOf(true, false)) {
+                for (touchExploration in listOf(true, false)) {
+                    assertEquals(foreground && !blocked && !touchExploration,
+                        AppSettingsPolicy.autoAdvanceShouldRun(settings, true, touchExploration, foreground, blocked))
+                }
+            }
+        }
+    }
 }

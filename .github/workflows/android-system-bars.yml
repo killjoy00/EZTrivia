@@ -19,7 +19,7 @@ jobs:
   system-bars:
     name: System bars (API ${{ matrix.api }}, ${{ matrix.navigation }})
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       matrix:
@@ -59,10 +59,10 @@ jobs:
             adb shell cmd overlay enable-exclusive --category "com.android.internal.systemui.navbar.${{ matrix.navigation }}"
             sleep 3
             adb shell cmd overlay list | grep -E "\[x\].*${{ matrix.navigation }}"
-            gradle -p android connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.rsm.eztrivia.MainSystemBarInsetsTest,com.rsm.eztrivia.DailySystemBarInsetsTest,com.rsm.eztrivia.FriendSystemBarInsetsTest,com.rsm.eztrivia.ScoresParityNavigationTest,com.rsm.eztrivia.SettingsParityNavigationTest --stacktrace
+            bash scripts/test-android-system-bars.sh
 
       - name: Surface instrumentation results
         if: always()
         run: |
-          find android/app/build/outputs/androidTest-results/connected \
+          find android/app/build/outputs/androidTest-results/connected "$RUNNER_TEMP/ez-android-instrumentation" \
             -type f -name '*.xml' -print -exec cat {} \; 2>/dev/null || true
