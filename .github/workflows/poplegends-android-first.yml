@@ -13,6 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: poplegends-android-first-bundle
   cancel-in-progress: false
@@ -20,6 +21,7 @@ jobs:
   validate:
     runs-on: ubuntu-24.04
     outputs:
+      archive: ${{ steps.request.outputs.archive }}
       sha: ${{ steps.request.outputs.sha }}
       tree: ${{ steps.request.outputs.tree }}
     steps:
@@ -31,7 +33,9 @@ jobs:
         run: |
           python3 -m unittest discover -s Scripts -p 'test_poplegends_android.py'
           python3 Scripts/poplegends_android.py approve
+          echo "archive=$(jq -r '.recover_artifact // empty' .github/poplegends-android-request.json)" >> "$GITHUB_OUTPUT"
   android:
+    if: needs.validate.outputs.archive == ''
     needs: validate
     runs-on: ubuntu-24.04
     timeout-minutes: 35
@@ -195,3 +199,37 @@ jobs:
         if: always()
         run: |
           echo 'PR: validation only. Main: sign and archive, then attempt authorized internal draft only using existing portfolio Play credentials. No review submission, tester rollout or production. If access or empty-history preflight fails, signed artifact remains available; do not retry blindly.' >> "$GITHUB_STEP_SUMMARY"
+  recover:
+    needs: validate
+    if: needs.validate.outputs.archive == '16636036678'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s Scripts -p 'test_pop_recover.py'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16636036678'
+          run-id: '49018971756'
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: signed-candidate
+      - name: Verify immutable signed candidate and original receipt
+        run: |
+          python3 Scripts/pop_recover.py
+          jarsigner -verify signed-candidate/pop-legends-0.27.0.aab
+      - uses: google-github-actions/auth@v3
+        id: auth
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Inspect Play, recover only on empty history and verify committed draft
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/pop_recover.py --recover
