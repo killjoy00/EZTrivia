@@ -24,6 +24,8 @@ private enum AppTab: Hashable {
 @MainActor
 final class PlayRouter: ObservableObject {
     @Published var path = NavigationPath()
+    @Published var invitationPresented = false
+    var visibleFriendAttemptID: String?
 
     func popToRoot() { path = NavigationPath() }
 
@@ -39,6 +41,8 @@ struct RootView: View {
     @StateObject private var playRouter = PlayRouter()
     @State private var selectedTab = AppTab.play
     @State private var didApplyScreenshotRoute = false
+    @State private var receivedCode: FriendChallengeCode?
+    @State private var receivedError: String?
 
     var body: some View {
         TabView(selection: $selectedTab) {
@@ -70,9 +74,42 @@ struct RootView: View {
             Text(gameCenter.errorMessage ?? "An unknown error occurred.")
         }
         .onOpenURL { url in
-            guard let code = FriendChallengeLink.code(from: url) else { return }
-            selectedTab = .play
-            playRouter.openFriendChallenge(code)
+            guard FriendChallengeLink.recognizes(url) else { return }
+            if let code = FriendChallengeLink.code(from: url) {
+                // A second open of the visible attempt must not reset it.
+                guard playRouter.visibleFriendAttemptID != code.attemptID else { return }
+                receivedCode = code
+                receivedError = nil
+            } else {
+                receivedCode = nil
+                switch FriendChallengeLink.rejectionReason(for: url.absoluteString) {
+                case .unsupportedVersion(let version) where version > FriendChallenge.codeVersion:
+                    receivedError = "Update EZ Trivia to play this challenge."
+                case .unsupportedVersion:
+                    receivedError = "This challenge is from an unsupported older version. Ask your friend for a new code."
+                default:
+                    receivedError = "This challenge link is incomplete or has a typo. Ask your friend for the code."
+                }
+            }
+            playRouter.invitationPresented = true
+        }
+        .alert("Friend Challenge", isPresented: $playRouter.invitationPresented) {
+            if let code = receivedCode {
+                Button(scores.friendResult(forAttemptID: code.attemptID) == nil ? "Play challenge" : "View your result") {
+                    selectedTab = .play
+                    playRouter.openFriendChallenge(code)
+                }
+                Button("Cancel", role: .cancel) {}
+            } else {
+                Button("OK", role: .cancel) {}
+            }
+        } message: {
+            if let code = receivedCode {
+                Text("Target: \(code.targetScore)/10 · \(code.targetPoints.formatted()) points. Same ten questions, one official attempt." +
+                     (playRouter.path.isEmpty ? "" : " Opening replaces your current Play screen."))
+            } else {
+                Text(receivedError ?? "This challenge is unavailable.")
+            }
         }
         // Capture runs reach a screen by pushing its route, which works
         // because navigation here is value-based: there is nothing to tap and

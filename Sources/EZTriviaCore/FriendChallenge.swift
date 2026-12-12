@@ -175,6 +175,15 @@ public struct FriendChallengeCode: Hashable, Codable, Sendable, Identifiable {
     public static func rejectionReason(for rawValue: String) -> RejectionReason? {
         if FriendChallengeCode(rawValue) != nil { return nil }
 
+        // Future versions may need more than one digit. Recognize their
+        // explicit version prefix without accepting or decoding a new format.
+        let explicitPrefix = rawValue.trimmingCharacters(in: .whitespacesAndNewlines)
+            .uppercased().split(separator: "-", maxSplits: 1).first.map(String.init) ?? ""
+        if explicitPrefix.hasPrefix("EZ"), explicitPrefix.count > 3,
+           let version = Int(explicitPrefix.dropFirst(2)), version > FriendChallenge.codeVersion {
+            return .unsupportedVersion(version)
+        }
+
         let compact = normalized(rawValue)
         guard compact.count == prefixLength + bodyLength,
               compact.starts(with: "EZ"),
@@ -286,11 +295,32 @@ public enum FriendChallengeLink {
         URL(string: "\(scheme)://\(host)/\(code.displayString)")!
     }
 
-    public static func code(from url: URL) -> FriendChallengeCode? {
-        guard url.scheme?.lowercased() == scheme,
-              url.host?.lowercased() == host else { return nil }
+    public static func recognizes(_ url: URL) -> Bool {
+        (url.scheme?.lowercased() == scheme && url.host?.lowercased() == host) ||
+        (url.scheme?.lowercased() == "https" && url.host?.lowercased() == "killjoy00.github.io" &&
+         url.path.lowercased() == "/eztrivia/challenge.html")
+    }
+
+    public static func rawCode(from url: URL) -> String? {
+        guard recognizes(url) else { return nil }
+        if url.scheme?.lowercased() == "https" {
+            return URLComponents(url: url, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "code" })?.value
+        }
         let rawCode = url.path.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
-        guard !rawCode.isEmpty else { return nil }
-        return FriendChallengeCode(rawCode.removingPercentEncoding ?? rawCode)
+        return rawCode.isEmpty ? nil : rawCode
+    }
+
+    public static func code(from url: URL) -> FriendChallengeCode? {
+        guard let raw = rawCode(from: url) else { return nil }
+        return FriendChallengeCode(raw)
+    }
+
+    public static func rejectionReason(for input: String) -> FriendChallengeCode.RejectionReason? {
+        let trimmed = input.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let url = URL(string: trimmed), recognizes(url) {
+            return FriendChallengeCode.rejectionReason(for: rawCode(from: url) ?? "")
+        }
+        return FriendChallengeCode.rejectionReason(for: trimmed)
     }
 }

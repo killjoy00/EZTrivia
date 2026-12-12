@@ -80,7 +80,7 @@ struct DailyChallengeView: View {
     var body: some View {
         Group {
             if let result = scores.dailyResult(for: today) {
-                DailyResultView(result: result, streak: scores.dailyStreak(today: today), finish: { router.popToRoot() })
+                DailyResultView(result: result, streak: scores.dailyStreak(today: today), missed: engine.isRoundComplete ? engine.missedAnswers : [], finish: { router.popToRoot() })
             } else if engine.isRoundComplete && !engine.questions.isEmpty {
                 // Momentary: finishRound() writes the record as the last
                 // question is advanced past, which swaps this for the branch
@@ -95,7 +95,8 @@ struct DailyChallengeView: View {
                     onAnswer: { correct in
                         if correct { feedback.correct() } else { feedback.wrong() }
                     },
-                    onAdvance: { if engine.isRoundComplete { finishRound() } }
+                    onAdvance: { if engine.isRoundComplete { finishRound() } },
+                    presentationBlocked: showExitConfirmation
                 )
             } else {
                 ProgressView("Preparing today's questions…")
@@ -165,6 +166,7 @@ private struct DailyResultView: View {
     @EnvironmentObject private var reviewPrompt: ReviewPrompt
     let result: DailyResult
     let streak: Int
+    let missed: [MissedAnswer]
     let finish: () -> Void
 
     @State private var globalStanding: GameCenterLeaderboardSnapshot?
@@ -204,6 +206,7 @@ private struct DailyResultView: View {
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
 
+                ReviewMissedAnswersButton(missed: missed)
                 ShareResultButton(message: shareText, headline: shareHeadline, card: shareCard)
                     .font(.headline)
                     .padding(.top, 4)
