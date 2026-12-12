@@ -10,6 +10,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.lifecycle.Lifecycle
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
 import com.rsm.eztrivia.data.AppSettingsStore
 import com.rsm.eztrivia.model.FriendChallengeCode
 import com.rsm.eztrivia.model.FriendChallengeLink
@@ -31,8 +32,11 @@ class FriendGameplayLifecycleTest {
 
     private fun open(code: FriendChallengeCode) {
         rule.runOnIdle {
-            rule.activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(FriendChallengeLink.customUrl(code)),
-                rule.activity, FriendChallengeActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP))
+            // Exercise the existing Activity's actual onNewIntent entry point
+            // without launching a competing instance of the ActivityScenario-owned task.
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(FriendChallengeLink.customUrl(code)),
+                rule.activity, FriendChallengeActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            InstrumentationRegistry.getInstrumentation().callActivityOnNewIntent(rule.activity, intent)
         }
     }
 
@@ -70,6 +74,11 @@ class FriendGameplayLifecycleTest {
             awaitText("Leave this challenge?")
             rule.onNodeWithText("Leave").performClick()
             awaitText("Have a challenge link or code?")
+        } catch (failure: Throwable) {
+            // ActivityScenario.close can mask an earlier assertion; preserve the
+            // first failing operation in logcat for future diagnosis.
+            android.util.Log.e("EZFriendAcceptance", "Lifecycle assertion failed", failure)
+            throw failure
         } finally {
             runBlocking { store.setAutoAdvanceEnabled(prior.autoAdvanceEnabled) }
         }
