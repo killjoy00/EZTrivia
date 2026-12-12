@@ -1,4 +1,4 @@
-"""Recover only the archived first Pop Legends Android draft."""
+"""Replace only the existing internal code 1 draft with signed code 2."""
 import hashlib
 import json
 import pathlib
@@ -7,15 +7,14 @@ import urllib.request
 import urllib.error
 import os
 
-from poplegends_android import EXPECTED, PKG, play_api, require, require_empty_history
+from poplegends_android import EXPECTED, PKG, play_api, require, request
 
 ROOT = pathlib.Path("signed-candidate")
-ARCHIVE = 16636036678
+
 
 
 def candidate():
-    request = json.loads(pathlib.Path(".github/poplegends-android-request.json").read_text())
-    require(request == dict(EXPECTED, recover_artifact=ARCHIVE), "Unexpected recovery request")
+    request()
     receipt = json.loads((ROOT / "build-receipt.json").read_text())
     data = (ROOT / "pop-legends-0.27.0.aab").read_bytes()
     require(all(receipt.get(k) == v for k, v in EXPECTED.items())
@@ -56,8 +55,13 @@ def open_edit():
 
 
 def verify(bundle, digest):
-    require(str(bundle.get("versionCode")) == "1" and bundle.get("sha256") == digest,
+    require(str(bundle.get("versionCode")) == "2" and bundle.get("sha256") == digest,
             "Unexpected Play bundle identity")
+
+
+def releases(tracks):
+    return [(t["track"], r["status"], r.get("versionCodes")) for t in tracks["tracks"]
+            for r in t.get("releases", [])]
 
 
 def recover(data):
@@ -65,11 +69,19 @@ def recover(data):
     prefix = open_edit()
     committing = False
     try:
-        require_empty_history(*inventory(prefix))
+        bundles, tracks, apks = inventory(prefix)
+        require([str(b.get("versionCode")) for b in bundles.get("bundles", [])] == ["1"]
+                and not apks.get("apks") and releases(tracks) == [("internal", "draft", ["1"])],
+                "Expected only internal draft 1")
         listings = play_api("GET", prefix + "/listings")
-        print("Listing locales:", [i["language"] for i in listings.get("listings", [])])
+        for item in listings.get("listings", []):
+            if item.get("language") == "en-US":
+                print("Listing fields present:", [key for key in ("title", "shortDescription", "fullDescription") if item.get(key)])
+                for kind in ("icon", "featureGraphic", "phoneScreenshots"):
+                    images = play_api("GET", prefix + "/listings/en-US/" + kind)
+                    print(kind, len(images.get("images", [])))
         verify(upload(prefix, data), digest)
-        release = {"status": "draft", "versionCodes": ["1"], "name": "Pop Legends 0.27.0 (v1)",
+        release = {"status": "draft", "versionCodes": ["2"], "name": "Pop Legends 0.27.0 (v2)",
                    "releaseNotes": [{"language": "en-US", "text": EXPECTED["release_notes"]}]}
         play_api("PUT", prefix + "/tracks/internal",
                  json.dumps({"track": "internal", "releases": [release]}).encode())
@@ -81,12 +93,11 @@ def recover(data):
     prefix = open_edit()
     try:
         bundles, tracks, apks = inventory(prefix)
-        require(len(bundles["bundles"]) == 1 and not apks.get("apks"), "Unexpected binaries")
-        verify(bundles["bundles"][0], digest)
-        require([(t["track"], r["status"], r.get("versionCodes")) for t in tracks["tracks"]
-                 for r in t.get("releases", [])] == [("internal", "draft", ["1"])],
-                "Committed draft not verified")
-        print("Confirmed exact signed code 1 on internal as draft only.")
+        found = [b for b in bundles["bundles"] if str(b.get("versionCode")) == "2"]
+        require(len(found) == 1 and not apks.get("apks"), "Unexpected binaries")
+        verify(found[0], digest)
+        require(releases(tracks) == [("internal", "draft", ["2"])], "Draft 2 unverified")
+        print("Confirmed exact signed code 2 on internal as draft only.")
     finally:
         play_api("DELETE", prefix)
 
