@@ -449,3 +449,45 @@ import Testing
 @Test func flagsWhoseArtworkPrintsTheirNameStayEasy() {
     #expect(FlagCatalog.byCode["YT"]?.difficulty == .easy)
 }
+
+
+@Test func reviewRetainsOriginalSelectionAndPracticeDoesNotMutateOfficialResult() {
+    let question = TriviaQuestion(id: "review", category: .science, prompt: "Test?", answers: ["Wrong", "Right"], correctAnswerIndex: 1, explanation: "Right.")
+    var official = TriviaEngine(questions: [question])
+    let accepted1 = official.answer(0)
+    #expect(!accepted1)
+    let accepted2 = official.answer(1)
+    #expect(!accepted2)
+    let token = official.sessionID
+    let accepted3 = official.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 0)
+    #expect(accepted3)
+    let accepted4 = official.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 0)
+    #expect(!accepted4)
+    #expect(official.missedAnswers.count == 1)
+    #expect(official.missedAnswers.first?.selectedIndex == 0)
+    #expect(official.missedAnswers.first?.question == question)
+    var practice = TriviaEngine(questions: official.missedAnswers.map(\.question))
+    let accepted5 = practice.answer(1)
+    #expect(accepted5)
+    let accepted6 = practice.advance(expectedSessionID: token, expectedIndex: 0, expectedSelection: 1)
+    #expect(!accepted6)
+    let accepted7 = practice.advance()
+    #expect(accepted7)
+    #expect(official.score == 0)
+    #expect(official.outcomes == [false])
+    #expect(practice.score == 1)
+}
+
+@Test func autoAdvanceRequiresForegroundAndNoAccessibilityOrPresentationBlock() {
+    for enabled in [true, false] {
+        for answered in [true, false] {
+            for voiceOver in [true, false] {
+                for foreground in [true, false] {
+                    for blocked in [true, false] {
+                        #expect(RoundAdvancePolicy.shouldRun(enabled: enabled, answered: answered, voiceOver: voiceOver, foreground: foreground, presentationBlocked: blocked) == (enabled && answered && !voiceOver && foreground && !blocked))
+                    }
+                }
+            }
+        }
+    }
+}

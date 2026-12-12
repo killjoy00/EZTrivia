@@ -23,7 +23,8 @@
   </div>
 
   <p><a class="button" id="open-app" href="#">Open challenge in EZ Trivia</a></p>
-  <p><a id="app-store" href="https://apps.apple.com/app/id6804526553">Don't have EZ Trivia? Get it on the App Store</a></p>
+  <p>Don't have EZ Trivia, or need to update it?</p>
+  <p><a id="app-store" href="https://apps.apple.com/app/id6804526553">iPhone and iPad — App Store</a> · <a id="play-store" href="https://play.google.com/store/apps/details?id=com.rsm.eztrivia">Android — Google Play</a></p>
 
   <p class="muted">If the app does not open automatically, install or update EZ Trivia, then return to this page. You can also copy the challenge code and enter it from Friend Challenge inside the app.</p>
 
@@ -36,19 +37,35 @@
 (function () {
   const params = new URLSearchParams(window.location.search);
   const raw = (params.get('code') || '').toUpperCase().trim();
-  const looksLikeCode = /^EZ[0-9]-[0-9A-Z-]{19,30}$/.test(raw);
+  const match = /^EZ([0-9]{1,4})-([0-9A-Z-]{19,40})$/.exec(raw);
+  const version = match ? Number(match[1]) : null;
+  const looksLikeCode = match && match[2].replace(/-/g, '').length === 19;
   const codeNode = document.getElementById('challenge-code');
   const openButton = document.getElementById('open-app');
 
-  if (!looksLikeCode) {
-    codeNode.textContent = 'This challenge link is incomplete or malformed.';
+  function unavailable(message) {
+    codeNode.textContent = message;
     openButton.removeAttribute('href');
     openButton.setAttribute('aria-disabled', 'true');
     openButton.style.opacity = '0.5';
     openButton.style.pointerEvents = 'none';
+  }
+
+  if (!looksLikeCode) {
+    unavailable('This challenge link is incomplete or malformed. Ask your friend for the code.');
+    return;
+  }
+  if (version < 3) {
+    unavailable('This challenge is from an unsupported older version. Ask your friend for a new challenge.');
+    return;
+  }
+  if (version > 9) {
+    unavailable('Update EZ Trivia to play this challenge. Keep the code and try again after updating.');
+    codeNode.textContent += ' ' + raw;
     return;
   }
 
+  // Checksum/score/seed validation remains in the native clients.
   codeNode.textContent = raw;
   const deepLink = 'eztrivia://challenge/' + encodeURIComponent(raw);
   openButton.href = deepLink;
@@ -56,7 +73,7 @@
   // Try the app once after the HTTPS page has loaded. Browsers that suppress
   // automatic custom-scheme navigation still leave the explicit button above
   // available, while people without the app remain on this page with a clear
-  // App Store path instead of being redirected away unexpectedly.
+  // store path for either platform instead of being redirected away unexpectedly.
   window.setTimeout(function () {
     window.location.href = deepLink;
   }, 250);
