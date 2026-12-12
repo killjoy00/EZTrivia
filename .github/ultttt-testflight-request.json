@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "sha": "c1a868766cd32c664262ca91a5108446039ec6e5",
+  "sha": "08a454e2c1efc6bedf0edb8851a751c47b9b99b4",
   "version": "1.0.1",
   "target": "testflight",
-  "note": "Production AdMob plus independent More-menu privacy choices, corrected disclosures; Remove Ads still disabled."
+  "note": "Owner-approved internal TestFlight update from merged Ultttt PR #33: Focus move previews, larger cells, improved replay and online resume, accessibility polish. Preserve production AdMob and privacy choices; no App Store review submission."
 }
