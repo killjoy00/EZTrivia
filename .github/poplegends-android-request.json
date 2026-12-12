@@ -1,0 +1,11 @@
+{
+  "repository": "killjoy00/Poplegends",
+  "package": "com.rsm.poplegends",
+  "source_sha": "e21ca838eb92c29a1f60cef3f3cd049d074857c5",
+  "reviewed_tree": "6926077dc1fb9a409b0fda5a3597988d1691ce9d",
+  "source_version": "0.27.0",
+  "version_name": "0.27.0",
+  "version_code": 1,
+  "target": "signed-first-console-upload",
+  "track": "internal"
+}
