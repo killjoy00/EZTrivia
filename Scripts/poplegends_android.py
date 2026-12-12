@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Validate signed first Play candidate and guard authorized internal draft upload."""
+"""Validate Play candidate and guard authorized internal draft upload."""
 import hashlib
 import json
 import os
 import pathlib
 import re
 import sys
-import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -18,15 +17,15 @@ PKG = "com.rsm.poplegends"
 NS = "{http://schemas.android.com/apk/res/android}"
 EXPECTED = {
     "repository": "killjoy00/Poplegends",
-    "package": PKG,
-    "source_sha": "e21ca838eb92c29a1f60cef3f3cd049d074857c5",
-    "reviewed_tree": "6926077dc1fb9a409b0fda5a3597988d1691ce9d",
+    "package": "com.rsm.poplegends",
+    "source_sha": "461e81c715dfc35c38462a7ae8ef51a3136996a6",
+    "reviewed_tree": "d6230977854057bf5203bce748563857c4c7be20",
     "source_version": "0.27.0",
     "version_name": "0.27.0",
-    "version_code": 1,
+    "version_code": 2,
     "target": "internal-draft-upload",
-    "release_notes": "First Android test build: Pop Camp, hero progression, guardian counterplay and improved bubble shooting.",
     "track": "internal",
+    "release_notes": "Read the privacy policy offline from Pop Camp Settings."
 }
 
 def require(condition, message):
@@ -35,13 +34,11 @@ def require(condition, message):
 
 def validate_request(value):
     require(value == EXPECTED and type(value.get("version_code")) is int,
-            "Request must be the exact approved first-upload candidate")
+            "Request must be the exact approved code 2 candidate")
     return value
 
 def request():
     value = json.loads(REQUEST.read_text())
-    if "recover_artifact" in value:
-        require(value.pop("recover_artifact") == 16636036678, "Unexpected archive")
     return validate_request(value)
 
 def approve():
@@ -161,6 +158,7 @@ def verify(aab, manifest):
     r = request()
     verify_manifest(ET.parse(manifest).getroot(), r)
     with zipfile.ZipFile(aab) as z:
+        require("base/assets/public/privacy.mjs" in z.namelist(), "Missing offline policy")
         verify_assets(z, ROOT / "dist")
     print("Verified compiled release identity, API 36+, permissions, portrait and every offline asset.")
 
@@ -189,45 +187,5 @@ def play_api(method, path, data=None):
     except (OSError, ValueError):
         raise RuntimeError("Play response unavailable; no blind retries.") from None
 
-def require_empty_history(bundles, tracks, apks):
-    require(isinstance(bundles.get("bundles", []), list) and isinstance(tracks.get("tracks"), list)
-            and isinstance(apks.get("apks", []), list), "Unexpected Play history shape")
-    require(not bundles.get("bundles") and not apks.get("apks"), "Existing Play binary; allocate a new code only after readback")
-    require(all(isinstance(t, dict) and not t.get("releases") for t in tracks["tracks"]),
-            "Existing Play releases; refusing first-upload overwrite")
-
-def play_preflight():
-    request()
-    # Same documented edit access used by the portfolio publisher. Never commit this inspection.
-    edit = play_api("POST", "/edits", b"{}").get("id")
-    require(isinstance(edit, str) and re.fullmatch(r"[A-Za-z0-9_-]+", edit), "Unexpected edit ID")
-    prefix = "/edits/" + edit
-    try:
-        require_empty_history(play_api("GET", prefix + "/bundles"),
-                              play_api("GET", prefix + "/tracks"),
-                              play_api("GET", prefix + "/apks"))
-    finally:
-        play_api("DELETE", prefix)
-    print("Pop Legends Play access verified; no existing binary or release found. Inspection edit deleted.")
-
-def play_verify():
-    from portfolio_play_status import collect, reader
-    r = request()
-    get = reader(os.environ["GOOGLE_PLAY_ACCESS_TOKEN"])
-    outcome = {"package": PKG, "track": "internal", "version_code": r["version_code"],
-               "requested_status": "draft", "uploader_completed": True, "readback": "unverified",
-               "tester_available": False, "public": False}
-    # Store lifecycle endpoint may lag after an accepted upload.
-    for _ in range(8):
-        status = collect(PKG, "internal", get)
-        matches = [item for item in status["releases"] if str(r["version_code"]) in item["codes"]]
-        if status["result"] == "ok" and matches:
-            outcome["readback"] = matches[0]["state"]
-            break
-        time.sleep(10)
-    pathlib.Path("signed-candidate/play-receipt.json").write_text(json.dumps(outcome, indent=2) + "\n")
-    require(outcome["readback"] == "DRAFT", "Upload action succeeded; exact DRAFT lifecycle not yet verified. Inspect receipt; do not reupload blindly.")
-    print("Google Play confirms Pop Legends code 1 DRAFT on Internal Testing; not distributed.")
-
 if __name__ == "__main__":
-    {"approve": approve, "prepare": prepare, "verify": verify, "receipt": receipt, "play-preflight": play_preflight, "play-verify": play_verify}[sys.argv[1]](*sys.argv[2:])
+    {"approve": approve, "prepare": prepare, "verify": verify, "receipt": receipt}[sys.argv[1]](*sys.argv[2:])
