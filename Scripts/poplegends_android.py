@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Fail-closed first Play upload candidate; never uses a store write API."""
+"""Validate signed first Play candidate and guard authorized internal draft upload."""
 import hashlib
 import json
 import os
 import pathlib
 import re
 import sys
+import time
+import urllib.error
+import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 
@@ -21,7 +24,8 @@ EXPECTED = {
     "source_version": "0.27.0",
     "version_name": "0.27.0",
     "version_code": 1,
-    "target": "signed-first-console-upload",
+    "target": "internal-draft-upload",
+    "release_notes": "First Android test build: Pop Camp, hero progression, guardian counterplay and improved bubble shooting.",
     "track": "internal",
 }
 
@@ -157,8 +161,62 @@ def receipt(aab):
         "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
         "signature_verified": True, "play_key_registration_verified": False,
         "play_upload": False, "review_submitted": False, "public": False,
-        "next": "First upload via Play Console; subsequent Play API access requires bootstrap.",
+        "next": "Pre-upload build receipt only; consult separate Play readback evidence.",
     }, indent=2) + "\n")
 
+def play_api(method, path, data=None):
+    base = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/" + PKG
+    req = urllib.request.Request(base + path, method=method, data=data,
+        headers={"Authorization": "Bearer " + os.environ["GOOGLE_PLAY_ACCESS_TOKEN"],
+                 "Content-Type": "application/json", "Accept": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as response:
+            body = response.read(2_000_000)
+            return json.loads(body) if body else {}
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"Play {method} failed (HTTP {err.code}); verify app registration, permission and first-upload eligibility.") from None
+    except (OSError, ValueError):
+        raise RuntimeError("Play response unavailable; no blind retries.") from None
+
+def require_empty_history(bundles, tracks, apks):
+    require(isinstance(bundles.get("bundles", []), list) and isinstance(tracks.get("tracks"), list)
+            and isinstance(apks.get("apks", []), list), "Unexpected Play history shape")
+    require(not bundles.get("bundles") and not apks.get("apks"), "Existing Play binary; allocate a new code only after readback")
+    require(all(isinstance(t, dict) and not t.get("releases") for t in tracks["tracks"]),
+            "Existing Play releases; refusing first-upload overwrite")
+
+def play_preflight():
+    request()
+    # Same documented edit access used by the portfolio publisher. Never commit this inspection.
+    edit = play_api("POST", "/edits", b"{}").get("id")
+    require(isinstance(edit, str) and re.fullmatch(r"[A-Za-z0-9_-]+", edit), "Unexpected edit ID")
+    prefix = "/edits/" + edit
+    try:
+        require_empty_history(play_api("GET", prefix + "/bundles"),
+                              play_api("GET", prefix + "/tracks"),
+                              play_api("GET", prefix + "/apks"))
+    finally:
+        play_api("DELETE", prefix)
+    print("Pop Legends Play access verified; no existing binary or release found. Inspection edit deleted.")
+
+def play_verify():
+    from portfolio_play_status import collect, reader
+    r = request()
+    get = reader(os.environ["GOOGLE_PLAY_ACCESS_TOKEN"])
+    outcome = {"package": PKG, "track": "internal", "version_code": r["version_code"],
+               "requested_status": "draft", "uploader_completed": True, "readback": "unverified",
+               "tester_available": False, "public": False}
+    # Store lifecycle endpoint may lag after an accepted upload.
+    for _ in range(8):
+        status = collect(PKG, "internal", get)
+        matches = [item for item in status["releases"] if str(r["version_code"]) in item["codes"]]
+        if status["result"] == "ok" and matches:
+            outcome["readback"] = matches[0]["state"]
+            break
+        time.sleep(10)
+    pathlib.Path("signed-candidate/play-receipt.json").write_text(json.dumps(outcome, indent=2) + "\n")
+    require(outcome["readback"] == "DRAFT", "Upload action succeeded; exact DRAFT lifecycle not yet verified. Inspect receipt; do not reupload blindly.")
+    print("Google Play confirms Pop Legends code 1 DRAFT on Internal Testing; not distributed.")
+
 if __name__ == "__main__":
-    {"approve": approve, "prepare": prepare, "verify": verify, "receipt": receipt}[sys.argv[1]](*sys.argv[2:])
+    {"approve": approve, "prepare": prepare, "verify": verify, "receipt": receipt, "play-preflight": play_preflight, "play-verify": play_verify}[sys.argv[1]](*sys.argv[2:])

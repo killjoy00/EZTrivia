@@ -1,4 +1,4 @@
-name: Pop Legends Android first Play bundle
+name: Pop Legends Android first internal Play release
 on:
   pull_request:
     branches: [main]
@@ -140,6 +140,50 @@ jobs:
           path: signed-candidate/
           if-no-files-found: error
           retention-days: 30
-      - name: Record delivery boundary
+      - name: Authenticate with the existing shared Play publisher
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: play_auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Verify Play app access and empty bundle/track history
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_android.py play-preflight
+      - name: Prepare internal draft release notes
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
-          echo 'First Play Console upload is manual; no API edit, review submission, or production rollout performed. PR builds are unsigned; only main builds produce a verified signed candidate.' >> "$GITHUB_STEP_SUMMARY"
+          mkdir -p "$RUNNER_TEMP/pop-play-notes"
+          jq -r '.release_notes' .github/poplegends-android-request.json > "$RUNNER_TEMP/pop-play-notes/whatsnew-en-US"
+      - name: Upload verified AAB to Pop Legends Internal Testing draft ONLY
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: r0adkll/upload-google-play@v1.1.5
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: com.rsm.poplegends
+          releaseFiles: signed-candidate/pop-legends-0.27.0.aab
+          track: internal
+          status: draft
+          changesNotSentForReview: true
+          releaseName: Pop Legends 0.27.0 (v1)
+          whatsNewDirectory: ${{ runner.temp }}/pop-play-notes
+      - name: Verify exact Play draft lifecycle readback (no edit)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_android.py play-verify
+      - uses: actions/upload-artifact@v4
+        if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: poplegends-play-upload-evidence
+          path: signed-candidate/play-receipt.json
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Record delivery boundary
+        if: always()
+        run: |
+          echo 'PR: validation only. Main: sign and archive, then attempt authorized internal draft only using existing portfolio Play credentials. No review submission, tester rollout or production. If access or empty-history preflight fails, signed artifact remains available; do not retry blindly.' >> "$GITHUB_STEP_SUMMARY"

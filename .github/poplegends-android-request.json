@@ -6,6 +6,7 @@
   "source_version": "0.27.0",
   "version_name": "0.27.0",
   "version_code": 1,
-  "target": "signed-first-console-upload",
-  "track": "internal"
+  "target": "internal-draft-upload",
+  "track": "internal",
+  "release_notes": "First Android test build: Pop Camp, hero progression, guardian counterplay and improved bubble shooting."
 }

@@ -4,7 +4,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 import zipfile
-from poplegends_android import EXPECTED, validate_request, version_gradle, verify_manifest, verify_assets
+from poplegends_android import EXPECTED, validate_request, version_gradle, verify_manifest, verify_assets, require_empty_history
 
 class FirstUploadTests(unittest.TestCase):
     def test_request(self):
@@ -12,6 +12,17 @@ class FirstUploadTests(unittest.TestCase):
         for change in ({"track": "production"}, {"version_code": True}, {"package": "com.example.other"}, {"target": "production"}):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 validate_request({**EXPECTED, **change})
+
+    def test_empty_play_history(self):
+        require_empty_history({}, {"tracks": [{"track": "internal"}, {"track": "production", "releases": []}]}, {})
+        for bundles, tracks, apks in [
+            ({"bundles": [{"versionCode": 1}]}, {"tracks": []}, {}),
+            ({}, {"tracks": [{"track": "internal", "releases": [{"status": "draft"}]}]}, {}),
+            ({}, {"tracks": []}, {"apks": [{"versionCode": 1}]}),
+            ({}, {}, {}),
+        ]:
+            with self.assertRaises(ValueError):
+                require_empty_history(bundles, tracks, apks)
 
     def test_gradle(self):
         src = 'applicationId "com.rsm.poplegends"\n versionCode 2\n versionName "1.0"\n'
