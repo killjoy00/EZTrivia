@@ -8,7 +8,10 @@ mkdir -p "$archive"
 for simple in MainSystemBarInsetsTest DailySystemBarInsetsTest FriendSystemBarInsetsTest ScoresParityNavigationTest SettingsParityNavigationTest FriendGameplayLifecycleTest; do
   class="com.rsm.eztrivia.$simple"
   rm -rf "$results"
-  gradle -p android connectedDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=$class" --stacktrace
+  if ! gradle -p android connectedDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=$class" --stacktrace; then
+    adb logcat -d -s EZFriendAcceptance:I AndroidRuntime:E ActivityTaskManager:W | tail -180 || true
+    exit 1
+  fi
   mkdir -p "$archive/$simple"
   cp -R "$results/." "$archive/$simple/"
   python3 - "$class" "$archive/$simple" <<'PY'
