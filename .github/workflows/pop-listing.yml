@@ -1,0 +1,45 @@
+name: Pop Legends English Play listing
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/pop-listing.json', '.github/workflows/pop-listing.yml', 'Scripts/pop_listing.py']
+  push:
+    branches: [main]
+    paths: ['.github/pop-listing.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: poplegends-android-first-bundle
+  cancel-in-progress: false
+jobs:
+  listing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16639049667'
+          run-id: '49027346698'
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: preview
+      - run: |
+          python3 -m unittest discover -s Scripts -p 'test_pop*.py'
+          python3 Scripts/pop_listing.py
+      - uses: google-github-actions/auth@v3
+        id: auth
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Fill empty listing and verify in a new inspection
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/pop_listing.py --apply
