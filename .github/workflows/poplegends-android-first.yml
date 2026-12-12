@@ -1,0 +1,145 @@
+name: Pop Legends Android first Play bundle
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/poplegends-android-first.yml'
+      - '.github/poplegends-android-request.json'
+      - 'Scripts/poplegends_android.py'
+      - 'Scripts/test_poplegends_android.py'
+  push:
+    branches: [main]
+    paths: ['.github/poplegends-android-request.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: poplegends-android-first-bundle
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    outputs:
+      sha: ${{ steps.request.outputs.sha }}
+      tree: ${{ steps.request.outputs.tree }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate request and packaging guards
+        id: request
+        run: |
+          python3 -m unittest discover -s Scripts -p 'test_poplegends_android.py'
+          python3 Scripts/poplegends_android.py approve
+  android:
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Poplegends
+          ref: ${{ needs.validate.outputs.sha }}
+          path: poplegends
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm exact accepted source on main
+        working-directory: poplegends
+        env:
+          SOURCE_SHA: ${{ needs.validate.outputs.sha }}
+          SOURCE_TREE: ${{ needs.validate.outputs.tree }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          test "$(git rev-parse HEAD^{tree})" = "$SOURCE_TREE"
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$SOURCE_SHA" FETCH_HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build exact offline source and render approved icon
+        working-directory: poplegends
+        run: |
+          set -euo pipefail
+          unset POP_NATIVE_COMMERCE
+          npm ci --no-audit --no-fund
+          npm test
+          npm run native:android
+          npx playwright install --with-deps chromium
+          npm run render:icon
+          npm run test:ui
+          node scripts/expedition-ui.mjs
+          node scripts/flow-ui.mjs
+          node scripts/camp-ui.mjs
+      - name: Set Android version and launcher artwork
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/pop-image"
+          "$RUNNER_TEMP/pop-image/bin/pip" install --quiet 'Pillow==12.0.0'
+          "$RUNNER_TEMP/pop-image/bin/python" Scripts/poplegends_android.py prepare
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Compile release bundle with bounded dependency retry
+        working-directory: poplegends/android
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            log="$RUNNER_TEMP/pop-gradle-$attempt.log"
+            if ./gradlew --no-daemon bundleRelease 2>&1 | tee "$log"; then exit 0; fi
+            if ! grep -Eq 'Received status code (429|503)|Too Many Requests' "$log" || [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep "$((30 * attempt))"
+          done
+          exit 1
+      - name: Inspect compiled release
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 3 https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar -o "$RUNNER_TEMP/bundletool.jar"
+          bundle=poplegends/android/app/build/outputs/bundle/release/app-release.aab
+          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle="$bundle"
+          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle="$bundle" > "$RUNNER_TEMP/pop-manifest.xml"
+          python3 Scripts/poplegends_android.py verify "$bundle" "$RUNNER_TEMP/pop-manifest.xml"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poplegends-android-listing-preview
+          path: |
+            listing-preview/
+            poplegends/ui-preview/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Sign with existing portfolio upload key (main only)
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$KEYSTORE_B64" && test -n "$KEY_PASSWORD"
+          key="$RUNNER_TEMP/pop-upload.p12"
+          trap 'rm -f "$key"' EXIT
+          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$key"
+          keytool -list -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -alias upload >/dev/null
+          mkdir -p signed-candidate
+          jarsigner -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD -signedjar signed-candidate/pop-legends-0.27.0.aab poplegends/android/app/build/outputs/bundle/release/app-release.aab upload
+          jarsigner -verify -strict -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD signed-candidate/pop-legends-0.27.0.aab upload
+          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle=signed-candidate/pop-legends-0.27.0.aab
+          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle=signed-candidate/pop-legends-0.27.0.aab > "$RUNNER_TEMP/pop-signed-manifest.xml"
+          python3 Scripts/poplegends_android.py verify signed-candidate/pop-legends-0.27.0.aab "$RUNNER_TEMP/pop-signed-manifest.xml"
+          python3 Scripts/poplegends_android.py receipt signed-candidate/pop-legends-0.27.0.aab
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: poplegends-android-signed-first-upload
+          path: signed-candidate/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Record delivery boundary
+        run: |
+          echo 'First Play Console upload is manual; no API edit, review submission, or production rollout performed. PR builds are unsigned; only main builds produce a verified signed candidate.' >> "$GITHUB_STEP_SUMMARY"
