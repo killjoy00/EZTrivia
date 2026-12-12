@@ -1,0 +1,82 @@
+name: Pop Legends Play transaction readback
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/poplegends-play-readback.yml']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/poplegends-play-readback.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: poplegends-play-readback
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check lifecycle parser without credentials
+        env:
+          PYTHONPATH: Scripts
+        run: |
+          python3 - <<'PY'
+          from portfolio_play_status import collect
+          package = 'com.rsm.poplegends'
+          for track in ('internal', 'production'):
+              def sample(path):
+                  assert path == f'/applications/{package}/tracks/{track}/releases'
+                  return {'releases': [{'track': track, 'releaseLifecycleState': 'RELEASE_LIFECYCLE_STATE_DRAFT', 'activeArtifacts': [{'versionCode': '1'}]}]}
+              assert collect(package, track, sample) == {'result': 'ok', 'releases': [{'state': 'DRAFT', 'codes': ['1']}]}
+              assert collect(package, track, lambda _: None) == {'result': 'unavailable', 'releases': []}
+              assert collect(package, track, lambda _: {'releases': []}) == {'result': 'ok', 'releases': []}
+          PY
+      - name: Authenticate with existing shared Play publisher
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Read exact Pop Legends lifecycle using GET only
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          PYTHONPATH: Scripts
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import json
+          import os
+          from pathlib import Path
+          from portfolio_play_status import collect, reader
+
+          package = 'com.rsm.poplegends'
+          get = reader(os.environ['GOOGLE_PLAY_ACCESS_TOKEN'])
+          receipt = {
+              'package': package,
+              'expected_version_code': 1,
+              'failed_upload_run': 49018971756,
+              'checked_at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              'tracks': {track: collect(package, track, get) for track in ('internal', 'production')},
+              'store_mutation': False,
+          }
+          Path('poplegends-play-readback.json').write_text(json.dumps(receipt, indent=2) + '\n')
+          print(json.dumps(receipt, indent=2))
+          if any(t['result'] != 'ok' for t in receipt['tracks'].values()):
+              raise SystemExit('One or more lifecycle reads unavailable; do not infer absence or retry upload.')
+          PY
+      - name: Preserve sanitized transaction evidence
+        if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: poplegends-play-transaction-readback
+          path: poplegends-play-readback.json
+          if-no-files-found: error
+          retention-days: 30
