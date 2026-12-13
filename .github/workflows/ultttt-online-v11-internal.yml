@@ -1,0 +1,356 @@
+name: UTTT gameplay v11 - signed internal test
+
+on:
+  pull_request:
+    paths:
+      - .github/ultttt-android-v11-internal-request.json
+      - .github/workflows/ultttt-online-v11-internal.yml
+  push:
+    branches: [main]
+    paths:
+      - .github/ultttt-android-v11-internal-request.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ultttt-gameplay-v11-internal-signed-release
+  cancel-in-progress: false
+
+jobs:
+  validate-request:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate pinned, internal-only request
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib
+          request = json.loads(pathlib.Path('.github/ultttt-android-v11-internal-request.json').read_text())
+          assert request['repository'] == 'killjoy00/Ultttt'
+          assert request['package_name'] == 'com.killjoy00.ultttt'
+          assert request['source_sha'] == '08a454e2c1efc6bedf0edb8851a751c47b9b99b4'
+          assert request['expected_current_production_code'] == 10
+          assert request['version_code'] == 11
+          assert request['version_name'] == '1.1.7'
+          assert request['target'] == 'internal'
+          assert request['confirm_internal_upload'] is True
+          assert request['production_authorized'] is True
+          assert 0 < len(request['release_notes']) <= 500
+          print('Validated exact source, candidate version, internal-only upload and owner authorization. Production promotion is not performed by this workflow.')
+          PY
+  internal:
+    needs: validate-request
+    if: github.repository == 'killjoy00/EZTrivia' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    steps:
+      - name: Checkout automation and verified UTTT main source
+        uses: actions/checkout@v4
+      - name: Checkout immutable UTTT online-feature code
+        uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Ultttt
+          ref: 08a454e2c1efc6bedf0edb8851a751c47b9b99b4
+          fetch-depth: 0
+          path: ultttt
+          persist-credentials: false
+
+      - name: Verify approved source, package, PGS identifiers, real ads
+        env:
+          SOURCE_SHA: 08a454e2c1efc6bedf0edb8851a751c47b9b99b4
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C ultttt fetch -q origin main
+          test "$(git -C ultttt rev-parse HEAD)" = "$SOURCE_SHA"
+          git -C ultttt merge-base --is-ancestor "$SOURCE_SHA" origin/main
+          grep -Fq 'applicationId = "com.killjoy00.ultttt"' ultttt/android/app/build.gradle.kts
+          grep -Fq 'play-services-games-v2:22.1.0' ultttt/android/app/build.gradle.kts
+          grep -Fxq 'PLAY_GAMES_APP_ID=517518057047' ultttt/android/play-games.properties
+          test "$(grep -Ec '^PGS_.*_ID=CgkI[[:alnum:]_-]+$' ultttt/android/play-games.properties)" = 6
+          grep -Fq 'com.google.android.gms.games.APP_ID' ultttt/android/app/src/main/AndroidManifest.xml
+          grep -Fq 'com.android.vending.BILLING' ultttt/android/app/src/main/AndroidManifest.xml
+          grep -Fq 'ULTTTT_REQUIRE_LIVE_ADMOB' ultttt/android/app/build.gradle.kts
+          grep -Fq 'Signed Android release requires ULTTTT_ONLINE_NEON_FUNCTION_URL' ultttt/android/app/build.gradle.kts
+          grep -Fq 'Copy sign-in details' ultttt/android/app/src/main/java/com/killjoy00/ultttt/MainActivity.kt
+          test -f ultttt/android/app/src/main/java/com/killjoy00/ultttt/OnlineMatchService.kt
+          echo "UTTT online source, Game Services IDs, billing and live AdMob safeguards validated."
+
+      - name: Verify the existing Neon backend with read-only requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,secrets,time,urllib.request,urllib.error
+          url="https://br-crimson-haze-bdif60qf-ulttttonline.compute.c-8.us-east-2.aws.neon.tech"
+          token=secrets.token_urlsafe(32)
+          def get(path, authenticated=True):
+              headers={"Authorization":"Bearer "+token} if authenticated else {}
+              request=urllib.request.Request(url+path,headers=headers)
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(request,timeout=35) as response:
+                          return response.status,json.loads(response.read())
+                  except urllib.error.HTTPError as exc:
+                      if exc.code not in (429,500,502,503,504) or attempt==2:
+                          return exc.code,None
+                      time.sleep(2**attempt)
+                  except (TimeoutError,urllib.error.URLError):
+                      if attempt==2: raise
+                      time.sleep(2**attempt)
+          assert get("/health")== (200,{"ok":True}), "Existing Neon health check failed"
+          assert get("/matches")== (200,[]), "Fresh guest match listing failed"
+          assert get("/matches",False)[0]==401, "Missing credentials unexpectedly accepted"
+          print("Existing Neon function, database health, guest isolation and authentication passed.")
+          PY
+
+      - name: Authenticate to existing Google Play publisher
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+
+      - name: Check published Play Games resources, billing and unused version code 11
+        env:
+          PLAY_TOKEN: ${{ steps.auth.outputs.access_token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,os,time,urllib.request,urllib.error
+          h={"Authorization":"Bearer "+os.environ["PLAY_TOKEN"],"Content-Type":"application/json"}
+          def call(m,url,payload=None):
+              data=None if payload is None else json.dumps(payload).encode()
+              req=urllib.request.Request(url,method=m,data=data,headers=h)
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(req,timeout=50) as response:
+                          raw=response.read()
+                          return json.loads(raw) if raw else {}
+                  except urllib.error.HTTPError as exc:
+                      if exc.code not in (429,500,502,503,504) or attempt==4:
+                          raise
+                      delay=min(2**attempt,12)
+                      print(f"Transient Play API HTTP {exc.code} for {m}, retry {attempt+1}/4 in {delay}s",flush=True)
+                      time.sleep(delay)
+          pgs="https://www.googleapis.com/games/v1configuration/applications/517518057047"
+          for typ,expected in (("achievements",5),("leaderboards",1)):
+              items=call("GET",pgs+"/"+typ).get("items",[])
+              assert len(items)==expected, f"{typ}: expected {expected}, got {len(items)}"
+              assert all(item.get("published") and (item.get("published") or {}).get("iconUrl") for item in items), f"Unpublished/unillustrated {typ}"
+              print(f"Verified {len(items)} published {typ} with artwork")
+          app="https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.killjoy00.ultttt"
+          product=call("GET",app+"/oneTimeProducts/com.killjoy00.ultttt.remove_ads")
+          assert any(o.get("state")=="ACTIVE" and o.get("buyOption") is not None and
+                     any(p.get("regionCode")=="US" and p.get("price",{}).get("currencyCode")=="USD" and
+                         str(p.get("price",{}).get("units"))=="1" and p.get("price",{}).get("nanos")==990000000
+                         for p in o.get("regionalPricingAndAvailabilityConfigs",[]))
+                     for o in product.get("purchaseOptions",[])), "Remove Ads must remain active at USD 1.99"
+          root=app+"/edits"
+          edit=call("POST",root,{})["id"]
+          try:
+              url=root+"/"+edit
+              versions={int(i["versionCode"]) for i in call("GET",url+"/bundles").get("bundles",[])}
+              versions.update(int(i["versionCode"]) for i in call("GET",url+"/apks").get("apks",[]))
+              tracks=call("GET",url+"/tracks").get("tracks",[])
+              for track in tracks:
+                  for release in track.get("releases",[]):
+                      versions.update(int(code) for code in release.get("versionCodes",[]))
+              for name in ("production","internal"):
+                  releases=[r for t in tracks if t.get("track")==name for r in t.get("releases",[])]
+                  assert releases and all(r.get("status")=="completed" for r in releases), "Unexpected unfinished release on "+name
+                  assert {int(c) for r in releases for c in r.get("versionCodes",[])}=={10}, "Expected completed code 10 on "+name
+              assert max(versions,default=0)==10 and 11 not in versions, "Code 11 not verified as next unused version; stop without uploading"
+              print("Authoritative Play preflight passed: production/internal code 10, next unused code 11; active Remove Ads verified.")
+          finally:
+              call("DELETE",root+"/"+edit)
+          PY
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v4
+      - name: Install Android SDK 36
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Verify updated Fragment 1.9.1 is on the release classpath
+        working-directory: ultttt
+        shell: bash
+        run: |
+          set -euo pipefail
+          gradle --no-daemon -p android :app:dependencyInsight \
+            --configuration releaseRuntimeClasspath \
+            --dependency androidx.fragment:fragment > "$RUNNER_TEMP/ultttt-fragment-resolution.txt"
+          cat "$RUNNER_TEMP/ultttt-fragment-resolution.txt"
+          grep -Fq 'androidx.fragment:fragment:1.9.1' "$RUNNER_TEMP/ultttt-fragment-resolution.txt"
+
+      - name: Verify shared upload keystore
+        env:
+          UPLOAD_B64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
+          UPLOAD_PASS: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$UPLOAD_B64"
+          test -n "$UPLOAD_PASS"
+          umask 077
+          printf '%s' "$UPLOAD_B64" | base64 --decode > "$RUNNER_TEMP/ultttt-upload.p12"
+          chmod 600 "$RUNNER_TEMP/ultttt-upload.p12"
+          keytool -list -keystore "$RUNNER_TEMP/ultttt-upload.p12" -storetype PKCS12 -storepass "$UPLOAD_PASS" -alias upload > /dev/null
+
+      - name: Test and build signed code 11 with production AdMob identifiers
+        working-directory: ultttt
+        env:
+          ULTTTT_VERSION_CODE: '11'
+          ULTTTT_VERSION_NAME: '1.1.7'
+          ULTTTT_ONLINE_NEON_FUNCTION_URL: 'https://br-crimson-haze-bdif60qf-ulttttonline.compute.c-8.us-east-2.aws.neon.tech'
+          ULTTTT_REQUIRE_LIVE_ADMOB: 'true'
+          ULTTTT_ADMOB_ANDROID_APP_ID: 'ca-app-pub-1217971050094766~2079128067'
+          ULTTTT_ADMOB_ANDROID_BANNER_UNIT_ID: 'ca-app-pub-1217971050094766/7292373402'
+          ANDROID_UPLOAD_KEYSTORE_PATH: ${{ runner.temp }}/ultttt-upload.p12
+          ANDROID_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gradle --no-daemon -p android testDebugUnitTest assembleDebug bundleRelease
+          aab=android/app/build/outputs/bundle/release/app-release.aab
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          mapping=android/app/build/outputs/mapping/release/mapping.txt
+          test -s "$aab"
+          test -s "$apk"
+          test -s "$mapping"
+          unzip -Z1 "$aab" > "$RUNNER_TEMP/ultttt-pgs-aab.txt"
+          grep -Fq 'BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map' "$RUNNER_TEMP/ultttt-pgs-aab.txt"
+          jarsigner -verify "$aab"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" > "$RUNNER_TEMP/ultttt-pgs-badging.txt"
+          grep -Fq 'Ultimate Tic/Tac/Toe' "$RUNNER_TEMP/ultttt-pgs-badging.txt"
+          config=android/app/build/generated/source/buildConfig/release
+          grep -RFq 'ONLINE_CONFIGURED = true' "$config"
+          grep -RFq "$ULTTTT_ONLINE_NEON_FUNCTION_URL" "$config"
+          grep -RFq 'PLAY_GAMES_CONFIGURED = true' "$config"
+          while IFS='=' read -r key value; do
+            case "$key" in
+              PLAY_GAMES_APP_ID|PGS_*_ID) grep -RFq "$value" "$config";;
+            esac
+          done < android/play-games.properties
+          grep -Fq "versionCode='11'" "$RUNNER_TEMP/ultttt-pgs-badging.txt"
+          grep -Fq "versionName='1.1.7'" "$RUNNER_TEMP/ultttt-pgs-badging.txt"
+          grep -RFq 'ADMOB_CONFIGURED = true' "$config"
+          grep -RFq "$ULTTTT_ADMOB_ANDROID_BANNER_UNIT_ID" "$config"
+          grep -RFq "$ULTTTT_ADMOB_ANDROID_APP_ID" android/app/build/intermediates/merged_manifest/release
+          echo "Both existing services, all Play Games resource IDs and live ads are enabled in the signed release."
+          sha256sum "$aab" "$mapping" > "$RUNNER_TEMP/ultttt-v11-sha256.txt"
+          echo "Verified code 11 signed release bundle and debug-variant UI packaging."
+
+      - name: Archive signed code 11 bundle for release evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: UTTT-Gameplay-v11-internal-signed-AAB
+          path: |
+            ultttt/android/app/build/outputs/bundle/release/*.aab
+            ultttt/android/app/build/outputs/mapping/release/mapping.txt
+            ultttt/android/app/build/outputs/native-debug-symbols/release/*.zip
+            ${{ runner.temp }}/ultttt-v11-sha256.txt
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Prepare tester release notes
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/play-notes"
+          jq -r '.release_notes' .github/ultttt-android-v11-internal-request.json > "$RUNNER_TEMP/play-notes/whatsnew-en-US"
+
+      - name: Upload to Google Play INTERNAL TESTING only
+        uses: r0adkll/upload-google-play@v1.1.5
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: com.killjoy00.ultttt
+          releaseFiles: ultttt/android/app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: completed
+          releaseName: UTTT 1.1.7 Gameplay (v11)
+          whatsNewDirectory: ${{ runner.temp }}/play-notes
+
+      - name: Refresh Play credentials for internal readback
+        id: verify-auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+
+      - name: Verify exact accepted bundle and internal track; production unchanged
+        env:
+          PLAY_TOKEN: ${{ steps.verify-auth.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib,urllib.request,urllib.error
+          root="https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.killjoy00.ultttt/edits"
+          def call(method,url,data=None):
+              req=urllib.request.Request(url,method=method,data=None if data is None else json.dumps(data).encode(),headers={"Authorization":"Bearer "+os.environ["PLAY_TOKEN"],"Content-Type":"application/json"})
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as response:
+                      raw=response.read()
+                      return json.loads(raw) if raw else {}
+              except urllib.error.HTTPError as exc:
+                  raise RuntimeError(f"Play readback HTTP {exc.code} ({method})") from None
+          edit=call("POST",root,{})["id"]
+          try:
+              url=root+"/"+edit
+              bundles=call("GET",url+"/bundles").get("bundles",[])
+              accepted=[b for b in bundles if int(b["versionCode"])==11]
+              assert len(accepted)==1,"Expected exactly one accepted code 11 bundle"
+              aab=pathlib.Path("ultttt/android/app/build/outputs/bundle/release/app-release.aab")
+              digest=hashlib.sha256(aab.read_bytes()).hexdigest()
+              assert str(accepted[0].get("sha256","")).lower()==digest,"Accepted bundle digest mismatch"
+              for name,code in (("production",10),("internal",11)):
+                  releases=call("GET",url+"/tracks/"+name).get("releases",[])
+                  assert releases and all(r.get("status")=="completed" for r in releases), "Unexpected "+name+" state"
+                  assert {int(c) for r in releases for c in r.get("versionCodes",[])}=={code}, "Unexpected "+name+" version"
+              print("Verified accepted code 11 SHA256:",digest)
+              print("Internal track: completed code 11. Production: unchanged code 10.")
+              pathlib.Path(os.environ["RUNNER_TEMP"],"ultttt-v11-internal-evidence.json").write_text(json.dumps({"package":"com.killjoy00.ultttt","source_sha":"08a454e2c1efc6bedf0edb8851a751c47b9b99b4","version_code":11,"version_name":"1.1.7","sha256":digest,"internal":"completed","production_code":10,"run_id":os.environ["GITHUB_RUN_ID"]},indent=2)+"\n")
+          finally:
+              call("DELETE",root+"/"+edit)
+          PY
+
+      - name: Archive sanitized exact-artifact readback
+        uses: actions/upload-artifact@v4
+        with:
+          name: UTTT-Gameplay-v11-internal-readback
+          path: ${{ runner.temp }}/ultttt-v11-internal-evidence.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Cleanup upload keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/ultttt-upload.p12"
+
+      - name: Report release
+        if: success()
+        shell: bash
+        run: |
+          {
+            echo '## UTTT gameplay v11 - internal deployment complete'
+            echo '- Source: killjoy00/Ultttt commit 08a454e2c1efc6bedf0edb8851a751c47b9b99b4'
+            echo '- Package: com.killjoy00.ultttt'
+            echo '- Play Games project: 517518057047'
+            echo '- Google Play track: **internal only**'
+            echo '- Version code: **11**, version name: **1.1.7**'
+            echo '- Existing production version code 10 is unchanged. Exact bundle digest verified by Play API.'
+            echo '- Next gate: two Play-installed devices: invitation, public matchmaking, preserved games, leaderboard, one win, ads/billing, and production rate-limit/cost review.'
+          } >> "$GITHUB_STEP_SUMMARY"
