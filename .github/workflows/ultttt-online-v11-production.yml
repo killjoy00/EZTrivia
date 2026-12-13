@@ -1,0 +1,91 @@
+name: UTTT gameplay v11 - exact-artifact production promotion
+on:
+  pull_request:
+    paths:
+      - 'Scripts/ultttt_play_v11.py'
+      - 'Scripts/test_ultttt_play_v11.py'
+      - '.github/workflows/ultttt-online-v11-production.yml'
+      - '.github/ultttt-android-v11-production-request.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/ultttt-android-v11-production-request.json'
+permissions:
+  contents: read
+concurrency:
+  group: ultttt-gameplay-v11-production
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s Scripts -p 'test_ultttt_play_v11.py'
+  release:
+    needs: test
+    if: github.repository == 'killjoy00/EZTrivia' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate approved internal run provenance
+        id: candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          request=.github/ultttt-android-v11-production-request.json
+          run_id="$(jq -er '.internal_run_id | strings | select(test("^[1-9][0-9]*$"))' "$request")"
+          gh api "repos/killjoy00/EZTrivia/actions/runs/$run_id" > "$RUNNER_TEMP/ultttt-v11-run.json"
+          jq -e '.conclusion == "success" and .event == "push" and .head_branch == "main" and .path == ".github/workflows/ultttt-online-v11-internal.yml"' "$RUNNER_TEMP/ultttt-v11-run.json" >/dev/null
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: UTTT-Gameplay-v11-internal-readback
+          path: ${{ runner.temp }}/ultttt-v11-readback
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.candidate.outputs.run_id }}
+          repository: killjoy00/EZTrivia
+      - name: Check exact internal evidence and request before obtaining publisher credentials
+        run: |
+          set -euo pipefail
+          PYTHONPATH=Scripts python3 - <<'PY'
+          import json,os,pathlib
+          from ultttt_play_v11 import validate_request
+          request=json.loads(pathlib.Path(".github/ultttt-android-v11-production-request.json").read_text())
+          evidence=json.loads(pathlib.Path(os.environ["RUNNER_TEMP"],"ultttt-v11-readback","ultttt-v11-internal-evidence.json").read_text())
+          validate_request(request,evidence)
+          print("Exact internal artifact evidence verified.")
+          PY
+      - name: Authenticate with existing Google Play publisher
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Validate or promote existing signed code 11 without rebuilding
+        env:
+          PLAY_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CONFIRM_PRODUCTION: 'true'
+        run: |
+          set -euo pipefail
+          python3 Scripts/ultttt_play_v11.py \
+            .github/ultttt-android-v11-production-request.json \
+            "$RUNNER_TEMP/ultttt-v11-readback/ultttt-v11-internal-evidence.json" \
+            "$RUNNER_TEMP/ultttt-v11-production-evidence.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UTTT-Gameplay-v11-production-evidence
+          path: ${{ runner.temp }}/ultttt-v11-production-evidence.json
+          if-no-files-found: error
+          retention-days: 90
