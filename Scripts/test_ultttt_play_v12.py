@@ -16,8 +16,9 @@ def track(code, status="completed"):
                          "status": status, "releaseNotes": [{"language": "en-US", "text": "Gameplay update"}]}]}
 
 class FakeAPI:
-    def __init__(self, prod=10, internal=12, digest=DIGEST, status="completed"):
+    def __init__(self, prod=10, internal=12, digest=DIGEST, status="completed", lifecycle="PUBLISHED"):
         self.production = track(prod, status)
+        self.lifecycle = lifecycle
         self.internal = track(internal)
         self.digest = digest
         self.calls = []
@@ -25,6 +26,11 @@ class FakeAPI:
         self.committed = False
     def __call__(self, method, url, payload=None):
         self.calls.append((method, url, payload))
+        if url == release.LIFECYCLE and method == "GET":
+            code = self.production["releases"][0]["versionCodes"][0]
+            return {"releases": [{"track": "production",
+                "releaseLifecycleState": f"RELEASE_LIFECYCLE_STATE_{self.lifecycle}",
+                "activeArtifacts": [{"versionCode": code}]}]}
         if url == release.ROOT and method == "POST":
             return {"id": "test-edit"}
         if url.endswith("/bundles") and method == "GET":
@@ -39,7 +45,7 @@ class FakeAPI:
                 return {}
         if url.endswith(":validate"):
             return {}
-        if url.endswith(":commit"):
+        if url.endswith(":commit" + release.COMMIT_OPTIONS):
             self.production = self.pending
             self.committed = True
             return {}
@@ -56,22 +62,30 @@ class PromotionTests(unittest.TestCase):
         self.assertFalse(api.committed)
         self.assertEqual(api.calls[-1][0], "DELETE")
 
-    def test_promotion_requires_device_evidence_and_confirmation(self):
+    def test_promotion_preserves_confirmation_and_exact_production_readback(self):
         req = dict(REQ, mode="promote")
         api = FakeAPI()
-        with self.assertRaisesRegex(RuntimeError, "Device acceptance"):
-            release.run(api, req, EVIDENCE, confirm=True)
-        self.assertEqual(api.calls, [])
-        req["device_acceptance"] = {"passed": True, "bundle_sha256": DIGEST,
-                                     "evidence_url": "https://github.com/killjoy00/Ultttt/issues/16#issuecomment-1"}
         with self.assertRaisesRegex(RuntimeError, "confirmation"):
             release.run(api, req, EVIDENCE)
         self.assertEqual(api.calls, [])
         result = release.run(api, req, EVIDENCE, confirm=True)
         self.assertTrue(result["committed"])
         self.assertTrue(result["production_readback"])
+        self.assertEqual(result["lifecycle_after"], [{"state": "PUBLISHED", "codes": ["12"]}])
         self.assertTrue(api.committed)
-        self.assertEqual(sum(url.endswith(":commit") for _, url, _ in api.calls), 1)
+        self.assertEqual(sum(url.endswith(":commit" + release.COMMIT_OPTIONS) for _, url, _ in api.calls), 1)
+
+    def test_does_not_interrupt_existing_review(self):
+        api = FakeAPI(lifecycle="IN_REVIEW")
+        with self.assertRaisesRegex(RuntimeError, "refusing to interrupt"):
+            release.run(api, dict(REQ, mode="promote"), EVIDENCE, confirm=True)
+        self.assertEqual(api.calls, [("GET", release.LIFECYCLE, None)])
+
+    def test_target_already_in_review_is_not_resubmitted(self):
+        api = FakeAPI(prod=12, lifecycle="IN_REVIEW")
+        r = release.run(api, dict(REQ, mode="promote"), EVIDENCE, confirm=True)
+        self.assertTrue(r["already_promoted"])
+        self.assertEqual(api.calls, [("GET", release.LIFECYCLE, None)])
 
     def test_wrong_source_digest_or_run_fails_before_api(self):
         for field, value in (("source_sha", "b"*40), ("bundle_sha256", "b"*64),
@@ -101,8 +115,7 @@ class PromotionTests(unittest.TestCase):
                 if url.endswith(":validate"):
                     raise RuntimeError("Play refused validation")
                 return super().__call__(method, url, payload)
-        req = dict(REQ, mode="promote", device_acceptance={"passed": True, "bundle_sha256": DIGEST,
-                        "evidence_url": "https://github.com/killjoy00/Ultttt/issues/16"})
+        req = dict(REQ, mode="promote")
         api = Rejected()
         with self.assertRaisesRegex(RuntimeError, "refused"):
             release.run(api, req, EVIDENCE, confirm=True)

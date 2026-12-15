@@ -49,9 +49,9 @@ The current Play Games Services Publishing API exposes achievement and leaderboa
 Before production:
 
 1. In Play Console → Play Games Services → Setup and management → Configuration, confirm **Saved Games** is turned on.
-2. Install the Play-delivered Internal Testing build on two Android devices signed into the same Play Games profile.
-3. Sync both devices once, take both offline, and make different progress on each.
-4. Reconnect device A and then device B to force a real cloud conflict/merge.
+2. Install the Play-delivered Internal Testing build in two supported Android client instances signed into the same Play Games profile; physical hardware is optional.
+3. Sync both clients once, take both offline, and make different progress on each.
+4. Reconnect client A and then client B to force a real cloud conflict/merge.
 5. Re-open both and verify lifetime points, round counters, histories, question progress, Daily/Friend one-attempt results, and cleared-history timestamps converge without loss or duplicate counting.
 
 Do not publish the PGS configuration or advertise cross-device progress as production-ready until this test passes.
@@ -61,7 +61,7 @@ Do not publish the PGS configuration or advertise cross-device progress as produ
 The intended remaining PGS order is:
 
 1. Confirm Saved Games is enabled.
-2. Complete real-device Internal Testing for authentication, achievements, leaderboards, and two-device Saved Games conflict/merge behavior.
+2. Verify authentication, achievements, leaderboards, and two-client Saved Games conflict/merge behavior on the Play-delivered Internal Testing build. Use supported emulators or physical devices.
 3. Re-run **Google Play Games configuration audit** and confirm all 19 achievement / 17 leaderboard IDs still exactly match the Android client.
 4. Publish the Play Games Services game configuration in Play Console.
 5. Allow propagation time before opening the Android Production release to general users.

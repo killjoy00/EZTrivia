@@ -6,7 +6,7 @@
   "version_code": 12,
   "expected_current_production_code": 10,
   "production_authorized": true,
-  "mode": "validate",
+  "mode": "promote",
   "internal_run_id": "49628971624",
   "bundle_sha256": "043151f02373cea2de8a9728a0ba21579ef839da04bc5a53973ebc6569c21fc9"
 }

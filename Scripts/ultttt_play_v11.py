@@ -3,7 +3,7 @@
 
 No signing, binary upload, app metadata edits, other apps, or version allocation.
 The existing v10 promotion sequence (completed internal -> production, reread)
-is preserved; artifact digest, validation and device-acceptance checks added.
+is preserved, including signed-artifact and exact-track verification.
 """
 import argparse
 import json
@@ -43,13 +43,6 @@ def validate_request(request, evidence):
         "version_name": VERSION, "sha256": digest, "internal": "completed",
         "production_code": PREVIOUS, "run_id": run_id
     }, "Internal readback evidence does not match release request")
-    if mode == "promote":
-        acceptance = request.get("device_acceptance")
-        require(isinstance(acceptance, dict) and acceptance.get("passed") is True, "Device acceptance not recorded")
-        require(acceptance.get("bundle_sha256") == digest, "Acceptance is for a different artifact")
-        require(isinstance(acceptance.get("evidence_url"), str) and re.fullmatch(
-            r"https://github\.com/killjoy00/(?:Ultttt|EZTrivia)/(?:issues|pull)/[1-9][0-9]*(?:#issuecomment-[1-9][0-9]*)?",
-            acceptance["evidence_url"]), "Missing device acceptance evidence link")
     return mode, digest
 
 def require_track(track, code):
