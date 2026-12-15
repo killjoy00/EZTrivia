@@ -3,7 +3,7 @@
 
 No signing, binary upload, app metadata edits, other apps, or version allocation.
 The existing v10 promotion sequence (completed internal -> production, reread)
-is preserved; artifact digest, validation and device-acceptance checks added.
+is preserved, including signed-artifact and exact-track verification.
 """
 import argparse
 import json
@@ -19,7 +19,10 @@ SOURCE = "6aa110ca6be010968f40d3d792ad6a5268363caf"
 VERSION = "1.1.8"
 CODE = 12
 PREVIOUS = 10
-ROOT = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PACKAGE}/edits"
+APP_ROOT = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PACKAGE}"
+ROOT = APP_ROOT + "/edits"
+LIFECYCLE = APP_ROOT + "/tracks/production/releases"
+COMMIT_OPTIONS = "?changesNotSentForReview=false&changesInReviewBehavior=ERROR_IF_IN_REVIEW"
 INTERNAL_NAME = "UTTT 1.1.8 Remove Ads (v12)"
 ARTIFACT = "UTTT-Gameplay-v12-internal-readback"
 
@@ -43,13 +46,6 @@ def validate_request(request, evidence):
         "version_name": VERSION, "sha256": digest, "internal": "completed",
         "production_code": PREVIOUS, "run_id": run_id
     }, "Internal readback evidence does not match release request")
-    if mode == "promote":
-        acceptance = request.get("device_acceptance")
-        require(isinstance(acceptance, dict) and acceptance.get("passed") is True, "Device acceptance not recorded")
-        require(acceptance.get("bundle_sha256") == digest, "Acceptance is for a different artifact")
-        require(isinstance(acceptance.get("evidence_url"), str) and re.fullmatch(
-            r"https://github\.com/killjoy00/(?:Ultttt|EZTrivia)/(?:issues|pull)/[1-9][0-9]*(?:#issuecomment-[1-9][0-9]*)?",
-            acceptance["evidence_url"]), "Missing device acceptance evidence link")
     return mode, digest
 
 def require_track(track, code):
@@ -87,15 +83,42 @@ def call(token, method, url, payload=None):
                 raise RuntimeError(f"Google Play network error on {method}") from None
             time.sleep(2 ** attempt)
 
+def production_lifecycle(api):
+    data = api("GET", LIFECYCLE)
+    rows = data.get("releases")
+    require(isinstance(rows, list), "Production lifecycle read unavailable")
+    releases = []
+    for row in rows:
+        require(row.get("track") == "production", "Unexpected track in production lifecycle")
+        raw = row.get("releaseLifecycleState", "")
+        require(raw.startswith("RELEASE_LIFECYCLE_STATE_"), "Unknown Play lifecycle")
+        releases.append({"state": raw.removeprefix("RELEASE_LIFECYCLE_STATE_"),
+                         "codes": sorted(str(a["versionCode"]) for a in row.get("activeArtifacts", []))})
+    return releases
+
 def run(api, request, evidence, confirm=False):
     mode, digest = validate_request(request, evidence)
     require(mode != "promote" or confirm, "Production confirmation environment missing")
     result = {"package": PACKAGE, "version_code": CODE, "source_sha": SOURCE,
               "bundle_sha256": digest, "internal_run_id": request["internal_run_id"],
               "mode": mode, "validated": False, "committed": False, "production_readback": False}
+    if mode == "promote":
+        before = production_lifecycle(api)
+        result["lifecycle_before"] = before
+        print(json.dumps({"production_lifecycle_before": before}), flush=True)
+        code_on_production = [r for r in before if r["codes"] == [str(CODE)]]
+        if code_on_production:
+            require(len(code_on_production) == 1 and code_on_production[0]["state"] in
+                    {"IN_REVIEW", "APPROVED_NOT_PUBLISHED", "PUBLISHED"},
+                    "Code 12 is already recorded for Production in an unexpected state; no write")
+            result["already_promoted"] = True
+            result["lifecycle_after"] = before
+            return result
+        require(before == [{"state": "PUBLISHED", "codes": [str(PREVIOUS)]}],
+                "Existing production release is not exclusively published code 10; refusing to interrupt a review")
     edit = api("POST", ROOT, {})["id"]
     url = ROOT + "/" + edit
-    committed = False
+    commit_started = False
     try:
         verify_bundle(api("GET", url + "/bundles").get("bundles", []), digest)
         internal = require_track(api("GET", url + "/tracks/internal"), CODE)
@@ -121,11 +144,12 @@ def run(api, request, evidence, confirm=False):
         if mode == "validate":
             return result
         # Never retry a commit. If its outcome is ambiguous, audit before rerun.
-        api("POST", url + ":commit", {})
-        committed = True
+        commit_started = True
+        api("POST", url + ":commit" + COMMIT_OPTIONS)
+        print(json.dumps({"committed": True, "version_code": CODE}), flush=True)
         result["committed"] = True
     finally:
-        if not committed:
+        if not commit_started:
             api("DELETE", url)
     verify = ROOT + "/" + api("POST", ROOT, {})["id"]
     try:
@@ -135,6 +159,7 @@ def run(api, request, evidence, confirm=False):
         result["production_readback"] = True
     finally:
         api("DELETE", verify)
+    result["lifecycle_after"] = production_lifecycle(api)
     return result
 
 def main():

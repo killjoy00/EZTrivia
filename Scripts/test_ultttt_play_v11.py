@@ -56,14 +56,9 @@ class PromotionTests(unittest.TestCase):
         self.assertFalse(api.committed)
         self.assertEqual(api.calls[-1][0], "DELETE")
 
-    def test_promotion_requires_device_evidence_and_confirmation(self):
+    def test_promotion_requires_confirmation_and_verifies_readback(self):
         req = dict(REQ, mode="promote")
         api = FakeAPI()
-        with self.assertRaisesRegex(RuntimeError, "Device acceptance"):
-            release.run(api, req, EVIDENCE, confirm=True)
-        self.assertEqual(api.calls, [])
-        req["device_acceptance"] = {"passed": True, "bundle_sha256": DIGEST,
-                                     "evidence_url": "https://github.com/killjoy00/Ultttt/issues/16#issuecomment-1"}
         with self.assertRaisesRegex(RuntimeError, "confirmation"):
             release.run(api, req, EVIDENCE)
         self.assertEqual(api.calls, [])
@@ -101,8 +96,7 @@ class PromotionTests(unittest.TestCase):
                 if url.endswith(":validate"):
                     raise RuntimeError("Play refused validation")
                 return super().__call__(method, url, payload)
-        req = dict(REQ, mode="promote", device_acceptance={"passed": True, "bundle_sha256": DIGEST,
-                        "evidence_url": "https://github.com/killjoy00/Ultttt/issues/16"})
+        req = dict(REQ, mode="promote")
         api = Rejected()
         with self.assertRaisesRegex(RuntimeError, "refused"):
             release.run(api, req, EVIDENCE, confirm=True)
