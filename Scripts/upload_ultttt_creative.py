@@ -47,7 +47,7 @@ def groups_for(ref,ptype,w,h,size):
     feature=only(ref["features"],lambda x:value(x,"feature","featureId","id")=="APP_STORE_VERSIONS","app version feature")
     policy=only(feature["placementPolicies"],lambda x:value(x,"placementType","type","id")==ptype,"placement policy")
     supported={g for lim in policy["groupLimits"] if lim["maxCount"]>=1 for g in lim["groupIds"]}
-    placement=only(ref["placementTypes"],lambda x:value(x,"placementType","type","id")==ptype,"placement type")
+    placement=only(ref["placementTypes"],lambda x:value(x,"placementTypeId","placementType","type","id")==ptype,"placement type")
     if CATEGORY not in placement["acceptsAssetCategories"]:raise RuntimeError("Creative category not accepted")
     out={}
     for m in placement["specMappings"]:
@@ -63,7 +63,10 @@ def groups_for(ref,ptype,w,h,size):
     # Creative placements normally share a platform-independent group. Never
     # guess between multiple disjoint profiles; only choose when unique.
     if len(out)!=1:
-        candidates={g:s for g,s in out.items() if "UNIVERSAL" in g or "ALL" in g or g in (ptype,ptype+"_PROFILE")}
+        profiles={p["placementProfileGroupId"]:p for p in ref["placementProfileGroups"]}
+        common={g:s for g,s in out.items() if profiles.get(g,{}).get("platform")=="ANY"}
+        iphone={g:s for g,s in out.items() if profiles.get(g,{}).get("platform")=="IPHONE_APP_STORE" and profiles.get(g,{}).get("displayClassId")=="DEFAULT"}
+        candidates=common or iphone
         if len(candidates)==1:out=candidates
         else:raise RuntimeError("Ambiguous placement groups for "+ptype+": "+str(sorted(out)))
     return next(iter(out.items()))
@@ -77,7 +80,7 @@ def self_test():
                 with self.assertRaises(RuntimeError):verify_request(dict(r,**changes))
         def test_catalog(self):
             p="PRODUCT_PAGE_HEADER_ASSET"
-            ref={"imageSpecs":[{"specId":"s","compatiblePlacementTypes":[p],"universalAsset":False,"fileExtensions":[".png"],"dimensions":{"minWidth":3840,"maxWidth":3840,"minHeight":1646,"maxHeight":1646},"maxFileSize":1000000}],"features":[{"feature":"APP_STORE_VERSIONS","placementPolicies":[{"placementType":p,"groupLimits":[{"groupIds":["g"],"maxCount":1}]}]}],"placementTypes":[{"placementType":p,"acceptsAssetCategories":[CATEGORY],"specMappings":[{"groupIds":["g"],"specs":["s"]}]}]}
+            ref={"imageSpecs":[{"specId":"s","compatiblePlacementTypes":[p],"universalAsset":False,"fileExtensions":[".png"],"dimensions":{"minWidth":3840,"maxWidth":3840,"minHeight":1646,"maxHeight":1646},"maxFileSize":1000000}],"features":[{"featureId":"APP_STORE_VERSIONS","placementPolicies":[{"placementType":p,"groupLimits":[{"groupIds":["g"],"maxCount":1}]}]}],"placementTypes":[{"placementTypeId":p,"acceptsAssetCategories":[CATEGORY],"specMappings":[{"placementGroupId":"g","specs":["s"]}]}]}
             self.assertEqual(groups_for(ref,p,3840,1646,10),("g",{"s"}))
             with self.assertRaises(RuntimeError):groups_for(ref,p,1,1,10)
     if not unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Guards)).wasSuccessful():raise SystemExit(1)
