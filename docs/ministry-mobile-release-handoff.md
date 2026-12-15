@@ -104,5 +104,6 @@ or beta review before testers can install it.
 - A signed AAB from EZTrivia is **not** a public Play release unless the
   release track is explicitly changed; these workflows only use `internal`.
 - A successful TestFlight upload is **not** App Store submission.
-- Test portrait/landscape, safe areas, touch targets, state restoration,
-  and mobile Causality Theater on real Android/iOS devices before release.
+- Verify portrait/landscape, safe areas, touch targets, state restoration,
+  and mobile Causality Theater on supported Android/iOS runtimes before release.
+  A supported emulator or simulator is sufficient; physical hardware is optional.
