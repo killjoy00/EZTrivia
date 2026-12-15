@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "f1f4797c431b63360cc76c1a82787014c10f9162",
+  "sha": "b9178d08e957323c3edc502374645e4182aded59",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Bloomwood v3 default introduction, power choices, shooting and recovery update. TestFlight only; no production, review submission, metadata or group changes.",
-  "reviewedTree": "679a64b043357f5a4f2bd34887d8704492b204e5"
+  "reason": "PR #29 adds Daily Challenge and Popocalypse shortcuts, painted animated hero previews, and clearer player copy. TestFlight only; no App Store submission, metadata, group or Android changes.",
+  "reviewedTree": "faec2fcc7ec96b1a1b05bd794b801655ed2646c1"
 }
