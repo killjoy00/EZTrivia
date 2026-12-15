@@ -1,11 +1,13 @@
 {
   "repository": "killjoy00/Ultttt",
-  "sha": "08a454e2c1efc6bedf0edb8851a751c47b9b99b4",
+  "sha": "20366bf259cc6b55a755efd73e38f5e5a056878e",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "mode": "inspect",
+  "mode": "marketing",
   "version": "1.0.1",
-  "priceUSD": "1.99",
-  "baseTerritory": "USA",
-  "inspectRemoveAds": true
+  "liveVersion": "1.0",
+  "locale": "en-US",
+  "subtitle": "Tic tac toe with a twist",
+  "promotionalText": "Tic tac toe with a twist. Nine boards. One big win. Play a friend or challenge the computer, and make every move count.",
+  "ownerApproved": true
 }
