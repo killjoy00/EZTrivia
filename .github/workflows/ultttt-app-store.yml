@@ -8,6 +8,12 @@ on:
       - "Scripts/ultttt_preflight.py"
       - "Scripts/ultttt_configure.py"
       - "Scripts/ultttt_iap_price.py"
+      - "Scripts/ultttt_marketing.py"
+  pull_request:
+    paths:
+      - "Scripts/ultttt_marketing.py"
+      - ".github/ultttt-release-request.json"
+      - ".github/workflows/ultttt-app-store.yml"
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +21,17 @@ concurrency:
   group: ultttt-apple-preflight
   cancel-in-progress: false
 jobs:
+  validate-marketing:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test marketing guard without credentials
+        run: python3 Scripts/ultttt_marketing.py --self-test
   inspect:
+    if: github.event_name != 'pull_request'
     name: Check new Apple app using shared EZTrivia credentials
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -32,7 +48,7 @@ jobs:
           assert r["repository"]=="killjoy00/Ultttt"
           assert r["bundleID"]=="com.killjoy00.ultttt"
           assert r["appName"]=="Ultimate Tic/Tac/Toe"
-          assert r["mode"] in ("inspect","configure","price")
+          assert r["mode"] in ("inspect","configure","price","marketing")
           print("mode="+r["mode"])
           assert re.fullmatch(r"[a-f0-9]{40}",r["sha"])
           print("sha="+r["sha"])
@@ -91,3 +107,11 @@ jobs:
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: python3 Scripts/ultttt_iap_price.py
+
+      - name: Apply owner-approved tagline only and read back the listing
+        if: steps.approved.outputs.mode == 'marketing'
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/ultttt_marketing.py
