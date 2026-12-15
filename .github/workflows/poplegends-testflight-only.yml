@@ -36,8 +36,8 @@ jobs:
           assert r["target"]=="testflight-only" and r["version"]=="1.0"
           assert r["sourceVersion"]=="0.27.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["reviewedTree"]=="679a64b043357f5a4f2bd34887d8704492b204e5"
-          assert r["sha"]=="f1f4797c431b63360cc76c1a82787014c10f9162"
+          assert r["reviewedTree"]=="faec2fcc7ec96b1a1b05bd794b801655ed2646c1"
+          assert r["sha"]=="b9178d08e957323c3edc502374645e4182aded59"
           print("tree="+r["reviewedTree"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -236,6 +236,14 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$plist")" = com.rsm.poplegends
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")" = "$POP_VERSION"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$plist")" = "$POP_BUILD"
+          grep -Fq "camp-other-modes" "$app/public/app.mjs"
+          grep -Fq "Daily Challenge" "$app/public/app.mjs"
+          grep -Fq "Popocalypse" "$app/public/app.mjs"
+          test -f "$app/public/art/actors/pip.webp"
+          if grep -Fq "Cut mixed-color pockets. Plan for the next rows." "$app/public/app.mjs"; then
+            echo "::error::Packaged archive is missing the reviewed PR #29 copy changes."
+            exit 1
+          fi
           test -f "$app/public/engine.mjs"
           test -f "$app/public/front-door.css"
           test -f "$app/public/art/guardian-rigs.mjs"
