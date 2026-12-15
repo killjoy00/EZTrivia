@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "sha": "82f839186c4cb2979faba3f4bb8e3238846dc11b",
+  "sha": "7bd606639c84242d44080e6a42b5ab22553ab023",
   "version": "1.0.1",
   "target": "testflight",
-  "note": "Owner explicitly requested upload of the Remove Ads-enabled 1.0.1 candidate to internal TestFlight. Pin Ultttt PR #34 exact head; iOS build and rules tests passed. Native UI/StoreKit QA is still pending; beta only for sandbox verification, not production-ready or approved for App Review. No public release."
+  "note": "Owner explicitly authorized internal TestFlight upload of the consolidated Remove Ads menu, privacy access after purchase, and isolated advertising errors. Pin Ultttt PR #34 exact head. Existing signing workflow runs rules tests and build validation; native UI and StoreKit acceptance pending. Beta only, no App Review or public release."
 }
