@@ -1,0 +1,12 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "package_name": "com.killjoy00.ultttt",
+  "source_sha": "6aa110ca6be010968f40d3d792ad6a5268363caf",
+  "expected_current_production_code": 10,
+  "version_code": 12,
+  "version_name": "1.1.8",
+  "target": "internal",
+  "confirm_internal_upload": true,
+  "production_authorized": true,
+  "release_notes": "Preview moves in Focus mode, learn with interactive practice, review finished games, and resume online games more reliably. Remove Ads and advertising privacy choices now share one menu."
+}
