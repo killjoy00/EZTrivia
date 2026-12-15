@@ -1,0 +1,62 @@
+name: Ultimate TTT - English store search metadata
+on:
+  pull_request:
+    paths:
+      - 'Scripts/ultttt_store_search.py'
+      - '.github/workflows/ultttt-store-search.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'Scripts/ultttt_store_search.py'
+      - '.github/workflows/ultttt-store-search.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ultttt-store-search
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test store copy limits and preservation
+        run: python3 Scripts/ultttt_store_search.py test
+  apple:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet 'PyJWT[crypto]' requests
+      - name: Apply and verify approved editable iOS 1.0.1 metadata
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/ultttt_store_search.py apple
+  play:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Authenticate with existing Google Play credentials
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+      - run: python3 -m pip install --quiet requests
+      - name: Apply and verify English listing only
+        env:
+          PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/ultttt_store_search.py play
