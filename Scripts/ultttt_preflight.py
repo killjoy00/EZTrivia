@@ -99,4 +99,86 @@ builds = api("/builds", {"filter[app]": app_id, "sort": "-uploadedDate", "limit"
 print("TestFlight builds:", [
     (x["attributes"].get("version"), x["attributes"].get("processingState")) for x in builds
 ])
+# Inspect the existing Remove Ads product without touching prices or metadata.
+# Run only on an explicit read-only request.
+if request.get("mode") == "inspect" and request.get("inspectRemoveAds") is True:
+    from datetime import date
+    from decimal import Decimal, InvalidOperation
+
+    def read_json(path, params=None):
+        try:
+            response = s.get("https://api.appstoreconnect.apple.com" + path,
+                             params=params, timeout=30)
+            if response.status_code != 200:
+                print("Remove Ads audit: endpoint inaccessible (HTTP", response.status_code, ")")
+                return None
+            return response.json()
+        except (requests.RequestException, ValueError):
+            print("Remove Ads audit: endpoint unavailable")
+            return None
+
+    sku = "com.killjoy00.ultttt.remove_ads"
+    matches = [p for p in items if p.get("attributes", {}).get("productId") == sku]
+    if len(matches) != 1 or matches[0].get("attributes", {}).get("inAppPurchaseType") != "NON_CONSUMABLE":
+        raise SystemExit("Cannot verify unique existing non-consumable Remove Ads; no changes.")
+    pid = matches[0]["id"]
+    product = read_json(f"/v2/inAppPurchases/{pid}", {
+        "include": "inAppPurchaseLocalizations,versions",
+        "fields[inAppPurchases]": "productId,inAppPurchaseType,state,inAppPurchaseLocalizations,versions"
+    })
+    result = {
+        "sku": sku, "type": "NON_CONSUMABLE",
+        "product_state": matches[0]["attributes"].get("state"),
+        "localizations": None, "version_states": None, "usa_price_usd": None,
+        "usa_available": None, "available_territory_count": None,
+        "review_screenshot_state": None
+    }
+    if product:
+        result["product_state"] = product.get("data", {}).get("attributes", {}).get("state") or result["product_state"]
+        result["localizations"] = sorted({
+            row.get("attributes", {}).get("locale", "")
+            for row in product.get("included", [])
+            if row.get("type") == "inAppPurchaseLocalizations"
+        })
+        result["version_states"] = [
+            row.get("attributes", {}).get("state")
+            for row in product.get("included", [])
+            if row.get("type") == "inAppPurchaseVersions"
+        ]
+    schedule = read_json(f"/v2/inAppPurchases/{pid}/iapPriceSchedule")
+    if schedule and schedule.get("data"):
+        sid = schedule["data"]["id"]
+        pricing = read_json(f"/v1/inAppPurchasePriceSchedules/{sid}/manualPrices", {
+            "filter[territory]": "USA", "include": "inAppPurchasePricePoint,territory", "limit": 200
+        })
+        if pricing:
+            points = {
+                point["id"]: point.get("attributes", {}).get("customerPrice")
+                for point in pricing.get("included", []) if point.get("type") == "inAppPurchasePricePoints"
+            }
+            today = date.today().isoformat()
+            active = []
+            for entry in pricing.get("data", []):
+                attrs = entry.get("attributes", {})
+                rel = entry.get("relationships", {})
+                territory = (rel.get("territory", {}).get("data") or {}).get("id")
+                point_id = (rel.get("inAppPurchasePricePoint", {}).get("data") or {}).get("id")
+                if territory == "USA" and (not attrs.get("startDate") or attrs["startDate"] <= today) and (not attrs.get("endDate") or today < attrs["endDate"]):
+                    active.append(points.get(point_id))
+            if len(active) == 1 and active[0] is not None:
+                try: result["usa_price_usd"] = format(Decimal(str(active[0])), ".2f")
+                except InvalidOperation: pass
+    availability = read_json(f"/v2/inAppPurchases/{pid}/inAppPurchaseAvailability")
+    if availability and availability.get("data"):
+        aid = availability["data"]["id"]
+        territories = read_json(f"/v1/inAppPurchaseAvailabilities/{aid}/availableTerritories", {"limit": 200})
+        if territories and not territories.get("links", {}).get("next"):
+            codes = {entry["id"] for entry in territories.get("data", [])}
+            result["usa_available"] = "USA" in codes
+            result["available_territory_count"] = len(codes)
+    screenshot = read_json(f"/v2/inAppPurchases/{pid}/appStoreReviewScreenshot")
+    if screenshot and screenshot.get("data"):
+        result["review_screenshot_state"] = screenshot["data"].get("attributes", {}).get("assetDeliveryState", {}).get("state")
+    print("REMOVE_ADS_READ_ONLY_AUDIT", json.dumps(result, sort_keys=True))
+    print("Null fields are unverified; neither this audit nor a configured price proves public availability.")
 print("Read-only Apple preflight completed. No app data was changed.")
