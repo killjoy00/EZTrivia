@@ -71,7 +71,7 @@ jobs:
         working-directory: poplegends
         run: |
           set -euo pipefail
-          unset POP_NATIVE_COMMERCE
+          unset POP_NATIVE_COMMERCE POP_NATIVE_INTRO_PREVIEW
           npm install --no-audit --no-fund
           npm test
           npm run native:android
@@ -146,7 +146,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
-          name: poplegends-android-signed-code-2
+          name: poplegends-android-signed-code-3
           path: signed-candidate/
           if-no-files-found: error
           retention-days: 30

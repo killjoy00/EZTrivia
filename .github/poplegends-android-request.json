@@ -1,12 +1,12 @@
 {
   "repository": "killjoy00/Poplegends",
   "package": "com.rsm.poplegends",
-  "source_sha": "461e81c715dfc35c38462a7ae8ef51a3136996a6",
-  "reviewed_tree": "d6230977854057bf5203bce748563857c4c7be20",
+  "source_sha": "f1f4797c431b63360cc76c1a82787014c10f9162",
+  "reviewed_tree": "679a64b043357f5a4f2bd34887d8704492b204e5",
   "source_version": "0.27.0",
   "version_name": "0.27.0",
-  "version_code": 2,
+  "version_code": 3,
   "target": "internal-draft-upload",
   "track": "internal",
-  "release_notes": "Read the privacy policy offline from Pop Camp Settings."
+  "release_notes": "Redesigned Bloomwood introduction, new power choices, improved shooting, and save/retry recovery."
 }

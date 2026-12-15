@@ -18,14 +18,14 @@ NS = "{http://schemas.android.com/apk/res/android}"
 EXPECTED = {
     "repository": "killjoy00/Poplegends",
     "package": "com.rsm.poplegends",
-    "source_sha": "461e81c715dfc35c38462a7ae8ef51a3136996a6",
-    "reviewed_tree": "d6230977854057bf5203bce748563857c4c7be20",
+    "source_sha": "f1f4797c431b63360cc76c1a82787014c10f9162",
+    "reviewed_tree": "679a64b043357f5a4f2bd34887d8704492b204e5",
     "source_version": "0.27.0",
     "version_name": "0.27.0",
-    "version_code": 2,
+    "version_code": 3,
     "target": "internal-draft-upload",
     "track": "internal",
-    "release_notes": "Read the privacy policy offline from Pop Camp Settings."
+    "release_notes": "Redesigned Bloomwood introduction, new power choices, improved shooting, and save/retry recovery."
 }
 
 def require(condition, message):
@@ -34,7 +34,7 @@ def require(condition, message):
 
 def validate_request(value):
     require(value == EXPECTED and type(value.get("version_code")) is int,
-            "Request must be the exact approved code 2 candidate")
+            "Request must be the exact approved code 3 candidate")
     return value
 
 def request():
@@ -148,6 +148,10 @@ def verify_assets(z, dist):
     for p in files:
         member = prefix + p.relative_to(dist).as_posix()
         require(member in names and z.read(member) == p.read_bytes(), "Missing or changed asset: " + member)
+    html = z.read(prefix + "index.html")
+    require(html.count(b'<meta name="pop-intro-preview" content="3">') == 1
+            and b'<meta name="pop-intro-preview" content="2">' not in html,
+            "Packaged introduction must default to v3")
     commerce = z.read(prefix + "commerce.mjs")
     require(b"configured=false" in commerce and b"adsConfigured=false" in commerce,
             "Commerce must remain disabled")

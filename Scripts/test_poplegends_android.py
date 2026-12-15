@@ -16,13 +16,13 @@ class AndroidCandidateTests(unittest.TestCase):
     def test_gradle(self):
         src = 'applicationId "com.rsm.poplegends"\n versionCode 1\n versionName "1.0"\n'
         out = version_gradle(src, EXPECTED)
-        self.assertIn("versionCode 2", out)
+        self.assertIn("versionCode 3", out)
         self.assertIn('versionName "0.27.0"', out)
         with self.assertRaises(ValueError):
             version_gradle(src.replace("com.rsm.poplegends", "com.example"), EXPECTED)
 
     def test_manifest(self):
-        src = '''<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.rsm.poplegends" android:versionCode="2" android:versionName="0.27.0"><uses-sdk android:targetSdkVersion="36"/><uses-permission android:name="android.permission.INTERNET"/><application><activity android:name="com.rsm.poplegends.MainActivity" android:screenOrientation="portrait"/></application></manifest>'''
+        src = '''<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.rsm.poplegends" android:versionCode="3" android:versionName="0.27.0"><uses-sdk android:targetSdkVersion="36"/><uses-permission android:name="android.permission.INTERNET"/><application><activity android:name="com.rsm.poplegends.MainActivity" android:screenOrientation="portrait"/></application></manifest>'''
         verify_manifest(ET.fromstring(src), EXPECTED)
         for value in ("1", "0x1", "0x00000001"):
             verify_manifest(ET.fromstring(src.replace("portrait", value)), EXPECTED)
@@ -38,12 +38,25 @@ class AndroidCandidateTests(unittest.TestCase):
             for i in range(50):
                 (dist / str(i)).write_bytes(str(i).encode())
             (dist / "commerce.mjs").write_bytes(b"configured=false;adsConfigured=false")
+            (dist / "index.html").write_bytes(b'<meta name="pop-intro-preview" content="3">')
             bundle = root / "aab"
             with zipfile.ZipFile(bundle, "w") as z:
                 for p in dist.iterdir():
                     z.write(p, "base/assets/public/" + p.name)
             with zipfile.ZipFile(bundle) as z:
                 verify_assets(z, dist)
+            (dist / "index.html").write_bytes(b'<meta name="pop-intro-preview" content="2">')
+            with zipfile.ZipFile(bundle, "w") as z:
+                for p in dist.iterdir():
+                    z.write(p, "base/assets/public/" + p.name)
+            with zipfile.ZipFile(bundle) as z:
+                with self.assertRaisesRegex(ValueError, "default to v3"):
+                    verify_assets(z, dist)
+            (dist / "index.html").write_bytes(b'<meta name="pop-intro-preview" content="3">')
+            with zipfile.ZipFile(bundle, "w") as z:
+                for p in dist.iterdir():
+                    z.write(p, "base/assets/public/" + p.name)
+            with zipfile.ZipFile(bundle) as z:
                 (dist / "0").write_bytes(b"changed")
                 with self.assertRaises(ValueError):
                     verify_assets(z, dist)
