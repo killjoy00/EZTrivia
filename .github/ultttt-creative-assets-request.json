@@ -1,0 +1,27 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "appName": "Ultimate Tic/Tac/Toe",
+  "bundleID": "com.killjoy00.ultttt",
+  "appID": "6835609349",
+  "version": "1.0.1",
+  "locale": "en-US",
+  "ownerApproved": true,
+  "mode": "apply",
+  "sourceArtifact": 16578245675,
+  "sourceRun": 48888388475,
+  "sourceSHA256": "f14e75dc8699bca06493824107093f80c2f2b17e8505fed91a3fe9131cf613a8",
+  "assets": [
+    {
+      "file": "UltimateTTT-AppStore-Header.png",
+      "placement": "PRODUCT_PAGE_HEADER_ASSET",
+      "width": 3840,
+      "height": 1646
+    },
+    {
+      "file": "UltimateTTT-AppStore-Search-Results.png",
+      "placement": "APP_STORE_SEARCH_RESULTS_ASSET",
+      "width": 3840,
+      "height": 2560
+    }
+  ]
+}
