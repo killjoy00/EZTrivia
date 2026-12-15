@@ -1,0 +1,63 @@
+name: Pop Legends code 3 internal draft recovery
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/poplegends-code3-recovery.yml'
+      - 'Scripts/poplegends_code3_retry.py'
+      - 'Scripts/test_poplegends_code3_retry.py'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/poplegends-code3-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: poplegends-android-first-bundle
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test exact recovery guards
+        run: python3 -m unittest discover -s Scripts -p 'test_pop*.py'
+      - name: Confirm original signed artifact provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/killjoy00/EZTrivia/actions/runs/49639380726 | jq -e '
+            .head_sha == "e7da71a2220dbb8a18fac30cd3958a5910febeda" and
+            .head_branch == "main" and .event == "push" and
+            .status == "completed" and .conclusion == "failure" and
+            .name == "Pop Legends Android internal Play release"' >/dev/null
+          gh api repos/killjoy00/EZTrivia/actions/artifacts/16927447442 | jq -e '
+            .id == 16927447442 and .name == "poplegends-android-signed-code-3" and
+            .expired == false and .workflow_run.id == 49639380726 and
+            .digest == "sha256:bf374fd9724283e99aa3b0b6da392ab1f7bb97a1045d72d5d006fc1458e64391"' >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49639380726
+          name: poplegends-android-signed-code-3
+          path: signed-candidate
+      - name: Verify exact previously signed source and bundle digest
+        run: python3 Scripts/poplegends_code3_retry.py
+      - name: Authenticate with existing Play publisher (main only)
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        id: play_auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Update internal draft only and confirm production code 2 unchanged
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_code3_retry.py --recover
