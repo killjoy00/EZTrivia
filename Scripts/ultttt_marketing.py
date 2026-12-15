@@ -63,8 +63,15 @@ def self_test():
     import unittest
     class GuardTest(unittest.TestCase):
         def test_approval(self):
-            r = json.loads(REQUEST.read_text())
+            current = json.loads(REQUEST.read_text())
+            # Other preflight modes remain unaffected by the marketing tests.
+            r = {"repository": "killjoy00/Ultttt", "bundleID": BUNDLE,
+                 "appName": NAME, "mode": "marketing", "version": DRAFT,
+                 "liveVersion": LIVE, "locale": LOCALE, "ownerApproved": True,
+                 "subtitle": SUBTITLE, "promotionalText": PROMO, "sha": "a"*40}
             check_request(r)
+            if current.get("mode") == "marketing":
+                check_request(current)
             for key, bad in (("ownerApproved", False), ("version", "1.0"), ("bundleID", "other"), ("mode", "configure"), ("subtitle", "wrong")):
                 with self.assertRaises(RuntimeError):
                     check_request(dict(r, **{key: bad}))
