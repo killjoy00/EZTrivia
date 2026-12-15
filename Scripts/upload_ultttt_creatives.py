@@ -50,17 +50,17 @@ def choices(catalog, kind, width, height, size):
             "image/png" in s.get("mimeTypes",[]) and size<=s.get("maxFileSize",0)):
             specs.add(s["specId"])
     require(specs,"Apple did not report a compatible PNG specification for "+kind)
-    t=unique(catalog["placementTypes"],lambda p:get_name(p,("placementType","type","id","name"))==kind,"placement type "+kind)
+    t=unique(catalog["placementTypes"],lambda p:p.get("placementTypeId")==kind,"placement type "+kind)
     require(CATEGORY in t.get("acceptsAssetCategories",[]),"Wrong asset category")
-    feature=unique(catalog["features"],lambda p:get_name(p,("feature","featureId","type","id","name"))=="APP_STORE_VERSIONS","App Store version feature")
-    policy=unique(feature["placementPolicies"],lambda p:get_name(p,("placementType","type","id","name"))==kind,"placement policy "+kind)
+    feature=unique(catalog["features"],lambda p:p.get("featureId")=="APP_STORE_VERSIONS","App Store version feature")
+    policy=unique(feature["placementPolicies"],lambda p:p.get("placementType")==kind,"placement policy "+kind)
     permitted=set()
     for limit in policy.get("groupLimits",[]):
         if limit.get("maxCount",0)>0:
             permitted.update(limit.get("groupIds",[]))
     candidates={}
     for mapping in t.get("specMappings",[]):
-        group=get_name(mapping,("groupId","placementGroup","placementGroupId","profileGroupId","id"))
+        group=mapping.get("placementGroupId")
         ids={v if isinstance(v,str) else v.get("specId") for v in mapping.get("specs",[])}
         if group in permitted and specs & ids:
             candidates[group]=specs & ids
@@ -68,8 +68,9 @@ def choices(catalog, kind, width, height, size):
     # These placements are one creative per slot. If there is more than one
     # compatible group, use the universal group or exact iOS group, never guess.
     if len(candidates)>1:
-        common={g:s for g,s in candidates.items() if "UNIVERSAL" in g.upper() or "ALL" in g.upper()}
-        ios={g:s for g,s in candidates.items() if g.upper() in ("IOS","IOS_PROFILE","IPHONE_IPAD_PROFILE")}
+        profiles={p["placementProfileGroupId"]:p for p in catalog["placementProfileGroups"]}
+        common={g:s for g,s in candidates.items() if profiles.get(g,{}).get("platform")=="ANY"}
+        ios={g:s for g,s in candidates.items() if profiles.get(g,{}).get("platform")=="IPHONE_APP_STORE" and profiles.get(g,{}).get("displayClassId")=="DEFAULT"}
         candidates=common or ios or candidates
     require(len(candidates)==1,"Ambiguous groups for "+kind+": "+str(sorted(candidates)))
     return next(iter(candidates.items()))
@@ -82,8 +83,8 @@ def test():
     else:raise RuntimeError("Version guard failed")
     k="PRODUCT_PAGE_HEADER_ASSET"
     c={"imageSpecs":[{"specId":"test","dimensions":{"minWidth":3840,"maxWidth":3840,"minHeight":1646,"maxHeight":1646},"compatiblePlacementTypes":[k],"mimeTypes":["image/png"],"maxFileSize":999999}],
-       "placementTypes":[{"placementType":k,"acceptsAssetCategories":[CATEGORY],"specMappings":[{"groupId":"UNIVERSAL","specs":["test"]}]}],
-       "features":[{"feature":"APP_STORE_VERSIONS","placementPolicies":[{"placementType":k,"groupLimits":[{"groupIds":["UNIVERSAL"],"maxCount":1}]}]}]}
+       "placementTypes":[{"placementTypeId":k,"acceptsAssetCategories":[CATEGORY],"specMappings":[{"placementGroupId":"UNIVERSAL","specs":["test"]}]}],
+       "features":[{"featureId":"APP_STORE_VERSIONS","placementPolicies":[{"placementType":k,"groupLimits":[{"groupIds":["UNIVERSAL"],"maxCount":1}]}]}]}
     require(choices(c,k,3840,1646,100)==("UNIVERSAL",{"test"}),"Catalog mapping test")
     for w,h,n in [(3840,2560,100),(3840,1646,1000000)]:
         try:choices(c,k,w,h,n)
