@@ -19,6 +19,9 @@ def only(rows,predicate,label):
     if len(candidates)!=1: raise RuntimeError("Expected unique "+label)
     return candidates[0]
 
+def placement_ready(state):
+    return state in {"PARENT_PREPARE_FOR_SUBMISSION","PARENT_READY_FOR_REVIEW","ACTIVE"}
+
 def attrs(r):return r["attributes"]
 def rel(r,name):return (r.get("relationships",{}).get(name,{}).get("data") or {}).get("id")
 
@@ -78,6 +81,11 @@ def self_test():
             r=json.loads(REQUEST.read_text());verify_request(r)
             for changes in ({"ownerApproved":False},{"version":"1.0"},{"bundleID":"wrong"}):
                 with self.assertRaises(RuntimeError):verify_request(dict(r,**changes))
+        def test_live_placement_states(self):
+            for state in ("PARENT_PREPARE_FOR_SUBMISSION","PARENT_READY_FOR_REVIEW","ACTIVE"):
+                self.assertTrue(placement_ready(state))
+            for state in ("FAILED","ASSET_PROCESSING","PARENT_APPROVED",None):
+                self.assertFalse(placement_ready(state))
         def test_catalog(self):
             p="PRODUCT_PAGE_HEADER_ASSET"
             ref={"imageSpecs":[{"specId":"s","compatiblePlacementTypes":[p],"universalAsset":False,"fileExtensions":[".png"],"dimensions":{"minWidth":3840,"maxWidth":3840,"minHeight":1646,"maxHeight":1646},"maxFileSize":1000000}],"features":[{"featureId":"APP_STORE_VERSIONS","placementPolicies":[{"placementType":p,"groupLimits":[{"groupIds":["g"],"maxCount":1}]}]}],"placementTypes":[{"placementTypeId":p,"acceptsAssetCategories":[CATEGORY],"specMappings":[{"placementGroupId":"g","specs":["s"]}]}]}
@@ -188,7 +196,10 @@ def main():
         else:
             placement=api("POST","/appAssetLibraryPlacements",body={"data":{"type":"appAssetLibraryPlacements","attributes":{"placementType":ptype,"placementGroup":group},"relationships":{"image":{"data":{"type":"appAssetLibraryImages","id":item["id"]}},"appStoreVersionLocalization":{"data":{"type":"appStoreVersionLocalizations","id":loc["id"]}}}}})["data"]
         after=only(rows(f"/appStoreVersionLocalizations/{loc['id']}/placements",{"filter[placementType]":ptype,"filter[placementGroup]":group,"include":"image","limit":100}),lambda x:x["id"]==placement["id"] and rel(x,"image")==item["id"] and attrs(x).get("placementType")==ptype and attrs(x).get("placementGroup")==group,"placed original")
-        if attrs(after).get("state") not in {"PARENT_PREPARE_FOR_SUBMISSION","PARENT_READY_FOR_REVIEW"}:
+        # The live 4.5 API returned ACTIVE after the exact placement was
+        # created on the verified editable draft (run 49449815264).
+        # This is the placement's status, not evidence of public release.
+        if not placement_ready(attrs(after).get("state")):
             raise RuntimeError("Unexpected placement state "+str(attrs(after).get("state")))
         row={"file":p.name,"dimensions":plan["size"],"pixelSHA256":plan["pixelSHA256"],"fileSHA256":hashlib.sha256(binary).hexdigest(),"imageState":attrs(item)["state"],"placementType":ptype,"placementState":attrs(after)["state"]}
         evidence.append(row);print("VERIFIED CREATIVE",json.dumps(row),flush=True)
