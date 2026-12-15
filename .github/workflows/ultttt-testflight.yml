@@ -35,7 +35,7 @@ jobs:
           assert r["appName"]=="Ultimate Tic/Tac/Toe"
           assert r["target"]=="testflight"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["version"]=="1.0.1"
+          assert r["version"]=="1.0.2"
           print("sha="+r["sha"])
           print("version="+r["version"])
           PY
@@ -66,7 +66,7 @@ jobs:
           r=json.load(open("docs/app-store/en-US.json"))
           assert r["appName"]=="Ultimate Tic/Tac/Toe"
           assert r["bundleID"]=="com.killjoy00.ultttt"
-          assert r["version"]=="1.0.1"
+          assert r["version"]=="1.0.2"
           source=open("UltimateTTTApp/AdSupport.swift").read()
           assert '#else\n    private let bannerUnitID = "ca-app-pub-1217971050094766/6048216099"\n    #endif' in source
           print("Release identity, version and production banner configuration confirmed.")
