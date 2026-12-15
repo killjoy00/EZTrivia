@@ -1,0 +1,12 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "package_name": "com.killjoy00.ultttt",
+  "source_sha": "08a454e2c1efc6bedf0edb8851a751c47b9b99b4",
+  "expected_current_production_code": 10,
+  "version_code": 11,
+  "version_name": "1.1.7",
+  "target": "internal",
+  "confirm_internal_upload": true,
+  "production_authorized": true,
+  "release_notes": "Preview your next move in Focus mode, learn with interactive practice, review turning points in finished games, and resume online games more reliably. Includes accessibility and board clarity improvements."
+}
