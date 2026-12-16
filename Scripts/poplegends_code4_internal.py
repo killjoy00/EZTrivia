@@ -85,8 +85,12 @@ def release(data, publishing_overview_verified):
     persist(receipt)
     require(receipt["production_before"] == PUBLISHED_2,
             "Production code 2 not confirmed published; do not disturb outstanding review")
-    require(receipt["internal_before"] == {"result": "ok", "releases": [{"state": "DRAFT", "codes": ["3"]}]},
-            "Expected only internal draft 3; do not rerun after an uncertain edit")
+    # The summaries endpoint labels these artifacts active; a draft may omit
+    # them. The independent edit snapshot below must still prove exact draft 3.
+    require(receipt["internal_before"] in (
+        {"result": "ok", "releases": [{"state": "DRAFT", "codes": ["3"]}]},
+        {"result": "ok", "releases": [{"state": "DRAFT", "codes": []}]},
+    ), "Expected only an internal draft; do not rerun after an uncertain edit")
     path = open_edit()
     try:
         baseline = snapshot(inventory(path), after=False)
@@ -110,11 +114,21 @@ def release(data, publishing_overview_verified):
     verify_committed(receipt, baseline)
 
 
+def audit():
+    receipt = {"package": PKG, "read_only": True,
+               "production_lifecycle": lookup("production"), "internal_lifecycle": lookup("internal")}
+    persist(receipt)
+    require(all(receipt[key]["result"] == "ok" for key in ("production_lifecycle", "internal_lifecycle")),
+            "A Play lifecycle endpoint is unavailable; no store changes were attempted")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
-    require(args in ([], ["--release"]), "Unexpected arguments")
-    data = candidate()
-    if args:
-        release(data, os.getenv("CLEAN_PLAY_PUBLISHING_OVERVIEW") == "true")
+    require(args in ([], ["--release"], ["--audit"]), "Unexpected arguments")
+    if args == ["--audit"]:
+        audit()
+    elif args == ["--release"]:
+        release(candidate(), os.getenv("CLEAN_PLAY_PUBLISHING_OVERVIEW") == "true")
     else:
+        candidate()
         print("Exact signed code 4 artifact verified; no Play writes.")

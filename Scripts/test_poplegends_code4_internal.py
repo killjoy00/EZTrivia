@@ -60,6 +60,17 @@ class Code4Internal(unittest.TestCase):
         self.assertEqual(api.call_args_list[-1], call("DELETE", "/edits/check"))
         self.assertEqual(self.mocks["persist"].call_args.args[0]["internal_lifecycle"], release.PUBLISHED_4)
 
+    def test_default_audit_performs_no_edit(self):
+        self.mocks["lookup"].side_effect = [IN_REVIEW, DRAFT]
+        release.audit()
+        self.assertEqual(self.mocks["lookup"].call_args_list, [call("production"), call("internal")])
+        self.assertEqual(self.mocks["persist"].call_args.args[0], {
+            "package": release.PKG, "read_only": True,
+            "production_lifecycle": IN_REVIEW, "internal_lifecycle": DRAFT,
+        })
+        for name in ("api", "open_edit", "upload", "inventory"):
+            self.mocks[name].assert_not_called()
+
     def test_clean_overview_required(self):
         with self.assertRaisesRegex(Exception, "Publishing overview"):
             release.release(DATA, False)
@@ -71,6 +82,16 @@ class Code4Internal(unittest.TestCase):
         with self.assertRaisesRegex(Exception, "outstanding review"):
             release.release(DATA, True)
         self.mocks["open_edit"].assert_not_called()
+
+    def test_draft_without_active_artifact_still_requires_exact_bundle_in_edit(self):
+        no_active = {"result": "ok", "releases": [{"state": "DRAFT", "codes": []}]}
+        self.mocks["lookup"].side_effect = [release.PUBLISHED_2, no_active]
+        wrong = state()
+        wrong[1]["tracks"][2]["releases"][0]["versionCodes"] = ["1"]
+        self.mocks["inventory"].side_effect = [wrong]
+        with self.assertRaisesRegex(Exception, "Unexpected track"):
+            release.release(DATA, True)
+        self.mocks["upload"].assert_not_called()
 
     def test_refuses_lifecycle_race(self):
         self.mocks["lookup"].side_effect = [release.PUBLISHED_2, DRAFT, IN_REVIEW]

@@ -11,7 +11,7 @@ on:
       clean_play_publishing_overview:
         type: boolean
         default: false
-        description: 'Confirmed in Play Console: no app changes waiting for review, in review, or ready to publish'
+        description: 'Release only if confirmed in Play Console: no app changes waiting for review, in review, or ready to publish. Leave unchecked for GET-only audit.'
 permissions:
   contents: read
   actions: read
@@ -29,6 +29,7 @@ jobs:
       - name: Test internal-only release guards
         run: python3 -m unittest discover -s Scripts -p 'test_pop*.py'
       - name: Verify exact original signed build provenance
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -42,15 +43,17 @@ jobs:
             .expired == false and .workflow_run.id == 49655984180 and
             .digest == "sha256:3d1e0f2537468fc6c743110fa7442d530c7a2e1b0870f74032bc47ad5420ce36"' >/dev/null
       - uses: actions/download-artifact@v4
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview)
         with:
           github-token: ${{ github.token }}
           run-id: 49655984180
           name: poplegends-android-signed-code-4
           path: signed-candidate
       - name: Verify bundle and reviewed source receipt
+        if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview)
         run: python3 Scripts/poplegends_code4_internal.py
       - name: Authenticate Play publisher for manual main dispatch only
-        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview
+        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
         id: play_auth
         uses: google-github-actions/auth@v3
         with:
@@ -58,6 +61,11 @@ jobs:
           credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           access_token_scopes: https://www.googleapis.com/auth/androidpublisher
           create_credentials_file: false
+      - name: Read-only lifecycle audit (default)
+        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.clean_play_publishing_overview
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_code4_internal.py --audit
       - name: Release signed code 4 to internal only and read back
         if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview
         env:
