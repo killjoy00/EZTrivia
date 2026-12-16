@@ -1,0 +1,73 @@
+name: Pop Legends signed code 4 internal testing
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/poplegends-code4-internal.yml'
+      - 'Scripts/poplegends_code4_internal.py'
+      - 'Scripts/test_poplegends_code4_internal.py'
+  workflow_dispatch:
+    inputs:
+      clean_play_publishing_overview:
+        type: boolean
+        default: false
+        description: 'Confirmed in Play Console: no app changes waiting for review, in review, or ready to publish'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: poplegends-android-first-bundle
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test internal-only release guards
+        run: python3 -m unittest discover -s Scripts -p 'test_pop*.py'
+      - name: Verify exact original signed build provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/killjoy00/EZTrivia/actions/runs/49655984180 | jq -e '
+            .head_sha == "002d0d47389565277663283ae522fb92dd8919a1" and .head_branch == "main" and
+            .event == "push" and .status == "completed" and .conclusion == "failure" and
+            .name == "Pop Legends Android code 4 production"' >/dev/null
+          gh api repos/killjoy00/EZTrivia/actions/artifacts/16934882206 | jq -e '
+            .id == 16934882206 and .name == "poplegends-android-signed-code-4" and
+            .expired == false and .workflow_run.id == 49655984180 and
+            .digest == "sha256:3d1e0f2537468fc6c743110fa7442d530c7a2e1b0870f74032bc47ad5420ce36"' >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49655984180
+          name: poplegends-android-signed-code-4
+          path: signed-candidate
+      - name: Verify bundle and reviewed source receipt
+        run: python3 Scripts/poplegends_code4_internal.py
+      - name: Authenticate Play publisher for manual main dispatch only
+        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview
+        id: play_auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Release signed code 4 to internal only and read back
+        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.clean_play_publishing_overview
+        env:
+          CLEAN_PLAY_PUBLISHING_OVERVIEW: ${{ inputs.clean_play_publishing_overview }}
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.play_auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_code4_internal.py --release
+      - uses: actions/upload-artifact@v4
+        if: always() && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+        with:
+          name: poplegends-code4-internal-receipt
+          path: poplegends-code4-internal-receipt.json
+          if-no-files-found: ignore
+          retention-days: 30
