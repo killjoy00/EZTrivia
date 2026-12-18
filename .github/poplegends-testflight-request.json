@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "b9178d08e957323c3edc502374645e4182aded59",
+  "sha": "64b2df01552dfdb8ead4a4faf081e3f551abea31",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "PR #29 adds Daily Challenge and Popocalypse shortcuts, painted animated hero previews, and clearer player copy. TestFlight only; no App Store submission, metadata, group or Android changes.",
-  "reviewedTree": "faec2fcc7ec96b1a1b05bd794b801655ed2646c1"
+  "reason": "Grove starts new players in a real Expedition. Verify hero selection, first power and returning saves on TestFlight. No App Store submission or tester group changes.",
+  "reviewedTree": "dbb8c13913d17b1a4bcaa43f04ded49239b9ce62"
 }

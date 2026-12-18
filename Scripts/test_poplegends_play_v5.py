@@ -1,0 +1,89 @@
+import hashlib
+import json
+import unittest
+from unittest.mock import patch
+
+import poplegends_play_v5 as release
+
+DATA = b"signed-reviewed-build"
+SHA = hashlib.sha256(DATA).hexdigest()
+CURRENT = {"result": "ok", "releases": [{"state": "PUBLISHED", "codes": ["2"]}]}
+AFTER = {"result": "ok", "releases": [{"state": "IN_REVIEW", "codes": ["5"]}]}
+
+
+def inventory(code="2", extra_code=None, outside=False, digest=SHA):
+    rows = [{"versionCode": i} for i in (1, 2, 3)]
+    if code == "5":
+        rows.append({"versionCode": 5, "sha256": digest})
+    if extra_code:
+        rows.append({"versionCode": extra_code})
+    tracks = [
+        {"track": "internal", "releases": [{"status": "draft", "versionCodes": ["3"],
+                                             "name": "Existing internal draft" + (" changed" if outside else "")}]},
+        {"track": "production", "releases": [{"status": "completed", "versionCodes": [code]}]},
+    ]
+    return {"bundles": rows}, {"tracks": tracks}, {"apks": []}
+
+
+class Production(unittest.TestCase):
+    def test_precise_main_and_scope(self):
+        self.assertEqual(release.EXPECTED["source_sha"], "64b2df01552dfdb8ead4a4faf081e3f551abea31")
+        self.assertEqual((release.EXPECTED["track"], release.EXPECTED["version_code"]), ("production", 5))
+
+        self.assertEqual(release.EXPECTED["version_name"], "0.27.2")
+        self.assertEqual(release.EXPECTED["reviewed_tree"], "dbb8c13913d17b1a4bcaa43f04ded49239b9ce62")
+
+    def test_archive_with_legacy_default_cannot_be_promoted(self):
+        with patch.object(release.packaging, "verify"), patch.object(release.zipfile, "ZipFile") as archive:
+            archive.return_value.__enter__.return_value.read.return_value = b'<meta name="pop-intro-preview" content="3">'
+            with self.assertRaisesRegex(ValueError, "Missing Grove"):
+                release.verify("legacy.aab", "manifest.xml")
+
+    def test_validate_commit_readback_and_lifecycle(self):
+        with patch.object(release, "lifecycle", side_effect=[CURRENT, AFTER]), \
+             patch.object(release, "persist", side_effect=lambda x: snapshots.append(dict(x))), \
+             patch.object(release, "open_edit", side_effect=["/edits/w", "/edits/r"]), \
+             patch.object(release, "inventory", side_effect=[inventory(), inventory("5"), inventory("5")]), \
+             patch.object(release, "upload", return_value={"versionCode": 5, "sha256": SHA}), \
+             patch.object(release, "API") as api:
+            snapshots = []
+            release.promote(DATA, SHA)
+        self.assertEqual([c.args[:2] for c in api.call_args_list], [
+            ("PUT", "/edits/w/tracks/production"), ("POST", "/edits/w:validate"),
+            ("POST", "/edits/w:commit?changesNotSentForReview=false&changesInReviewBehavior=ERROR_IF_IN_REVIEW"),
+            ("DELETE", "/edits/r")])
+        staged = json.loads(api.call_args_list[0].args[2])
+        self.assertEqual(staged["releases"][0]["versionCodes"], ["5"])
+        self.assertTrue(snapshots[-1]["committed"] and snapshots[-1]["verified_edit"])
+        self.assertEqual(snapshots[-1]["after"], AFTER)
+
+    def test_reject_pending_or_unknown_production_without_opening_edit(self):
+        for before in (AFTER, {"result": "unavailable", "releases": []}):
+            with patch.object(release, "lifecycle", return_value=before), patch.object(release, "persist"), \
+                 patch.object(release, "open_edit") as opened:
+                with self.assertRaises(ValueError):
+                    release.promote(DATA, SHA)
+                opened.assert_not_called()
+
+    def test_stop_before_commit_if_other_track_or_digest_changes(self):
+        for staged in (inventory("5", outside=True), inventory("5", digest="wrong")):
+            with patch.object(release, "lifecycle", return_value=CURRENT), patch.object(release, "persist"), \
+                 patch.object(release, "open_edit", return_value="/edits/w"), \
+                 patch.object(release, "inventory", side_effect=[inventory(), staged]), \
+                 patch.object(release, "upload", return_value={"versionCode": 5, "sha256": SHA}), \
+                 patch.object(release, "API") as api:
+                with self.assertRaises(ValueError):
+                    release.promote(DATA, SHA)
+                self.assertFalse(any(call.args[0] == "POST" for call in api.call_args_list))
+                self.assertEqual(api.call_args_list[-1].args, ("DELETE", "/edits/w"))
+
+    def test_different_bundle_or_release_stops_before_upload(self):
+        for prior in (inventory("5"), inventory(extra_code=4)):
+            with patch.object(release, "lifecycle", return_value=CURRENT), patch.object(release, "persist"), \
+                 patch.object(release, "open_edit", return_value="/edits/w"), \
+                 patch.object(release, "inventory", return_value=prior), \
+                 patch.object(release, "upload") as upload, patch.object(release, "API") as api:
+                with self.assertRaises(ValueError):
+                    release.promote(DATA, SHA)
+                upload.assert_not_called()
+                api.assert_called_once_with("DELETE", "/edits/w")
