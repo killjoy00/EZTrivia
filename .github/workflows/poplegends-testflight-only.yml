@@ -36,8 +36,8 @@ jobs:
           assert r["target"]=="testflight-only" and r["version"]=="1.0"
           assert r["sourceVersion"]=="0.27.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["reviewedTree"]=="faec2fcc7ec96b1a1b05bd794b801655ed2646c1"
-          assert r["sha"]=="b9178d08e957323c3edc502374645e4182aded59"
+          assert r["reviewedTree"]=="348ebe220d395f275be3f8c00a4fad004a4f27c1"
+          assert r["sha"]=="7d87a93bccaaf98f3059c865b55f1215f6700fa7"
           print("tree="+r["reviewedTree"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -248,7 +248,7 @@ jobs:
           test -f "$app/public/front-door.css"
           test -f "$app/public/art/guardian-rigs.mjs"
           test -f "$app/public/art/cinematics.mjs"
-          for asset in app.mjs engine.mjs flow-director.mjs duels.mjs guardian-objectives.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          for asset in app.mjs first-expedition.mjs investments.mjs engine.mjs flow-director.mjs duels.mjs guardian-objectives.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
           test -f "$app/public/art/app-icon.svg"
           # Verify the new painted cast and all offline guardian atlases are shipped byte-for-byte.
           for asset in art/actor-manifest.mjs art/painted-manifest.mjs art/painted-rigs.mjs art/guardian-atlas-manifest.mjs art/guardian-paintings.mjs art/actors/tansy.webp art/actors/rook.webp art/painted/tansy.webp art/painted/rook.webp; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
@@ -257,10 +257,12 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:0' "$plist")" = UIInterfaceOrientationPortrait
           if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:1' "$plist" >/dev/null 2>&1; then exit 1; fi
           if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:1' "$plist" >/dev/null 2>&1; then exit 1; fi
+          grep -Fq '<meta name="pop-first-expedition" content="grove">' "$app/public/index.html"
           grep -Fq '<meta name="pop-intro-preview" content="3">' "$app/public/index.html"
           ! grep -Fq '<meta name="pop-intro-preview" content="2">' "$app/public/index.html"
           grep -Fq 'configured=false' "$app/public/commerce.mjs"
-          grep -Fq 'adsConfigured=false' "$app/public/commerce.mjs"
+          # This release removes the ad module rather than exporting an inactive flag.
+          ! grep -Eq 'adsConfigured|rewardAd|privacyOptions|AdMob|admob' "$app/public/commerce.mjs"
           codesign --verify --deep --strict "$app"
           echo "Archive identity and signature verified"
       - uses: actions/upload-artifact@v4

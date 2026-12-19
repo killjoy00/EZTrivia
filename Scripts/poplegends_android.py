@@ -140,7 +140,17 @@ def verify_manifest(root, r):
                "android.permission.ACCESS_NETWORK_STATE", PKG + ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"}
     require(permissions <= allowed, "Unexpected manifest permissions: " + str(sorted(permissions - allowed)))
 
-def verify_assets(z, dist):
+def verify_offline_commerce(commerce, *, ads_removed=False):
+    require(b"configured=false" in commerce, "Commerce must remain disabled")
+    if ads_removed:
+        require(re.search(rb"(?m)^export const configured=false;$", commerce) and
+                not re.search(rb"adsConfigured|rewardAd|privacyOptions|AdMob|admob", commerce),
+                "Release must omit rewarded-ad interfaces and keep commerce disabled")
+    else:
+        require(b"adsConfigured=false" in commerce, "Legacy offline ads must remain disabled")
+
+
+def verify_assets(z, dist, *, ads_removed=False):
     prefix = "base/assets/public/"
     names = set(z.namelist())
     files = [p for p in dist.rglob("*") if p.is_file()]
@@ -153,8 +163,7 @@ def verify_assets(z, dist):
             and b'<meta name="pop-intro-preview" content="2">' not in html,
             "Packaged introduction must default to v3")
     commerce = z.read(prefix + "commerce.mjs")
-    require(b"configured=false" in commerce and b"adsConfigured=false" in commerce,
-            "Commerce must remain disabled")
+    verify_offline_commerce(commerce, ads_removed=ads_removed)
     require(not any(re.search(r"/lib/[^/]+/[^/]+\.so$", n) for n in names),
             "Unexpected native libraries: require separate 16 KB page alignment and ABI verification")
 
@@ -163,7 +172,7 @@ def verify(aab, manifest):
     verify_manifest(ET.parse(manifest).getroot(), r)
     with zipfile.ZipFile(aab) as z:
         require("base/assets/public/privacy.mjs" in z.namelist(), "Missing offline policy")
-        verify_assets(z, ROOT / "dist")
+        verify_assets(z, ROOT / "dist", ads_removed=r.get("ads_removed") is True)
     print("Verified compiled release identity, API 36+, permissions, portrait and every offline asset.")
 
 def receipt(aab):
