@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "64b2df01552dfdb8ead4a4faf081e3f551abea31",
+  "sha": "7d87a93bccaaf98f3059c865b55f1215f6700fa7",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Grove starts new players in a real Expedition. Verify hero selection, first power and returning saves on TestFlight. No App Store submission or tester group changes.",
-  "reviewedTree": "dbb8c13913d17b1a4bcaa43f04ded49239b9ce62"
+  "reason": "Grove starts new players in a real Expedition and adds hero and launcher training, Forge milestones, and one rotating Daily Challenge. Verify the opening and returning saves on TestFlight. No App Store submission or tester group changes.",
+  "reviewedTree": "348ebe220d395f275be3f8c00a4fad004a4f27c1"
 }

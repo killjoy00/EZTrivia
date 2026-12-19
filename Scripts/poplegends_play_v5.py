@@ -11,15 +11,16 @@ from pop_recover import inventory, open_edit, upload
 from portfolio_play_status import collect, reader
 
 PKG = "com.rsm.poplegends"
-SOURCE = "64b2df01552dfdb8ead4a4faf081e3f551abea31"
-TREE = "dbb8c13913d17b1a4bcaa43f04ded49239b9ce62"
+SOURCE = "7d87a93bccaaf98f3059c865b55f1215f6700fa7"
+TREE = "348ebe220d395f275be3f8c00a4fad004a4f27c1"
 EXPECTED = {
     **packaging.EXPECTED,
     "source_sha": SOURCE, "reviewed_tree": TREE,
     "version_name": "0.27.2", "version_code": 5,
-    "target": "production", "track": "production",
+    "target": "production", "track": "production", "ads_removed": True,
     "release_notes": ("Start your adventure in Grove. Match left for Ember or right for Volt, "
-                      "choose a power after your first clear, and defeat the Thorn Warden to unlock Frostpeak.")
+                      "choose a power after your first clear, and defeat the Thorn Warden to unlock Frostpeak. "
+                      "Train heroes and launchers, and try a different Daily Challenge each day.")
 }
 RELEASE_NAME = "Pop Legends 0.27.2 (5)"
 SIGNED = Path("signed-candidate/pop-legends-0.27.2.aab")

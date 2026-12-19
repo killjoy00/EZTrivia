@@ -27,11 +27,24 @@ def inventory(code="2", extra_code=None, outside=False, digest=SHA):
 
 class Production(unittest.TestCase):
     def test_precise_main_and_scope(self):
-        self.assertEqual(release.EXPECTED["source_sha"], "64b2df01552dfdb8ead4a4faf081e3f551abea31")
+        self.assertEqual(release.EXPECTED["source_sha"], "7d87a93bccaaf98f3059c865b55f1215f6700fa7")
         self.assertEqual((release.EXPECTED["track"], release.EXPECTED["version_code"]), ("production", 5))
 
         self.assertEqual(release.EXPECTED["version_name"], "0.27.2")
-        self.assertEqual(release.EXPECTED["reviewed_tree"], "dbb8c13913d17b1a4bcaa43f04ded49239b9ce62")
+        self.assertEqual(release.EXPECTED["reviewed_tree"], "348ebe220d395f275be3f8c00a4fad004a4f27c1")
+
+    def test_combined_archive_requires_no_ad_interfaces_or_active_commerce(self):
+        self.assertTrue(release.EXPECTED["ads_removed"])
+        disabled = b"export const configured=false;\n"
+        release.packaging.verify_offline_commerce(disabled, ads_removed=True)
+        for marker in (b"adsConfigured=false", b"rewardAd", b"privacyOptions", b"AdMob"):
+            with self.subTest(marker=marker), self.assertRaisesRegex(ValueError, "omit rewarded-ad"):
+                release.packaging.verify_offline_commerce(disabled + marker, ads_removed=True)
+        with self.assertRaisesRegex(ValueError, "Commerce must remain disabled"):
+            release.packaging.verify_offline_commerce(b"export const configured=true;", ads_removed=True)
+        release.packaging.verify_offline_commerce(disabled + b"adsConfigured=false")
+        with self.assertRaisesRegex(ValueError, "Legacy offline ads"):
+            release.packaging.verify_offline_commerce(disabled)
 
     def test_archive_with_legacy_default_cannot_be_promoted(self):
         with patch.object(release.packaging, "verify"), patch.object(release.zipfile, "ZipFile") as archive:
