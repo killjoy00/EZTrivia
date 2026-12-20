@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "c7799c94f79e30541f223d1e16e6fb723c8d9f7e",
+  "sha": "5a0c71cad33e40c70cf5246a87e2ccce510b52b3",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "UI and usability cleanup (concise player copy, streamlined Forge, Worlds Modifiers modal, Heroes Squad Auras modal, cleaner Draft/Merchant/Prep screens) plus tougher 2-phase Guardians with fortified ceiling/frontline shields, 2-shot cadence, ward regeneration, and AOE splash resistance. TestFlight only; no App Store submission or tester group changes.",
-  "reviewedTree": "7f647894f85d3575ba0a6e8bb079a4f53500e071"
+  "reason": "Complete mobile UI/UX pass: adaptive full-height Home screen with integrated Continue details, real New Adventure button, Moonstones->Forge button, and larger mode cards; Settings top Done bar, 4 clean categories, tooltip hints, How to Play moved here, and Cloud Save clutter removed; richer choice menus with family accents; fixed Worlds Guardian star overlap; reworked Heroes tab with inline Overview/Training/Loadout/Auras; upgraded Forge station cards and Journal tabs; streamlined 3-button gameplay dock with on-canvas swap pill. TestFlight only; no App Store submission or tester group changes.",
+  "reviewedTree": "5df91e8ab1c2cf80c06d7495620921e30d515afa"
 }
