@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "84f7637f749f9cdcd91adfa5fece1c10e936af02",
+  "sha": "c7799c94f79e30541f223d1e16e6fb723c8d9f7e",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Progression and roguelike overhaul: 6 canonical families and active spells, 50-rank Grand Forge across 5 Camp Stations with 13 capabilities, Hero Mastery Lv 2-10 with Squad Aura III, curated 30-power pool, reworked relics, Tempt Fate and pre-run Difficulty Modifiers, on-board anchors and guardian telegraphs, and tiered companion/launcher FX. TestFlight only; no App Store submission or tester group changes.",
-  "reviewedTree": "76d3f1540ff15c3695b67e22b122a536bc460792"
+  "reason": "UI and usability cleanup (concise player copy, streamlined Forge, Worlds Modifiers modal, Heroes Squad Auras modal, cleaner Draft/Merchant/Prep screens) plus tougher 2-phase Guardians with fortified ceiling/frontline shields, 2-shot cadence, ward regeneration, and AOE splash resistance. TestFlight only; no App Store submission or tester group changes.",
+  "reviewedTree": "7f647894f85d3575ba0a6e8bb079a4f53500e071"
 }
