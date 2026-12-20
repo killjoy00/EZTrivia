@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "5a0c71cad33e40c70cf5246a87e2ccce510b52b3",
+  "sha": "f67370e6a03982e6122804cf0cd7e064f177ee62",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Complete mobile UI/UX pass: adaptive full-height Home screen with integrated Continue details, real New Adventure button, Moonstones->Forge button, and larger mode cards; Settings top Done bar, 4 clean categories, tooltip hints, How to Play moved here, and Cloud Save clutter removed; richer choice menus with family accents; fixed Worlds Guardian star overlap; reworked Heroes tab with inline Overview/Training/Loadout/Auras; upgraded Forge station cards and Journal tabs; streamlined 3-button gameplay dock with on-canvas swap pill. TestFlight only; no App Store submission or tester group changes.",
-  "reviewedTree": "5df91e8ab1c2cf80c06d7495620921e30d515afa"
+  "reason": "Pop Legends #44: simplify upgrade and route descriptions, improve the three-tab Build Guide on compact phones, and clarify gameplay copy. TestFlight only. No store submission or tester group changes.",
+  "reviewedTree": "db0daa4fc747c54ae3735f7c1009c7766a67b2b7"
 }
