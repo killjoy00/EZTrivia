@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "f67370e6a03982e6122804cf0cd7e064f177ee62",
+  "sha": "3768760cd9f8eaba7a2e1b7a36101aa0aec6ae7c",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Pop Legends #44: simplify upgrade and route descriptions, improve the three-tab Build Guide on compact phones, and clarify gameplay copy. TestFlight only. No store submission or tester group changes.",
-  "reviewedTree": "db0daa4fc747c54ae3735f7c1009c7766a67b2b7"
+  "reason": "Pop Legends #45. Correct combo and Forge benefits, simplify Adventure results and opening controls, and show purchase feedback. TestFlight only.",
+  "reviewedTree": "112fb48414d956a9972c3a4e5b64a5863af729b3"
 }
