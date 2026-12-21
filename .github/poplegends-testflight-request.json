@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "894adccda75b6eec9c91a4499ef22166d33735b6",
+  "sha": "f702d09b9134e0eda58ef4e3a8a710fd545ef445",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Pop Legends #48. Show accurate upgrade effects, resolve Dark Matter drop strikes, and highlight purchases. TestFlight only.",
-  "reviewedTree": "471f4b9ae176a9e04c23135749827f5de469bdfc"
+  "reason": "Pop Legends #49. Illustrated Forge stations and hero profiles. Internal TestFlight only.",
+  "reviewedTree": "79ae7bc32854bef4b022534048aac8987c7a0153"
 }

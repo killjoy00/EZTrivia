@@ -36,8 +36,8 @@ jobs:
           assert r["target"]=="testflight-only" and r["version"]=="1.0"
           assert r["sourceVersion"]=="0.27.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["reviewedTree"]=="471f4b9ae176a9e04c23135749827f5de469bdfc"
-          assert r["sha"]=="894adccda75b6eec9c91a4499ef22166d33735b6"
+          assert r["reviewedTree"]=="79ae7bc32854bef4b022534048aac8987c7a0153"
+          assert r["sha"]=="f702d09b9134e0eda58ef4e3a8a710fd545ef445"
           print("tree="+r["reviewedTree"])
           print("sha="+r["sha"])
           print("version="+r["version"])
