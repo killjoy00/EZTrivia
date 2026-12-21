@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "3768760cd9f8eaba7a2e1b7a36101aa0aec6ae7c",
+  "sha": "894adccda75b6eec9c91a4499ef22166d33735b6",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Pop Legends #45. Correct combo and Forge benefits, simplify Adventure results and opening controls, and show purchase feedback. TestFlight only.",
-  "reviewedTree": "112fb48414d956a9972c3a4e5b64a5863af729b3"
+  "reason": "Pop Legends #48. Show accurate upgrade effects, resolve Dark Matter drop strikes, and highlight purchases. TestFlight only.",
+  "reviewedTree": "471f4b9ae176a9e04c23135749827f5de469bdfc"
 }
