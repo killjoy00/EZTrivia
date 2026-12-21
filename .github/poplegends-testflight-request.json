@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "f702d09b9134e0eda58ef4e3a8a710fd545ef445",
+  "sha": "17bda2c019f81c20c6e9c710193607b76a07d133",
   "sourceVersion": "0.27.0",
   "version": "1.0",
   "target": "testflight-only",
-  "reason": "Pop Legends #49. Illustrated Forge stations and hero profiles. Internal TestFlight only.",
-  "reviewedTree": "79ae7bc32854bef4b022534048aac8987c7a0153"
+  "reason": "Pop Legends #50. Adventure routes, hero abilities, Guardian fights and shot feedback. Internal TestFlight only.",
+  "reviewedTree": "2c628a07a6ff3f84e97605fddc43ef3dd8a50c58"
 }
