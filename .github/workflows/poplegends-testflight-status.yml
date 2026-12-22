@@ -1,0 +1,80 @@
+name: Pop Legends TestFlight status (read only)
+# Asks Apple what happened to recent uploads. Never builds, uploads or changes anything.
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/poplegends-testflight-status.yml']
+permissions:
+  contents: read
+jobs:
+  status:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Normalize existing App Store Connect API key
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$HOME/private_keys"
+          key="$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8"
+          printf '%s' "$ASC_KEY_P8" | tr -d '\r' > "$key"
+          if ! grep -q 'BEGIN' "$key" && grep -q '\\n' "$key"; then
+            printf '%b' "$(cat "$key")" > "$key.tmp"
+            mv "$key.tmp" "$key"
+          fi
+          if ! grep -q 'BEGIN' "$key" && base64 -d < "$key" > "$key.tmp" 2>/dev/null; then
+            if grep -q 'BEGIN' "$key.tmp"; then mv "$key.tmp" "$key"; else rm -f "$key.tmp"; fi
+          fi
+          if ! grep -q 'BEGIN' "$key"; then
+            body=$(tr -d '\n\r ' < "$key")
+            { echo "-----BEGIN PRIVATE KEY-----"
+              echo "$body" | fold -w 64
+              echo "-----END PRIVATE KEY-----"; } > "$key.tmp"
+            mv "$key.tmp" "$key"
+          fi
+          chmod 600 "$key"
+          openssl pkey -in "$key" -noout 2>/dev/null || {
+            echo "::error::Shared Apple key could not be parsed."
+            exit 1
+          }
+      - name: Read recent builds and uploads
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/asc"
+          "$RUNNER_TEMP/asc/bin/pip" install --quiet "PyJWT[crypto]" requests
+          "$RUNNER_TEMP/asc/bin/python" - <<'PY'
+          import os,pathlib,time,jwt,requests
+          APP="6843517985"
+          kid=os.environ["ASC_KEY_ID"]
+          key=(pathlib.Path.home()/"private_keys"/f"AuthKey_{kid}.p8").read_text()
+          now=int(time.time())
+          token=jwt.encode({"iss":os.environ["ASC_ISSUER_ID"],"iat":now,"exp":now+600,"aud":"appstoreconnect-v1"},key,algorithm="ES256",headers={"kid":kid})
+          def get(path,**params):
+              r=requests.get("https://api.appstoreconnect.apple.com/v1"+path,params=params,headers={"Authorization":"Bearer "+token},timeout=45)
+              if not r.ok:
+                  print("GET",path,"HTTP",r.status_code)
+                  return []
+              return r.json().get("data",[])
+          print("Builds, newest first")
+          for b in get("/builds",**{"filter[app]":APP,"sort":"-uploadedDate","limit":4}):
+              a=b["attributes"]
+              print(" ",a.get("version"),a.get("processingState"),a.get("uploadedDate"),"expired",a.get("expired"))
+          print("Uploads")
+          ups=get(f"/apps/{APP}/buildUploads",limit=50)
+          ups.sort(key=lambda u:str(u["attributes"].get("createdDate")),reverse=True)
+          for u in ups[:4]:
+              a=u["attributes"];s=a.get("state") or {}
+              print(" ",a.get("cfBundleVersion"),s.get("state"),a.get("createdDate"))
+              for kind in ("errors","warnings","infos"):
+                  for e in s.get(kind) or []:
+                      print("   ",kind,e.get("code"),e.get("description"))
+          PY
+      - name: Remove temporary Apple key
+        if: always()
+        run: rm -rf "$HOME/private_keys"
