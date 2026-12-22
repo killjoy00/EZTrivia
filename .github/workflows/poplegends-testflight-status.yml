@@ -74,6 +74,11 @@ jobs:
               for kind in ("errors","warnings","infos"):
                   for e in s.get(kind) or []:
                       print("   ",kind,e.get("code"),e.get("description"))
+          print("Tester groups")
+          for g in get(f"/apps/{APP}/betaGroups",limit=20):
+              t=g["attributes"]
+              testers=len(get("/betaGroups/"+g["id"]+"/betaTesters",limit=200))
+              print("  internal" if t.get("isInternalGroup") else "  external","gets every build:",t.get("hasAccessToAllBuilds"),"testers:",testers)
           PY
       - name: Remove temporary Apple key
         if: always()
