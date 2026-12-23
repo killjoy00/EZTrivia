@@ -33,11 +33,11 @@ jobs:
           r=json.loads(pathlib.Path(".github/poplegends-testflight-request.json").read_text())
           assert r["repository"]=="killjoy00/Poplegends"
           assert r["bundleID"]=="com.rsm.poplegends" and r["appStoreId"]=="6843517985"
-          assert r["target"]=="testflight-only" and r["version"]=="1.0"
+          assert r["target"]=="testflight-only" and r["version"]=="1.1"
           assert r["sourceVersion"]=="0.27.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["reviewedTree"]=="c7931a51b08fb9a94a255274baa89d9aa5beceed"
-          assert r["sha"]=="64f4247f3002bbf5c368da01e4c8baee1492dc9a"
+          assert r["reviewedTree"]=="19e5576d95c8f2b25f70bac9be5269aa5c5f1aa6"
+          assert r["sha"]=="aa30aa17ca22f7af9e3bcae9515cb7d6757a3056"
           print("tree="+r["reviewedTree"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -248,11 +248,11 @@ jobs:
           test -f "$app/public/front-door.css"
           test -f "$app/public/art/guardian-rigs.mjs"
           test -f "$app/public/art/cinematics.mjs"
-          for asset in app.mjs first-expedition.mjs investments.mjs progression.mjs mastery.mjs techniques.mjs vault.mjs engine.mjs flow-director.mjs duels.mjs guardian-objectives.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          for asset in app.mjs first-expedition.mjs investments.mjs progression.mjs mastery.mjs techniques.mjs vault.mjs engine.mjs flow-director.mjs duels.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
           test -f "$app/public/art/app-icon.svg"
           # Verify the new painted cast and all offline guardian atlases are shipped byte-for-byte.
           for asset in art/actor-manifest.mjs art/painted-manifest.mjs art/painted-rigs.mjs art/guardian-atlas-manifest.mjs art/guardian-paintings.mjs art/actors/tansy.webp art/actors/rook.webp art/painted/tansy.webp art/painted/rook.webp; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
-          for id in thorn slime snow dragon forge golem manta roc mirror sorcerer; do cmp "poplegends/public/art/guardian-atlases/$id.webp" "$app/public/art/guardian-atlases/$id.webp"; done
+          for id in thorn kraken snow dragon toad golem manta roc mirror sorcerer; do cmp "poplegends/public/art/guardian-atlases/$id.webp" "$app/public/art/guardian-atlases/$id.webp"; done
           test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:0' "$plist")" = UIInterfaceOrientationPortrait
           test "$(/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad:0' "$plist")" = UIInterfaceOrientationPortrait
           if /usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations:1' "$plist" >/dev/null 2>&1; then exit 1; fi

@@ -6,7 +6,7 @@ import jwt, requests
 ROOT="https://api.appstoreconnect.apple.com/v1"
 APP="6843517985"
 BUNDLE="com.rsm.poplegends"
-VERSION="1.0"
+VERSION="1.1"
 
 kid=os.environ["ASC_KEY_ID"]
 key=(pathlib.Path.home()/"private_keys"/("AuthKey_"+kid+".p8")).read_text()
