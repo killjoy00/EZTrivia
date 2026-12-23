@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "64f4247f3002bbf5c368da01e4c8baee1492dc9a",
+  "sha": "aa30aa17ca22f7af9e3bcae9515cb7d6757a3056",
   "sourceVersion": "0.27.0",
-  "version": "1.0",
+  "version": "1.1",
   "target": "testflight-only",
-  "reason": "Pop Legends #51. Camp, Worlds and Journal restyle, plainer wording, Guardian prep and cloud save removal. Internal TestFlight only.",
-  "reviewedTree": "c7931a51b08fb9a94a255274baa89d9aa5beceed"
+  "reason": "Pop Legends #52 to #59. Calmer World 1, new Guardian fights with Tide Kraken and Hoard Toad, endless Popocalypse and stronger powers. Version 1.1 because 1.0 is live on the App Store. Internal TestFlight only.",
+  "reviewedTree": "19e5576d95c8f2b25f70bac9be5269aa5c5f1aa6"
 }
