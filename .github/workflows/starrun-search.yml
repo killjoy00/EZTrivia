@@ -1,0 +1,62 @@
+name: StarRun search artwork and gallery audit
+on:
+  pull_request:
+    paths:
+      - '.github/starrun-search.sha256'
+      - '.github/workflows/starrun-search.yml'
+      - 'store-art/starrun/ios/search.png'
+      - 'Scripts/starrun_gallery/search.py'
+  push:
+    branches: [main]
+    paths: ['.github/starrun-search.sha256']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --quiet pillow
+          python3 Scripts/starrun_gallery/search.py verify
+  apple:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: starrun-store-screenshots
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet pillow "PyJWT[crypto]"
+      - name: Fill and verify only the empty iOS 1.1 search slot
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: python3 -u Scripts/starrun_gallery/search.py ios
+  play:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency: starrun-play-internal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet pillow requests
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Check Play production and compare the six gallery images without committing an edit
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 -u Scripts/starrun_gallery/search.py android

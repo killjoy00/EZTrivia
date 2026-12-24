@@ -224,6 +224,7 @@ jobs:
           set -euo pipefail
           bash tools/android-export.sh
           jarsigner -verify build/android/StarRun.aab
+          sha256sum build/android/StarRun.aab
 
       - name: Verify exact candidate manifest and record Android advertising ID permission
         if: steps.approved.outputs.admob_candidate == 'true'
