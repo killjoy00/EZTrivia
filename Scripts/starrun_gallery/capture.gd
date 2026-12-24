@@ -4,7 +4,7 @@ func _run() -> void:
 	root.size = Vector2i(1170, 2532)
 	await process_frame
 	DirAccess.make_dir_recursive_absolute(output)
-	var shots := ["cards", "ships", "pilots", "hangar-weapons", "prototypes", "route", "beam-charging", "beam-canceled", "wave-1-380", "wave-1-750", "wave-2-610", "wave-3-510", "wave-4-700", "boss-1-138", "boss-2-205", "boss-3-240", "boss-4-180", "boss-4-320"]
+	var shots := ["cards", "ships", "pilots", "hangar-weapons", "prototypes", "route", "beam-charging", "beam-canceled", "wave-2-760", "wave-3-770","wave-4-835","wave-4-517","wave-3-617","wave-2-490","boss-4-245","boss-3-300","boss-2-306", "wave-2-610", "wave-3-510", "wave-4-700", "boss-1-138", "boss-2-205", "boss-3-240", "boss-4-180", "boss-4-320"]
 	if "archive-boss-lattice" in SCREENS:
 		shots.append_array(["combat-drones","archive-boss-lattice","merchant-shop","fusion","rival-intro","boss-1-charging"])
 	for screen in shots:
@@ -15,7 +15,7 @@ func _run() -> void:
 		scene.world.set_process(false)
 		scene.sound.enabled = false
 		scene.sound.music_enabled = false
-		scene.profile.cores = 5000
+		scene.profile.cores = 84
 		scene._layout()
 		scene.sim = Sim.new(84101, scene.profile.hangar)
 		scene.stage_clear_clock = 2.0
@@ -23,9 +23,25 @@ func _run() -> void:
 			_prepare(scene, "combat-1")
 			var params = screen.split("-")
 			scene.sim.stage = int(params[1])
+			var world = scene.sim.stage
+			scene.sim.level = 8 * (world - 1) + (7 if params[0] == "boss" else 2)
+			scene.sim.active_slots = ["aegis", "barrage", "wing_drones", "overdrive"]
+			for ability in scene.sim.active_slots:
+				scene.sim.upgrades[ability] = 1
+			scene.sim.upgrades.pulse = 3
+			scene.sim.upgrades.seeker = 3
+			if world > 2:
+				scene.sim.upgrades.arc = 2
 			if params[0] == "boss":
 				scene.sim._spawn_boss()
 			for tick in range(int(params[2])):
+				var left = int(params[2]) - tick
+				if left == 99:
+					scene.sim.activate("wing_drones")
+				if left == 23:
+					scene.sim.activate("barrage")
+				if left == 9 and int(params[2]) % 2 == 0:
+					scene.sim.activate("aegis")
 				scene.sim.step()
 				if not scene.sim.cards.is_empty():
 					scene.sim.choose_card(0)
