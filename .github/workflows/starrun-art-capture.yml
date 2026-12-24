@@ -1,0 +1,45 @@
+name: StarRun store artwork sources
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/starrun-art-capture.yml'
+      - 'Scripts/starrun_gallery/capture.gd'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: ios
+            source: b5e371bec08b175e16f7eb27d51b04d151ea4837
+          - platform: android
+            source: c70c9210731de5b658913d0471cc082b903329e0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/StarRun
+          ref: ${{ matrix.source }}
+          path: game
+          persist-credentials: false
+      - run: bash game/tools/install-godot.sh
+      - working-directory: game
+        run: |
+          set -eo pipefail
+          cp ../Scripts/starrun_gallery/capture.gd tests/gallery.gd
+          godot --headless --editor --import --quit
+          xvfb-run -a -s "-screen 0 1600x3000x24" godot --audio-driver Dummy --script tests/gallery.gd -- --output="$RUNNER_TEMP/gallery" 2>&1 | tee "$RUNNER_TEMP/output.log"
+          grep -q 'Gallery captured' "$RUNNER_TEMP/output.log"
+          ! grep -q 'SCRIPT ERROR' "$RUNNER_TEMP/output.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: starrun-${{ matrix.platform }}-sources
+          path: ${{ runner.temp }}/gallery
+          retention-days: 14
