@@ -1,10 +1,10 @@
 {
   "repository": "killjoy00/StarRun",
   "bundleID": "com.rsm.starrun",
-  "sha": "80b033c4a84695888494d59818e583f68e88b78e",
-  "version": "1.5",
+  "sha": "71fc0434a7e4b2c91348de6127e8d1515974347a",
+  "version": "1.6",
   "destination": "TestFlight",
-  "purpose": "Private TestFlight review of the Star/Run 1.5 campaign update.",
-  "attempt": 45,
-  "reason": "Owner authorized version 1.5 private testing. PRs #98 and #100 are merged, all 13 active PR #100 checks and all four exact merged-source checks passed; all Normal difficulty targets met."
+  "purpose": "Private TestFlight only. Latest campaign, optional encrypted backups and StoreKit Remove Ads with Google test banners.",
+  "attempt": 46,
+  "reason": "Owner requested the latest Star/Run mobile release, monetization and cloud saves. Exclude public Apple submission and multiplayer."
 }

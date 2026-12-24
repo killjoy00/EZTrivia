@@ -81,6 +81,9 @@ jobs:
 
       - name: Export iPhone Xcode project from reviewed StarRun source
         working-directory: starrun
+        env:
+          # Internal testing should never generate production ad traffic.
+          STARRUN_ADMOB_TEST_MODE: '1'
         run: bash tools/ios-export.sh
 
       - name: Check existing shared Apple secrets
@@ -287,3 +290,37 @@ jobs:
           if [ -n "$ASC_KEY_ID" ]; then
             rm -f "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8"
           fi
+
+  verify:
+    needs: testflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install 'PyJWT[crypto]==2.10.1'
+      - name: Verify exact build in internal TestFlight
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          python - <<'PY'
+          import json, os, time
+          from Scripts.portfolio_apple_status import token, api, collect
+          number = str(1000 + int(os.environ["GITHUB_RUN_NUMBER"]))
+          version = json.load(open(".github/starrun-release-request.json"))["version"]
+          for _ in range(40):
+              status = collect("com.rsm.starrun", api(token()))
+              for item in status["builds"]:
+                  if (item["version"], item["build"]) != (version, number):
+                      continue
+                  print(item, flush=True)
+                  if item["processing"] in {"INVALID", "FAILED"} or item["expired"]:
+                      raise SystemExit("Apple did not accept this build")
+                  if item["processing"] == "VALID" and item["internal"] == "IN_BETA_TESTING":
+                      raise SystemExit(0)
+              time.sleep(30)
+          raise SystemExit("Upload complete. Internal distribution not confirmed.")
+          PY
