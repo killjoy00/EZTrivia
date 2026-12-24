@@ -1,0 +1,45 @@
+name: Pop Legends 1.1 App Review submission
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/poplegends-ios-submit.json'
+      - '.github/workflows/poplegends-ios-submit.yml'
+      - 'Scripts/poplegends_submit.py'
+      - 'Scripts/test_submit_poplegends.py'
+  push:
+    branches: [main]
+    paths: ['.github/poplegends-ios-submit.json']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --quiet "PyJWT[crypto]"
+          python3 -m unittest discover -s Scripts -p 'test_submit_poplegends.py'
+          cd Scripts && python3 -c "import json, poplegends_submit as p; p.check_request(json.load(open('../' + str(p.REQUEST))))"
+  submit:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: poplegends-ios-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet "PyJWT[crypto]"
+      - name: Submit version 1.1 and the full game purchase
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/poplegends_submit.py
