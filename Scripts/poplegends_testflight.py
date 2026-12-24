@@ -6,7 +6,9 @@ import jwt, requests
 ROOT="https://api.appstoreconnect.apple.com/v1"
 APP="6843517985"
 BUNDLE="com.rsm.poplegends"
-VERSION="1.1"
+VERSION="1.2"
+# The game treats builds up to this one as given away in full, so a build that sells must be newer.
+LAST_FREE_BUILD=100093
 
 kid=os.environ["ASC_KEY_ID"]
 key=(pathlib.Path.home()/"private_keys"/("AuthKey_"+kid+".p8")).read_text()
@@ -36,7 +38,7 @@ print("Verified Pop Legends",APP,BUNDLE,flush=True)
 if sys.argv[1]=="allocate":
     builds=rows("/builds",{"filter[app]":APP,"limit":200})
     numbers=[int(attrs(b)["version"]) for b in builds if str(attrs(b).get("version","")).isdigit()]
-    number=max([100000]+numbers)+1
+    number=max([LAST_FREE_BUILD]+numbers)+1
     with open(os.environ["GITHUB_ENV"],"a") as f:f.write("POP_BUILD="+str(number)+"\n")
     print("Allocated exact next numeric build",number,flush=True)
 elif sys.argv[1]=="verify":

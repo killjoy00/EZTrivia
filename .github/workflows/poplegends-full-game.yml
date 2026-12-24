@@ -7,6 +7,7 @@ on:
       - '.github/workflows/poplegends-full-game.yml'
       - 'Scripts/poplegends_full_game.py'
       - 'Scripts/test_full_game_poplegends.py'
+      - 'store-assets/poplegends/full-game-review.png'
   push:
     branches: [main]
     paths: ['.github/poplegends-full-game.json']

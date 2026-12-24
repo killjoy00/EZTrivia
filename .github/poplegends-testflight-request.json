@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "9a1a5a1922b3a06928c543c6a6a24f3a21962f87",
+  "sha": "584602d01998c7daf7ce1eb247e04c9b9388d701",
   "sourceVersion": "0.27.0",
-  "version": "1.1",
+  "version": "1.2",
   "target": "testflight-only",
-  "reason": "Pop Legends #61. The aim label is no longer hidden behind the launcher, and iPad Guardian cards no longer break world names. Internal TestFlight only.",
-  "reviewedTree": "ef1d98e6a811fa3d50129c09370d378d9185deb2"
+  "reason": "Pop Legends #62. Cloud saves with iCloud, and a one-time purchase for Worlds 3 to 5 and Popocalypse. Internal TestFlight only.",
+  "reviewedTree": "fd50ec9aea8b25c39e0890fc1bdac91c78a4e818"
 }

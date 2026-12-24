@@ -33,11 +33,11 @@ jobs:
           r=json.loads(pathlib.Path(".github/poplegends-testflight-request.json").read_text())
           assert r["repository"]=="killjoy00/Poplegends"
           assert r["bundleID"]=="com.rsm.poplegends" and r["appStoreId"]=="6843517985"
-          assert r["target"]=="testflight-only" and r["version"]=="1.1"
+          assert r["target"]=="testflight-only" and r["version"]=="1.2"
           assert r["sourceVersion"]=="0.27.0"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
-          assert r["reviewedTree"]=="ef1d98e6a811fa3d50129c09370d378d9185deb2"
-          assert r["sha"]=="9a1a5a1922b3a06928c543c6a6a24f3a21962f87"
+          assert r["reviewedTree"]=="fd50ec9aea8b25c39e0890fc1bdac91c78a4e818"
+          assert r["sha"]=="584602d01998c7daf7ce1eb247e04c9b9388d701"
           print("tree="+r["reviewedTree"])
           print("sha="+r["sha"])
           print("version="+r["version"])
@@ -92,6 +92,7 @@ jobs:
           node scripts/expedition-ui.mjs
           node scripts/flow-ui.mjs
           node scripts/camp-ui.mjs
+          node scripts/services-ui.mjs
       - name: Render the new full-bleed character and bubble icon
         working-directory: poplegends
         run: npm run render:icon
@@ -215,6 +216,15 @@ jobs:
           d.update(CFBundleDisplayName="Pop Legends",CFBundleShortVersionString=os.environ["POP_VERSION"],CFBundleVersion=os.environ["POP_BUILD"],ITSAppUsesNonExemptEncryption=False)
           p.write_bytes(plistlib.dumps(d))
           PY
+      # Local signing has no profile to fill in the team, so write it out in full.
+      - name: Set the iCloud entitlement for this team
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          file=poplegends/ios/App/App/App.entitlements
+          /usr/libexec/PlistBuddy -c "Set :com.apple.developer.ubiquity-kvstore-identifier $APPLE_TEAM_ID.com.rsm.poplegends" "$file"
+          test "$(grep -c 'CODE_SIGN_ENTITLEMENTS = App/App.entitlements;' poplegends/ios/App/App.xcodeproj/project.pbxproj)" = 2
       - name: Archive reviewed Pop Legends device build
         working-directory: poplegends
         env:
@@ -228,7 +238,9 @@ jobs:
             echo "Swift package resolution failed; retrying once with a new isolated package directory."
           done
           exit 1
-      - name: Verify archive identity and offline commerce configuration
+      - name: Verify archive identity, cloud saves and purchase
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
           set -euo pipefail
           app="$RUNNER_TEMP/PopLegends.xcarchive/Products/Applications/App.app"
@@ -248,7 +260,7 @@ jobs:
           test -f "$app/public/front-door.css"
           test -f "$app/public/art/guardian-rigs.mjs"
           test -f "$app/public/art/cinematics.mjs"
-          for asset in app.mjs first-expedition.mjs investments.mjs progression.mjs mastery.mjs techniques.mjs vault.mjs engine.mjs flow-director.mjs duels.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
+          for asset in app.mjs cloud-save.mjs first-expedition.mjs investments.mjs progression.mjs mastery.mjs techniques.mjs vault.mjs engine.mjs flow-director.mjs duels.mjs art/catalog-icons.mjs profile.mjs actors.mjs combat-fx.mjs launcher-input.mjs pacing.mjs painted-render.mjs index.html front-door.css style.css camp.css art/camp-vistas.mjs audio.mjs art/score.mjs art/cinematics.mjs art/guardian-rigs.mjs; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
           test -f "$app/public/art/app-icon.svg"
           # Verify the new painted cast and all offline guardian atlases are shipped byte-for-byte.
           for asset in art/actor-manifest.mjs art/painted-manifest.mjs art/painted-rigs.mjs art/guardian-atlas-manifest.mjs art/guardian-paintings.mjs art/actors/tansy.webp art/actors/rook.webp art/painted/tansy.webp art/painted/rook.webp; do cmp "poplegends/public/$asset" "$app/public/$asset"; done
@@ -260,10 +272,23 @@ jobs:
           grep -Fq '<meta name="pop-first-expedition" content="grove">' "$app/public/index.html"
           grep -Fq '<meta name="pop-intro-preview" content="3">' "$app/public/index.html"
           ! grep -Fq '<meta name="pop-intro-preview" content="2">' "$app/public/index.html"
-          grep -Eq 'configured\s*=\s*false' "$app/public/commerce.mjs"
-          # This release removes the ad module rather than exporting an inactive flag.
-          ! grep -Eq 'adsConfigured|rewardAd|privacyOptions|AdMob|admob' "$app/public/commerce.mjs"
+          cmp poplegends/dist/services.mjs "$app/public/services.mjs"
+          grep -Fq 'com.rsm.poplegends.fullgame' "$app/public/services.mjs"
+          grep -Eq 'lastFreeBuild = 100093;' "$app/public/services.mjs"
+          test "$POP_BUILD" -gt 100093
+          # No ads, and none of the retired store code.
+          test ! -e "$app/public/commerce.mjs"
+          if grep -Eiq 'adsConfigured|rewardAd|AdMob|RevenueCat' "$app/public/app.mjs" "$app/public/services.mjs"; then exit 1; fi
           codesign --verify --deep --strict "$app"
+          cat > "$RUNNER_TEMP/check-icloud.sh" <<'SH'
+          set -euo pipefail
+          codesign -d --entitlements - --xml "$1" 2>/dev/null > "$RUNNER_TEMP/entitlements.plist"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :com.apple.developer.ubiquity-kvstore-identifier' "$RUNNER_TEMP/entitlements.plist")" = "$APPLE_TEAM_ID.com.rsm.poplegends" || {
+            echo "::error::The signed app is missing iCloud key-value storage."
+            exit 1
+          }
+          SH
+          bash "$RUNNER_TEMP/check-icloud.sh" "$app"
           echo "Archive identity and signature verified"
       - uses: actions/upload-artifact@v4
         if: failure()
@@ -281,10 +306,18 @@ jobs:
           set -euo pipefail
           python3 - <<'PY'
           import os,plistlib,pathlib
-          p=pathlib.Path(os.environ["RUNNER_TEMP"])/"PopExport.plist"
-          p.write_bytes(plistlib.dumps({"method":"app-store-connect","teamID":os.environ["APPLE_TEAM_ID"],"signingStyle":"automatic","destination":"upload","uploadSymbols":True}))
+          for name,destination in (("PopCheck","export"),("PopExport","upload")):
+              p=pathlib.Path(os.environ["RUNNER_TEMP"])/(name+".plist")
+              p.write_bytes(plistlib.dumps({"method":"app-store-connect","teamID":os.environ["APPLE_TEAM_ID"],"signingStyle":"automatic","destination":destination,"uploadSymbols":True}))
           PY
-          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/PopLegends.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/PopExport.plist" -exportPath "$RUNNER_TEMP/PopExport" -allowProvisioningUpdates -authenticationKeyPath "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tee "$RUNNER_TEMP/pop-upload.log"
+          export_app() {
+            xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/PopLegends.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/$1.plist" -exportPath "$RUNNER_TEMP/$1" -allowProvisioningUpdates -authenticationKeyPath "$HOME/private_keys/AuthKey_$ASC_KEY_ID.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tee "$RUNNER_TEMP/$1.log"
+          }
+          # An upload leaves no app to inspect, so sign one here first and check that iCloud survived.
+          export_app PopCheck
+          unzip -q "$RUNNER_TEMP"/PopCheck/*.ipa -d "$RUNNER_TEMP/PopCheck/app"
+          bash "$RUNNER_TEMP/check-icloud.sh" "$RUNNER_TEMP/PopCheck/app/Payload/App.app"
+          export_app PopExport
           echo "Uploaded Pop Legends $POP_VERSION build $POP_BUILD; Apple processing may continue." >> "$GITHUB_STEP_SUMMARY"
       - name: Verify exact processed TestFlight build (read only)
         env:

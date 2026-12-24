@@ -6,8 +6,11 @@ availability is checked and never replaced. Google Play refuses to create a
 product until a build with the billing permission is uploaded, so that side
 belongs with the next Android build.
 """
+import hashlib
 import json
+import time
 import urllib.parse
+import urllib.request
 from pathlib import Path
 
 import setup_starrun_iap as store
@@ -24,6 +27,7 @@ NOTE = (
     "then choose Full game. Restore purchase is on the same screen. It unlocks Cinderforge, "
     "Storm Isles, Void Citadel and Popocalypse. Bloomwood, Frostpeak and the Daily Challenge are free."
 )
+SHOT = Path("store-assets/poplegends/full-game-review.png")
 REQUEST = {
     "bundleID": BUNDLE, "productID": SKU, "type": "NON_CONSUMABLE", "priceUSD": PRICE,
     "baseTerritory": BASE, "ownerApproved": True, "mode": "draft_only",
@@ -157,6 +161,46 @@ def ensure_availability(pid):
     return len(rows)
 
 
+def put(operation, data):
+    url = operation["url"]
+    require(urllib.parse.urlparse(url).scheme == "https", "Apple gave an unsafe upload address")
+    part = data[operation["offset"]:operation["offset"] + operation["length"]]
+    headers = {h["name"]: h["value"] for h in operation.get("requestHeaders", [])}
+    with urllib.request.urlopen(urllib.request.Request(
+            url, method=operation["method"], data=part, headers=headers), timeout=140):
+        pass
+
+
+def ensure_screenshot(pid):
+    """Give App Review the purchase screen. A finished picture is never replaced."""
+    path = f"/v2/inAppPurchases/{pid}/appStoreReviewScreenshot"
+
+    def state():
+        found = optional(path)
+        shot = found and found.get("data")
+        return shot and (shot["attributes"].get("assetDeliveryState") or {}).get("state")
+
+    if state() == "COMPLETE":
+        return
+    require(state() is None, "An unfinished review screenshot is already there; not replacing it")
+    data = SHOT.read_bytes()
+    kind = "inAppPurchaseAppStoreReviewScreenshots"
+    shot = api("POST", f"/v1/{kind}", {"data": {
+        "type": kind, "attributes": {"fileName": SHOT.name, "fileSize": len(data)},
+        "relationships": {"inAppPurchaseV2": link("inAppPurchases", pid)}}})["data"]
+    for operation in shot["attributes"]["uploadOperations"]:
+        put(operation, data)
+    api("PATCH", f"/v1/{kind}/{shot['id']}", {"data": {
+        "type": kind, "id": shot["id"],
+        "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(data).hexdigest()}}})
+    for _ in range(24):
+        if state() == "COMPLETE":
+            return
+        require(state() != "FAILED", "Apple rejected the review screenshot")
+        time.sleep(5)
+    raise SystemExit("Apple is still processing the review screenshot; run this again later")
+
+
 def main():
     require(json.loads(Path(".github/poplegends-full-game.json").read_text()) == REQUEST,
             "The request does not match the approved purchase")
@@ -168,9 +212,10 @@ def main():
     ensure_wording(pid)
     ensure_price(pid)
     countries = ensure_availability(pid)
+    ensure_screenshot(pid)
     state = api("GET", f"/v2/inAppPurchases/{pid}")["data"]["attributes"].get("state")
     print(f"VERIFIED {SKU} Apple ID {pid}: USD {PRICE}, {countries} countries, state {state}")
-    print("Not sent to App Review. It still needs a review screenshot.")
+    print("Not sent to App Review.")
 
 
 if __name__ == "__main__":
