@@ -2,10 +2,10 @@
   "repository": "killjoy00/Poplegends",
   "bundleID": "com.rsm.poplegends",
   "appStoreId": "6843517985",
-  "sha": "733a431c4f909145549482381014258975479a5f",
+  "sha": "9a1a5a1922b3a06928c543c6a6a24f3a21962f87",
   "sourceVersion": "0.27.0",
   "version": "1.1",
   "target": "testflight-only",
-  "reason": "Pop Legends #60. Simpler choice screens, a steady hero roster and aligned Forge items. Internal TestFlight only.",
-  "reviewedTree": "967e91faa9749e020f2c454ed4614ce648ea15b1"
+  "reason": "Pop Legends #61. The aim label is no longer hidden behind the launcher, and iPad Guardian cards no longer break world names. Internal TestFlight only.",
+  "reviewedTree": "ef1d98e6a811fa3d50129c09370d378d9185deb2"
 }
