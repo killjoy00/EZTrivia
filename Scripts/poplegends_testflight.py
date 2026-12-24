@@ -6,7 +6,7 @@ import jwt, requests
 ROOT="https://api.appstoreconnect.apple.com/v1"
 APP="6843517985"
 BUNDLE="com.rsm.poplegends"
-VERSION="1.2"
+VERSION="1.1"
 # The game treats builds up to this one as given away in full, so a build that sells must be newer.
 LAST_FREE_BUILD=100093
 
