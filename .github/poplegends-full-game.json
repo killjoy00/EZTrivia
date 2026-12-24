@@ -1,0 +1,9 @@
+{
+  "bundleID": "com.rsm.poplegends",
+  "productID": "com.rsm.poplegends.fullgame",
+  "type": "NON_CONSUMABLE",
+  "priceUSD": "4.99",
+  "baseTerritory": "USA",
+  "ownerApproved": true,
+  "mode": "draft_only"
+}
