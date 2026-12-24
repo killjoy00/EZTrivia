@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T19:28:57Z",
-  "run_id": "51414108998",
+  "checked_at": "2026-12-24T18:51:04Z",
+  "run_id": "51647296344",
   "apps": {
     "ez-trivia": {
       "package": "com.rsm.eztrivia",
@@ -77,7 +77,7 @@
             {
               "state": "DRAFT",
               "codes": [
-                "17"
+                "18"
               ]
             },
             {
