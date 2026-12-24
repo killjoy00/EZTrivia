@@ -1,0 +1,70 @@
+name: Pop Legends store images (iOS 1.1 draft and Google Play)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/poplegends-store-images.json'
+      - '.github/workflows/poplegends-store-images.yml'
+      - 'Scripts/poplegends_store_images.py'
+      - 'Scripts/test_poplegends_store_images.py'
+      - 'store-assets/poplegends/**'
+  push:
+    branches: [main]
+    paths: ['.github/poplegends-store-images.json']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --quiet pillow requests
+          python3 -m unittest discover -s Scripts -p 'test_poplegends_store_images.py'
+          python3 Scripts/upload_ultttt_creative.py --self-test
+  apple:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    concurrency:
+      group: poplegends-ios-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet "PyJWT[crypto]" requests pillow
+      - name: Place images on the editable iOS 1.1 draft
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/poplegends_store_images.py apple
+  play:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: poplegends-android-first-bundle
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet requests pillow
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Replace the Google Play listing images
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_store_images.py play

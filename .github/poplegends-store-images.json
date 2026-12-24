@@ -1,0 +1,33 @@
+{
+  "bundleID": "com.rsm.poplegends",
+  "version": "1.1",
+  "locale": "en-US",
+  "ownerApproved": true,
+  "gameSource": "21a48083b476f6329f44e2306556b590420790f7",
+  "sha256": {
+    "ios-phone/01-aim.jpg": "ae0cabaaa2aca27d072ebdfbcc9cb0614b5d19fc0bfe27e634651ae4f35759b1",
+    "ios-phone/02-guardians.jpg": "e08b3f42def1d37e8a5c08f8dcef8c4c6d755177c5d5d3b513af44e81c950f60",
+    "ios-phone/03-powers.jpg": "36d3bbbbe2ffbca94374ed7a8e96bd20d3f5690cbf317ce5c5a795e2f9f6cad6",
+    "ios-phone/04-heroes.jpg": "fae5e635332b57e13972146847bb94ea3b9c8fbc1acaceed7043059f23d10b20",
+    "ios-phone/05-worlds.jpg": "1105da2f35000f2e4510c269d5baa782abbcd5eaa8b79a68b49dabb2102cbb0a",
+    "ios-phone/06-popocalypse.jpg": "14adfb9eaa99843557538cf0bee1ac92b1da4ad4f7812a90312e9e4c52df0eec",
+    "ios-phone/07-forge.jpg": "655a967999311a1568534d617eb32d1b0d8fb7dc3d4527e0116a0e2ab6a33044",
+    "ios-tablet/01-aim.jpg": "3a54e386ad1d4f5b2e5e12d358bd196d649e4d7252cc931e685fadddce777fdd",
+    "ios-tablet/02-guardians.jpg": "41d6dc84d7d083f6121adb54cc5ce19a95d5947daf9d1fb298ae779813aeaa6f",
+    "ios-tablet/03-powers.jpg": "3893ff99a13b481c092a67f98896627057186cae84fa4dc1e6d7dba1ca889393",
+    "ios-tablet/04-heroes.jpg": "d929f8eadccf14998bf9baf2eaa970261d42bd8d74029f7ab8bb1bf37e60f77a",
+    "ios-tablet/05-worlds.jpg": "9409e71c79c87167bd6f11bf0865fc296b5ee64f24e1d4f1cd2f1daa8e342358",
+    "ios-tablet/06-popocalypse.jpg": "7c644a6b3bed77b59c6a1e05366fb6cd2df78df9bdf5154a7bd1fbeea54f4cb3",
+    "ios-tablet/07-forge.jpg": "2b2850525c5488904c03c1771c96be01812b74240ae84decc1afd269c6089033",
+    "play-phone/01-aim.jpg": "01ff7699b3d7ada7e9487cc366c1f47fde78357e8bc5571382d8f30d1b5cbe2d",
+    "play-phone/02-guardians.jpg": "479efe04dd03ac540beda536f136fc19c2f10964e007c5ac7a12d1c5ffee04b3",
+    "play-phone/03-powers.jpg": "ae7bb5efbb357b6a3d33d0c1c6f4bd5c1f05d5fe0867703473a2164033611f92",
+    "play-phone/04-heroes.jpg": "ab845f03638a204de505fef892dd6b75a924784301b349dfaba0538f8419a9c7",
+    "play-phone/05-worlds.jpg": "203e0ae303a427aa098ba0b08e49911893a3df2316e197bdd92b9614de30aeeb",
+    "play-phone/06-popocalypse.jpg": "bd346f2e95dddcbf7c38b5e1cf1aa06534a2ab0f1037ce72bb7596badaa365c6",
+    "play-phone/07-forge.jpg": "2cf59a67909ccf4c7e8b7fb6ab82afd08745288bf639e20a7d0d306b8335640f",
+    "ios-header-3840x1646.png": "983cf1326531a065c9e583f7ec5adf57e2101b950195704749175470cdb57a5e",
+    "ios-search-3840x2560.jpg": "a17ea191c4dec588966a2f5e090f65821ddf24d070441e1a6ab0a2a6b7bab120",
+    "play-feature-1024x500.png": "739be26775b70b8803211f523c7c6263f2600497bbc2d09b5ebaffae5b7b31f8"
+  }
+}
