@@ -6,7 +6,7 @@ on:
       - '.github/poplegends-store-images.json'
       - '.github/workflows/poplegends-store-images.yml'
       - 'Scripts/poplegends_store_images.py'
-      - 'Scripts/test_poplegends_store_images.py'
+      - 'Scripts/test_store_images_poplegends.py'
       - 'store-assets/poplegends/**'
   push:
     branches: [main]
@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
       - run: |
           python3 -m pip install --quiet pillow requests
-          python3 -m unittest discover -s Scripts -p 'test_poplegends_store_images.py'
+          python3 -m unittest discover -s Scripts -p 'test_store_images_poplegends.py'
           python3 Scripts/upload_ultttt_creative.py --self-test
   apple:
     needs: check
