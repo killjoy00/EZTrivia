@@ -18,14 +18,14 @@ TREE = "fd50ec9aea8b25c39e0890fc1bdac91c78a4e818"
 EXPECTED = {
     **packaging.EXPECTED,
     "source_sha": SOURCE, "reviewed_tree": TREE,
-    "version_name": "0.30.0", "version_code": 8,
+    "version_name": "1.0", "version_code": 8,
     "target": "internal", "track": "internal", "ads_removed": True, "full_game": True,
     "release_notes": ("Your progress is now saved with Google Play Games, so you can pick it up on another Android device. "
                       "Worlds 3 to 5 and Popocalypse are now part of the full game, a one-time purchase. "
                       "If you already play, you keep everything.")
 }
-RELEASE_NAME = "Pop Legends 0.30.0 (8)"
-SIGNED = Path("signed-candidate/pop-legends-0.30.0.aab")
+RELEASE_NAME = "Pop Legends 1.0 (8)"
+SIGNED = Path("signed-candidate/pop-legends-1.0.aab")
 OUT = Path("poplegends-code8-play-receipt.json")
 API = packaging.play_api
 require = packaging.require

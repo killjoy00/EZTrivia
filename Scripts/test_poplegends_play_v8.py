@@ -72,7 +72,7 @@ class Release(unittest.TestCase):
 class Package(unittest.TestCase):
     def test_billing_is_required_here_and_refused_elsewhere(self):
         xml = ('<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.rsm.poplegends" '
-               'android:versionCode="8" android:versionName="0.30.0"><uses-sdk android:targetSdkVersion="36"/>%s'
+               'android:versionCode="8" android:versionName="1.0"><uses-sdk android:targetSdkVersion="36"/>%s'
                '<application><activity android:name=".MainActivity" android:screenOrientation="1"/></application></manifest>')
         billing = '<uses-permission android:name="com.android.vending.BILLING"/>'
         play.packaging.verify_manifest(ET.fromstring(xml % billing), play.EXPECTED)

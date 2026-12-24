@@ -148,12 +148,12 @@ jobs:
           printf '%s' "$KEYSTORE_B64" | base64 --decode > "$key"
           keytool -list -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -alias upload >/dev/null
           mkdir -p signed-candidate
-          jarsigner -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD -signedjar signed-candidate/pop-legends-0.30.0.aab poplegends/android/app/build/outputs/bundle/release/app-release.aab upload
-          jarsigner -verify -strict -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD signed-candidate/pop-legends-0.30.0.aab upload
-          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle=signed-candidate/pop-legends-0.30.0.aab
-          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle=signed-candidate/pop-legends-0.30.0.aab > "$RUNNER_TEMP/pop-signed-manifest.xml"
-          python3 Scripts/poplegends_play_v8.py verify signed-candidate/pop-legends-0.30.0.aab "$RUNNER_TEMP/pop-signed-manifest.xml"
-          python3 Scripts/poplegends_play_v8.py receipt signed-candidate/pop-legends-0.30.0.aab
+          jarsigner -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD -signedjar signed-candidate/pop-legends-1.0.aab poplegends/android/app/build/outputs/bundle/release/app-release.aab upload
+          jarsigner -verify -strict -keystore "$key" -storetype PKCS12 -storepass:env KEY_PASSWORD signed-candidate/pop-legends-1.0.aab upload
+          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle=signed-candidate/pop-legends-1.0.aab
+          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle=signed-candidate/pop-legends-1.0.aab > "$RUNNER_TEMP/pop-signed-manifest.xml"
+          python3 Scripts/poplegends_play_v8.py verify signed-candidate/pop-legends-1.0.aab "$RUNNER_TEMP/pop-signed-manifest.xml"
+          python3 Scripts/poplegends_play_v8.py receipt signed-candidate/pop-legends-1.0.aab
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
