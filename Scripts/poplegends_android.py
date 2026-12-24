@@ -109,7 +109,7 @@ def prepare():
     (listing / "listing-en-US.json").write_text(json.dumps({
         "title": "Pop Legends", "shortDescription": short,
         "fullDescription": meta["description"], "category": "Puzzle",
-        "price": "Free", "containsAds": False, "inAppPurchases": False,
+        "price": "Free", "containsAds": False, "inAppPurchases": r.get("full_game") is True,
         "releaseNotes": "First Android test build: Pop Camp, hero progression, guardian counterplay and improved bubble shooting.",
         "privacyPolicy": "https://github.com/killjoy00/Poplegends/blob/main/PRIVACY.md",
         "privacyPolicyStatus": "Android wording and public availability must be verified before submission",
@@ -138,6 +138,9 @@ def verify_manifest(root, r):
     permissions = {p.get(NS + "name") for p in root if p.tag.startswith("uses-permission")}
     allowed = {"android.permission.INTERNET", "android.permission.VIBRATE",
                "android.permission.ACCESS_NETWORK_STATE", PKG + ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"}
+    if r.get("full_game") is True:
+        require("com.android.vending.BILLING" in permissions, "The full game needs Google Play billing")
+        allowed.add("com.android.vending.BILLING")
     require(permissions <= allowed, "Unexpected manifest permissions: " + str(sorted(permissions - allowed)))
 
 def verify_offline_commerce(commerce, *, ads_removed=False):
@@ -150,7 +153,15 @@ def verify_offline_commerce(commerce, *, ads_removed=False):
         require(b"adsConfigured=false" in commerce, "Legacy offline ads must remain disabled")
 
 
-def verify_assets(z, dist, *, ads_removed=False):
+def verify_full_game(names, services):
+    """A build that sells the full game: Google Play billing only, no ads or retired store code."""
+    require("base/assets/public/commerce.mjs" not in names, "The retired store code is still packaged")
+    require(b'"com.rsm.poplegends.fullgame"' in services and b'registerPlugin("PopNative")' in services,
+            "The full game purchase is not packaged")
+    require(not re.search(rb"(?i)adsConfigured|rewardAd|admob|revenuecat", services), "Unexpected ad or store code")
+
+
+def verify_assets(z, dist, *, ads_removed=False, full_game=False):
     prefix = "base/assets/public/"
     names = set(z.namelist())
     files = [p for p in dist.rglob("*") if p.is_file()]
@@ -162,8 +173,10 @@ def verify_assets(z, dist, *, ads_removed=False):
     require(html.count(b'<meta name="pop-intro-preview" content="3">') == 1
             and b'<meta name="pop-intro-preview" content="2">' not in html,
             "Packaged introduction must default to v3")
-    commerce = z.read(prefix + "commerce.mjs")
-    verify_offline_commerce(commerce, ads_removed=ads_removed)
+    if full_game:
+        verify_full_game(names, z.read(prefix + "services.mjs"))
+    else:
+        verify_offline_commerce(z.read(prefix + "commerce.mjs"), ads_removed=ads_removed)
     require(not any(re.search(r"/lib/[^/]+/[^/]+\.so$", n) for n in names),
             "Unexpected native libraries: require separate 16 KB page alignment and ABI verification")
 
@@ -172,7 +185,8 @@ def verify(aab, manifest):
     verify_manifest(ET.parse(manifest).getroot(), r)
     with zipfile.ZipFile(aab) as z:
         require("base/assets/public/privacy.mjs" in z.namelist(), "Missing offline policy")
-        verify_assets(z, ROOT / "dist", ads_removed=r.get("ads_removed") is True)
+        verify_assets(z, ROOT / "dist", ads_removed=r.get("ads_removed") is True,
+                      full_game=r.get("full_game") is True)
     print("Verified compiled release identity, API 36+, permissions, portrait and every offline asset.")
 
 def receipt(aab):
