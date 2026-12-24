@@ -1,0 +1,44 @@
+name: Pop Legends full game purchase (App Store Connect)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/poplegends-full-game.json'
+      - '.github/workflows/poplegends-full-game.yml'
+      - 'Scripts/poplegends_full_game.py'
+      - 'Scripts/test_full_game_poplegends.py'
+  push:
+    branches: [main]
+    paths: ['.github/poplegends-full-game.json']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --quiet "PyJWT[crypto]"
+          python3 -m unittest discover -s Scripts -p 'test_full_game_poplegends.py'
+  apple:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: poplegends-ios-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet "PyJWT[crypto]"
+      - name: Create or confirm the purchase
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/poplegends_full_game.py
