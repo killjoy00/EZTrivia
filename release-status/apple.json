@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T18:39:33Z",
-  "run_id": "51645542280",
+  "checked_at": "2026-12-25T14:20:28Z",
+  "run_id": "51798714176",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -792,6 +792,238 @@
         {
           "version": "1.0",
           "state": "PREPARE_FOR_SUBMISSION"
+        }
+      ]
+    },
+    "pop-legends": {
+      "bundle": "com.rsm.poplegends",
+      "result": "ok",
+      "builds": [
+        {
+          "version": "1.1",
+          "build": "100094",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.1",
+          "build": "100093",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.1",
+          "build": "100092",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.1",
+          "build": "100091",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100090",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100089",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100088",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100087",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100086",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100085",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100084",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100083",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100082",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100081",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100080",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100079",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100078",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100077",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100076",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100075",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100074",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100073",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100072",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100071",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100051",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100041",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
+          "version": "1.0",
+          "build": "100021",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "UNKNOWN",
+          "expired": false
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.1",
+          "state": "IN_REVIEW"
+        },
+        {
+          "version": "1.0",
+          "state": "READY_FOR_DISTRIBUTION"
         }
       ]
     }
