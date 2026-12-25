@@ -1,6 +1,6 @@
 # EZ Trivia
 
-EZ Trivia is a native SwiftUI trivia game for iPhone. Players can jump straight into a mixed Quick Play round, choose a category, complete the shared Daily Challenge, or create a reproducible ten-question Friend Challenge and send it to someone else. Gameplay remains offline-first and distraction-free; the only ad placement is a banner on the Play home screen.
+EZ Trivia is a native SwiftUI trivia game for iPhone. Players can jump straight into a mixed Quick Play round, choose a category, complete the shared Daily Challenge, or create a reproducible ten-question Friend Challenge and send it to someone else. Gameplay remains offline-first and distraction-free; a round is never interrupted. The Play home screen has a banner; iOS also has a full-screen ad after some Quick Play rounds, off until its ad unit is configured.
 
 ## Highlights
 
@@ -15,13 +15,13 @@ EZ Trivia is a native SwiftUI trivia game for iPhone. Players can jump straight 
 - Local recent-round and Quick Play history, category best scores, and difficulty-weighted lifetime points
 - Automatic private player-state synchronization through iCloud key-value storage when iCloud is available
 - **Streak save (iOS):** bridges a single missed Daily, at most once every 7 days, without adding a day or touching scores and ranks; off until its ad unit is configured
-- **Remove Ads:** a one-time non-consumable purchase that hides the banner everywhere, restorable on any device signed in to the same Apple Account
+- **Remove Ads:** a one-time non-consumable purchase that removes all ads, restorable on any device signed in to the same Apple Account
 - Universal: iPhone and iPad, with an adaptive category grid and content held to a readable measure on large screens
 - In-game **Report this question** links that prefill the stable question ID and answer context in a support email
 - Optional 2–15 second auto-advance, sound effects, and haptics in the Settings tab
 - Shareable square result cards for category, Quick Play, Daily, and Friend Challenge rounds
 - Dark mode, Dynamic Type layouts, and VoiceOver labels
-- Google Mobile Ads and User Messaging Platform for one home-screen banner; no gameplay ads, analytics SDK, or crash-reporting SDK
+- Google Mobile Ads and User Messaging Platform; no ads during a round, and no analytics or crash-reporting SDK
 
 ## Open in Xcode
 
