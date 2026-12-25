@@ -17,9 +17,11 @@ Reviewed against the signed [iOS build 36](https://github.com/killjoy00/EZTrivia
 
 **Remove Other Usage Data**: neither bundled Google SDK manifest declares it, and the app ships no first-party telemetry backend.
 
-**Do not select Developer's Advertising or Marketing** for EZ Trivia's current use (it only displays third-party banner ads). Google's generic Mobile Ads manifest includes that purpose for multiple SDK data types; this table reflects actual EZ Trivia usage instead of every optional Google partner use. Reassess if you start advertising your own products with player data.
+**Do not select Developer's Advertising or Marketing** for EZ Trivia's current use (it only displays third-party ads). Google's generic Mobile Ads manifest includes that purpose for multiple SDK data types; this table reflects actual EZ Trivia usage instead of every optional Google partner use. Reassess if you start advertising your own products with player data.
 
 No Product Personalization or Other Purposes disclosures are needed based on current code.
+
+**Streak saves (from 1.5):** an optional rewarded ad uses the same Google Mobile Ads SDK, consent state and data types as the banner, so no answer above changes. It is requested only when the player taps the offer, and only after the consent and tracking questions. The bridged day numbers sync through iCloud and are already covered by Gameplay Content.
 
 **Device ID / tracking:** Google's SDK declares Device ID as linked and used for tracking. ATT authorization is requested after regional UMP consent and before Google Mobile Ads initializes. Apple users who decline ATT can still receive ads, but Google says IDFA is not sent in those requests.
 

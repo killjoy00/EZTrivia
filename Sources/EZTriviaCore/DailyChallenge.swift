@@ -176,24 +176,30 @@ public struct DailyChallenge: Sendable, Equatable {
 }
 
 /// Consecutive-day counting for the daily challenge.
+///
+/// A saved day (see `StreakSaves`) joins the days on either side of it without
+/// being counted itself.
 public enum DailyStreak {
-    public static func current(playedDays: Set<Int>, today: Int) -> Int {
+    public static func current(playedDays: Set<Int>, savedDays: Set<Int> = [], today: Int) -> Int {
         var day = playedDays.contains(today) ? today : today - 1
-        guard playedDays.contains(day) else { return 0 }
         var length = 0
-        while playedDays.contains(day) {
-            length += 1
+        while true {
+            if playedDays.contains(day) {
+                length += 1
+            } else if !savedDays.contains(day) {
+                return length
+            }
             day -= 1
         }
-        return length
     }
 
     public static func dayAtRisk(
         playedDays: Set<Int>,
+        savedDays: Set<Int> = [],
         today: Int,
         minimumStreak: Int = 2
     ) -> (day: Int, streak: Int)? {
-        let streak = current(playedDays: playedDays, today: today)
+        let streak = current(playedDays: playedDays, savedDays: savedDays, today: today)
         guard streak >= minimumStreak else { return nil }
         return (playedDays.contains(today) ? today + 1 : today, streak)
     }

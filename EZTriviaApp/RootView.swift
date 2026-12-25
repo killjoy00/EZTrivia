@@ -125,7 +125,7 @@ struct RootView: View {
             guard !didApplyScreenshotRoute, let screen = ScreenshotMode.screen else { return }
             didApplyScreenshotRoute = true
             switch screen {
-            case .home, .homeWithBanner:
+            case .home, .homeWithBanner, .streakSave:
                 break
             case .difficulty:
                 playRouter.path.append(TriviaCategory.movies)
@@ -154,6 +154,7 @@ struct RootView: View {
 
 struct HomeView: View {
     private static let categoriesAnchor = "categories"
+    @State private var streakSaveMessage: String?
 
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
@@ -171,6 +172,7 @@ struct HomeView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 header
+                StreakSaveCard(message: $streakSaveMessage)
                 DailyChallengeCard()
                 QuickPlayCard()
                 FriendChallengeCard()
@@ -215,6 +217,12 @@ struct HomeView: View {
             case let .play(seed, invitation):
                 FriendChallengeGameView(seed: seed, invitation: invitation)
             }
+        }
+        .alert("Streak save", isPresented: Binding(
+            get: { streakSaveMessage != nil },
+            set: { if !$0 { streakSaveMessage = nil } }
+        )) { Button("OK") { streakSaveMessage = nil } } message: {
+            Text(streakSaveMessage ?? "")
         }
         .navigationTitle("EZ Trivia")
         .navigationBarTitleDisplayMode(.inline)

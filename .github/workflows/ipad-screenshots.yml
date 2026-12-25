@@ -143,6 +143,7 @@ jobs:
               xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/01-home-banner-$look.png"
             done
             shoot 03-more-games        moreGames
+            shoot 04-streak-save       streakSave
           else
             shoot 01-daily         daily         light 14
             shoot 02-answered      answered

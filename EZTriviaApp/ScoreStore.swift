@@ -29,6 +29,8 @@ final class ScoreStore: ObservableObject {
     private let seenResetDefaultsKey = "seenQuestions.resetAt.v1"
     private let cloudModifiedDefaultsKey = "icloud.playerState.modifiedAt.v1"
     private let cloudStateKey = "playerState.v1"
+    /// The same name locally and in iCloud.
+    private let streakSavesKey = "streakSaves.v1"
 
     /// Finished daily challenges, keyed by day number.
     ///
@@ -37,6 +39,10 @@ final class ScoreStore: ObservableObject {
     /// a skipped launch cannot leave a counter that disagrees with what the
     /// player actually played.
     @Published private(set) var dailyResults: [Int: DailyResult] = [:]
+
+    /// Missed days bridged by a streak save. Separate from `dailyResults`
+    /// because a saved day has no result.
+    @Published private(set) var streakSaves = StreakSaves()
 
     /// Completed friend challenges, keyed by the version and seed rather than
     /// by the full code. Changing the claimed target score cannot therefore be
@@ -136,6 +142,10 @@ final class ScoreStore: ObservableObject {
            let decoded = try? JSONDecoder().decode([Int: DailyResult].self, from: data) {
             dailyResults = decoded
         }
+        if let data = defaults.data(forKey: streakSavesKey),
+           let decoded = try? JSONDecoder().decode(StreakSaves.self, from: data) {
+            streakSaves = decoded
+        }
         if let data = defaults.data(forKey: lifetimeDefaultsKey),
            let decoded = try? JSONDecoder().decode([String: Int].self, from: data) {
             lifetimePointsByCategory = decoded
@@ -205,6 +215,11 @@ final class ScoreStore: ObservableObject {
             ))
         })
 
+        if ScreenshotMode.screen == .streakSave {
+            dailyResults[today] = nil
+            dailyResults[today - 1] = nil
+        }
+
         let friendPoints = points(FriendChallenge.challenge(for: ScreenshotMode.friendSeed).questions)
         let code = FriendChallengeCode(
             seed: ScreenshotMode.friendSeed, targetScore: score, targetPoints: friendPoints
@@ -256,7 +271,34 @@ final class ScoreStore: ObservableObject {
 
     /// The streak as of `today`. See `DailyStreak.current`.
     func dailyStreak(today: Int) -> Int {
-        DailyStreak.current(playedDays: Set(dailyResults.keys), today: today)
+        DailyStreak.current(playedDays: Set(dailyResults.keys), savedDays: streakSaves.days, today: today)
+    }
+
+    func streakSaveOffer(today: Int) -> StreakSavePolicy.Offer? {
+        StreakSavePolicy.offer(playedDays: Set(dailyResults.keys), saves: streakSaves, today: today)
+    }
+
+    /// Bridges the missed day. Touches nothing but the streak.
+    func saveStreak(_ offer: StreakSavePolicy.Offer) {
+        streakSaves.save(day: offer.missedDay)
+        persistStreakSaves()
+        syncStreakSaves()
+    }
+
+    private func persistStreakSaves() {
+        defaults.set(try? JSONEncoder().encode(streakSaves), forKey: streakSavesKey)
+    }
+
+    private func syncStreakSaves() {
+        let result = StreakSaves.reconcile(local: streakSaves, cloud: cloudStore.data(forKey: streakSavesKey))
+        if result.merged != streakSaves {
+            streakSaves = result.merged
+            persistStreakSaves()
+        }
+        if let upload = result.upload {
+            cloudStore.set(upload, forKey: streakSavesKey)
+            cloudStore.synchronize()
+        }
     }
 
     /// Records a finished daily. The first result for a day wins: a daily is
@@ -587,10 +629,12 @@ final class ScoreStore: ObservableObject {
         ) { [weak self] _ in
             Task { @MainActor [weak self] in
                 self?.mergeCloudStateIfAvailable()
+                self?.syncStreakSaves()
             }
         }
 
         cloudStore.synchronize()
+        syncStreakSaves()
         if cloudStore.data(forKey: cloudStateKey) != nil {
             mergeCloudStateIfAvailable()
         } else {

@@ -209,6 +209,8 @@ struct SettingsView: View {
                         } label: {
                             Text(game.name)
                             Text(game.summary)
+                                // Plain secondary: a link would tint it too pale to read.
+                                .foregroundStyle(Color.secondary)
                         }
                     }
                     .accessibilityHint("Opens the App Store")
@@ -229,12 +231,18 @@ struct SettingsView: View {
         }
         // Both the switch and the hour change what is queued, so both reschedule.
         .onChange(of: streakReminder.reminderHour) { _, _ in
-            Task { await streakReminder.refresh(playedDays: Set(scores.dailyResults.keys)) }
+            Task {
+                await streakReminder.refresh(
+                    playedDays: Set(scores.dailyResults.keys),
+                    savedDays: scores.streakSaves.days
+                )
+            }
         }
         .onChange(of: streakReminder.isEnabled) { _, _ in
             Task {
                 await streakReminder.applyEnabledChange(
-                    playedDays: Set(scores.dailyResults.keys)
+                    playedDays: Set(scores.dailyResults.keys),
+                    savedDays: scores.streakSaves.days
                 )
             }
         }

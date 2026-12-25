@@ -89,7 +89,7 @@ final class StreakReminder: ObservableObject {
     /// Safe to call often: on launch, on the way to the background, and after a
     /// daily is finished. Scheduling is idempotent because the previous request
     /// is removed first.
-    func refresh(playedDays: Set<Int>, now: Date = Date()) async {
+    func refresh(playedDays: Set<Int>, savedDays: Set<Int>, now: Date = Date()) async {
         guard let center else { return }
         center.removePendingNotificationRequests(withIdentifiers: [Self.requestIdentifier])
 
@@ -98,6 +98,7 @@ final class StreakReminder: ObservableObject {
         let today = DailyChallenge.day(for: now, in: calendar)
         guard let risk = DailyStreak.dayAtRisk(
             playedDays: playedDays,
+            savedDays: savedDays,
             today: today,
             minimumStreak: Self.minimumStreak
         ), let fireDate = fireDate(forDay: risk.day, now: now) else { return }
@@ -146,14 +147,14 @@ final class StreakReminder: ObservableObject {
 
     /// Follows the toggle: ask for permission when switched on, drop any
     /// pending reminder when switched off, then reschedule from current state.
-    func applyEnabledChange(playedDays: Set<Int>) async {
+    func applyEnabledChange(playedDays: Set<Int>, savedDays: Set<Int>) async {
         guard isEnabled else {
             center?.removePendingNotificationRequests(withIdentifiers: [Self.requestIdentifier])
             authorizationDenied = false
             return
         }
         await requestAuthorization()
-        await refresh(playedDays: playedDays)
+        await refresh(playedDays: playedDays, savedDays: savedDays)
     }
 
     private func requestAuthorization() async {
