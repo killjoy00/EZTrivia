@@ -57,7 +57,7 @@ jobs:
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$APPROVED_SHA"
           grep -Fq 'PRODUCT_BUNDLE_IDENTIFIER: com.killjoy00.ultttt' project.yml
-          grep -Fq 'CFBundleDisplayName: Ultimate Tic/Tac/Toe' project.yml
+          grep -Fq 'CFBundleDisplayName: Ultimate Tic Tac Toe' project.yml
           grep -Fq "MARKETING_VERSION: \"$RELEASE_VERSION\"" project.yml
           grep -Fq 'GADApplicationIdentifier: ca-app-pub-1217971050094766~9485110257' project.yml
           grep -Fq 'ca-app-pub-1217971050094766/6048216099' UltimateTTTApp/AdSupport.swift
