@@ -36,12 +36,15 @@ enum ScreenshotMode {
         /// Home, scrolled to the category grid.
         case categories
         case achievements
+        /// Home with Google's test banner, to check its layout. Not for the
+        /// store listing.
+        case homeWithBanner
 
         /// Screens that show earlier play, and so need a player who has some.
         var needsSamplePlayer: Bool {
             switch self {
             case .dailyResult, .friendResult, .categories, .achievements: true
-            case .home, .difficulty, .question, .answered, .daily: false
+            case .home, .difficulty, .question, .answered, .daily, .homeWithBanner: false
             }
         }
     }
@@ -56,6 +59,9 @@ enum ScreenshotMode {
         return false
         #endif
     }()
+
+    /// Listing captures hide ads; layout-review captures need Google's test ad.
+    static var hidesAds: Bool { isActive && screen != .homeWithBanner }
 
     /// Nil whenever screenshot mode is off, so a single `guard let` covers
     /// both "not a capture run" and "no screen requested" at every call site.

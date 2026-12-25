@@ -34,6 +34,14 @@
 5. **P2 appearance:** decide whether iOS should offer a manual light/dark override, or Android should follow the OS setting; both already render in dark mode.
 6. **Before paired store releases:** identify exact live versions and validate representative installed-device flows. Avoid saying the two store releases are at parity just because `main` is.
 
+## iOS-only changes after this audit
+
+Android is intentionally unchanged; these are the gaps to close there later.
+
+| Surface | iOS | Android |
+| --- | --- | --- |
+| Home banner | Anchored adaptive, takes no space until an ad loads | Fixed 320x50 |
+
 ## Category-label acceptance matrix
 
 | iOS path | Expected on every question |
