@@ -215,7 +215,7 @@ final class ScoreStore: ObservableObject {
             ))
         })
 
-        if ScreenshotMode.screen == .streakSave {
+        if ScreenshotMode.screen == .streakSave || ScreenshotMode.screen == .adFlow {
             dailyResults[today] = nil
             dailyResults[today - 1] = nil
         }

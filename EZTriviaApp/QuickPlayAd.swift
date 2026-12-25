@@ -37,7 +37,7 @@ final class QuickPlayAd: NSObject, ObservableObject {
     ) -> QuickPlayAdPolicy.Context {
         let lastShownAt = defaults.object(forKey: Keys.lastShownAt) as? Date
         return .init(
-            hasAdUnit: AdUnit.interstitial != nil && !ScreenshotMode.isActive,
+            hasAdUnit: AdUnit.interstitial != nil && !ScreenshotMode.hidesAds,
             canRequestAds: canRequestAds,
             hasRemovedAds: hasRemovedAds,
             roundsCompleted: roundsCompleted,
@@ -56,6 +56,7 @@ final class QuickPlayAd: NSObject, ObservableObject {
         guard QuickPlayAdPolicy.shouldPreload(context), readyAd == nil, !isLoading,
               let adUnitID = AdUnit.interstitial else { return }
         isLoading = true
+        Telemetry.log("quick_play_ad_requested")
         Task {
             defer { isLoading = false }
             do {
@@ -63,6 +64,7 @@ final class QuickPlayAd: NSObject, ObservableObject {
                 loaded.fullScreenContentDelegate = self
                 ad = loaded
                 loadedAt = Date()
+                Telemetry.log("quick_play_ad_loaded")
             } catch {
                 Telemetry.record(error)
             }
