@@ -100,7 +100,9 @@ final class AdTests: XCTestCase {
     private func closeAd(until done: () -> Bool) {
         let deadline = Date().addingTimeInterval(60)
         while Date() < deadline, !done() {
-            if let button = closeButtons.allElementsBoundByIndex.first(where: { $0.isEnabled && $0.isHittable }) { button.tap() }
+            // Looked up afresh: Google swaps these controls while an ad plays.
+            let button = closeButtons.matching(NSPredicate(format: "enabled == true")).firstMatch
+            if button.exists, button.isHittable { button.tap() }
             Thread.sleep(forTimeInterval: 2)
         }
         if !done() { capture("ad would not close") }
