@@ -2,11 +2,6 @@ name: Audit Ultimate Tic/Tac/Toe App Store disclosures
 
 # Exact-app metadata audit; only repair known URL/advertising fields if editable.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'Scripts/ultttt_disclosure_audit.py'
-      - '.github/workflows/ultttt-disclosure-audit.yml'
   workflow_dispatch:
 permissions:
   contents: read

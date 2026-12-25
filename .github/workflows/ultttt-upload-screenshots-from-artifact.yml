@@ -1,10 +1,5 @@
 name: Finalize Ultttt five real iPhone screenshots
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/ultttt-upload-screenshots-from-artifact.yml"
-      - "Scripts/upload_ultttt_screenshots.py"
   workflow_dispatch:
 permissions:
   actions: read

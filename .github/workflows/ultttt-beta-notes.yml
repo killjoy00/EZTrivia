@@ -1,10 +1,5 @@
 name: Ultttt TestFlight what to test and IAP review notes
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/ultttt-beta-notes.yml"
-      - "Scripts/ultttt_beta_notes.py"
   workflow_dispatch:
 permissions:
   contents: read

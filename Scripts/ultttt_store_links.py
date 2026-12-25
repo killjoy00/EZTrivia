@@ -18,6 +18,7 @@ import requests
 
 APP_ID = "6835609349"
 BUNDLE = "com.killjoy00.ultttt"
+from ultttt_identity import is_app_store_name
 NAME = "Ultimate Tic/Tac/Toe"
 ROOT = "https://killjoy00.github.io/Ultttt"
 POLICY = ROOT + "/privacy/"
@@ -122,7 +123,7 @@ def patch_existing(path, kind, record, expected):
     print("Verified Apple", kind, expected)
 
 apps = rows("/apps", {"filter[bundleId]": BUNDLE, "limit": 5})
-if len(apps) != 1 or apps[0]["id"] != APP_ID or apps[0]["attributes"].get("name") != NAME:
+if len(apps) != 1 or apps[0]["id"] != APP_ID or not is_app_store_name(apps[0]["attributes"].get("name")):
     raise SystemExit("Apple app ID, bundle ID or name does not match; refusing all updates")
 print("Verified exact Apple app", NAME, APP_ID, BUNDLE)
 

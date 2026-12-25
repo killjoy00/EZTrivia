@@ -13,6 +13,7 @@ from PIL import Image,ImageOps,ImageStat
 
 APPID="6835609349"
 BUNDLE="com.killjoy00.ultttt"
+from ultttt_identity import is_app_store_name
 NAME="Ultimate Tic/Tac/Toe"
 SKU="com.killjoy00.ultttt.remove_ads"
 image_path=Path(os.environ["RUNNER_TEMP"])/"iap-review"/"ultttt-remove-ads-review.png"
@@ -56,7 +57,7 @@ def api(method,path,body=None,params=None,optional=False):
     return r.json() if r.content else {}
 
 apps=api("GET","/v1/apps",params={"filter[bundleId]":BUNDLE,"limit":5})["data"]
-if len(apps)!=1 or apps[0]["id"]!=APPID or apps[0]["attributes"].get("name")!=NAME:
+if len(apps)!=1 or apps[0]["id"]!=APPID or not is_app_store_name(apps[0]["attributes"].get("name")):
     raise SystemExit("Wrong Apple app record; no screenshot uploaded")
 items=api("GET",f"/v1/apps/{APPID}/inAppPurchasesV2",params={"limit":100})["data"]
 product=next((x for x in items if x["attributes"].get("productId")==SKU),None)

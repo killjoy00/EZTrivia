@@ -1,0 +1,55 @@
+name: Ultimate Tic/Tac/Toe 1.1 App Store listing text
+# Writes listing text only when an owner-approved request reaches main.
+on:
+  pull_request:
+    paths:
+      - "Scripts/*ultttt*.py"
+      - ".github/workflows/ultttt-*.yml"
+      - ".github/ultttt-listing-v11-request.json"
+  push:
+    branches: [main]
+    paths:
+      - ".github/ultttt-listing-v11-request.json"
+permissions:
+  contents: read
+concurrency:
+  group: ultttt-listing-v11
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s Scripts -p 'test_ultttt_listing_v11.py' -v
+      - run: python3 -m py_compile Scripts/*ultttt*.py
+  apply:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the pinned source commit
+        id: request
+        run: |
+          set -euo pipefail
+          sha="$(python3 -c 'import json;print(json.load(open(".github/ultttt-listing-v11-request.json"))["sha"])')"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Ultttt
+          ref: ${{ steps.request.outputs.sha }}
+          path: ultttt
+          persist-credentials: false
+      - run: python3 -m pip install --quiet 'PyJWT[crypto]'
+      - name: Apply and read back the approved text
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/ultttt_listing_v11.py apply

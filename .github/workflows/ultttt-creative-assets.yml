@@ -10,9 +10,6 @@ on:
     branches: [main]
     paths:
       - '.github/ultttt-creative-assets-request.json'
-      - '.github/workflows/ultttt-creative-assets.yml'
-      - 'Scripts/compose_ultttt_creative.py'
-      - 'Scripts/upload_ultttt_creative.py'
   workflow_dispatch:
 permissions:
   contents: read

@@ -3,11 +3,6 @@ name: Ultimate Tic/Tac/Toe finish App Store draft
 # Uses existing Apple account credentials to complete only game metadata and
 # an internal TestFlight group. Never sends anything for public review.
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/ultttt-finish-store.yml"
-      - "Scripts/ultttt_finish_store.py"
   workflow_dispatch:
 
 permissions:

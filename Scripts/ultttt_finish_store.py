@@ -18,6 +18,7 @@ import jwt
 import requests
 
 BUNDLE="com.killjoy00.ultttt"
+from ultttt_identity import is_app_store_name
 NAME="Ultimate Tic/Tac/Toe"
 APP_ID="6835609349"
 ROOT="https://api.appstoreconnect.apple.com/v1"
@@ -77,7 +78,7 @@ def relate(kind,id):
     return {"data":{"type":kind,"id":id}}
 
 apps=rows("/apps",{"filter[bundleId]":BUNDLE,"limit":5})
-if len(apps)!=1 or apps[0]["id"]!=APP_ID or apps[0]["attributes"].get("name")!=NAME:
+if len(apps)!=1 or apps[0]["id"]!=APP_ID or not is_app_store_name(apps[0]["attributes"].get("name")):
     raise SystemExit("App identity mismatch: refusing to edit a different app")
 app=apps[0]
 print("Verified App Store Connect",NAME,BUNDLE,"ID",APP_ID)

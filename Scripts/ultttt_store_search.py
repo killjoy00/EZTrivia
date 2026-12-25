@@ -6,6 +6,7 @@ import os
 import sys
 import time
 
+from ultttt_identity import is_app_store_name
 APP = "6835609349"
 PACKAGE = "com.killjoy00.ultttt"
 NAME = "Ultimate Tic/Tac/Toe"
@@ -105,7 +106,7 @@ def apple():
         response = call("GET",path,params)
         require(not response.get("links",{}).get("next"), "Unexpected Apple pagination")
         return response["data"]
-    one(rows("/apps", {"filter[bundleId]":PACKAGE, "limit":5}), lambda a:a["id"]==APP and attrs(a).get("bundleId")==PACKAGE and attrs(a).get("name")==NAME, "Apple app")
+    one(rows("/apps", {"filter[bundleId]":PACKAGE, "limit":5}), lambda a:a["id"]==APP and attrs(a).get("bundleId")==PACKAGE and is_app_store_name(attrs(a).get("name")), "Apple app")
     versions = rows(f"/apps/{APP}/appStoreVersions", {"limit":50})
     print("Apple iOS versions:", [(attrs(v).get("versionString"),state(v)) for v in versions if attrs(v).get("platform")=="IOS"])
     draft = one(versions, lambda v:attrs(v).get("platform")=="IOS" and attrs(v).get("versionString")==VERSION and state(v) in {"PREPARE_FOR_SUBMISSION","READY_FOR_REVIEW","DEVELOPER_REJECTED","METADATA_REJECTED","REJECTED"}, "editable iOS 1.0.1")
@@ -114,7 +115,7 @@ def apple():
         return one(rows(path,{"limit":100}),lambda r:attrs(r).get("locale")==LOCALE,"en-US localization")
     info_loc = loc(f"/appInfos/{info['id']}/appInfoLocalizations")
     version_loc = loc(f"/appStoreVersions/{draft['id']}/appStoreVersionLocalizations")
-    require(attrs(info_loc).get("name")==NAME,"Unexpected localized Apple name")
+    require(is_app_store_name(attrs(info_loc).get("name")),"Unexpected localized Apple name")
     for kind,row,desired in (
         ("appInfoLocalizations",info_loc,{"subtitle":SUBTITLE}),
         ("appStoreVersionLocalizations",version_loc,{"keywords":KEYWORDS}),
