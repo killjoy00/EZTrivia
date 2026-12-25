@@ -11,6 +11,7 @@ struct EZTriviaApp: App {
     @StateObject private var reviewPrompt = ReviewPrompt()
     @StateObject private var purchases = PurchaseStore()
     @StateObject private var rewardedAd = RewardedAdLoader()
+    @StateObject private var quickPlayAd = QuickPlayAd()
 
     init() {
         Telemetry.configure()
@@ -28,6 +29,7 @@ struct EZTriviaApp: App {
                 .environmentObject(reviewPrompt)
                 .environmentObject(purchases)
                 .environmentObject(rewardedAd)
+                .environmentObject(quickPlayAd)
                 .task {
                     // Resolve the paid Remove Ads entitlement before initializing
                     // any advertising SDK or asking for advertising tracking.

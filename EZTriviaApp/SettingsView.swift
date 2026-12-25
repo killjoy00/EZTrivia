@@ -77,6 +77,11 @@ struct SettingsView: View {
     @EnvironmentObject private var scores: ScoreStore
     @EnvironmentObject private var purchases: PurchaseStore
 
+    private var removeAdsFooter: String {
+        let base = "A one-time purchase that removes all ads from EZ Trivia on every device signed in to the same Apple Account."
+        return AdUnit.rewarded == nil ? base : base + " Streak saves are then free, with no ad to watch."
+    }
+
     var body: some View {
         ScrollViewReader { proxy in
             form.onAppear {
@@ -181,7 +186,7 @@ struct SettingsView: View {
             } header: {
                 Text("Remove Ads")
             } footer: {
-                Text("A one-time purchase that removes the banner everywhere in EZ Trivia. It applies to every device signed in to the same Apple Account, and nothing else about the game changes.")
+                Text(removeAdsFooter)
             }
 
             if adConsent.privacyOptionsRequired && !purchases.hasRemovedAds {

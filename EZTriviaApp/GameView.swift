@@ -112,6 +112,9 @@ struct QuickPlayView: View {
     @EnvironmentObject private var scores: ScoreStore
     @EnvironmentObject private var feedback: Feedback
     @EnvironmentObject private var router: PlayRouter
+    @EnvironmentObject private var purchases: PurchaseStore
+    @EnvironmentObject private var adConsent: AdConsentManager
+    @EnvironmentObject private var quickPlayAd: QuickPlayAd
     @Environment(\.dismiss) private var dismiss
 
     @State private var engine = TriviaEngine(questions: [])
@@ -193,6 +196,11 @@ struct QuickPlayView: View {
         loadFailed = false
         markSeen(next)
         engine = TriviaEngine(questions: next)
+        quickPlayAd.roundStarted(
+            roundsCompleted: scores.totalRoundsCompleted,
+            canRequestAds: adConsent.canRequestAds,
+            hasRemovedAds: purchases.hasRemovedAds
+        )
     }
 
     private func markSeen(_ questions: [TriviaQuestion]) {
@@ -308,6 +316,9 @@ private struct QuickPlayResultView: View {
     @EnvironmentObject private var scores: ScoreStore
     @EnvironmentObject private var gameCenter: GameCenterManager
     @EnvironmentObject private var reviewPrompt: ReviewPrompt
+    @EnvironmentObject private var purchases: PurchaseStore
+    @EnvironmentObject private var adConsent: AdConsentManager
+    @EnvironmentObject private var quickPlayAd: QuickPlayAd
 
     let score: Int
     let total: Int
@@ -318,6 +329,9 @@ private struct QuickPlayResultView: View {
     let playAgain: () -> Void
     let finish: () -> Void
     @State private var saved = false
+    /// Decided as the result appears, before the rating request itself, so a
+    /// quick tap cannot get an ad and then the request on top of it.
+    @State private var reviewDue = false
 
     var body: some View {
         ScrollView {
@@ -347,13 +361,13 @@ private struct QuickPlayResultView: View {
             ShareResultButton(message: shareText, headline: shareHeadline, card: shareCard)
                 .font(.headline)
                 .padding(.bottom, 4)
-            Button("Play another mix") { playAgain() }
+            Button("Play another mix") { leave(playAgain) }
                 .font(.headline)
                 .foregroundStyle(.white)
                 .frame(maxWidth: .infinity)
                 .padding()
                 .background(AppTheme.gradient, in: RoundedRectangle(cornerRadius: 16))
-            Button("Back to categories") { finish() }
+            Button("Back to categories") { leave(finish) }
                 .font(.headline)
                 .padding(.bottom)
         }
@@ -377,6 +391,12 @@ private struct QuickPlayResultView: View {
                 ),
                 categories: categories
             )
+            reviewDue = reviewPrompt.shouldRequestReview(
+                score: score,
+                total: total,
+                roundsCompleted: scores.totalRoundsCompleted
+            )
+            quickPlayAd.roundFinished()
             Task {
                 await gameCenter.syncAchievements(
                     localProgress: AchievementCatalog.progress(using: scores)
@@ -389,6 +409,16 @@ private struct QuickPlayResultView: View {
             ])
             saved = true
         }
+    }
+
+    private func leave(_ action: @escaping () -> Void) {
+        quickPlayAd.leaveResult(
+            roundsCompleted: scores.totalRoundsCompleted,
+            canRequestAds: adConsent.canRequestAds,
+            hasRemovedAds: purchases.hasRemovedAds,
+            askedForReview: reviewDue,
+            action: action
+        )
     }
 
     private var ratio: Double { total == 0 ? 0 : Double(score) / Double(total) }

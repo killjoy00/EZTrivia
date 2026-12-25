@@ -42,6 +42,7 @@ Android is intentionally unchanged; these are the gaps to close there later.
 | --- | --- | --- |
 | Home banner | Anchored adaptive, takes no space until an ad loads | Fixed 320x50 |
 | Streak save | One missed Daily can be bridged once every 7 days, by a rewarded ad or free with Remove Ads. Off until a rewarded ad unit is configured | None |
+| Quick Play ad | Full-screen ad may follow a Quick Play result, within `QuickPlayAdPolicy`. Off until its ad unit is configured | None |
 | More games | Settings links to Ultimate Tic/Tac/Toe and Star/Run on the App Store | None |
 
 ## Category-label acceptance matrix

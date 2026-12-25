@@ -21,7 +21,7 @@ Reviewed against the signed [iOS build 36](https://github.com/killjoy00/EZTrivia
 
 No Product Personalization or Other Purposes disclosures are needed based on current code.
 
-**Streak saves (from 1.5):** an optional rewarded ad uses the same Google Mobile Ads SDK, consent state and data types as the banner, so no answer above changes. It is requested only when the player taps the offer, and only after the consent and tracking questions. The bridged day numbers sync through iCloud and are already covered by Gameplay Content.
+**Rewarded and full-screen ads (from 1.5):** the optional streak-save ad and the ad after some Quick Play rounds use the same Google Mobile Ads SDK, consent state and data types as the banner, so no answer above changes. Both are requested only after the consent and tracking questions, and the streak-save ad only when the player taps the offer. The bridged day numbers sync through iCloud and are already covered by Gameplay Content.
 
 **Device ID / tracking:** Google's SDK declares Device ID as linked and used for tracking. ATT authorization is requested after regional UMP consent and before Google Mobile Ads initializes. Apple users who decline ATT can still receive ads, but Google says IDFA is not sent in those requests.
 

@@ -35,6 +35,7 @@ enum AdUnit {
     static var banner: String? { value(for: "EZTriviaAdMobBannerID") }
     /// Also the on switch for streak saves: see `StreakSavePolicy.cost`.
     static var rewarded: String? { value(for: "EZTriviaAdMobRewardedID") }
+    static var interstitial: String? { value(for: "EZTriviaAdMobInterstitialID") }
 
     private static func value(for key: String) -> String? {
         guard let value = Bundle.main.object(forInfoDictionaryKey: key) as? String,
