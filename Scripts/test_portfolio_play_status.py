@@ -23,3 +23,4 @@ if __name__=="__main__":
     unittest.main()
 
 assert APPS["deep-trouble"] == "com.rsm.underpressure"
+assert APPS["pop-legends"] == "com.rsm.poplegends"
