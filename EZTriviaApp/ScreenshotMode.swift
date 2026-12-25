@@ -43,11 +43,14 @@ enum ScreenshotMode {
         case moreGames
         /// Home while a missed day can still be saved. Also a layout check only.
         case streakSave
+        /// The same Home with every ad placement live on Google's test units.
+        /// `AdTests` plays through it; not for the store listing.
+        case adFlow
 
         /// Screens that show earlier play, and so need a player who has some.
         var needsSamplePlayer: Bool {
             switch self {
-            case .dailyResult, .friendResult, .categories, .achievements, .streakSave: true
+            case .dailyResult, .friendResult, .categories, .achievements, .streakSave, .adFlow: true
             case .home, .difficulty, .question, .answered, .daily, .homeWithBanner, .moreGames: false
             }
         }
@@ -65,7 +68,7 @@ enum ScreenshotMode {
     }()
 
     /// Listing captures hide ads; layout-review captures need Google's test ad.
-    static var hidesAds: Bool { isActive && screen != .homeWithBanner }
+    static var hidesAds: Bool { isActive && screen != .homeWithBanner && screen != .adFlow }
 
     /// Nil whenever screenshot mode is off, so a single `guard let` covers
     /// both "not a capture run" and "no screen requested" at every call site.

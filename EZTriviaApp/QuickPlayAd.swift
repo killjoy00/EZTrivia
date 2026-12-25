@@ -37,7 +37,7 @@ final class QuickPlayAd: NSObject, ObservableObject {
     ) -> QuickPlayAdPolicy.Context {
         let lastShownAt = defaults.object(forKey: Keys.lastShownAt) as? Date
         return .init(
-            hasAdUnit: AdUnit.interstitial != nil && !ScreenshotMode.isActive,
+            hasAdUnit: AdUnit.interstitial != nil && !ScreenshotMode.hidesAds,
             canRequestAds: canRequestAds,
             hasRemovedAds: hasRemovedAds,
             roundsCompleted: roundsCompleted,
