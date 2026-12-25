@@ -38,6 +38,10 @@ final class AdTests: XCTestCase {
     }
 
     func testQuickPlayShowsOneAdAndThenHoldsBack() {
+        // On a cold simulator Google's SDK can take longer to answer than this
+        // test takes to play a round, and the app never makes a player wait.
+        // The Home banner arriving shows it is up.
+        XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 180), "Google's SDK never served the Home banner")
         playQuickPlay()
         app.buttons["Back to categories"].tap()
         XCTAssertTrue(waitForAd(orUntil: { self.isHome }), "No full-screen ad after the first due round")
@@ -75,7 +79,8 @@ final class AdTests: XCTestCase {
 
     // MARK: - Google's ad
 
-    /// Google labels its close control; the app has none of its own on these screens.
+    /// Google labels its close controls; the app has none of its own on these screens.
+    /// An ad can hold two, with the unused one disabled.
     private var closeButtons: XCUIElementQuery {
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'close'"))
     }
@@ -95,7 +100,7 @@ final class AdTests: XCTestCase {
     private func closeAd(until done: () -> Bool) {
         let deadline = Date().addingTimeInterval(60)
         while Date() < deadline, !done() {
-            if let button = closeButtons.allElementsBoundByIndex.first(where: { $0.isHittable }) { button.tap() }
+            if let button = closeButtons.allElementsBoundByIndex.first(where: { $0.isEnabled && $0.isHittable }) { button.tap() }
             Thread.sleep(forTimeInterval: 2)
         }
         if !done() { capture("ad would not close") }

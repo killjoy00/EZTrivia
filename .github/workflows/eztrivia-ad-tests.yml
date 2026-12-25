@@ -73,6 +73,10 @@ jobs:
           UDID: ${{ steps.sim.outputs.udid }}
         run: |
           set -euo pipefail
+          log="$RUNNER_TEMP/app.log"
+          xcrun simctl spawn "$UDID" log stream --level debug --style compact \
+            --predicate 'subsystem == "com.rsm.eztrivia"' > "$log" &
+          trap "kill $! 2>/dev/null; echo '--- app log'; cat '$log'" EXIT
           xcodebuild test -project UITests/AdTests.xcodeproj -scheme AdTests \
             -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/tests" \
             -resultBundlePath "$RUNNER_TEMP/ads.xcresult"
