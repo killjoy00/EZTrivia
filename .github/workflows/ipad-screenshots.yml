@@ -13,7 +13,7 @@ on:
       devices:
         description: "JSON array of simulator names to match"
         type: string
-        default: '["iPhone 17 Pro Max", "iPad Pro 13-inch"]'
+        default: '["Pro Max", "iPad Pro 13-inch"]'
 
 jobs:
   screenshots:
@@ -58,7 +58,8 @@ jobs:
                       print("slug=" + os.environ["WANTED"].lower().replace(" ", "-"))
                       print("matched " + device["name"], file=sys.stderr)
                       sys.exit(0)
-          sys.exit("no available simulator matching: " + wanted)
+          names = sorted({d["name"] for group in data.values() for d in group})
+          sys.exit("no available simulator matching: " + wanted + "; have: " + ", ".join(names))
           PY
 
       - name: Build for the simulator
