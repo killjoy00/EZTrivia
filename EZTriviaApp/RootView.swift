@@ -187,7 +187,9 @@ struct HomeView: View {
             .readableWidth(900)
         }
         .onAppear {
-            guard ScreenshotMode.screen == .categories else { return }
+            // An iPad already fits the grid without scrolling.
+            guard ScreenshotMode.screen == .categories,
+                  UIDevice.current.userInterfaceIdiom == .phone else { return }
             proxy.scrollTo(Self.categoriesAnchor, anchor: .top)
         }
         }

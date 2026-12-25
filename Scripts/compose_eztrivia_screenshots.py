@@ -64,7 +64,9 @@ def compose(capture, title, subtitle, colors):
     scale = (height - top - round(height * 0.025)) / height
     screen = capture.resize((round(width * scale), round(height * scale)), Image.Resampling.LANCZOS)
     mask = Image.new("L", screen.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, *screen.size), radius=round(width * 0.05), fill=255)
+    # An iPad puts the clock close to the corner, so its corners are tighter.
+    radius = 0.05 if height > width * 1.6 else 0.018
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, *screen.size), radius=round(width * radius), fill=255)
     canvas.paste(screen, ((width - screen.width) // 2, top), mask)
     return canvas
 
