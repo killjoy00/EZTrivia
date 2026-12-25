@@ -139,6 +139,8 @@ struct RootView: View {
                 break
             case .achievements:
                 selectedTab = .scores
+            case .moreGames:
+                selectedTab = .settings
             }
         }
         .task(id: gameCenter.isAuthenticated) {

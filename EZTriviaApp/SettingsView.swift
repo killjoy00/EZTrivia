@@ -37,7 +37,26 @@ final class AppSettings: ObservableObject {
     }
 }
 
+/// The developer's other games. Plain App Store links: nothing is measured, and
+/// no player data is used to choose or order them.
+private struct MoreGame: Identifiable {
+    let id: Int
+    let name: String
+    let summary: String
+
+    var url: URL { URL(string: "https://apps.apple.com/app/id\(id)")! }
+
+    // Pop Legends (6843517985) waits until its version 1.1 is public. Anyone
+    // who installs 1.0 keeps its paid content for free.
+    static let all = [
+        MoreGame(id: 6835609349, name: "Ultimate Tic/Tac/Toe", summary: "Nine-board logic and strategy"),
+        MoreGame(id: 6834231994, name: "Star/Run", summary: "Tactical space auto-shooter")
+    ]
+}
+
 struct SettingsView: View {
+    private static let moreGamesAnchor = "moreGames"
+
     /// Formatted through `DateFormatter` rather than composed by hand so a
     /// 24-hour locale shows 20:00 instead of an English "8 PM".
     private static func hourLabel(_ hour: Int) -> String {
@@ -59,6 +78,15 @@ struct SettingsView: View {
     @EnvironmentObject private var purchases: PurchaseStore
 
     var body: some View {
+        ScrollViewReader { proxy in
+            form.onAppear {
+                guard ScreenshotMode.screen == .moreGames else { return }
+                proxy.scrollTo(Self.moreGamesAnchor, anchor: .bottom)
+            }
+        }
+    }
+
+    private var form: some View {
         Form {
             Section {
                 Toggle("Auto-advance", isOn: $settings.autoAdvanceEnabled)
@@ -171,6 +199,22 @@ struct SettingsView: View {
             } footer: {
                 Text("Ratings help other players find the app.")
             }
+
+            Section("More games") {
+                ForEach(MoreGame.all) { game in
+                    Link(destination: game.url) {
+                        LabeledContent {
+                            Image(systemName: "arrow.up.right")
+                                .accessibilityHidden(true)
+                        } label: {
+                            Text(game.name)
+                            Text(game.summary)
+                        }
+                    }
+                    .accessibilityHint("Opens the App Store")
+                }
+            }
+            .id(Self.moreGamesAnchor)
         }
         .navigationTitle("Settings")
         // Opening Settings is the moment the player is looking for the

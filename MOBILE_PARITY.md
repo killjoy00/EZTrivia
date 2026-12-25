@@ -41,6 +41,7 @@ Android is intentionally unchanged; these are the gaps to close there later.
 | Surface | iOS | Android |
 | --- | --- | --- |
 | Home banner | Anchored adaptive, takes no space until an ad loads | Fixed 320x50 |
+| More games | Settings links to Ultimate Tic/Tac/Toe and Star/Run on the App Store | None |
 
 ## Category-label acceptance matrix
 
