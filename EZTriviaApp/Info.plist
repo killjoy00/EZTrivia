@@ -33,6 +33,8 @@
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>EZTriviaAdMobBannerID</key>
 	<string>$(ADMOB_BANNER_ID)</string>
+	<key>EZTriviaAdMobRewardedID</key>
+	<string>$(ADMOB_REWARDED_ID)</string>
 	<key>GADApplicationIdentifier</key>
 	<string>$(ADMOB_APP_ID)</string>
 	<key>NSUserTrackingUsageDescription</key>

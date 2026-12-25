@@ -33,6 +33,8 @@ struct AdBannerView: View {
 /// holds production ones, or nothing for a placement that is not live yet.
 enum AdUnit {
     static var banner: String? { value(for: "EZTriviaAdMobBannerID") }
+    /// Also the on switch for streak saves: see `StreakSavePolicy.cost`.
+    static var rewarded: String? { value(for: "EZTriviaAdMobRewardedID") }
 
     private static func value(for key: String) -> String? {
         guard let value = Bundle.main.object(forInfoDictionaryKey: key) as? String,

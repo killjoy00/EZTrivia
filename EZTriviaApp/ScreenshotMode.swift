@@ -41,11 +41,13 @@ enum ScreenshotMode {
         case homeWithBanner
         /// Settings, scrolled to More games. Also a layout check only.
         case moreGames
+        /// Home while a missed day can still be saved. Also a layout check only.
+        case streakSave
 
         /// Screens that show earlier play, and so need a player who has some.
         var needsSamplePlayer: Bool {
             switch self {
-            case .dailyResult, .friendResult, .categories, .achievements: true
+            case .dailyResult, .friendResult, .categories, .achievements, .streakSave: true
             case .home, .difficulty, .question, .answered, .daily, .homeWithBanner, .moreGames: false
             }
         }

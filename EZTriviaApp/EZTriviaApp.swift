@@ -10,6 +10,7 @@ struct EZTriviaApp: App {
     @StateObject private var streakReminder = StreakReminder()
     @StateObject private var reviewPrompt = ReviewPrompt()
     @StateObject private var purchases = PurchaseStore()
+    @StateObject private var rewardedAd = RewardedAdLoader()
 
     init() {
         Telemetry.configure()
@@ -26,6 +27,7 @@ struct EZTriviaApp: App {
                 .environmentObject(streakReminder)
                 .environmentObject(reviewPrompt)
                 .environmentObject(purchases)
+                .environmentObject(rewardedAd)
                 .task {
                     // Resolve the paid Remove Ads entitlement before initializing
                     // any advertising SDK or asking for advertising tracking.
@@ -46,7 +48,8 @@ struct EZTriviaApp: App {
                     guard phase == .active || phase == .background else { return }
                     Task {
                         await streakReminder.refresh(
-                            playedDays: Set(scores.dailyResults.keys)
+                            playedDays: Set(scores.dailyResults.keys),
+                            savedDays: scores.streakSaves.days
                         )
                     }
                 }

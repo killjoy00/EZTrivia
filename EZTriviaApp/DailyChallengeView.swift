@@ -150,7 +150,10 @@ struct DailyChallengeView: View {
         // Today is no longer at risk, so tonight's reminder has to go before it
         // fires at someone who has already played.
         Task {
-            await streakReminder.refresh(playedDays: Set(scores.dailyResults.keys))
+            await streakReminder.refresh(
+                playedDays: Set(scores.dailyResults.keys),
+                savedDays: scores.streakSaves.days
+            )
         }
         Telemetry.log("daily_complete", parameters: [
             "day": today,
