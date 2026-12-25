@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T14:20:34Z",
+  "checked_at": "2026-12-25T18:01:33Z",
   "run_id": "51798714156",
   "apps": {
     "ez-trivia": {
@@ -66,7 +66,7 @@
             {
               "state": "PUBLISHED",
               "codes": [
-                "17"
+                "18"
               ]
             }
           ]
@@ -75,15 +75,9 @@
           "result": "ok",
           "releases": [
             {
-              "state": "DRAFT",
-              "codes": [
-                "18"
-              ]
-            },
-            {
               "state": "PUBLISHED",
               "codes": [
-                "2"
+                "18"
               ]
             }
           ]
