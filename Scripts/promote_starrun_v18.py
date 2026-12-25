@@ -34,7 +34,7 @@ def digest(path):
     with path.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
 
-def candidate(bundles, internal, prod, expected_sha):
+def candidate(bundles, internal, prod, expected_sha, status="completed"):
     bundle = [b for b in bundles if int(b["versionCode"]) == VERSION]
     require(len(bundle) == 1, "Expected exactly one accepted build 18 bundle")
     require(bundle[0].get("sha256", "").lower() == expected_sha, "Signed artifact differs from Play bundle")
@@ -45,8 +45,8 @@ def candidate(bundles, internal, prod, expected_sha):
     require(len(prod_releases) == 1 and codes(prod_releases[0]) == [PREVIOUS] and prod_releases[0].get("status") == "completed",
             "Unexpected current Production release; refusing to overwrite")
     internal_releases = internal.get("releases", [])
-    matching = [r for r in internal_releases if codes(r) == [VERSION] and r.get("name") == NAME and r.get("status") == "draft"]
-    require(len(matching) == 1, "Expected exact build 18 internal draft with signed workflow provenance")
+    matching = [r for r in internal_releases if codes(r) == [VERSION] and r.get("name") == NAME and r.get("status") == status]
+    require(len(matching) == 1, "Expected exact signed internal build 18 in state " + status)
     require(max((c for r in internal_releases for c in codes(r)), default=0) == VERSION,
             "Newer internal release exists")
     require(max((int(b["versionCode"]) for b in bundles), default=0) == VERSION,
@@ -83,11 +83,12 @@ def api(token, path, method="GET", data=None):
             reasons = []
         raise RuntimeError(f"Play {method} HTTP {e.code}; reasons: {', '.join(reasons)}") from None
 
-def lifecycle(token):
-    result = api(token, "/tracks/production/releases")
+def lifecycle(token, track="production"):
+    require(track in {"internal", "production"}, "Unexpected track")
+    result = api(token, f"/tracks/{track}/releases")
     releases = []
     for release in result.get("releases", []):
-        if release.get("track") != "production":
+        if release.get("track") != track:
             continue
         version_codes = sorted(str(a["versionCode"]) for a in release.get("activeArtifacts", []))
         releases.append({"codes": version_codes, "state": release.get("releaseLifecycleState", "UNSPECIFIED")})
@@ -97,9 +98,10 @@ def self_test():
     sha = "a" * 64
     bundles = [{"versionCode": VERSION, "sha256": sha}]
     draft = {"name": NAME, "versionCodes": ["18"], "status": "draft"}
-    internal = {"releases": [draft]}
+    internal = {"releases": [dict(draft, status="completed")]}
     prod = {"releases": [{"versionCodes": ["17"], "status": "completed"}]}
-    require(candidate(bundles, internal, prod, sha) == draft, "happy path")
+    require(candidate(bundles, internal, prod, sha)["status"] == "completed", "happy path")
+    require(candidate(bundles, {"releases":[draft]}, prod, sha, "draft") == draft, "initial draft")
     require(candidate(bundles, internal, {"releases": [{"versionCodes": ["18"], "status": "completed"}]}, sha) is None, "idempotence")
     def reject(b, i, p, s):
         try:
@@ -107,6 +109,7 @@ def self_test():
         except RuntimeError:
             return
         raise AssertionError("invalid candidate accepted")
+    reject(bundles, {"releases":[draft]}, prod, sha)
     reject(bundles, internal, prod, "b" * 64)
     reject(bundles, internal, {"releases": [{"versionCodes": ["17"], "status": "halted"}]}, sha)
     reject(bundles, {"releases": []}, prod, sha)
