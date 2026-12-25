@@ -125,7 +125,7 @@ struct RootView: View {
             guard !didApplyScreenshotRoute, let screen = ScreenshotMode.screen else { return }
             didApplyScreenshotRoute = true
             switch screen {
-            case .home:
+            case .home, .homeWithBanner:
                 break
             case .difficulty:
                 playRouter.path.append(TriviaCategory.movies)

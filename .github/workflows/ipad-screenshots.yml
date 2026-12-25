@@ -14,12 +14,19 @@ on:
         description: "JSON array of simulator names to match"
         type: string
         default: '["Pro Max", "iPad Pro 13-inch"]'
+      set:
+        description: "listing = the six store images; review = layouts with test ads"
+        type: choice
+        options: [listing, review]
+        default: listing
 
 jobs:
   screenshots:
     runs-on: xcode-27
     strategy:
       fail-fast: false
+      # One at a time: a job left waiting too long for a Mac runner is cancelled.
+      max-parallel: 1
       matrix:
         device: ${{ fromJSON(inputs.devices) }}
     steps:
@@ -82,6 +89,7 @@ jobs:
           # and the AdMob test-ad placeholder, neither of which may appear in
           # a screenshot submitted to App Review.
           SCREENSHOT_FLAG: "-EZTriviaScreenshotMode"
+          CAPTURE_SET: ${{ inputs.set }}
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/shots"
@@ -114,12 +122,39 @@ jobs:
 
           # The six listing screens, in listing order. The first launch after
           # a boot is slow, so it gets longer to settle.
-          shoot 01-daily         daily         light 14
-          shoot 02-answered      answered
-          shoot 03-daily-result  dailyResult
-          shoot 04-friend        friendResult
-          shoot 05-categories    categories
-          shoot 06-achievements  achievements
+          if [ "$CAPTURE_SET" = review ]; then
+            # The test ad comes over the network, and a cold simulator is slow.
+            log="$RUNNER_TEMP/app.log"
+            xcrun simctl spawn "$UDID" log stream --level debug --style compact \
+              --predicate 'subsystem == "com.rsm.eztrivia"' >> "$log" &
+            trap "kill $! 2>/dev/null; cat '$log'" EXIT
+            sleep 5
+            missing_ad=""
+            for look in light dark; do
+              : > "$log"
+              shoot "01-home-banner-$look" homeWithBanner "$look" 5
+              for _ in $(seq 60); do
+                grep -q home_banner_loaded "$log" && break
+                sleep 2
+              done
+              grep home_banner "$log" || true
+              grep -q home_banner_loaded "$log" || missing_ad="$missing_ad $look"
+              sleep 4
+              xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/shots/01-home-banner-$look.png"
+            done
+          else
+            shoot 01-daily         daily         light 14
+            shoot 02-answered      answered
+            shoot 03-daily-result  dailyResult
+            shoot 04-friend        friendResult
+            shoot 05-categories    categories
+            shoot 06-achievements  achievements
+          fi
+
+          if [ -n "${missing_ad:-}" ]; then
+            echo "::error::No test ad loaded on Home in:$missing_ad"
+            exit 1
+          fi
 
           # Two identical PNGs mean a capture did not actually change state --
           # a route that silently fell back to home, or an appearance flip that
@@ -141,6 +176,7 @@ jobs:
           PY
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: screenshots-${{ steps.sim.outputs.slug }}
           path: ${{ runner.temp }}/shots/*.png
@@ -148,6 +184,7 @@ jobs:
 
   compose:
     name: Add captions
+    if: inputs.set != 'review'
     needs: screenshots
     runs-on: ubuntu-latest
     steps:

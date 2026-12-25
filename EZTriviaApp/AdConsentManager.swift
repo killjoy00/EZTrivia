@@ -24,6 +24,15 @@ final class AdConsentManager: ObservableObject {
         guard let appID = Bundle.main.object(forInfoDictionaryKey: "GADApplicationIdentifier") as? String,
               appID.hasPrefix("ca-app-pub-") else { return }
         didBeginConsentFlow = true
+        #if DEBUG
+        // A layout capture has nobody to answer the consent and tracking
+        // prompts. Debug builds only ever hold Google's test ad units.
+        if ScreenshotMode.isActive {
+            MobileAds.shared.start()
+            canRequestAds = true
+            return
+        }
+        #endif
         let parameters = RequestParameters()
         ConsentInformation.shared.requestConsentInfoUpdate(with: parameters) { [weak self] error in
             Task { @MainActor [weak self] in
