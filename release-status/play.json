@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T18:51:04Z",
-  "run_id": "51647296344",
+  "checked_at": "2026-12-25T14:20:34Z",
+  "run_id": "51798714156",
   "apps": {
     "ez-trivia": {
       "package": "com.rsm.eztrivia",
@@ -120,6 +120,33 @@
         "internal": {
           "result": "unavailable",
           "releases": []
+        }
+      }
+    },
+    "pop-legends": {
+      "package": "com.rsm.poplegends",
+      "tracks": {
+        "production": {
+          "result": "ok",
+          "releases": [
+            {
+              "state": "PUBLISHED",
+              "codes": [
+                "7"
+              ]
+            }
+          ]
+        },
+        "internal": {
+          "result": "ok",
+          "releases": [
+            {
+              "state": "PUBLISHED",
+              "codes": [
+                "8"
+              ]
+            }
+          ]
         }
       }
     }
