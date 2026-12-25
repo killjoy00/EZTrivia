@@ -1,0 +1,9 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "bundleID": "com.killjoy00.ultttt",
+  "version": "1.1",
+  "sha": "9124290a80e8715e1cde10b66c2431a3b6804f50",
+  "stage": "status",
+  "ownerApproved": true,
+  "note": "Read only. Reports the current App Store Connect listing, prices, builds and submissions."
+}

@@ -1,0 +1,176 @@
+name: Ultimate Tic Tac Toe 1.1 App Store release
+# Each stage runs only when an owner-approved request reaches main.
+on:
+  pull_request:
+    paths:
+      - "Scripts/*ultttt*.py"
+      - ".github/workflows/ultttt-release-v11.yml"
+      - ".github/ultttt-release-v11-request.json"
+  push:
+    branches: [main]
+    paths:
+      - ".github/ultttt-release-v11-request.json"
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ultttt-release-v11-${{ github.event_name }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      stage: ${{ steps.request.outputs.stage }}
+      sha: ${{ steps.request.outputs.sha }}
+      run: ${{ steps.request.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s Scripts -p 'test_ultttt_*_v11.py'
+      - id: request
+        run: |
+          set -euo pipefail
+          request=.github/ultttt-release-v11-request.json
+          if [ ! -f "$request" ]; then echo "No request yet"; exit 0; fi
+          stage="$(python3 Scripts/ultttt_release_v11.py check)"
+          {
+            echo "stage=$stage"
+            echo "sha=$(python3 -c "import json;print(json.load(open('$request'))['sha'])")"
+            echo "run=$(python3 -c "import json;print(json.load(open('$request')).get('screenshotsRun',''))")"
+          } >> "$GITHUB_OUTPUT"
+
+  capture:
+    name: Capture and compose ${{ matrix.device }} screenshots
+    needs: check
+    if: github.event_name == 'push' && needs.check.outputs.stage == 'screenshots'
+    runs-on: xcode-27
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - device: iphone
+            names: "iPhone 17 Pro Max,iPhone 16 Pro Max,iPhone 16 Plus,iPhone 15 Pro Max"
+          - device: ipad
+            names: "iPad Pro 13-inch (M5),iPad Pro 13-inch (M4),iPad Air 13-inch (M3),iPad Air 13-inch (M2)"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Ultttt
+          ref: ${{ needs.check.outputs.sha }}
+          persist-credentials: false
+      - name: Build the app
+        run: |
+          set -euo pipefail
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          swift tools/generate-app-icon.swift
+          xcodegen generate
+          xcodebuild build -project UltimateTTT.xcodeproj -scheme UltimateTTT -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/build.log" 2>&1 || {
+              tail -100 "$RUNNER_TEMP/build.log"; exit 1; }
+      - name: Capture the approved scenes
+        env:
+          DEVICE: ${{ matrix.device }}
+          NAMES: ${{ matrix.names }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, time
+          from pathlib import Path
+          def sim(*args, seconds=90, check=True):
+              return subprocess.run(["xcrun", "simctl", *args], check=check, timeout=seconds,
+                                    stdout=subprocess.PIPE, text=True).stdout
+          groups = json.loads(sim("list", "devices", "available", "-j"))["devices"]
+          devices = [d for group in groups.values() for d in group]
+          found = next((d for name in os.environ["NAMES"].split(",") for d in devices if d["name"] == name), None)
+          if not found:
+              raise SystemExit("No matching simulator: " + ", ".join(sorted({d["name"] for d in devices})))
+          udid = found["udid"]
+          print("Using", found["name"], flush=True)
+          sim("boot", udid, check=False)
+          sim("bootstatus", udid, "-b", seconds=400)
+          sim("status_bar", udid, "override", "--time", "9:41", "--batteryState", "charged", "--batteryLevel", "100",
+              "--wifiMode", "active", "--wifiBars", "3", check=False)
+          sim("ui", udid, "appearance", "light")
+          app = os.environ["RUNNER_TEMP"] + "/dd/Build/Products/Debug-iphonesimulator/UltimateTTT.app"
+          sim("install", udid, app, seconds=180)
+          scenes = [s["scene"] for s in json.load(open("docs/app-store/proposed-1.1.json"))["screenshots"]]
+          for locale in ("en-US", "en-GB"):
+              folder = Path(os.environ["RUNNER_TEMP"], "captures", locale, os.environ["DEVICE"])
+              folder.mkdir(parents=True)
+              for scene in scenes:
+                  sim("terminate", udid, "com.killjoy00.ultttt", check=False)
+                  sim("launch", udid, "com.killjoy00.ultttt", "-UltimateStoreScreenshot", scene,
+                      "-AppleLanguages", f"({locale})", "-AppleLocale", locale.replace("-", "_"))
+                  time.sleep(6)
+                  sim("io", udid, "screenshot", str(folder / f"{scene}.png"))
+                  print("Captured", locale, scene, flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: captures-${{ matrix.device }}
+          path: ${{ runner.temp }}/captures
+          if-no-files-found: error
+          retention-days: 30
+
+  compose:
+    needs: [check, capture]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Ultttt
+          ref: ${{ needs.check.outputs.sha }}
+          path: ultttt
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: captures-*
+          path: captures
+          merge-multiple: true
+      - run: |
+          python3 -m pip install --quiet pillow
+          python3 Scripts/ultttt_screenshots_v11.py captures screenshots ultttt/docs/app-store/proposed-1.1.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ultttt-v11-screenshots
+          path: screenshots
+          if-no-files-found: error
+          retention-days: 90
+
+  store:
+    name: App Store Connect ${{ needs.check.outputs.stage }}
+    needs: check
+    if: github.event_name == 'push' && contains(fromJSON('["status","draft","submit","price"]'), needs.check.outputs.stage)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: killjoy00/Ultttt
+          ref: ${{ needs.check.outputs.sha }}
+          path: ultttt
+          persist-credentials: false
+      - name: Use the exact reviewed screenshots
+        if: needs.check.outputs.stage == 'draft'
+        uses: actions/download-artifact@v4
+        with:
+          name: ultttt-v11-screenshots
+          path: screenshots
+          run-id: ${{ needs.check.outputs.run }}
+          github-token: ${{ github.token }}
+      - run: python3 -m pip install --quiet 'PyJWT[crypto]'
+      - env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 Scripts/ultttt_release_v11.py
