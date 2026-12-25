@@ -22,6 +22,7 @@ import urllib.error
 import jwt
 from PIL import Image
 
+from ultttt_identity import is_app_store_name
 API="https://api.appstoreconnect.apple.com/v1"
 EXPECTED_BUNDLE="com.killjoy00.ultttt"
 DISPLAY_TYPE="APP_IPHONE_67"
@@ -37,7 +38,7 @@ request=json.loads(Path(".github/ultttt-screenshots-request.json").read_text())
 assert request["repository"]=="killjoy00/Ultttt"
 assert re.fullmatch(r"[a-f0-9]{40}",request["sha"])
 assert request["bundleID"]==EXPECTED_BUNDLE
-assert request["appName"]=="Ultimate Tic/Tac/Toe"
+assert is_app_store_name(request["appName"])
 assert request["version"]=="1.0"
 mode=request["mode"]
 assert mode in ("inspect","apply")
@@ -90,7 +91,7 @@ def find_app():
     matches=page("apps?"+q)
     if len(matches)!=1:
         raise RuntimeError("Existing Ultimate Tic/Tac/Toe App Store Connect app record was not found; no uploads")
-    if fields(matches[0]).get("name")!="Ultimate Tic/Tac/Toe":
+    if not is_app_store_name(fields(matches[0]).get("name")):
         raise RuntimeError("Apple app name mismatch; refusing screenshot upload")
     return matches[0]
 app=find_app()

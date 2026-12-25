@@ -59,7 +59,8 @@ def repair(kind, record, expected):
     print("Verified updated", kind, list(changes))
 
 apps = rows("/apps", {"filter[bundleId]":BUNDLE,"limit":5})
-assert len(apps)==1 and apps[0]["id"]==APP_ID and apps[0]["attributes"]["name"]=="Ultimate Tic/Tac/Toe"
+from ultttt_identity import is_app_store_name
+assert len(apps)==1 and apps[0]["id"]==APP_ID and is_app_store_name(apps[0]["attributes"]["name"])
 print("Verified exact app", APP_ID, BUNDLE)
 # Do not replace a URL until the intended public page is accessible.
 urls_ok = True

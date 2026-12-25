@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 
 APP="6835609349"
 BUNDLE="com.killjoy00.ultttt"
+from ultttt_identity import is_app_store_name
 NAME="Ultimate Tic/Tac/Toe"
 CATEGORY="CREATIVE_ASSETS"
 TYPES={"PRODUCT_PAGE_HEADER_ASSET":(3840,1646), "APP_STORE_SEARCH_RESULTS_ASSET":(3840,2560)}
@@ -133,7 +134,7 @@ def main():
         if response.get("links",{}).get("next"):raise RuntimeError("Paginated result; refuse partial inventory")
         return response["data"]
     def data(path):return api("GET",path)["data"]
-    only(rows("/apps",{"filter[bundleId]":BUNDLE,"limit":5}),lambda x:x["id"]==APP and attrs(x).get("name")==NAME and attrs(x).get("bundleId")==BUNDLE,"exact app")
+    only(rows("/apps",{"filter[bundleId]":BUNDLE,"limit":5}),lambda x:x["id"]==APP and is_app_store_name(attrs(x).get("name")) and attrs(x).get("bundleId")==BUNDLE,"exact app")
     version=only(rows(f"/apps/{APP}/appStoreVersions",{"limit":50}),lambda x:attrs(x).get("platform")=="IOS" and attrs(x).get("versionString")=="1.0.1" and attrs(x).get("appStoreState")=="PREPARE_FOR_SUBMISSION","editable 1.0.1")
     loc=only(rows(f"/appStoreVersions/{version['id']}/appStoreVersionLocalizations",{"limit":50}),lambda x:attrs(x).get("locale")=="en-US","en-US draft")
     lid=data(f"/apps/{APP}/assetLibrary")["id"]

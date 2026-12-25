@@ -1,10 +1,5 @@
 name: Ultttt publish privacy, privacy choices and support links to Apple
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/ultttt-store-links.yml"
-      - "Scripts/ultttt_store_links.py"
   workflow_dispatch:
 permissions:
   contents: read

@@ -8,6 +8,7 @@ import re
 import sys
 import time
 
+from ultttt_identity import is_app_store_name
 REQUEST = Path(".github/ultttt-release-request.json")
 APP = "6835609349"
 BUNDLE = "com.killjoy00.ultttt"
@@ -132,7 +133,7 @@ def main():
             raise RuntimeError("Unexpected pagination; inspect before changing")
         return response["data"]
     app = one(rows("/apps", {"filter[bundleId]": BUNDLE, "limit": 5}),
-              lambda a: a["id"] == APP and attrs(a).get("bundleId") == BUNDLE and attrs(a).get("name") == NAME,
+              lambda a: a["id"] == APP and attrs(a).get("bundleId") == BUNDLE and is_app_store_name(attrs(a).get("name")),
               "Ultimate Tic/Tac/Toe app")
     draft, live = choose_versions(rows(f"/apps/{APP}/appStoreVersions", {"limit": 50}))
     info = one(rows(f"/apps/{APP}/appInfos", {"limit": 50}), lambda a: state(a) in EDITABLE,

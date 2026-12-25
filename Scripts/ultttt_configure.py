@@ -23,7 +23,8 @@ APP_BUNDLE = "com.killjoy00.ultttt"
 SOURCE = pathlib.Path("ultttt")
 LISTING = json.loads((SOURCE / "docs/app-store/en-US.json").read_text())
 assert LISTING["bundleID"] == APP_BUNDLE
-assert LISTING["appName"] == "Ultimate Tic/Tac/Toe"
+from ultttt_identity import is_app_store_name
+assert is_app_store_name(LISTING["appName"])
 ACHIEVEMENTS = [
     ("first_win", "First Win", 10, "Win your first game against the computer.", "Your first solo victory.", "1"),
     ("five_wins", "Five Wins", 20, "Win five games against the computer.", "Five solo wins.", "5"),

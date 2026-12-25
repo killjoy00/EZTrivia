@@ -1,9 +1,5 @@
 name: Upload Ultimate Tic/Tac/Toe Remove Ads IAP review screenshot
 on:
-  push:
-    branches: [main]
-    paths:
-      - "Scripts/ultttt_iap_review_image.py"
   workflow_dispatch:
 permissions:
   contents: read
