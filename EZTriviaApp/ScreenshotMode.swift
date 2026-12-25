@@ -39,12 +39,14 @@ enum ScreenshotMode {
         /// Home with Google's test banner, to check its layout. Not for the
         /// store listing.
         case homeWithBanner
+        /// Settings, scrolled to More games. Also a layout check only.
+        case moreGames
 
         /// Screens that show earlier play, and so need a player who has some.
         var needsSamplePlayer: Bool {
             switch self {
             case .dailyResult, .friendResult, .categories, .achievements: true
-            case .home, .difficulty, .question, .answered, .daily, .homeWithBanner: false
+            case .home, .difficulty, .question, .answered, .daily, .homeWithBanner, .moreGames: false
             }
         }
     }
