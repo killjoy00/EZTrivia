@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T14:20:28Z",
+  "checked_at": "2026-12-25T17:44:34Z",
   "run_id": "51798714176",
   "apps": {
     "ez-trivia": {
@@ -368,6 +368,14 @@
       "result": "ok",
       "builds": [
         {
+          "version": "1.6",
+          "build": "1046",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
+        {
           "version": "1.5",
           "build": "1045",
           "processing": "VALID",
@@ -594,14 +602,6 @@
         {
           "version": "0.9.0",
           "build": "1015",
-          "processing": "VALID",
-          "internal": "IN_BETA_TESTING",
-          "external": "READY_FOR_BETA_SUBMISSION",
-          "expired": false
-        },
-        {
-          "version": "0.8.3",
-          "build": "1014",
           "processing": "VALID",
           "internal": "IN_BETA_TESTING",
           "external": "READY_FOR_BETA_SUBMISSION",
