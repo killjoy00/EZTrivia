@@ -47,6 +47,10 @@ final class ReviewPrompt: ObservableObject {
         roundsCompleted: Int,
         now: Date = Date()
     ) -> Bool {
+        // The sample player used for captures qualifies, and the system sheet
+        // would land on top of the result being photographed.
+        guard !ScreenshotMode.isActive else { return false }
+
         var daysSinceLastPrompt: Int?
         if let last = defaults.object(forKey: Keys.lastPromptedAt) as? Date {
             daysSinceLastPrompt = Calendar.current.dateComponents([.day], from: last, to: now).day ?? 0
