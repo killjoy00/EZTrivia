@@ -9,7 +9,7 @@
 | Surface | Result | Evidence and qualification |
 | --- | --- | --- |
 | Category roster | Parity | Both model files define the same 16 wire names, titles, and subtitles; iOS home loops through `TriviaCategory.allCases`, Android through `TriviaCategory.entries`. |
-| Question content | Parity by design | iOS authors the question catalog; Android's generated asset is exported from the Swift bank. README describes 2,341 questions. Validate the generated catalog in CI. |
+| Question content | Parity by design | iOS authors the question catalog; Android's generated asset is exported from the Swift bank. README described 2,341 questions at the time of this audit; the catalog now holds 5,001. Validate the generated catalog in CI. |
 | Category rounds | Parity in core | Both have three difficulty tiers and a ten-question round with scoring, explanations and history. |
 | Quick Play | Parity in core, UI gap | Ten distinct categories and a 3 Easy / 4 Medium / 3 Hard progression. Android shows each question's category, iOS does not. |
 | Daily Challenge | Parity from Daily #252 onward, UI gap | Both use the frozen v2 seeded algorithm from September 9, 2026. Earlier iOS rounds intentionally retain the legacy algorithm. Android shows category per question; iOS does not. |

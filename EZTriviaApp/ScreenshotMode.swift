@@ -28,7 +28,26 @@ enum ScreenshotMode {
         /// `GameView` consults this.
         case answered
         case daily
+        /// Today's finished Daily. Never shows a rank: a simulator has no Game
+        /// Center account, and a made-up standing would misrepresent the game.
+        case dailyResult
+        /// A finished challenge that is ready to share.
+        case friendResult
+        /// Home, scrolled to the category grid.
+        case categories
+        case achievements
+
+        /// Screens that show earlier play, and so need a player who has some.
+        var needsSamplePlayer: Bool {
+            switch self {
+            case .dailyResult, .friendResult, .categories, .achievements: true
+            case .home, .difficulty, .question, .answered, .daily: false
+            }
+        }
     }
+
+    /// Fixed so the capture run and the sample player name the same challenge.
+    static let friendSeed: UInt64 = 20_261_225
 
     static let isActive: Bool = {
         #if DEBUG

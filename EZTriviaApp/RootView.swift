@@ -50,7 +50,13 @@ struct RootView: View {
                 .environmentObject(playRouter)
                 .tabItem { Label("Play", systemImage: "play.fill") }
                 .tag(AppTab.play)
-            NavigationStack { LeaderboardView() }
+            NavigationStack {
+                if ScreenshotMode.screen == .achievements {
+                    AchievementsView()
+                } else {
+                    LeaderboardView()
+                }
+            }
                 .tabItem { Label("Scores", systemImage: "trophy.fill") }
                 .tag(AppTab.scores)
             NavigationStack { SettingsView() }
@@ -125,8 +131,14 @@ struct RootView: View {
                 playRouter.path.append(TriviaCategory.movies)
             case .question, .answered:
                 playRouter.path.append(GameRoute(category: .science, difficulty: .medium))
-            case .daily:
+            case .daily, .dailyResult:
                 playRouter.path.append(DailyRoute())
+            case .friendResult:
+                playRouter.path.append(FriendChallengeRoute.play(seed: ScreenshotMode.friendSeed, invitation: nil))
+            case .categories:
+                break
+            case .achievements:
+                selectedTab = .scores
             }
         }
         .task(id: gameCenter.isAuthenticated) {
@@ -139,6 +151,8 @@ struct RootView: View {
 }
 
 struct HomeView: View {
+    private static let categoriesAnchor = "categories"
+
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     private var columns: [GridItem] {
@@ -151,6 +165,7 @@ struct HomeView: View {
     }
 
     var body: some View {
+        ScrollViewReader { proxy in
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 header
@@ -160,6 +175,7 @@ struct HomeView: View {
                 Text("Or choose a category to play")
                     .font(.title2.bold())
                     .accessibilityAddTraits(.isHeader)
+                    .id(Self.categoriesAnchor)
                 LazyVGrid(columns: columns, spacing: 12) {
                     ForEach(TriviaCategory.allCases) { category in
                         NavigationLink(value: category) { CategoryCard(category: category) }
@@ -169,6 +185,11 @@ struct HomeView: View {
             }
             .padding()
             .readableWidth(900)
+        }
+        .onAppear {
+            guard ScreenshotMode.screen == .categories else { return }
+            proxy.scrollTo(Self.categoriesAnchor, anchor: .top)
+        }
         }
         .background(AppTheme.background)
         // Pinned above the tab bar rather than left at the end of the

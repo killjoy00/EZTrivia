@@ -171,8 +171,63 @@ final class ScoreStore: ObservableObject {
         migrateAchievementFactsIfNeeded()
         persistLifetimeComponents()
         persistQuestionProgress()
+        #if DEBUG
+        // Before iCloud, and instead of it: a capture run must neither read a
+        // real player's progress nor publish the sample one.
+        if ScreenshotMode.isActive {
+            if ScreenshotMode.screen?.needsSamplePlayer == true { loadScreenshotSample() }
+            return
+        }
+        #endif
         startCloudSync()
     }
+
+    #if DEBUG
+    /// A plausible regular player, held in memory only.
+    ///
+    /// Every number on screen is still computed by the shipping code from these
+    /// results; nothing about ranks or other players is invented.
+    private func loadScreenshotSample() {
+        let today = DailyChallenge.day(for: Date())
+        let outcomes = [true, true, true, true, false, true, true, true, true, false]
+        func points(_ questions: [TriviaQuestion]) -> Int {
+            zip(questions, outcomes).reduce(0) { $0 + ($1.1 ? Scoring.points(for: $1.0) : 0) }
+        }
+        let score = outcomes.count { $0 }
+
+        dailyResults = Dictionary(uniqueKeysWithValues: ((today - 11)...today).map { day in
+            (day, DailyResult(
+                day: day,
+                score: score,
+                total: outcomes.count,
+                points: points(DailyChallenge.challenge(for: day).questions),
+                outcomes: outcomes
+            ))
+        })
+
+        let friendPoints = points(FriendChallenge.challenge(for: ScreenshotMode.friendSeed).questions)
+        let code = FriendChallengeCode(
+            seed: ScreenshotMode.friendSeed, targetScore: score, targetPoints: friendPoints
+        )
+        friendResultsByAttemptID = [code.attemptID: FriendChallengeResult(
+            code: code, score: score, total: outcomes.count, points: friendPoints,
+            outcomes: outcomes, createdChallenge: true
+        )]
+
+        entries = TriviaCategory.allCases.enumerated().flatMap { index, category in
+            zip(TriviaDifficulty.allCases, [10, 9, 7]).map { difficulty, best in
+                LeaderboardEntry(
+                    category: category, difficulty: difficulty,
+                    score: max(best - index % 3, 5), total: 10
+                )
+            }
+        }
+        playedCategoryRawValues = Set(TriviaCategory.allCases.map(\.rawValue))
+        perfectDifficultyRawValues = [TriviaDifficulty.easy.rawValue]
+        totalRoundsBaseline = entries.count + dailyResults.count + 1
+        rebuildRoundCounters()
+    }
+    #endif
 
     // MARK: - Lifetime points
 

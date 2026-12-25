@@ -111,12 +111,14 @@ jobs:
             echo "captured $1 ($2)"
           }
 
-          shoot 01-home       home       light 14
-          shoot 02-question   question
-          shoot 03-answered   answered
-          shoot 04-daily      daily
-          shoot 05-difficulty difficulty
-          shoot 06-home-dark  home       dark
+          # The six listing screens, in listing order. The first launch after
+          # a boot is slow, so it gets longer to settle.
+          shoot 01-daily         daily         light 14
+          shoot 02-answered      answered
+          shoot 03-daily-result  dailyResult
+          shoot 04-friend        friendResult
+          shoot 05-categories    categories
+          shoot 06-achievements  achievements
 
           # Two identical PNGs mean a capture did not actually change state --
           # a route that silently fell back to home, or an appearance flip that
@@ -141,4 +143,25 @@ jobs:
         with:
           name: screenshots-${{ steps.sim.outputs.slug }}
           path: ${{ runner.temp }}/shots/*.png
+          if-no-files-found: error
+
+  compose:
+    name: Add captions
+    needs: screenshots
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/captures
+      - name: Compose captioned listing images
+        run: |
+          sudo apt-get install -y -qq fonts-inter
+          python3 -m pip install --quiet --disable-pip-version-check Pillow
+          python3 Scripts/compose_eztrivia_screenshots.py \
+            "$RUNNER_TEMP/captures" "$RUNNER_TEMP/listing"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: listing-images
+          path: ${{ runner.temp }}/listing
           if-no-files-found: error

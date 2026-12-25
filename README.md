@@ -95,7 +95,7 @@ The target declares `com.apple.developer.ubiquity-kvstore-identifier`. The produ
 The banner implementation and identifiers are already present in source:
 
 - Debug app ID and banner ID use Google's official test values.
-- Release uses production app ID `ca-app-pub-3388571830343061~4987263013` and banner ID `ca-app-pub-3388571830343061/4408678515`.
+- Release uses production app ID `ca-app-pub-1217971050094766~8213692580` and banner ID `ca-app-pub-1217971050094766/8869132851`.
 - `AdConsentManager` completes the User Messaging Platform flow before `AdBannerView` requests an ad.
 - The banner is pinned above the tab bar on the Play home screen and disappears during gameplay.
 
