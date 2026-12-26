@@ -121,8 +121,8 @@ def us_prices(ident):
 def inspect():
     for version in versions()[:2]:
         text = english(f"/v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations")
-        print(attr(version)["versionString"], "keywords set:", bool(attr(text).get("keywords")),
-              "| promotional text set:", bool(attr(text).get("promotionalText")))
+        print(attr(version)["versionString"], "keywords:", attr(text).get("keywords"),
+              "| promotional text:", attr(text).get("promotionalText"))
         for group in get(f"/v1/appStoreVersionLocalizations/{text['id']}/appScreenshotSets", limit=50):
             shots = get(f"/v1/appScreenshotSets/{group['id']}/appScreenshots", limit=50)
             print("  ", attr(group).get("screenshotDisplayType"), len(shots))
