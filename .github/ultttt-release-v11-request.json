@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "version": "1.1",
-  "sha": "9124290a80e8715e1cde10b66c2431a3b6804f50",
-  "stage": "status",
+  "sha": "cf1862e346e1bfeb6d6f816cd7271bfa13b04eb5",
+  "stage": "screenshots",
   "ownerApproved": true,
-  "note": "Read only. Reports the current App Store Connect listing, prices, builds and submissions."
+  "note": "Captures and composes the approved iPhone and iPad store screenshots as an artifact for the owner to look at. Changes nothing in App Store Connect."
 }

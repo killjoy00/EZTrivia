@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "sha": "e721c4e9dba1beaff53b1c4e3c6574eb900f627e",
-  "version": "1.0.2",
+  "sha": "cf1862e346e1bfeb6d6f816cd7271bfa13b04eb5",
+  "version": "1.1",
   "target": "testflight",
-  "note": "Owner-authorized TestFlight-only retry of Remove Ads menu update. Apple rejected 1.0.1 build 100015 because that train is closed after approval; advance marketing version only, preserve source behavior and existing signing/build allocator. No App Review or public release."
+  "note": "Owner-approved internal TestFlight build of 1.1: rating prompt, sharing, challenge a friend, more games, full-screen ad between games, iPad support and the new name. No App Review or public release."
 }

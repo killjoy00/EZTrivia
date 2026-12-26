@@ -61,6 +61,7 @@ jobs:
           grep -Fq "MARKETING_VERSION: \"$RELEASE_VERSION\"" project.yml
           grep -Fq 'GADApplicationIdentifier: ca-app-pub-1217971050094766~9485110257' project.yml
           grep -Fq 'ca-app-pub-1217971050094766/6048216099' UltimateTTTApp/AdSupport.swift
+          grep -Fq 'ca-app-pub-1217971050094766/3075643796' UltimateTTTApp/AdSupport.swift
           python3 - <<'PY'
           import json
           r=json.load(open("docs/app-store/en-US.json"))
@@ -218,13 +219,14 @@ jobs:
           executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$plist")"
           test -f "$app/$executable"
           grep -aFq 'ca-app-pub-1217971050094766/6048216099' "$app/$executable"
+          grep -aFq 'ca-app-pub-1217971050094766/3075643796' "$app/$executable"
           if grep -aFq 'ca-app-pub-3940256099942544/2435281174' "$app/$executable"; then
             echo "::error::Sample banner found in signed Release executable"; exit 1
           fi
           if grep -aFq 'ca-app-pub-3940256099942544/4411468910' "$app/$executable"; then
             echo "::error::Sample full-screen ad found in signed Release executable"; exit 1
           fi
-          echo "Production iOS AdMob app ID and banner verified in signed archive."
+          echo "Production iOS AdMob app ID, banner and full-screen ad verified in signed archive."
           codesign --verify --deep --strict "$app"
           echo "Signed, pinned iOS archive identity verified."
 
