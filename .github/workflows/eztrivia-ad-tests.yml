@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       units:
-        description: "google = Google's sample units; production = our own Release units, which serve test ads on a simulator"
+        description: "google = Google's sample units; production = our own Release units, checked only for showing an ad"
         type: choice
         options: [google, production]
         default: google
@@ -85,6 +85,7 @@ jobs:
       - name: Play the ads
         env:
           UDID: ${{ steps.sim.outputs.udid }}
+          TEST_RUNNER_UNITS: ${{ inputs.units }}
         run: |
           set -euo pipefail
           log="$RUNNER_TEMP/app.log"

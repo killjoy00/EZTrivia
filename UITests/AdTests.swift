@@ -3,10 +3,16 @@ import XCTest
 /// Plays the two ad placements that a layout capture cannot reach, against an
 /// already installed Debug build and Google's live test ads.
 ///
+/// With `UNITS=production` the build carries our own Release units. Those serve
+/// real advertisers' ads in test mode, which each behave and close differently
+/// (some open an App Store page themselves), so each test ends once the unit
+/// has shown an ad. Google's predictable sample ads cover the rest.
+///
 /// Its own project, so nothing here can touch the app's targets or archive.
 @MainActor
 final class AdTests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.rsm.eztrivia")
+    private let usesOurUnits = ProcessInfo.processInfo.environment["UNITS"] == "production"
 
     override func setUp() async throws {
         continueAfterFailure = false
@@ -22,6 +28,7 @@ final class AdTests: XCTestCase {
         let alert = app.alerts["Streak save"]
         XCTAssertTrue(waitForAd(orUntil: { alert.exists }), "No rewarded ad appeared")
         capture("rewarded ad")
+        if usesOurUnits { return }
         // Closing before the reward is earned is a different, valid outcome.
         let granted = app.descendants(matching: .any)
             .matching(NSPredicate(format: "label CONTAINS[c] 'reward granted'")).firstMatch
@@ -46,6 +53,7 @@ final class AdTests: XCTestCase {
         app.buttons["Back to categories"].tap()
         XCTAssertTrue(waitForAd(orUntil: { self.isHome }), "No full-screen ad after the first due round")
         capture("full-screen ad")
+        if usesOurUnits { return }
         closeAd(until: { self.isHome })
         XCTAssertTrue(isHome, "Closing the ad did not return Home")
         capture("home after ad")
