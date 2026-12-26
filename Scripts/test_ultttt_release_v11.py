@@ -12,7 +12,7 @@ from test_ultttt_listing_v11 import LISTING
 release.SAMPLE_WAIT = 0
 REQUEST = {"repository": "killjoy00/Ultttt", "bundleID": release.BUNDLE, "version": "1.1", "sha": "a" * 40,
            "ownerApproved": True, "stage": "draft", "build": "100021", "screenshotsRun": "5"}
-SCENES = [{"scene": s, "title": s} for s in ("nearwin", "board")]
+SCENES = [{"scene": s, "title": s} for s in ("nearwin", "board", "tutorial")]
 FULL = {**LISTING, "whatsNew": "New", "screenshots": SCENES}
 PARENTS = {"appStoreVersionLocalizations": "appStoreVersion", "appInfoLocalizations": "appInfo",
            "appScreenshotSets": "appStoreVersionLocalization", "appScreenshots": "appScreenshotSet",
@@ -154,11 +154,13 @@ class ReleaseTests(unittest.TestCase):
         version = next(r for r in apple.t["appStoreVersions"] if r["attributes"]["versionString"] == "1.1")
         texts = apple.rows("appStoreVersionLocalizations", version["id"])
         self.assertEqual({t["attributes"]["locale"]: t["attributes"]["whatsNew"] for t in texts}, {"en-US": "New", "en-GB": "New"})
-        groups = [g for t in texts for g in apple.rows("appScreenshotSets", t["id"])]
+        groups = [(t["attributes"]["locale"], g) for t in texts for g in apple.rows("appScreenshotSets", t["id"])]
         self.assertEqual(len(groups), 4)
-        for group in groups:
+        for locale, group in groups:
+            full = (locale, group["attributes"]["screenshotDisplayType"]) == ("en-US", "APP_IPHONE_67")
             self.assertEqual([s["attributes"]["fileName"] for s in apple.rows("appScreenshots", group["id"])],
-                             ["ultttt-11-01-nearwin.png", "ultttt-11-02-board.png"])
+                             ["ultttt-11-01-nearwin.png", "ultttt-11-02-board.png"]
+                             + ["ultttt-11-03-tutorial.png"] * full)
         self.assertEqual(apple.build, "b1")
         self.assertTrue(apple.rows("gameCenterAppVersions", version["id"])[0]["attributes"]["enabled"])
         self.assertEqual(apple.rows("inAppPurchaseLocalizations")[0]["attributes"]["description"], release.IAP_DESCRIPTION)
@@ -167,7 +169,14 @@ class ReleaseTests(unittest.TestCase):
         apple.writes.clear()
         self.draft(apple)
         self.assertEqual(apple.writes, [])
-        self.assertEqual(len(self.puts), 8)
+        self.assertEqual(len(self.puts), 9)
+
+    def test_draft_stops_before_writing_when_a_picture_is_missing(self):
+        Path(self.images.name, "en-GB", "ipad", "ultttt-11-02-board.png").unlink()
+        apple = FakeApple()
+        with self.assertRaises(RuntimeError):
+            self.draft(apple)
+        self.assertEqual(apple.writes, [])
 
     def test_submit_sends_exactly_the_version_and_purchase(self):
         apple = FakeApple()

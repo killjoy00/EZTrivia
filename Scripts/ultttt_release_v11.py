@@ -26,6 +26,9 @@ IAP_DESCRIPTION = "Remove all ads forever with a one-time purchase."
 REQUEST = Path(".github/ultttt-release-v11-request.json")
 STAGES = ("status", "screenshots", "draft", "submit", "price")
 SETS = {"iphone": "APP_IPHONE_67", "ipad": "APP_IPAD_PRO_3GEN_129"}
+# The owner left the tutorial picture out here: half empty on iPad, US wording in the UK.
+LEFT_OUT = {(locale, device): {"tutorial"} for locale, device in
+            (("en-US", "ipad"), ("en-GB", "iphone"), ("en-GB", "ipad"))}
 BUSY = {"WAITING_FOR_REVIEW", "IN_REVIEW", "UNRESOLVED_ISSUES", "CANCELING", "COMPLETING"}
 IAP_DRAFT = {"PREPARE_FOR_SUBMISSION", "READY_FOR_REVIEW", "REJECTED", "DEVELOPER_REJECTED"}
 LIVE = {"READY_FOR_SALE", "READY_FOR_DISTRIBUTION"}
@@ -195,9 +198,11 @@ def purchase_draft(store, product):
 
 def make_draft(store, request, listing, images):
     listing_tool.check_listing(listing)
-    files = {(locale, device): sorted(Path(images, locale, device).glob("ultttt-11-*.png"))
+    files = {(locale, device): [Path(images, locale, device, f"ultttt-11-{i:02d}-{item['scene']}.png")
+                                for i, item in enumerate(listing["screenshots"], 1)
+                                if item["scene"] not in LEFT_OUT.get((locale, device), ())]
              for locale in listing_tool.LOCALES for device in SETS}
-    require(all(len(f) == len(listing["screenshots"]) for f in files.values()), "Missing screenshots")
+    require(all(f.is_file() for group in files.values() for f in group), "Missing screenshots")
     build = store.build(request["build"])
     rows = store.versions()
     live = one(rows, lambda v: state(v) in LIVE, "live version")
