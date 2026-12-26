@@ -198,6 +198,23 @@ def set_screenshots(store, text, device, files):
     print("VERIFIED screenshots", attrs(text)["locale"], SETS[device], len(order), flush=True)
 
 
+def check_links(store, version):
+    """Apple adds an empty text entry for a new language, so copy the US links into it."""
+    base = f"/v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations"
+    source = attrs(one(store.get(base, limit=50), lambda t: attrs(t)["locale"] == "en-US", "en-US text"))
+    links = {k: source[k] for k in ("supportUrl", "marketingUrl") if source.get(k)}
+    require("supportUrl" in links, "The en-US text has no support link")
+    for text in store.get(base, limit=50):
+        missing = {k: v for k, v in links.items() if not attrs(text).get(k)}
+        if missing:
+            store.change("appStoreVersionLocalizations", text["id"], missing)
+    info = one(store.get(f"/v1/apps/{APP}/appInfos", limit=50), lambda i: state(i) in EDITABLE, "editable app information")
+    names = store.get(f"/v1/appInfos/{info['id']}/appInfoLocalizations", limit=50)
+    require({attrs(n)["locale"] for n in names} >= set(listing_tool.LOCALES), "A language is missing")
+    require(all(attrs(n).get("privacyPolicyUrl") for n in names), "A language has no privacy policy link")
+    print("VERIFIED support and privacy links", sorted(attrs(n)["locale"] for n in names), links, flush=True)
+
+
 def purchase_draft(store, product):
     base = f"/v2/inAppPurchases/{product['id']}/versions"
     return next((v for v in store.get(base, limit=20) if attrs(v).get("state") in IAP_DRAFT), None)
@@ -233,6 +250,7 @@ def make_draft(store, request, listing, images):
         store.apple("PATCH", where, link("builds", build["id"]))
     require((store.get(where) or {}).get("id") == build["id"], "The build was not attached")
     print("VERIFIED build", request["build"], flush=True)
+    check_links(store, version)
 
     # Game Center must stay on for the new version, as it is on the live one.
     def game_center(ident):
@@ -277,6 +295,7 @@ def submit(store, request):
     build = store.build(request["build"])
     require((store.get(f"/v1/appStoreVersions/{version['id']}/relationships/build") or {}).get("id") == build["id"],
             "The approved build is not attached")
+    check_links(store, version)
     sale = purchase_draft(store, store.product())
     require(sale, "The new Remove Ads text is not ready")
     rows = store.get(f"/v1/apps/{APP}/reviewSubmissions", **{"filter[platform]": "IOS", "limit": 50})

@@ -31,7 +31,7 @@ class FakeApple:
             self.add("appStoreVersions", {"platform": "IOS", "versionString": old, "appStoreState": "READY_FOR_SALE"})
         self.add("gameCenterAppVersions", {"enabled": True}, "live")
         self.add("appInfos", {"state": "PREPARE_FOR_SUBMISSION"}, ident="info")
-        self.add("appInfoLocalizations", {"locale": "en-US", "name": "Ultimate Tic/Tac/Toe"}, "info")
+        self.add("appInfoLocalizations", {"locale": "en-US", "name": "Ultimate Tic/Tac/Toe", "privacyPolicyUrl": "p"}, "info")
         self.add("inAppPurchasesV2", {"productId": release.SKU, "state": "APPROVED"}, ident="iap")
         self.add("inAppPurchaseVersions", {"state": "APPROVED"}, "iap")
         self.add("builds", {"version": "100021", "processingState": "VALID", "expired": False}, ident="b1")
@@ -97,6 +97,9 @@ class FakeApple:
                 text = self.add("appStoreVersionLocalizations", {"locale": "en-US", "supportUrl": "s"}, row["id"])
                 group = self.add("appScreenshotSets", {"screenshotDisplayType": "APP_IPHONE_67"}, text["id"])
                 self.add("appScreenshots", {"fileName": "old.png", "sourceFileChecksum": "x"}, group["id"])
+            if data["type"] == "appInfoLocalizations":  # Apple adds an empty text entry for a new language.
+                version = next(v for v in self.t["appStoreVersions"] if v["attributes"]["versionString"] == "1.1")
+                self.add("appStoreVersionLocalizations", {"locale": attributes["locale"]}, version["id"])
             return {"data": copy.deepcopy(row)}
         if method == "DELETE":
             self.t[p[0]] = [r for r in self.t[p[0]] if r["id"] != p[1]]
@@ -187,10 +190,22 @@ class ReleaseTests(unittest.TestCase):
         self.draft(apple)
         release.submit(self.store(apple), REQUEST)
         self.assertEqual(len(apple.t["reviewSubmissionItems"]), 2)
+        links = {t["attributes"]["locale"]: t["attributes"].get("supportUrl")
+                 for t in apple.t["appStoreVersionLocalizations"]}
+        self.assertEqual(links, {"en-US": "s", "en-GB": "s"})
         self.assertEqual(apple.t["reviewSubmissions"][0]["attributes"]["state"], "WAITING_FOR_REVIEW")
         with self.assertRaises(RuntimeError):
             release.submit(self.store(apple), REQUEST)
         self.assertEqual(len(apple.t["reviewSubmissions"]), 1)
+
+    def test_nothing_is_submitted_without_a_support_link(self):
+        apple = FakeApple()
+        self.draft(apple)
+        for text in apple.t["appStoreVersionLocalizations"]:
+            text["attributes"].pop("supportUrl", None)
+        with self.assertRaises(RuntimeError):
+            release.submit(self.store(apple), REQUEST)
+        self.assertNotIn("reviewSubmissions", apple.t)
 
     def test_price_waits_for_the_live_version(self):
         early = FakeApple()
