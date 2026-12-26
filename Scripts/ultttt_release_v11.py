@@ -49,6 +49,13 @@ def check_request(r):
         require(re.fullmatch(r"\d+", r.get("screenshotsRun", "")), "Name the reviewed screenshot run")
 
 
+def newest_live(rows):
+    """Apple keeps every released version READY_FOR_SALE; the highest number is the live one."""
+    released = [v for v in rows if state(v) in LIVE]
+    require(released, "No released version")
+    return max(released, key=lambda v: [int(n) for n in attrs(v)["versionString"].split(".")])
+
+
 class Store:
     def __init__(self, apple, put=None):
         self.apple, self.put = apple, put or put_bytes
@@ -205,7 +212,7 @@ def make_draft(store, request, listing, images):
     require(all(f.is_file() for group in files.values() for f in group), "Missing screenshots")
     build = store.build(request["build"])
     rows = store.versions()
-    live = one(rows, lambda v: state(v) in LIVE, "live version")
+    live = newest_live(rows)
     if not any(attrs(v)["versionString"] == VERSION for v in rows):
         store.write("POST", "/v1/appStoreVersions", "appStoreVersions",
                     {"platform": "IOS", "versionString": VERSION, "releaseType": "AFTER_APPROVAL"},
@@ -298,7 +305,7 @@ def submit(store, request):
 
 
 def set_price(store):
-    live = one(store.versions(), lambda v: state(v) in LIVE, "live version")
+    live = newest_live(store.versions())
     require(attrs(live)["versionString"] == VERSION, "The price changes only once 1.1 is live")
     product = store.product()["id"]
     before = store.prices(product)

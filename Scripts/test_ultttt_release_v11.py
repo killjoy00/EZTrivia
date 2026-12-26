@@ -27,6 +27,8 @@ class FakeApple:
         self.t, self.n, self.writes, self.build, self.price = {}, 0, [], None, "1.99"
         self.add("apps", {"bundleId": release.BUNDLE, "name": "Ultimate Tic/Tac/Toe"}, ident=release.APP)
         self.add("appStoreVersions", {"platform": "IOS", "versionString": live, "appStoreState": "READY_FOR_SALE"}, ident="live")
+        for old in ("1.0.1", "1.0"):  # Apple keeps every released version READY_FOR_SALE.
+            self.add("appStoreVersions", {"platform": "IOS", "versionString": old, "appStoreState": "READY_FOR_SALE"})
         self.add("gameCenterAppVersions", {"enabled": True}, "live")
         self.add("appInfos", {"state": "PREPARE_FOR_SUBMISSION"}, ident="info")
         self.add("appInfoLocalizations", {"locale": "en-US", "name": "Ultimate Tic/Tac/Toe"}, "info")
