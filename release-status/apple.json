@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T14:45:55Z",
-  "run_id": "51963193412",
+  "checked_at": "2026-12-26T17:37:35Z",
+  "run_id": "51983686566",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -361,6 +361,10 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.1",
+          "state": "WAITING_FOR_REVIEW"
+        },
         {
           "version": "1.0.2",
           "state": "READY_FOR_DISTRIBUTION"
