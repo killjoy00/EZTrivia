@@ -25,7 +25,7 @@ REQUEST = Path(".github/eztrivia-ios-store.json")
 EDITABLE = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED", "INVALID_BINARY"}
 BUSY = {"WAITING_FOR_REVIEW", "IN_REVIEW", "UNRESOLVED_ISSUES", "CANCELING", "COMPLETING"}
 SENT = {"WAITING_FOR_REVIEW", "IN_REVIEW"}
-LIMITS = {"keywords": 100, "name": 30, "subtitle": 30, "description": 4000, "whatsNew": 4000}
+LIMITS = {"keywords": 100, "promotionalText": 170, "name": 30, "subtitle": 30, "description": 4000, "whatsNew": 4000}
 # App Store display type: the folder of captioned captures that fills it.
 IMAGES = {"APP_IPHONE_67": "screenshots-pro-max", "APP_IPAD_PRO_3GEN_129": "screenshots-ipad-pro-13-inch"}
 IMAGE_COUNT = 6
@@ -237,7 +237,7 @@ def submit(request):
 
     change("appInfoLocalizations", info["id"], {k: request[k] for k in ("name", "subtitle")})
     change("appStoreVersionLocalizations", text["id"],
-           {"description": request["description"], "whatsNew": request["whatsNew"], "keywords": request["keywords"]})
+           {k: request[k] for k in ("description", "whatsNew", "keywords", "promotionalText")})
     replace_images(text["id"], files)
     where = f"/v1/appStoreVersions/{version}/relationships/build"
     if (get(where) or {}).get("id") != builds[0]["id"]:

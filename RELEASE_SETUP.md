@@ -234,15 +234,15 @@ Debug builds deliberately use Google's official test IDs so development cannot g
 
 ### Streak-save and Quick Play ad units
 
-`ADMOB_REWARDED_ID` is empty in Release, which switches streak saves off for
-everyone, Remove Ads owners included. To turn them on:
+The Release values of `ADMOB_REWARDED_ID` (a **Rewarded** unit) and
+`ADMOB_INTERSTITIAL_ID` (an **Interstitial** unit) in `project.pbxproj` come from
+the iOS app with the App ID above. A test rejects Google's test IDs and IDs from
+any other account. An empty value switches that placement off for everyone;
+for streak saves that includes Remove Ads owners.
 
-1. In AdMob, open the iOS app with the App ID above and create a **Rewarded** ad unit.
-2. Put its ID in the Release value of `ADMOB_REWARDED_ID` in `project.pbxproj`. A test rejects Google's test IDs and IDs from any other account.
-
-`ADMOB_INTERSTITIAL_ID` works the same way for the full-screen ad after Quick
-Play: create an **Interstitial** unit and set its ID. `QuickPlayAdPolicy` limits
-how often it can appear.
+To check both units without a device, run the **Ad tests** workflow with `units`
+set to `production`. Google treats every simulator as a test device, so it serves
+test ads from the real units.
 
 `AdConsentManager` first runs Google's User Messaging Platform flow for the
 published European and US consent messages. If Apple tracking permission is

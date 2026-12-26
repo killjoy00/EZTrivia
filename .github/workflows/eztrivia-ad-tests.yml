@@ -6,6 +6,12 @@ name: Ad tests
 
 on:
   workflow_dispatch:
+    inputs:
+      units:
+        description: "google = Google's sample units; production = our own Release units, which serve test ads on a simulator"
+        type: choice
+        options: [google, production]
+        default: google
   pull_request:
     paths:
       - UITests/**
@@ -59,12 +65,20 @@ jobs:
       - name: Build and install the app
         env:
           UDID: ${{ steps.sim.outputs.udid }}
+          UNITS: ${{ inputs.units }}
         run: |
           set -euo pipefail
+          ids=()
+          if [ "$UNITS" = production ]; then
+            while read -r id; do ids+=("$id"); done < <(
+              grep 'name = Release;' EZTrivia.xcodeproj/project.pbxproj | grep -oE 'ADMOB_[A-Z_]+ = "[^"]*"' | sed 's/ = "/=/; s/"$//')
+            printf '%s\n' "${ids[@]}"
+            [ "${#ids[@]}" = 4 ] || { echo "::error::Expected four Release AdMob IDs"; exit 1; }
+          fi
           xcrun simctl boot "$UDID" || true
           xcodebuild build -quiet -project EZTrivia.xcodeproj -scheme EZTrivia \
             -configuration Debug -destination "id=$UDID" \
-            -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO
+            -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO ${ids[@]+"${ids[@]}"}
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/EZTrivia.app"
 
