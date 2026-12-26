@@ -3,7 +3,9 @@
   "bundleID": "com.killjoy00.ultttt",
   "version": "1.1",
   "sha": "cf1862e346e1bfeb6d6f816cd7271bfa13b04eb5",
-  "stage": "screenshots",
+  "stage": "draft",
   "ownerApproved": true,
-  "note": "Captures and composes the approved iPhone and iPad store screenshots as an artifact for the owner to look at. Changes nothing in App Store Connect."
+  "build": "100017",
+  "screenshotsRun": "51939534100",
+  "note": "Owner approved on 2026-12-26 after seeing the pictures from this run. Creates the 1.1 draft with the approved listing, pictures, build and Remove Ads text. Does not submit, release or change a price."
 }
