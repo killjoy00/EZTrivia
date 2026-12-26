@@ -1,0 +1,61 @@
+name: Pop Legends Android 1.0 production
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/poplegends-code8-production.yml'
+      - 'Scripts/poplegends_production_v8.py'
+      - 'Scripts/test_production_poplegends.py'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/poplegends-code8-production.yml']
+  # Run by hand to read the production state. Changes nothing.
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: poplegends-android-first-bundle
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install --quiet requests
+          python3 -m unittest discover -s Scripts -p 'test_production_poplegends.py'
+          python3 Scripts/poplegends_production_v8.py check
+  play:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet requests
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Update the Data safety answers
+        if: github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_production_v8.py safety
+      - name: Release 1.0 and update the description
+        if: github.event_name == 'push'
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_production_v8.py release
+      - name: Read the production state
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: python3 Scripts/poplegends_production_v8.py audit
