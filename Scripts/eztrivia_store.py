@@ -6,9 +6,7 @@ The request file names one mode:
   submit   saves the approved listing, screenshots and build, then sends the version to review.
   release  makes the approved version public, then sets the approved Remove Ads price.
 
-Keywords are not public on the App Store, so they come from the EZTRIVIA_KEYWORDS secret
-and are never printed. Privacy answers, age rating, review contact and app availability
-are left as they are.
+Privacy answers, age rating, review contact and app availability are left as they are.
 """
 import hashlib
 import json
@@ -27,7 +25,7 @@ REQUEST = Path(".github/eztrivia-ios-store.json")
 EDITABLE = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED", "INVALID_BINARY"}
 BUSY = {"WAITING_FOR_REVIEW", "IN_REVIEW", "UNRESOLVED_ISSUES", "CANCELING", "COMPLETING"}
 SENT = {"WAITING_FOR_REVIEW", "IN_REVIEW"}
-LIMITS = {"name": 30, "subtitle": 30, "description": 4000, "whatsNew": 4000}
+LIMITS = {"keywords": 100, "name": 30, "subtitle": 30, "description": 4000, "whatsNew": 4000}
 # App Store display type: the folder of captioned captures that fills it.
 IMAGES = {"APP_IPHONE_67": "screenshots-pro-max", "APP_IPAD_PRO_3GEN_129": "screenshots-ipad-pro-13-inch"}
 IMAGE_COUNT = 6
@@ -123,8 +121,8 @@ def us_prices(ident):
 def inspect():
     for version in versions()[:2]:
         text = english(f"/v1/appStoreVersions/{version['id']}/appStoreVersionLocalizations")
-        print(attr(version)["versionString"], "keywords set:", bool(attr(text).get("keywords")),
-              "| promotional text set:", bool(attr(text).get("promotionalText")))
+        print(attr(version)["versionString"], "keywords:", attr(text).get("keywords"),
+              "| promotional text:", attr(text).get("promotionalText"))
         for group in get(f"/v1/appStoreVersionLocalizations/{text['id']}/appScreenshotSets", limit=50):
             shots = get(f"/v1/appScreenshotSets/{group['id']}/appScreenshots", limit=50)
             print("  ", attr(group).get("screenshotDisplayType"), len(shots))
@@ -204,8 +202,6 @@ def replace_images(text, files_by_kind):
 
 
 def submit(request):
-    keywords = os.environ.get("EZTRIVIA_KEYWORDS", "").strip()
-    require(0 < len(keywords) <= 100, "Add the EZTRIVIA_KEYWORDS repository secret (100 characters or fewer)")
     files = images()
     found = versions()
     open_versions = [v for v in found if attr(v).get("appStoreState") in EDITABLE]
@@ -241,7 +237,7 @@ def submit(request):
 
     change("appInfoLocalizations", info["id"], {k: request[k] for k in ("name", "subtitle")})
     change("appStoreVersionLocalizations", text["id"],
-           {"description": request["description"], "whatsNew": request["whatsNew"], "keywords": keywords})
+           {"description": request["description"], "whatsNew": request["whatsNew"], "keywords": request["keywords"]})
     replace_images(text["id"], files)
     where = f"/v1/appStoreVersions/{version}/relationships/build"
     if (get(where) or {}).get("id") != builds[0]["id"]:
