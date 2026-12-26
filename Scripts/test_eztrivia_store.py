@@ -129,6 +129,7 @@ class Store(unittest.TestCase):
         self.assertEqual(apple.versions["V"]["releaseType"], "MANUAL")
         self.assertEqual(apple.records["/v1/appInfoLocalizations/N"]["subtitle"], REQUEST["subtitle"])
         self.assertEqual(apple.records["/v1/appStoreVersionLocalizations/T"]["keywords"], REQUEST["keywords"])
+        self.assertIn("eighteen", apple.records["/v1/appStoreVersionLocalizations/T"]["promotionalText"])
         self.assertEqual(apple.groups["APP_IPHONE_67"], [f"new{i}" for i in range(1, 7)])
         self.assertEqual(len(apple.groups["APP_IPAD_PRO_3GEN_129"]), 6)
         self.assertEqual((apple.attached, apple.items), ("B", ["V"]))

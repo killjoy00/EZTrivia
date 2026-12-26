@@ -2,8 +2,8 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "accessibility-practice-friend-handoff-20261211",
+  "releaseReason": "streak-save-ads-more-games-20261226",
   "audit": "QuestionReview.csv",
-  "description": "Accessible answer reveals, session-local missed-answer practice, and improved Friend Challenge invitations. Reviewed iOS source f4013384; TestFlight only.",
-  "version": "1.4.2"
+  "description": "Streak save, a limited full-screen ad after Quick Play, an adaptive Home banner and links to our other games, on top of everything in 1.4.2. TestFlight only.",
+  "version": "1.5.0"
 }
