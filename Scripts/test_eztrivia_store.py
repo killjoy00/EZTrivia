@@ -10,7 +10,6 @@ from unittest.mock import patch
 import eztrivia_store as game
 
 REQUEST = {**json.loads(game.REQUEST.read_text()), "build": "42", "mode": "submit"}
-KEYWORDS = "one,two"
 
 
 class Apple:
@@ -115,10 +114,10 @@ class Store(unittest.TestCase):
                 (Path(folder.name) / name / f"0{i}.png").write_bytes(f"{name}{i}".encode())
         self.source = folder.name
 
-    def run_mode(self, action, apple, request=REQUEST, keywords=KEYWORDS):
+    def run_mode(self, action, apple, request=REQUEST):
         out = io.StringIO()
         with patch.object(game.store, "apple", apple), patch.object(game.time, "sleep"), contextlib.redirect_stdout(out), \
-                patch.dict(os.environ, {"SCREENSHOT_SOURCE": self.source, "EZTRIVIA_KEYWORDS": keywords}):
+                patch.dict(os.environ, {"SCREENSHOT_SOURCE": self.source}):
             action(request)
         return out.getvalue()
 
@@ -126,11 +125,10 @@ class Store(unittest.TestCase):
         apple = Apple()
         printed = self.run_mode(game.submit, apple)
         self.assertIn("submitted: WAITING_FOR_REVIEW", printed)
-        self.assertNotIn(KEYWORDS, printed)
         self.assertEqual(apple.versions["V"]["versionString"], "1.5.0")
         self.assertEqual(apple.versions["V"]["releaseType"], "MANUAL")
         self.assertEqual(apple.records["/v1/appInfoLocalizations/N"]["subtitle"], REQUEST["subtitle"])
-        self.assertEqual(apple.records["/v1/appStoreVersionLocalizations/T"]["keywords"], KEYWORDS)
+        self.assertEqual(apple.records["/v1/appStoreVersionLocalizations/T"]["keywords"], REQUEST["keywords"])
         self.assertEqual(apple.groups["APP_IPHONE_67"], [f"new{i}" for i in range(1, 7)])
         self.assertEqual(len(apple.groups["APP_IPAD_PRO_3GEN_129"]), 6)
         self.assertEqual((apple.attached, apple.items), ("B", ["V"]))
@@ -149,10 +147,12 @@ class Store(unittest.TestCase):
             with self.subTest(name), self.assertRaises(SystemExit):
                 self.run_mode(game.submit, apple)
             self.assertEqual(apple.writes, [])
-        apple = Apple()
-        with self.assertRaisesRegex(SystemExit, "EZTRIVIA_KEYWORDS"):
-            self.run_mode(game.submit, apple, keywords="")
-        self.assertEqual(apple.writes, [])
+
+    def test_refuses_missing_or_overlong_keywords(self):
+        game.check_request(REQUEST)
+        for keywords in ("", "a" * 101):
+            with self.subTest(keywords), self.assertRaisesRegex(SystemExit, "keywords"):
+                game.check_request({**REQUEST, "keywords": keywords})
 
     def test_does_not_submit_when_an_image_fails(self):
         apple = Apple()

@@ -57,6 +57,5 @@ jobs:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-          EZTRIVIA_KEYWORDS: ${{ secrets.EZTRIVIA_KEYWORDS }}
           SCREENSHOT_SOURCE: ${{ runner.temp }}/listing
         run: python3 Scripts/eztrivia_store.py
