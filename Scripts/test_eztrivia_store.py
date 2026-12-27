@@ -46,7 +46,7 @@ class Apple:
             game.APP: lambda: one("A", bundleId=game.BUNDLE),
             "appStoreVersions": lambda: [one(i, **a) for i, a in self.versions.items()],
             "builds": lambda: [one("B", processingState=self.build_state, expired=False)],
-            "preReleaseVersion": lambda: one("R", version="1.5.0"),
+            "preReleaseVersion": lambda: one("R", version=REQUEST["version"]),
             "reviewSubmissions": lambda: [one("S", state=self.submission)] if self.submission else [],
             "S": lambda: one("S", state=self.submission),
             "appStoreVersionLocalizations": lambda: [one("T", locale="en-US")],
@@ -125,7 +125,7 @@ class Store(unittest.TestCase):
         apple = Apple()
         printed = self.run_mode(game.submit, apple)
         self.assertIn("submitted: WAITING_FOR_REVIEW", printed)
-        self.assertEqual(apple.versions["V"]["versionString"], "1.5.0")
+        self.assertEqual(apple.versions["V"]["versionString"], REQUEST["version"])
         self.assertEqual(apple.versions["V"]["releaseType"], "MANUAL")
         self.assertEqual(apple.records["/v1/appInfoLocalizations/N"]["subtitle"], REQUEST["subtitle"])
         self.assertEqual(apple.records["/v1/appStoreVersionLocalizations/T"]["keywords"], REQUEST["keywords"])
@@ -139,7 +139,7 @@ class Store(unittest.TestCase):
         apple = Apple()
         del apple.versions["V"]
         self.run_mode(game.submit, apple)
-        self.assertEqual(apple.versions["V"]["versionString"], "1.5.0")
+        self.assertEqual(apple.versions["V"]["versionString"], REQUEST["version"])
 
     def test_changes_nothing_until_everything_is_ready(self):
         for name, value in (("build_state", "PROCESSING"), ("submission", "IN_REVIEW")):
@@ -165,7 +165,7 @@ class Store(unittest.TestCase):
 
     def test_releases_only_an_approved_version_then_sets_the_price(self):
         apple = Apple()
-        apple.versions["V"].update(versionString="1.5.0", appStoreState="IN_REVIEW")
+        apple.versions["V"].update(versionString=REQUEST["version"], appStoreState="IN_REVIEW")
         with self.assertRaisesRegex(SystemExit, "Not released"):
             self.run_mode(game.release, apple)
         self.assertEqual((apple.writes, apple.price), ([], "0.99"))
@@ -175,7 +175,7 @@ class Store(unittest.TestCase):
 
     def test_keeps_hand_set_prices_in_other_countries(self):
         apple = Apple()
-        apple.versions["V"].update(versionString="1.5.0", appStoreState="READY_FOR_SALE")
+        apple.versions["V"].update(versionString=REQUEST["version"], appStoreState="READY_FOR_SALE")
         apple.hand_priced = ["USA", "CAN"]
         with self.assertRaisesRegex(SystemExit, "CAN"):
             self.run_mode(game.release, apple)
