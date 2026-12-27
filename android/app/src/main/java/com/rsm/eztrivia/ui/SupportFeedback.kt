@@ -25,7 +25,7 @@ import com.rsm.eztrivia.ads.AdConsentManager
 import com.rsm.eztrivia.billing.RemoveAdsBillingManager
 import java.util.Locale
 
-private const val SUPPORT_EMAIL = "killjoy00@yahoo.com"
+private const val SUPPORT_EMAIL = "gamingforwardllc@gmail.com"
 private const val SUPPORT_URL = "https://killjoy00.github.io/EZTrivia/support.html"
 
 enum class SupportMessageKind(

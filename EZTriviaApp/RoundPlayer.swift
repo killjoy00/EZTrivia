@@ -324,7 +324,7 @@ private enum QuestionReport {
 
         var components = URLComponents()
         components.scheme = "mailto"
-        components.path = "killjoy00@yahoo.com"
+        components.path = "gamingforwardllc@gmail.com"
         components.queryItems = [
             URLQueryItem(name: "subject", value: "EZ Trivia question report — \(question.id)"),
             URLQueryItem(name: "body", value: body)

@@ -82,7 +82,7 @@ The September 15, 2026 audit established:
 - Production track: **0 releases**;
 - en-US listing: one locale, title `EZ Trivia`, expected short description, and a populated full description;
 - developer contact website: `https://killjoy00.github.io/EZTrivia/support.html`;
-- developer contact email: `killjoy00@yahoo.com`;
+- developer contact email: `gamingforwardllc@gmail.com` (changed in this repository after the audit; the live Play value changes when `Sync Play Store basics` is run);
 - Play assets: **1 store icon, 1 feature graphic, 5 phone screenshots**;
 - Remove Ads: **ACTIVE**, US price **$0.99**, available in **173 regions** in the API audit;
 - public privacy policy, support page, `app-ads.txt`, and Digital Asset Links all returned HTTP **200**;

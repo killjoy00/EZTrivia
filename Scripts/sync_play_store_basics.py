@@ -20,7 +20,7 @@ ICON = Path("play-store-assets/icon.png")
 EXPECTED_TITLE = "EZ Trivia"
 EXPECTED_SHORT = "2,341 questions, Daily Challenge, Quick Play, and head-to-head trivia."
 CONTACT_WEBSITE = "https://killjoy00.github.io/EZTrivia/support.html"
-CONTACT_EMAIL = "killjoy00@yahoo.com"
+CONTACT_EMAIL = "gamingforwardllc@gmail.com"
 
 
 def require(response: requests.Response, context: str, allowed=(200,)) -> requests.Response:

@@ -61,7 +61,7 @@ private fun openQuestionReport(
         selectedAnswerIndex = selectedAnswerIndex,
         version = "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
     )
-    val uri = Uri.parse("mailto:killjoy00@yahoo.com")
+    val uri = Uri.parse("mailto:gamingforwardllc@gmail.com")
         .buildUpon()
         .appendQueryParameter("subject", draft.subject)
         .appendQueryParameter("body", draft.body)
