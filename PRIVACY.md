@@ -1,6 +1,6 @@
 # EZTrivia Privacy Policy
 
-**Effective date: November 20, 2026**
+**Effective date: December 26, 2026**
 
 EZTrivia is a trivia game. This policy explains the information used when you play, sync progress, view ads, make a purchase, report a problem or question, or use platform gaming services.
 
@@ -44,4 +44,4 @@ You can use the app without a separate EZTrivia account, clear recent category-r
 
 ## Contact and changes
 
-Privacy questions may be sent to <killjoy00@yahoo.com> or filed at <https://github.com/killjoy00/EZTrivia/issues>. Material changes will be published in this file with a revised effective date.
+Privacy questions may be sent to <gamingforwardllc@gmail.com>. Material changes will be published in this file with a revised effective date.
