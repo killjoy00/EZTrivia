@@ -2,8 +2,8 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "streak-save-ads-more-games-20261226",
+  "releaseReason": "contact-address-20261227",
   "audit": "QuestionReview.csv",
-  "description": "Streak save, a limited full-screen ad after Quick Play, an adaptive Home banner and links to our other games, on top of everything in 1.4.2. TestFlight only.",
-  "version": "1.5.0"
+  "description": "Question reports go to our new support address. Everything else matches 1.5.0. TestFlight only.",
+  "version": "1.5.1"
 }
