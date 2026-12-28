@@ -2,8 +2,8 @@
   "repository": "killjoy00/Ultttt",
   "bundleID": "com.killjoy00.ultttt",
   "appName": "Ultimate Tic/Tac/Toe",
-  "sha": "cf1862e346e1bfeb6d6f816cd7271bfa13b04eb5",
-  "version": "1.1",
+  "sha": "24a966b97a3b4830589df76274db957066b803d7",
+  "version": "1.2",
   "target": "testflight",
-  "note": "Owner-approved internal TestFlight build of 1.1: rating prompt, sharing, challenge a friend, more games, full-screen ad between games, iPad support and the new name. No App Review or public release."
+  "note": "Owner-approved internal TestFlight build of 1.2: daily puzzle, UK wording throughout, and very large text fixes. No App Review or public release."
 }
