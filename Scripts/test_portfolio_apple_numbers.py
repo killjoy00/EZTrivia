@@ -84,6 +84,8 @@ class FakeStores:
         if "fields=" in url:
             return 200, {"sheets": [{"properties": {"title": "Data", "sheetId": 1,
                                                     "gridProperties": {"rowCount": self.grid}}}]}
+        if "Settings!" in url:
+            return 200, {"range": "Settings!A2:B50"}
         if self.cut_short:
             return 200, None
         last = max(self.cells, default=1)

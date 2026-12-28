@@ -23,6 +23,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+import portfolio_apple_sales as sales
 from portfolio_apple_status import token as apple_token
 from portfolio_numbers_access import APPLE, APPS, call, find_app, outcome, report
 from portfolio_numbers_sheet import GAMES, Sheet, sheet_id
@@ -206,13 +207,13 @@ def collect(name, app, request, kind, seen, bearer, http, get):
     return results
 
 
-def run(sheet, bearer, http=call, get=fetch):
+def run(sheet, bearer, http=call, get=fetch, get_sales=sales.fetch):
     """Return True when nothing needs a person's attention."""
     status = sheet.load()
     if status != 200:
         report("google sheet read", status, outcome(status))
         return False
-    good = True
+    good = sales.run(sheet, bearer, http, get_sales)
     for app_key, bundle in APPS.items():
         game = GAMES[app_key]
         status, app = find_app(bundle, bearer, http)
