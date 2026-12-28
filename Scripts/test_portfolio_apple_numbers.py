@@ -9,6 +9,7 @@ import unittest
 from urllib.parse import unquote
 
 import portfolio_apple_numbers as numbers
+from portfolio_numbers_sheet import SHEETS
 
 APP = "123"
 DOWNLOADS = "Date\tApp Name\tApp Apple Identifier\tDownload Type\tSource Type\tTerritory\tCounts\n"
@@ -39,7 +40,7 @@ class FakeStores:
         for part, status in self.fail.items():
             if part in url:
                 return status, None
-        if url.startswith(numbers.SHEETS):
+        if url.startswith(SHEETS):
             return self.sheet(unquote(url), body)
         if body is not None:
             self.posts.append(body["data"]["attributes"]["accessType"])
@@ -91,7 +92,7 @@ class FakeStores:
     def run(self):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
-            good = numbers.run(numbers.Sheet("sheet-secret", "t", self.http), "t", self.http, self.files)
+            good = numbers.run(numbers.open_sheet("sheet-secret", "t", self.http), "t", self.http, self.files)
         return good, out.getvalue()
 
     def value(self, day, metric, game="Pack One"):
