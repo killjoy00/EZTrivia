@@ -1,10 +1,10 @@
 {
   "repository": "killjoy00/StarRun",
   "bundleID": "com.rsm.starrun",
-  "sha": "71fc0434a7e4b2c91348de6127e8d1515974347a",
+  "sha": "7567353b08d28306aa8d67be3e97ed2cbadfaf4c",
   "version": "1.6",
   "destination": "TestFlight",
-  "purpose": "Private TestFlight only. Latest campaign, optional encrypted backups and StoreKit Remove Ads with Google test banners.",
-  "attempt": 46,
-  "reason": "Owner requested the latest Star/Run mobile release, monetization and cloud saves. Exclude public Apple submission and multiplayer."
+  "purpose": "Private TestFlight only. Flight tech, lab mutations, paced final boss and balance fixes, with Google test banners.",
+  "attempt": 47,
+  "reason": "Owner requested TestFlight for StarRun #117 to #121 on December 27. Exclude public Apple submission."
 }
