@@ -155,6 +155,23 @@ def admob(raw, publisher, http=call):
     return report("admob report", status, outcome(status))
 
 
+def reports_bucket(env=os.environ):
+    """The Play reports bucket, from a secret or a manual run's input.
+
+    The input is read from the event file, not passed through `env:`, because
+    Actions prints step environments in this public repository's logs.
+    """
+    saved = env.get("PLAY_REPORTS_BUCKET", "").strip()
+    if saved:
+        return saved
+    try:
+        with open(env.get("GITHUB_EVENT_PATH", ""), encoding="utf-8") as handle:
+            inputs = json.load(handle).get("inputs") or {}
+        return str(inputs.get("play_reports_bucket") or "").strip()
+    except (OSError, ValueError, AttributeError):
+        return ""
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", choices=("apple", "google", "admob"))
@@ -169,7 +186,7 @@ def main():
             raise SystemExit("Apple authentication configuration unavailable") from None
         apple(bearer, env("ASC_VENDOR_NUMBER", "").strip(), args.request_reports)
     elif args.source == "google":
-        google(os.environ["GOOGLE_ACCESS_TOKEN"], env("PLAY_REPORTS_BUCKET", "").strip())
+        google(os.environ["GOOGLE_ACCESS_TOKEN"], reports_bucket())
     else:
         admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), "pub-1217971050094766")
 

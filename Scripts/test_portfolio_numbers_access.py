@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import tempfile
 import unittest
 from unittest import mock
 
@@ -77,6 +78,21 @@ class GoogleTests(unittest.TestCase):
         result, out = quiet(access.google, "t", "gs://bucket-name/", http)
         self.assertEqual(result, {"play": "denied", "sheets": "api_off"})
         self.assertNotIn("bucket-name", out)
+
+
+class BucketTests(unittest.TestCase):
+    def test_manual_input_secret_and_absence(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".json") as event:
+            json.dump({"inputs": {"play_reports_bucket": " bucket-a "}}, event)
+            event.flush()
+            self.assertEqual(access.reports_bucket({"GITHUB_EVENT_PATH": event.name}), "bucket-a")
+            self.assertEqual(access.reports_bucket(
+                {"GITHUB_EVENT_PATH": event.name, "PLAY_REPORTS_BUCKET": "bucket-b"}), "bucket-b")
+        with tempfile.NamedTemporaryFile("w", suffix=".json") as event:
+            json.dump({"inputs": None}, event)
+            event.flush()
+            self.assertEqual(access.reports_bucket({"GITHUB_EVENT_PATH": event.name}), "")
+        self.assertEqual(access.reports_bucket({}), "")
 
 
 class AdMobTests(unittest.TestCase):

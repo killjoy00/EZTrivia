@@ -3,6 +3,11 @@ name: Portfolio store numbers access check
 # fixed outcome words. They never print, upload or commit store figures.
 on:
   workflow_dispatch:
+    inputs:
+      play_reports_bucket:
+        description: Google Play reports bucket to check. Never printed.
+        required: false
+        type: string
   pull_request:
     paths:
       - 'Scripts/portfolio_numbers_access.py'
