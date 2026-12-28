@@ -13,6 +13,8 @@ on:
   pull_request:
     paths:
       - 'Scripts/portfolio_apple_numbers.py'
+      - 'Scripts/portfolio_apple_sales.py'
+      - 'Scripts/test_portfolio_apple_sales.py'
       - 'Scripts/test_portfolio_apple_numbers.py'
       - 'Scripts/portfolio_numbers_sheet.py'
       - 'Scripts/portfolio_numbers_access.py'
@@ -31,7 +33,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s Scripts -p 'test_portfolio_apple_numbers.py'
+      - run: python3 -m unittest discover -s Scripts -p 'test_portfolio_apple_[ns]*.py'
   collect:
     needs: test
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
