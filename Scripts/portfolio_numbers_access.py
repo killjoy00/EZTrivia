@@ -23,6 +23,7 @@ from portfolio_apple_status import token as apple_token
 
 APPLE = "https://api.appstoreconnect.apple.com/v1"
 ADMOB = "https://admob.googleapis.com/v1"
+PUBLISHER = "pub-1217971050094766"  # Public: it is in app-ads.txt.
 ADMOB_SCOPES = {"https://www.googleapis.com/auth/admob.readonly",
                 "https://www.googleapis.com/auth/admob.report"}
 APPS = {"pack-one": "pro.packone.app", "ez-trivia": "com.rsm.eztrivia",
@@ -138,20 +139,28 @@ def google(bearer, bucket, http=call):
     return results
 
 
-def admob(raw, publisher, http=call):
+def admob_token(raw, http=call):
+    """Turn the owner's saved sign-in into a short-lived token, or report why not."""
     try:
         creds = json.loads(raw)
         creds = creds.get("installed") or creds.get("web") or creds
         form = {k: creds[k] for k in ("client_id", "client_secret", "refresh_token")}
     except (ValueError, KeyError, AttributeError):
-        return report("admob report", 0, "no_secret")
+        return None, report("admob report", 0, "no_secret")
     status, doc = http("https://oauth2.googleapis.com/token",
                        form={**form, "grant_type": "refresh_token"})
     bearer = (doc or {}).get("access_token")
     if status != 200 or not bearer:
-        return report("admob sign-in", status, "denied" if status in (400, 401) else "error")
+        return None, report("admob sign-in", status, "denied" if status in (400, 401) else "error")
     if not ADMOB_SCOPES & set(str(doc.get("scope", "")).split()):
-        return report("admob report", status, "needs_scope")
+        return None, report("admob report", status, "needs_scope")
+    return bearer, "ok"
+
+
+def admob(raw, publisher, http=call):
+    bearer, result = admob_token(raw, http)
+    if not bearer:
+        return result
     end = dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
     day = {"year": end.year, "month": end.month, "day": end.day}
     status, _ = http(f"{ADMOB}/accounts/{publisher}/networkReport:generate", bearer, body={
@@ -218,7 +227,7 @@ def main():
         if key:
             sealed_account(os.environ["GOOGLE_ACCESS_TOKEN"], key)
     else:
-        admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), "pub-1217971050094766")
+        admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), PUBLISHER)
 
 
 if __name__ == "__main__":

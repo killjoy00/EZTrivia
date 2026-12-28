@@ -80,7 +80,7 @@ class Sheet:
                 if position is None:
                     position, self.next_row = self.next_row, self.next_row + 1
                 self.rows[where] = (position, age)
-                self.changed[position] = [serial, self.store, game, metric, round(value, 2), source]
+                self.changed[position] = [serial, self.store, game, metric, round(value, 6), source]
 
     def save(self):
         """One all-or-nothing write, so a failed run is simply repeated."""
