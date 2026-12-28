@@ -6,7 +6,7 @@ import configure_ultttt_play_data_safety as form
 # the common CSV generator. Explicitly bind submission to Star/Run.
 form.PACKAGE_NAME = "com.rsm.starrun"
 form.API_URL = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/com.rsm.starrun/dataSafety"
-form.DECLARATIONS = dict(form.DECLARATIONS)
+form.DECLARATIONS = dict(form.COMMON_DECLARATIONS)
 form.DECLARATIONS["PSL_OTHER_APP_ACTIVITY"] = (True, False, False, {form.APP_FUNCTIONALITY}, set())
 
 

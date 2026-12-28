@@ -147,8 +147,7 @@ CURRENT_ACCOUNT_ROWS = [
     ),
 ]
 
-# Android Ultimate Tic/Tac/Toe has no player account, Play Games integration,
-# analytics backend, or crash-reporting SDK. Offline games/replays stay local.
+# Ads and Remove Ads purchases, shared with Star/Run (starrun_play_disclosure.py).
 # The AdMob 25.5.0 SDK shares four categories listed in Google's official
 # Google Play disclosure guide for advertising, analytics and fraud prevention.
 # Optional Google Play Billing handles one-time Remove Ads purchase ownership
@@ -156,7 +155,7 @@ CURRENT_ACCOUNT_ROWS = [
 # no developer-operated payments backend and no access to card/bank details.
 # Under the free ad-supported experience, these four SDK data categories
 # are required when ads serve; the one-time purchase is optional.
-DECLARATIONS = {
+COMMON_DECLARATIONS = {
     # data code: collected, shared, required, collection purposes, sharing purposes
     "PSL_APPROX_LOCATION": (
         True,
@@ -193,6 +192,24 @@ DECLARATIONS = {
         {APP_FUNCTIONALITY},
         set(),
     ),
+}
+
+# Online games run on our own server (hosted by Neon) under a random ID made on
+# the phone, and it stores the moves, invitation code, result and dates.
+# Players can also use Google Play Games, which has their player ID, wins and
+# achievements. Both are optional. Offline games and replays stay on the phone.
+# The owner made the same changes in Play Console in December 2026.
+DECLARATIONS = {
+    **COMMON_DECLARATIONS,
+    "PSL_DEVICE_ID": (
+        True,
+        True,
+        True,
+        {ANALYTICS, FRAUD, ADVERTISING, APP_FUNCTIONALITY},
+        {ANALYTICS, FRAUD, ADVERTISING},
+    ),
+    "PSL_USER_ACCOUNT": (True, False, False, {APP_FUNCTIONALITY}, set()),
+    "PSL_OTHER_APP_ACTIVITY": (True, False, False, {APP_FUNCTIONALITY}, set()),
 }
 
 DATA_TYPE_QUESTIONS = {
