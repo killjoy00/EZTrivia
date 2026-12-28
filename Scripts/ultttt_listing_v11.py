@@ -75,13 +75,13 @@ def one(rows, predicate, label):
     return found[0]
 
 
-def apply(apple, listing):
+def apply(apple, listing, number=VERSION):
     app = one(apple("GET", "/v1/apps", params={"filter[bundleId]": BUNDLE, "limit": 5})["data"],
               lambda a: a["id"] == APP and attrs(a).get("bundleId") == BUNDLE, "app")
     require(is_app_store_name(attrs(app).get("name")), "Unexpected current App Store name")
     version = one(apple("GET", f"/v1/apps/{APP}/appStoreVersions", params={"limit": 50})["data"],
-                  lambda v: attrs(v).get("platform") == "IOS" and attrs(v).get("versionString") == VERSION
-                  and state(v) in EDITABLE, "editable iOS 1.1 draft")
+                  lambda v: attrs(v).get("platform") == "IOS" and attrs(v).get("versionString") == number
+                  and state(v) in EDITABLE, f"editable iOS {number} draft")
     info = one(apple("GET", f"/v1/apps/{APP}/appInfos", params={"limit": 50})["data"],
                lambda i: state(i) in EDITABLE, "editable app information")
     parents = {
@@ -110,7 +110,7 @@ def apply(apple, listing):
             after = attrs(apple("GET", f"/v1/{kind}/{row['id']}")["data"])
             require(all(after.get(k) == v for k, v in desired.items()), "Apple readback mismatch")
             print("VERIFIED", locale, kind, flush=True)
-    print("Listing text saved to the 1.1 draft. Nothing was submitted or released.")
+    print(f"Listing text saved to the {number} draft. Nothing was submitted or released.")
 
 
 def main():
