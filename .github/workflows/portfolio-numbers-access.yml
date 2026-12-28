@@ -8,6 +8,10 @@ on:
         description: Google Play reports bucket to check. Never printed.
         required: false
         type: string
+      seal_public_key:
+        description: Base64 DER RSA public key. Prints the Google account address encrypted to it.
+        required: false
+        type: string
   pull_request:
     paths:
       - 'Scripts/portfolio_numbers_access.py'
@@ -65,7 +69,7 @@ jobs:
         with:
           token_format: access_token
           credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-          access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/spreadsheets
+          access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/spreadsheets,https://www.googleapis.com/auth/userinfo.email
           create_credentials_file: false
       - name: Check Google Play report and Sheets access
         env:

@@ -2,15 +2,19 @@
 """Check which store numbers the existing keys can read, without printing any.
 
 This repository is public, so logs only ever contain an allowlisted check name,
-an HTTP status and a fixed outcome word. Response bodies are never printed,
+an HTTP status and a fixed outcome word, plus the service account's address
+encrypted to a key given for one manual run. Response bodies are never printed,
 saved or raised. The only write is `apple --request-reports`, which asks Apple
 to start generating the daily analytics reports for our own apps.
 """
 import argparse
+import base64
 import datetime as dt
 import json
 import os
 import re
+import subprocess
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -61,7 +65,7 @@ def outcome(status):
 
 
 def report(name, status, result):
-    """The only function that prints. Everything it prints is allowlisted."""
+    """Print one result. Everything here is allowlisted."""
     if not re.fullmatch(r"[a-z0-9-]+(?: [a-z0-9-]+)*", name) or result not in OUTCOMES:
         raise SystemExit("Refusing to print an unexpected value")
     print(f"{name}: {result} (HTTP {int(status)})")
@@ -155,21 +159,43 @@ def admob(raw, publisher, http=call):
     return report("admob report", status, outcome(status))
 
 
-def reports_bucket(env=os.environ):
-    """The Play reports bucket, from a secret or a manual run's input.
-
-    The input is read from the event file, not passed through `env:`, because
-    Actions prints step environments in this public repository's logs.
-    """
-    saved = env.get("PLAY_REPORTS_BUCKET", "").strip()
-    if saved:
-        return saved
+def manual_input(name, env=os.environ):
+    """Read a manual run's input from the event file, not through `env:`,
+    because Actions prints step environments in this public repository's logs."""
     try:
         with open(env.get("GITHUB_EVENT_PATH", ""), encoding="utf-8") as handle:
-            inputs = json.load(handle).get("inputs") or {}
-        return str(inputs.get("play_reports_bucket") or "").strip()
+            return str((json.load(handle).get("inputs") or {}).get(name) or "").strip()
     except (OSError, ValueError, AttributeError):
         return ""
+
+
+def reports_bucket(env=os.environ):
+    return env.get("PLAY_REPORTS_BUCKET", "").strip() or manual_input("play_reports_bucket", env)
+
+
+def seal(text, public_key):
+    """Encrypt a short value to a base64 DER RSA public key."""
+    with tempfile.NamedTemporaryFile(suffix=".der") as handle:
+        handle.write(base64.b64decode(public_key, validate=True))
+        handle.flush()
+        done = subprocess.run(
+            ["openssl", "pkeyutl", "-encrypt", "-pubin", "-keyform", "DER", "-inkey", handle.name,
+             "-pkeyopt", "rsa_padding_mode:oaep"], input=text.encode(), capture_output=True, check=True)
+    return base64.b64encode(done.stdout).decode()
+
+
+def sealed_account(bearer, public_key, http=call):
+    """Print the service account's address so that only the key holder can read
+    it. It is needed once, to share the private numbers sheet with it."""
+    status, doc = http("https://oauth2.googleapis.com/tokeninfo", form={"access_token": bearer})
+    email = str((doc or {}).get("email", ""))
+    if status != 200 or not email.endswith(".gserviceaccount.com"):
+        return report("google account", status, "error")
+    try:
+        print("google account sealed: " + seal(email, public_key))
+    except (ValueError, OSError, subprocess.CalledProcessError):
+        return report("google account", status, "error")
+    return report("google account", status, "ok")
 
 
 def main():
@@ -187,6 +213,9 @@ def main():
         apple(bearer, env("ASC_VENDOR_NUMBER", "").strip(), args.request_reports)
     elif args.source == "google":
         google(os.environ["GOOGLE_ACCESS_TOKEN"], reports_bucket())
+        key = manual_input("seal_public_key")
+        if key:
+            sealed_account(os.environ["GOOGLE_ACCESS_TOKEN"], key)
     else:
         admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), "pub-1217971050094766")
 
