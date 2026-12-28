@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T19:36:16Z",
-  "run_id": "52370044026",
+  "checked_at": "2026-12-28T19:48:26Z",
+  "run_id": "52371812874",
   "apps": {
     "ez-trivia": {
       "bundle": "com.rsm.eztrivia",
@@ -291,6 +291,14 @@
       "bundle": "com.killjoy00.ultttt",
       "result": "ok",
       "builds": [
+        {
+          "version": "1.2",
+          "build": "100019",
+          "processing": "VALID",
+          "internal": "IN_BETA_TESTING",
+          "external": "READY_FOR_BETA_SUBMISSION",
+          "expired": false
+        },
         {
           "version": "1.2",
           "build": "100018",
