@@ -30,7 +30,7 @@ APPS = {"pack-one": "pro.packone.app", "ez-trivia": "com.rsm.eztrivia",
         "pop-legends": "com.rsm.poplegends", "star-run": "com.rsm.starrun"}
 OUTCOMES = {"ok", "denied", "not_found", "api_off", "needs_id", "needs_scope", "no_secret",
             "exists", "requested", "error", "waiting", "updated", "current", "stopped",
-            "format", "no_report"}
+            "format", "no_report", "empty"}
 RESOURCE = re.compile(r"[A-Za-z0-9_-]{1,64}")
 
 

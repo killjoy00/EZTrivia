@@ -14,6 +14,7 @@ on:
     paths:
       - 'Scripts/portfolio_apple_numbers.py'
       - 'Scripts/test_portfolio_apple_numbers.py'
+      - 'Scripts/portfolio_numbers_sheet.py'
       - 'Scripts/portfolio_numbers_access.py'
       - 'Scripts/portfolio_apple_status.py'
       - '.github/workflows/portfolio-apple-numbers.yml'
