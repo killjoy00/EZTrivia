@@ -79,7 +79,7 @@ def day_of(text):
     return text
 
 
-def statistics(raw, package, columns, extra=None):
+def statistics(raw, package, columns):
     """Add up a statistics file by day. columns: {metric: accepted names}."""
     days, metrics = {}, None
     for row in table(raw, {"date", "package name"}):
@@ -90,8 +90,6 @@ def statistics(raw, package, columns, extra=None):
         if row["package name"] != package:
             continue
         totals = days.setdefault(day_of(row["date"]), dict.fromkeys(columns, 0.0))
-        if extra and not extra(row):
-            continue
         for metric, name in metrics.items():
             totals[metric] += number(row[name])
     return days
@@ -110,11 +108,30 @@ def listing(raw, package):
         "Downloads from store page": ("store listing acquisitions",)})
 
 
-def search(raw, package):
-    return statistics(raw, package, {
-        "Store page views from search": ("store listing visitors",),
-        "Downloads from search": ("store listing acquisitions",)},
-        lambda row: row.get("traffic source", "").casefold() == "google play search")
+def sources(raw, package):
+    """Store page figures split by traffic source, under Google's own labels.
+
+    Google moves small sources into "Other", so labels are kept as written
+    rather than matched against a list that could silently read as zero.
+    """
+    days, labels = {}, set()
+    for row in table(raw, {"date", "package name", "traffic source",
+                           "store listing visitors", "store listing acquisitions"}):
+        if row["package name"] != package:
+            continue
+        label = row["traffic source"] or "not given"
+        labels.add(label)
+        totals = days.setdefault(day_of(row["date"]), {})
+        for metric, name in (("Store page views", "store listing visitors"),
+                             ("Downloads from store page", "store listing acquisitions")):
+            metric = f"{metric} ({label})"
+            totals[metric] = totals.get(metric, 0.0) + number(row[name])
+    # Zeros replace an older copy's figure when a source is absent that day.
+    for totals in days.values():
+        for label in labels:
+            totals.setdefault(f"Store page views ({label})", 0.0)
+            totals.setdefault(f"Downloads from store page ({label})", 0.0)
+    return days
 
 
 def sales(raw, month):
@@ -144,7 +161,7 @@ def sales(raw, month):
 # key: (folder and file start, file endings in order of preference, reader)
 REPORTS = {"installs": ("stats/installs/installs_", ("overview", "country"), installs),
            "listing": ("stats/store_performance/store_performance_", ("country",), listing),
-           "search": ("stats/store_performance/store_performance_", ("traffic_source",), search)}
+           "sources": ("stats/store_performance/store_performance_", ("traffic_source",), sources)}
 
 
 class Bucket:

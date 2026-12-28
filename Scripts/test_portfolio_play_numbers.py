@@ -103,11 +103,14 @@ class FlowTests(unittest.TestCase):
         good, out = fake.run()
         self.assertTrue(good, out)
         want = {"Downloads": 5, "Device installs": 7, "Uninstalls": 3, "Active devices": 29,
-                "Store page views": 31, "Downloads from store page": 5, "Store page views from search": 11,
-                "Downloads from search": 3, "Revenue (USD)": 1000, "Revenue (EUR)": 4.4}
+                "Store page views": 31, "Downloads from store page": 5, "Store page views (Google Play search)": 11,
+                "Downloads from store page (Google Play search)": 3,
+                "Store page views (Third-party referrals)": 20, "Store page views (Google Play explore)": 0, "Revenue (USD)": 1000, "Revenue (EUR)": 4.4}
         self.assertEqual({m: fake.value("2026-12-26", m) for m in want}, want)
         self.assertEqual(fake.value("2026-12-27", "Downloads"), 0)
-        self.assertEqual(fake.value("2026-12-25", "Store page views from search"), 0)
+        self.assertEqual(fake.value("2026-12-25", "Store page views (Google Play search)"), 0)
+        self.assertEqual(fake.value("2026-12-25", "Store page views (Google Play explore)"), 1)
+        self.assertNotIn("mtg", json.dumps(fake.cells))
         self.assertNotIn("Springfield", json.dumps(fake.cells))
         self.assertNotRegex(out, r"private-bucket|sheet-secret|Springfield|1000|mtg")
 
