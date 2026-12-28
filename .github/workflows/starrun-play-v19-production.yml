@@ -1,0 +1,109 @@
+name: StarRun build 19 Production review submission
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/starrun-play-v19-production.yml']
+  pull_request:
+    paths:
+      - '.github/workflows/starrun-play-v19-production.yml'
+      - 'Scripts/starrun_v19_internal.py'
+      - 'Scripts/test_starrun_v19_internal.py'
+      - 'Scripts/promote_starrun_v19.py'
+      - 'Scripts/submit_starrun_v19_review.py'
+
+permissions:
+  contents: read
+concurrency:
+  group: starrun-play-internal
+  cancel-in-progress: false
+
+jobs:
+  validate-guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python Scripts/test_starrun_v19_internal.py
+      - run: python Scripts/promote_starrun_v19.py --self-test
+      - run: python Scripts/submit_starrun_v19_review.py --self-test
+
+  production:
+    if: github.event_name == 'push' && github.repository == 'killjoy00/EZTrivia' && github.ref == 'refs/heads/main'
+    needs: validate-guards
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact successful signed upload and download its artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          run=52216835333
+          artifact=18019126494
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" | jq -e '
+            .event == "push" and .head_branch == "main"
+            and .path == ".github/workflows/starrun-play-internal.yml"
+            and .status == "completed" and .conclusion == "success"
+            and .head_sha == "a29b9290217f013dabe35675053a022357e7ac5d"
+          ' >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact" | jq -e '
+            .name == "starrun-play-19-20" and .expired == false
+            and .workflow_run.id == 52216835333
+            and .digest == "sha256:2ed1f3f40531dbc990a18ac687bc7dd951f6fe95c67be15654e830a8b96ff743"
+          ' >/dev/null
+          mkdir -p "$RUNNER_TEMP/starrun-v19"
+          gh run download "$run" --repo "$GITHUB_REPOSITORY" --name starrun-play-19-20 --dir "$RUNNER_TEMP/starrun-v19"
+          mapfile -t aabs < <(find "$RUNNER_TEMP/starrun-v19" -type f -name StarRun.aab)
+          [[ ${#aabs[@]} == 1 ]]
+          mapfile -t manifests < <(find "$RUNNER_TEMP/starrun-v19" -type f -name compiled-AndroidManifest.xml)
+          [[ ${#manifests[@]} == 1 ]]
+          grep -Fq 'ca-app-pub-1217971050094766~2989728940' "${manifests[0]}"
+          grep -Fq 'com.google.android.gms.permission.AD_ID' "${manifests[0]}"
+          ! grep -Fq 'ca-app-pub-3940256099942544' "${manifests[0]}"
+          mv "${aabs[0]}" "$RUNNER_TEMP/starrun-production-v19.aab"
+          jq -e '.version_code == "19" and .source_sha == "7567353b08d28306aa8d67be3e97ed2cbadfaf4c" and .admob_candidate == true and .release_status == "draft"' .github/starrun-android-release-request.json >/dev/null
+          echo "Exact signed version 19 artifact and real AdMob manifest confirmed."
+          grep -Fq 'org.godotengine.plugin.v2.StarRunBilling' "${manifests[0]}"
+          grep -Fq 'com.android.vending.BILLING' "${manifests[0]}"
+          echo "3391d56f93718737e8d523e5e9d212a4b622ef02a32090e27fb9de379d0514db  $RUNNER_TEMP/starrun-production-v19.aab" | sha256sum -c -
+      - run: python -m pip install requests
+      - name: Authenticate existing Play publisher account
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          create_credentials_file: false
+      - name: Activate only the verified internal build 19 and confirm permanent Remove Ads
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CONFIRM_STARRUN_INTERNAL: '19'
+        run: python Scripts/starrun_v19_internal.py "$RUNNER_TEMP/starrun-production-v19.aab"
+      - name: Promote only the matching signed candidate
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CONFIRM_STARRUN_V19_PRODUCTION: 'true'
+        run: python Scripts/promote_starrun_v19.py --artifact "$RUNNER_TEMP/starrun-production-v19.aab" --output "$RUNNER_TEMP/starrun-promotion-v19.json"
+      - name: Read current lifecycle and submit exact build 19 if pending
+        env:
+          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CONFIRM_STARRUN_V19_REVIEW: 'true'
+        run: python Scripts/submit_starrun_v19_review.py --artifact "$RUNNER_TEMP/starrun-production-v19.aab" --output "$RUNNER_TEMP/starrun-production-v19.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: starrun-production-v19-review-evidence
+          path: ${{ runner.temp }}/starrun-production-v19.json
+          if-no-files-found: warn
+          retention-days: 30
