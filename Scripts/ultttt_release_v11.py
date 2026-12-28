@@ -57,8 +57,8 @@ def newest_live(rows):
 
 
 class Store:
-    def __init__(self, apple, put=None):
-        self.apple, self.put = apple, put or put_bytes
+    def __init__(self, apple, put=None, version=VERSION):
+        self.apple, self.put, self.version = apple, put or put_bytes, version
 
     def get(self, path, **params):
         return self.apple("GET", path, params=params or None)["data"]
@@ -88,8 +88,8 @@ class Store:
         return rows
 
     def draft(self):
-        return one(self.versions(), lambda v: attrs(v)["versionString"] == VERSION and state(v) in EDITABLE,
-                   "editable iOS 1.1 draft")
+        return one(self.versions(), lambda v: attrs(v)["versionString"] == self.version and state(v) in EDITABLE,
+                   f"editable iOS {self.version} draft")
 
     def product(self):
         return one(self.get(f"/v1/apps/{APP}/inAppPurchasesV2", limit=50),
@@ -97,7 +97,7 @@ class Store:
 
     def build(self, number):
         rows = [b for b in self.get("/v1/builds", **{"filter[app]": APP, "filter[version]": number, "limit": 20})
-                if attrs(self.get(f"/v1/builds/{b['id']}/preReleaseVersion")).get("version") == VERSION]
+                if attrs(self.get(f"/v1/builds/{b['id']}/preReleaseVersion")).get("version") == self.version]
         require(len(rows) == 1 and attrs(rows[0]).get("processingState") == "VALID" and not attrs(rows[0]).get("expired"),
                 "The build is not ready")
         return rows[0]
@@ -150,6 +150,24 @@ def show_status(store, request):
                            store.get(f"/v1/apps/{APP}/reviewSubmissions", **{"filter[platform]": "IOS", "limit": 10})])
 
 
+def upload_screenshot(store, group, file, checksum):
+    blob = file.read_bytes()
+    shot = store.write("POST", "/v1/appScreenshots", "appScreenshots", {"fileName": file.name, "fileSize": len(blob)},
+                       appScreenshotSet=link("appScreenshotSets", group["id"]))
+    for operation in attrs(shot)["uploadOperations"]:
+        store.put(operation, blob)
+    store.write("PATCH", f"/v1/appScreenshots/{shot['id']}", "appScreenshots",
+                {"uploaded": True, "sourceFileChecksum": checksum}, shot["id"])
+
+
+def order_screenshots(store, group, order):
+    path = f"/v1/appScreenshotSets/{group['id']}/appScreenshots"
+    if [s["id"] for s in store.get(path, limit=50)] != order:
+        store.apple("PATCH", f"/v1/appScreenshotSets/{group['id']}/relationships/appScreenshots",
+                    {"data": [{"type": "appScreenshots", "id": i} for i in order]})
+    require([s["id"] for s in store.get(path, limit=50)] == order, "Screenshot order was not saved")
+
+
 def set_screenshots(store, text, device, files):
     base = f"/v1/appStoreVersionLocalizations/{text['id']}/appScreenshotSets"
     group = next((g for g in store.get(base, limit=50) if attrs(g)["screenshotDisplayType"] == SETS[device]), None)
@@ -167,15 +185,8 @@ def set_screenshots(store, text, device, files):
     have = {attrs(s)["fileName"] for s in old if current(s)}
     require(len(old) + len(set(sums) - have) <= 10, "Apple allows ten screenshots in a set")
     for file in files:
-        if file.name in have:
-            continue
-        blob = file.read_bytes()
-        shot = store.write("POST", "/v1/appScreenshots", "appScreenshots", {"fileName": file.name, "fileSize": len(blob)},
-                           appScreenshotSet=link("appScreenshotSets", group["id"]))
-        for operation in attrs(shot)["uploadOperations"]:
-            store.put(operation, blob)
-        store.write("PATCH", f"/v1/appScreenshots/{shot['id']}", "appScreenshots",
-                    {"uploaded": True, "sourceFileChecksum": sums[file.name]}, shot["id"])
+        if file.name not in have:
+            upload_screenshot(store, group, file, sums[file.name])
     for _ in range(36):
         shots = store.get(path, limit=50)
         ready = {attrs(s)["fileName"]: s["id"] for s in shots if current(s)
@@ -190,12 +201,8 @@ def set_screenshots(store, text, device, files):
         if shot["id"] not in ready.values():
             print("Removing from the 1.1 draft:", attrs(shot).get("fileName"), flush=True)
             store.apple("DELETE", f"/v1/appScreenshots/{shot['id']}")
-    order = [ready[f.name] for f in files]
-    if [s["id"] for s in store.get(path, limit=50)] != order:
-        store.apple("PATCH", f"/v1/appScreenshotSets/{group['id']}/relationships/appScreenshots",
-                    {"data": [{"type": "appScreenshots", "id": i} for i in order]})
-    require([s["id"] for s in store.get(path, limit=50)] == order, "Screenshot order was not saved")
-    print("VERIFIED screenshots", attrs(text)["locale"], SETS[device], len(order), flush=True)
+    order_screenshots(store, group, [ready[f.name] for f in files])
+    print("VERIFIED screenshots", attrs(text)["locale"], SETS[device], len(files), flush=True)
 
 
 def check_links(store, version):
@@ -218,6 +225,32 @@ def check_links(store, version):
 def purchase_draft(store, product):
     base = f"/v2/inAppPurchases/{product['id']}/versions"
     return next((v for v in store.get(base, limit=20) if attrs(v).get("state") in IAP_DRAFT), None)
+
+
+def attach_build(store, vid, build):
+    where = f"/v1/appStoreVersions/{vid}/relationships/build"
+    if (store.get(where) or {}).get("id") != build["id"]:
+        store.apple("PATCH", where, link("builds", build["id"]))
+    require((store.get(where) or {}).get("id") == build["id"], "The build was not attached")
+    print("VERIFIED build", attrs(build)["version"], flush=True)
+
+
+def keep_game_center(store, live, vid):
+    """Game Center must stay on for the new version, as it is on the live one."""
+    def game_center(ident):
+        try:
+            return store.get(f"/v1/appStoreVersions/{ident}/gameCenterAppVersion")
+        except SystemExit as error:
+            if "HTTP 404" in str(error):
+                return None
+            raise
+    if attrs(game_center(live) or {}).get("enabled"):
+        center = game_center(vid) or store.write("POST", "/v1/gameCenterAppVersions", "gameCenterAppVersions",
+                                                 appStoreVersion=link("appStoreVersions", vid))
+        store.change("gameCenterAppVersions", center["id"], {"enabled": True})
+        print("VERIFIED Game Center on", flush=True)
+    else:
+        print("::warning::Game Center does not read as enabled on the live version; check it before submitting")
 
 
 def make_draft(store, request, listing, images):
@@ -245,28 +278,9 @@ def make_draft(store, request, listing, images):
         store.change("appStoreVersionLocalizations", text["id"], {"whatsNew": listing["whatsNew"]})
         for device in SETS:
             set_screenshots(store, text, device, files[locale, device])
-    where = f"/v1/appStoreVersions/{vid}/relationships/build"
-    if (store.get(where) or {}).get("id") != build["id"]:
-        store.apple("PATCH", where, link("builds", build["id"]))
-    require((store.get(where) or {}).get("id") == build["id"], "The build was not attached")
-    print("VERIFIED build", request["build"], flush=True)
+    attach_build(store, vid, build)
     check_links(store, version)
-
-    # Game Center must stay on for the new version, as it is on the live one.
-    def game_center(ident):
-        try:
-            return store.get(f"/v1/appStoreVersions/{ident}/gameCenterAppVersion")
-        except SystemExit as error:
-            if "HTTP 404" in str(error):
-                return None
-            raise
-    if attrs(game_center(live["id"]) or {}).get("enabled"):
-        center = game_center(vid) or store.write("POST", "/v1/gameCenterAppVersions", "gameCenterAppVersions",
-                                                 appStoreVersion=link("appStoreVersions", vid))
-        store.change("gameCenterAppVersions", center["id"], {"enabled": True})
-        print("VERIFIED Game Center on", flush=True)
-    else:
-        print("::warning::Game Center does not read as enabled on the live version; check it before submitting")
+    keep_game_center(store, live["id"], vid)
 
     product = store.product()
     sale = purchase_draft(store, product) or store.write(
@@ -290,20 +304,29 @@ def contents(store, submission):
     return {(r["type"], r["id"]) if r else ("other", row["id"]) for r, row in zip(refs, rows)}
 
 
-def submit(store, request):
+def ready_version(store, request):
     version = store.draft()
     build = store.build(request["build"])
     require((store.get(f"/v1/appStoreVersions/{version['id']}/relationships/build") or {}).get("id") == build["id"],
             "The approved build is not attached")
     check_links(store, version)
+    return version
+
+
+def submit(store, request):
+    version = ready_version(store, request)
     sale = purchase_draft(store, store.product())
     require(sale, "The new Remove Ads text is not ready")
+    send(store, {"appStoreVersion": ("appStoreVersions", version["id"]),
+                 "inAppPurchaseVersion": ("inAppPurchaseVersions", sale["id"])})
+
+
+def send(store, wanted):
+    """Submit exactly the wanted items to App Review, or nothing."""
     rows = store.get(f"/v1/apps/{APP}/reviewSubmissions", **{"filter[platform]": "IOS", "limit": 50})
     require(not [r for r in rows if attrs(r).get("state") in BUSY], "Apple already has a submission")
     waiting = [r for r in rows if attrs(r).get("state") == "READY_FOR_REVIEW"]
     require(len(waiting) < 2, "More than one unsent submission")
-    wanted = {"appStoreVersion": ("appStoreVersions", version["id"]),
-              "inAppPurchaseVersion": ("inAppPurchaseVersions", sale["id"])}
     submission = waiting[0] if waiting else store.write("POST", "/v1/reviewSubmissions", "reviewSubmissions",
                                                         {"platform": "IOS"}, app=link("apps", APP))
     sid = submission["id"]
@@ -312,7 +335,7 @@ def submit(store, request):
         if item not in contents(store, sid):
             store.write("POST", "/v1/reviewSubmissionItems", "reviewSubmissionItems",
                         reviewSubmission=link("reviewSubmissions", sid), **{name: link(*item)})
-    require(contents(store, sid) == set(wanted.values()), "The submission is not exactly 1.1 and Remove Ads; not sent")
+    require(contents(store, sid) == set(wanted.values()), "The submission is not exactly what was approved; not sent")
     store.write("PATCH", f"/v1/reviewSubmissions/{sid}", "reviewSubmissions", {"submitted": True}, sid)
     for _ in range(12):
         now = attrs(store.get(f"/v1/reviewSubmissions/{sid}")).get("state")
