@@ -1,0 +1,82 @@
+name: Portfolio store numbers access check
+# This repository is public. These jobs print only check names, HTTP statuses and
+# fixed outcome words. They never print, upload or commit store figures.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'Scripts/portfolio_numbers_access.py'
+      - 'Scripts/test_portfolio_numbers_access.py'
+      - '.github/workflows/portfolio-numbers-access.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'Scripts/portfolio_numbers_access.py'
+      - 'Scripts/test_portfolio_numbers_access.py'
+      - '.github/workflows/portfolio-numbers-access.yml'
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-numbers-access-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s Scripts -p 'test_portfolio_numbers_access.py'
+  apple:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --quiet 'PyJWT[crypto]==2.10.1'
+      - name: Check Apple access and start daily analytics reports
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_VENDOR_NUMBER: ${{ secrets.ASC_VENDOR_NUMBER }}
+        run: python3 Scripts/portfolio_numbers_access.py apple --request-reports
+  google:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Authenticate using the existing shared publisher service account
+        id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          token_format: access_token
+          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/spreadsheets
+          create_credentials_file: false
+      - name: Check Google Play report and Sheets access
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          PLAY_REPORTS_BUCKET: ${{ secrets.PLAY_REPORTS_BUCKET }}
+        run: python3 Scripts/portfolio_numbers_access.py google
+  admob:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check AdMob report access
+        env:
+          ADMOB_OAUTH_CREDENTIALS_JSON: ${{ secrets.ADMOB_OAUTH_CREDENTIALS_JSON }}
+        run: python3 Scripts/portfolio_numbers_access.py admob
