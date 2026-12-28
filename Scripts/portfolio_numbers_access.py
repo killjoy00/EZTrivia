@@ -29,7 +29,8 @@ APPS = {"pack-one": "pro.packone.app", "ez-trivia": "com.rsm.eztrivia",
         "ultimate-ttt": "com.killjoy00.ultttt", "gold-rush": "com.killjoy00.goldrush",
         "pop-legends": "com.rsm.poplegends", "star-run": "com.rsm.starrun"}
 OUTCOMES = {"ok", "denied", "not_found", "api_off", "needs_id", "needs_scope", "no_secret",
-            "exists", "requested", "error"}
+            "exists", "requested", "error", "waiting", "updated", "current", "stopped",
+            "format", "no_report"}
 RESOURCE = re.compile(r"[A-Za-z0-9_-]{1,64}")
 
 
@@ -47,7 +48,7 @@ def call(url, bearer=None, body=None, form=None):
                                      method="GET" if data is None else "POST")
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
-            status, raw = response.status, response.read(4_000_000)
+            status, raw = response.status, response.read(50_000_000)
     except urllib.error.HTTPError as exc:
         status, raw = exc.code, exc.read(200_000)
     except OSError:
