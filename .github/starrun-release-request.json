@@ -1,10 +1,11 @@
 {
   "repository": "killjoy00/StarRun",
   "bundleID": "com.rsm.starrun",
-  "sha": "7567353b08d28306aa8d67be3e97ed2cbadfaf4c",
-  "version": "1.6",
+  "sha": "fd38f6b0fedc04eeecbcaf3bd921d090c0fede9d",
+  "version": "1.6.1",
   "destination": "TestFlight",
-  "purpose": "Private TestFlight only. Flight tech, lab mutations, paced final boss and balance fixes, with Google test banners.",
-  "attempt": 47,
-  "reason": "Owner requested TestFlight for StarRun #117 to #121 on December 27. Exclude public Apple submission."
+  "purpose": "App Store candidate for version 1.2 with live ads and the redrawn menus (StarRun #122). TestFlight upload only.",
+  "attempt": 48,
+  "reason": "Owner reported sample ads in the public iOS app on December 28 and approved a live-ad build. Apple submission stays with the owner.",
+  "ads": "live"
 }
