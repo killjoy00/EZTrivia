@@ -1,0 +1,61 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "package_name": "com.killjoy00.ultttt",
+  "source_sha": "fcd0998f46b41db342e9a8a625f9f15fa14bcac4",
+  "version_name": "1.1.9",
+  "version_code": 13,
+  "expected_current_production_code": 12,
+  "production_authorized": true,
+  "mode": "promote",
+  "internal_run_id": "52444804394",
+  "bundle_sha256": "374d3cfb3db5df0a2fc49322ab099ffe00336d56ca32ed6d86645b4cfa4450e3",
+  "listing": {
+    "pictures_sha": "71e044251dccb1feaf7ba9abaa734306102f0d1a",
+    "title": "Ultimate Tic Tac Toe: 9 Boards",
+    "shortDescription": "Tic tac toe on nine boards. Play a friend on one phone or beat the computer.",
+    "fullDescriptionChanges": [
+      {
+        "from": "• Pass the phone for a local two-player match.",
+        "to": "• Pass the phone for a local two-player match.\n• Play online: find an opponent or invite a friend with a code."
+      },
+      {
+        "from": "• Learn the rules with an optional first-run introduction.",
+        "to": "• Learn the rules in three short, playable lessons."
+      },
+      {
+        "from": "Free to play. This initial Android version does not contain ads or in-app purchases.",
+        "to": "Free to play, with ads. A one-time purchase removes them."
+      }
+    ],
+    "featureGraphic": {
+      "file": "feature-graphic-1024x500.png",
+      "sha256": "ad46a6231c500a015d9f308a30a68991cb0b1beacad1567914d8cb3ebdcd514c"
+    },
+    "phoneScreenshots": [
+      {
+        "file": "play-01-nearwin.png",
+        "sha256": "392afe6a007695e12117215023064f5d50f546e0c8928d09ccfb8efdfd60534e"
+      },
+      {
+        "file": "play-02-board.png",
+        "sha256": "3e5095e2d455f83a3cef59090657c267e77bef71589419e201324347fb370734"
+      },
+      {
+        "file": "play-03-friend.png",
+        "sha256": "3453fe9e394c2fbc5708fe8118bd5554a7672438cd45440c2e57ed3834456a72"
+      },
+      {
+        "file": "play-04-computer.png",
+        "sha256": "3aecc82d06b27eadbcb5b6ef9ebeea914b9baf6c59a4d41f2f0eb874c7e7f31a"
+      },
+      {
+        "file": "play-05-online.png",
+        "sha256": "a67f35ac1a4fca1f57f52ba14bd0e31c091bc98dde25a77b873a7bf8d010edc5"
+      },
+      {
+        "file": "play-06-practice.png",
+        "sha256": "ea77f0dbe3f7ef47aed4694fcb6c3c665f82b98037a304dedb9c0adbff554c7d"
+      }
+    ]
+  }
+}
