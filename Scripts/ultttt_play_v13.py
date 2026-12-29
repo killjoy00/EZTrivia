@@ -16,7 +16,7 @@ import urllib.request
 from pathlib import Path
 
 PACKAGE = "com.killjoy00.ultttt"
-SOURCE = "@SOURCE@"
+SOURCE = "fcd0998f46b41db342e9a8a625f9f15fa14bcac4"
 VERSION = "1.1.9"
 CODE = 13
 PREVIOUS = 12

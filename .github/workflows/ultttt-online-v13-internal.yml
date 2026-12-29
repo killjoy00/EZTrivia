@@ -33,7 +33,7 @@ jobs:
           request = json.loads(pathlib.Path('.github/ultttt-android-v13-internal-request.json').read_text())
           assert request['repository'] == 'killjoy00/Ultttt'
           assert request['package_name'] == 'com.killjoy00.ultttt'
-          assert request['source_sha'] == '@SOURCE@'
+          assert request['source_sha'] == 'fcd0998f46b41db342e9a8a625f9f15fa14bcac4'
           assert request['expected_current_production_code'] == 12
           assert request['version_code'] == 13
           assert request['version_name'] == '1.1.9'
@@ -55,14 +55,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: killjoy00/Ultttt
-          ref: @SOURCE@
+          ref: fcd0998f46b41db342e9a8a625f9f15fa14bcac4
           fetch-depth: 0
           path: ultttt
           persist-credentials: false
 
       - name: Verify approved source, package, PGS identifiers, real ads and consolidated menu
         env:
-          SOURCE_SHA: @SOURCE@
+          SOURCE_SHA: fcd0998f46b41db342e9a8a625f9f15fa14bcac4
         shell: bash
         run: |
           set -euo pipefail
@@ -325,7 +325,7 @@ jobs:
                   assert {int(c) for r in releases for c in r.get("versionCodes",[])}=={code}, "Unexpected "+name+" version"
               print("Verified accepted code 13 SHA256:",digest)
               print("Internal track: completed code 13. Production: unchanged code 12.")
-              pathlib.Path(os.environ["RUNNER_TEMP"],"ultttt-v13-internal-evidence.json").write_text(json.dumps({"package":"com.killjoy00.ultttt","source_sha":"@SOURCE@","version_code":13,"version_name":"1.1.9","sha256":digest,"internal":"completed","production_code":12,"run_id":os.environ["GITHUB_RUN_ID"]},indent=2)+"\n")
+              pathlib.Path(os.environ["RUNNER_TEMP"],"ultttt-v13-internal-evidence.json").write_text(json.dumps({"package":"com.killjoy00.ultttt","source_sha":"fcd0998f46b41db342e9a8a625f9f15fa14bcac4","version_code":13,"version_name":"1.1.9","sha256":digest,"internal":"completed","production_code":12,"run_id":os.environ["GITHUB_RUN_ID"]},indent=2)+"\n")
           finally:
               call("DELETE",root+"/"+edit)
           PY
@@ -348,7 +348,7 @@ jobs:
         run: |
           {
             echo '## UTTT gameplay v13 - internal deployment complete'
-            echo '- Source: killjoy00/Ultttt commit @SOURCE@'
+            echo '- Source: killjoy00/Ultttt commit fcd0998f46b41db342e9a8a625f9f15fa14bcac4'
             echo '- Package: com.killjoy00.ultttt'
             echo '- Play Games project: 517518057047'
             echo '- Google Play track: **internal only**'
