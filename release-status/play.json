@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-29T04:27:54Z",
-  "run_id": "52448823090",
+  "checked_at": "2026-12-29T04:45:16Z",
+  "run_id": "52451030896",
   "apps": {
     "ez-trivia": {
       "package": "com.rsm.eztrivia",
@@ -37,15 +37,9 @@
           "result": "ok",
           "releases": [
             {
-              "state": "IN_REVIEW",
-              "codes": [
-                "13"
-              ]
-            },
-            {
               "state": "PUBLISHED",
               "codes": [
-                "12"
+                "13"
               ]
             }
           ]
