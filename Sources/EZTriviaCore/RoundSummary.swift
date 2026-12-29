@@ -15,7 +15,7 @@ public enum RoundSummary {
     /// A store link was a dead end for a friend on the other kind of phone.
     /// `docs/daily.html` works for everyone and offers both stores. Friend
     /// Challenges keep their own link, which carries the challenge code.
-    public static let dailyPageURL = "https://killjoy00.github.io/EZTrivia/daily.html?from=share"
+    public static let dailyPageURL = "https://eztrivia.gamingforward.planitnow.us/daily?from=share"
 
     /// The App Store listing, for the review link in Settings.
     public static let appStoreURL = "https://apps.apple.com/app/id6804526553"

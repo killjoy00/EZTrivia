@@ -30,7 +30,7 @@ class RoundSummaryTest {
 
     @Test
     fun dailyShareLinksToTheBrowserDaily() {
-        assertEquals("https://killjoy00.github.io/EZTrivia/daily.html?from=share", RoundSummary.dailyPageUrl)
+        assertEquals("https://eztrivia.gamingforward.planitnow.us/daily?from=share", RoundSummary.dailyPageUrl)
         assertEquals(
             "EZ Trivia Daily #363 — 2/3\n🟩⬜️🟩\n450 points\n4 day streak 🔥\n${RoundSummary.dailyPageUrl}",
             RoundSummary.daily(day = 363, outcomes = listOf(true, false, true), points = 450, streak = 4),

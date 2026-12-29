@@ -57,9 +57,10 @@ test('the files match the fingerprints frozen in the Swift and Kotlin tests', ()
   for (const daily of shared) assert.equal(daily.fingerprint, fromSwift.get(daily.day), daily.name);
 });
 
-test('no app claims daily.html, so it always opens in the browser', () => {
+test('no app claims the address of the Daily, so it always opens in the browser', () => {
   const manifest = read('android/app/src/main/AndroidManifest.xml');
   assert.deepEqual([...manifest.matchAll(/android:path\w*="([^"]+)"/g)].map(m => m[1]), ['/EZTrivia/challenge.html']);
+  assert.deepEqual([...manifest.matchAll(/android:host="([^"]+\.[^"]+)"/g)].map(m => m[1]), ['killjoy00.github.io']);
   assert.equal([...manifest.matchAll(/android:scheme="https"/g)].length, 1);
   assert.doesNotMatch(read('EZTriviaApp/EZTrivia.entitlements'), /associated-domains/);
   assert.doesNotMatch(read('docs/daily.js') + read('docs/daily.html'), /eztrivia:\/\//);
@@ -67,6 +68,6 @@ test('no app claims daily.html, so it always opens in the browser', () => {
 
 test('the other pages offer the browser Daily', () => {
   for (const page of ['docs/challenge.html', 'docs/index.html']) {
-    assert.match(read(page), /href="daily\.html">Play today's ten</, page);
+    assert.match(read(page), /href="https:\/\/eztrivia\.gamingforward\.planitnow\.us\/daily">Play today's ten</, page);
   }
 });

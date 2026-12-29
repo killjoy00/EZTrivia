@@ -13,7 +13,7 @@
   // App Store Connect "provider token" (pt). Apple ignores campaign names without it.
   const APPLE_PROVIDER = '';
 
-  const SHARE_LINK = 'https://killjoy00.github.io/EZTrivia/daily.html?from=share';
+  const SHARE_LINK = 'https://eztrivia.gamingforward.planitnow.us/daily?from=share';
   const SOURCES = ['share', 'dles', 'dlelist', '0x9', 'mydailydle', 'dlesgames', 'dlegames', 'dledirectory',
     'dailydles', 'playlin', 'packone', 'dles-discord', 'playmygame', 'football'];
   const SAVE_KEY = 'eztrivia.daily';

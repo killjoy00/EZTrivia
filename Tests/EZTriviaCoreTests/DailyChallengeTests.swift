@@ -253,7 +253,7 @@ import Testing
 @Test func shareTextLinksToTheBrowserDaily() {
     // The link is the whole growth loop: whoever receives a shared score can
     // play today's ten on the spot, whatever phone they have.
-    #expect(RoundSummary.dailyPageURL == "https://killjoy00.github.io/EZTrivia/daily.html?from=share")
+    #expect(RoundSummary.dailyPageURL == "https://eztrivia.gamingforward.planitnow.us/daily?from=share")
     let daily = RoundSummary.daily(day: 3, outcomes: [true, true], points: 200, streak: 1)
     let round = RoundSummary.round(category: .music, difficulty: .easy, outcomes: [true])
 

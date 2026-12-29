@@ -6,7 +6,7 @@ object RoundSummary {
     private const val wrongMark = "⬜️"
 
     /** Today's ten in any browser, the same link iOS shares. Friend Challenges keep their own link. */
-    const val dailyPageUrl = "https://killjoy00.github.io/EZTrivia/daily.html?from=share"
+    const val dailyPageUrl = "https://eztrivia.gamingforward.planitnow.us/daily?from=share"
 
     fun headline(correct: Int, total: Int): String = "I scored $correct/$total on EZ Trivia"
 
