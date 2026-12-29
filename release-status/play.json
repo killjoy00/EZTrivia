@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T22:35:20Z",
-  "run_id": "52400254504",
+  "checked_at": "2026-12-29T04:27:54Z",
+  "run_id": "52448823090",
   "apps": {
     "ez-trivia": {
       "package": "com.rsm.eztrivia",
@@ -23,7 +23,7 @@
             {
               "state": "PUBLISHED",
               "codes": [
-                "14"
+                "15"
               ]
             }
           ]
@@ -36,6 +36,12 @@
         "production": {
           "result": "ok",
           "releases": [
+            {
+              "state": "IN_REVIEW",
+              "codes": [
+                "13"
+              ]
+            },
             {
               "state": "PUBLISHED",
               "codes": [
@@ -50,7 +56,7 @@
             {
               "state": "PUBLISHED",
               "codes": [
-                "12"
+                "13"
               ]
             }
           ]
