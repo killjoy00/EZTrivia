@@ -307,7 +307,9 @@ test('store links carry the source', async () => {
   assert.equal(play.searchParams.get('id'), 'com.rsm.eztrivia');
   assert.equal(play.searchParams.get('utm_source'), 'daily-dles-discord');
   assert.equal(new URLSearchParams(play.searchParams.get('referrer')).get('utm_source'), 'daily-dles-discord');
-  assert.match(await page.getAttribute('#app-store', 'href'), /id6804526553/);
+  const apple = new URL(await page.getAttribute('#app-store', 'href'));
+  assert.equal(apple.pathname, '/app/apple-store/id6804526553');
+  assert.deepEqual(Object.fromEntries(apple.searchParams), { pt: '127562299', ct: 'daily-dles-discord', mt: '8' });
 });
 
 test('a pasted link has a title and a picture', async () => {

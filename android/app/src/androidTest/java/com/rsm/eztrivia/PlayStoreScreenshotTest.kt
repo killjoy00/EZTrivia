@@ -28,7 +28,6 @@ import com.rsm.eztrivia.model.TriviaCategory
 import com.rsm.eztrivia.model.TriviaDifficulty
 import com.rsm.eztrivia.model.TriviaQuestion
 import kotlinx.coroutines.runBlocking
-import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -38,7 +37,8 @@ private const val SCREENSHOT_DIR = "/sdcard/Download/eztrivia-play-store-screens
 
 /**
  * Captures the six Google Play listing screens, in listing order, as
- * NN-name.png. Scripts/compose_eztrivia_screenshots.py adds the captions.
+ * NN-name.png. The workflow sets the clock and screen density first, and
+ * Scripts/compose_eztrivia_screenshots.py adds the captions.
  *
  * The screens and the sample player match the iPhone set in ScreenshotMode.swift
  * and ScoreStore.loadScreenshotSample. Every number shown is computed by the
@@ -55,23 +55,11 @@ class PlayStoreScreenshotTest {
     private val friendSeed = 20_261_225UL
 
     @Before
-    fun cleanStatusBarAndNoAds() {
+    fun hideAds() {
         // The listing shows the app, not Google's test banner.
         context.getSharedPreferences("eztrivia_purchases", Context.MODE_PRIVATE)
             .edit().putBoolean("purchase.removeAds.v1", true).commit()
         shell("mkdir -p $SCREENSHOT_DIR")
-        shell("settings put global sysui_demo_allowed 1")
-        demo("enter")
-        demo("clock -e hhmm 0941")
-        demo("battery -e level 100 -e plugged false")
-        demo("network -e wifi show -e level 4 -e fully true")
-        demo("network -e mobile hide")
-        demo("notifications -e visible false")
-    }
-
-    @After
-    fun leaveDemoMode() {
-        demo("exit")
     }
 
     @Test
@@ -186,10 +174,6 @@ class PlayStoreScreenshotTest {
         shell("screencap -p $output")
         val listing = shell("ls -l $output")
         check(listing.contains("$name.png")) { "Screenshot was not saved at $output. Shell output: $listing" }
-    }
-
-    private fun demo(command: String) {
-        shell("am broadcast -a com.android.systemui.demo -e command $command")
     }
 
     private fun shell(command: String): String {

@@ -9,9 +9,9 @@
   'use strict';
 
   // Address of the visit counter. Empty means nothing is counted or sent.
-  const COUNTER = '';
+  const COUNTER = '/daily/count';
   // App Store Connect "provider token" (pt). Apple ignores campaign names without it.
-  const APPLE_PROVIDER = '';
+  const APPLE_PROVIDER = '127562299';
 
   const SHARE_LINK = 'https://eztrivia.gamingforward.planitnow.us/daily?from=share';
   const SOURCES = ['share', 'dles', 'dlelist', '0x9', 'mydailydle', 'dlesgames', 'dlegames', 'dledirectory',

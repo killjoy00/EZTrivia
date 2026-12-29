@@ -56,7 +56,7 @@ jobs:
           profile: pixel_2
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none -no-metrics
           disable-animations: true
-          script: adb shell rm -rf /sdcard/Download/eztrivia-play-store-screenshots; cd android; gradle connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.rsm.eztrivia.PlayStoreScreenshotTest --stacktrace; status=$?; cd ..; if [ "$status" -eq 0 ]; then mkdir -p captures/android-phone; adb shell ls -la /sdcard/Download/eztrivia-play-store-screenshots; adb pull /sdcard/Download/eztrivia-play-store-screenshots/. captures/android-phone/; file captures/android-phone/*.png; fi; exit "$status"
+          script: bash Scripts/prepare_play_capture.sh; adb shell rm -rf /sdcard/Download/eztrivia-play-store-screenshots; cd android; gradle connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.rsm.eztrivia.PlayStoreScreenshotTest --stacktrace; status=$?; cd ..; if [ "$status" -eq 0 ]; then mkdir -p captures/android-phone; adb shell ls -la /sdcard/Download/eztrivia-play-store-screenshots; adb pull /sdcard/Download/eztrivia-play-store-screenshots/. captures/android-phone/; file captures/android-phone/*.png; fi; exit "$status"
 
       - name: Surface screenshot test results
         if: always()
