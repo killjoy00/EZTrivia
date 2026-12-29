@@ -1,0 +1,12 @@
+{
+  "repository": "killjoy00/Ultttt",
+  "package_name": "com.killjoy00.ultttt",
+  "source_sha": "@SOURCE@",
+  "expected_current_production_code": 12,
+  "version_code": 13,
+  "version_name": "1.1.9",
+  "target": "internal",
+  "confirm_internal_upload": true,
+  "production_authorized": true,
+  "release_notes": "The game is now called Ultimate Tic Tac Toe: 9 Boards. X marks are easier to see in dark mode."
+}
