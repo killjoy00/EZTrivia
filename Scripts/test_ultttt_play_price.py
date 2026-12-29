@@ -18,7 +18,7 @@ class Play:
         self.spoil = lambda product: None
         self.product = {
             "packageName": "com.killjoy00.ultttt", "productId": tool.PRODUCT,
-            "listings": [{"languageCode": "en-US", "title": "Remove Ads", "description": "Text"}],
+            "listings": [{"languageCode": "en-US", "title": "Remove Ads", "description": "Remove ads from Ultimate Tic Tac Toe."}],
             "taxAndComplianceSettings": {"isTokenizedDigitalAsset": False}, "regionsVersion": {"version": "old"},
             "purchaseOptions": [{
                 "purchaseOptionId": "buy", "state": "ACTIVE", "buyOption": {"legacyCompatible": True},
@@ -38,6 +38,9 @@ class Play:
             return copy.deepcopy(self.converted)
         assert method == "PATCH" and "/onetimeproducts/" in url
         self.writes.append(url)
+        if "updateMask=listings&" in url:
+            self.product["listings"] = copy.deepcopy(payload["listings"])
+            return self.spoil(self.product)
         self.product["purchaseOptions"] = [dict(copy.deepcopy(o), state="ACTIVE") for o in payload["purchaseOptions"]]
         self.spoil(self.product)
 
@@ -54,6 +57,28 @@ class PriceTests(unittest.TestCase):
         self.assertIn("updateMask=purchaseOptions&regionsVersion.version=2025%2F03", play.writes[0])
         tool.run(play, "apply")
         self.assertEqual(len(play.writes), 1)
+
+    def test_removes_the_slashes_and_nothing_else(self):
+        play = Play()
+        tool.run(play, "apply")
+        play.writes.clear()
+        play.product["listings"][0]["description"] = "Remove ads from Ultimate Tic/Tac/Toe."
+        before = copy.deepcopy(play.product)
+        tool.run(play, "plan")
+        self.assertEqual(play.writes, [])
+        tool.run(play, "apply")
+        self.assertEqual(play.product["listings"][0]["description"], "Remove ads from Ultimate Tic Tac Toe.")
+        self.assertEqual({**play.product, "listings": 0}, {**before, "listings": 0})
+        self.assertIn("updateMask=listings&regionsVersion.version=old", play.writes[0])
+        tool.run(play, "apply")
+        self.assertEqual(len(play.writes), 1)
+
+    def test_reports_wrong_saved_text(self):
+        play = Play()
+        tool.run(play, "apply")
+        play.product["listings"][0]["description"] = "Ultimate Tic/Tac/Toe"
+        play.spoil = lambda p: p["listings"][0].update(title="Other")
+        self.assertRaises(RuntimeError, tool.run, play, "apply")
 
     def test_plan_saves_nothing(self):
         play = Play()

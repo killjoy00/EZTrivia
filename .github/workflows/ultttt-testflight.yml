@@ -1,4 +1,4 @@
-name: Ultimate Tic/Tac/Toe TestFlight (shared Apple credentials)
+name: Ultimate Tic Tac Toe TestFlight (shared Apple credentials)
 # Only an immutable SHA approved in the EZTrivia main-branch request is signed.
 # This uploads a build for internal beta testing, NOT to public App Review.
 on:
@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   testflight:
-    name: Sign and upload Ultimate Tic/Tac/Toe for iPhone
+    name: Sign and upload Ultimate Tic Tac Toe for iPhone
     runs-on: xcode-27
     timeout-minutes: 120
     steps:
@@ -32,7 +32,7 @@ jobs:
           r=json.loads(pathlib.Path(".github/ultttt-testflight-request.json").read_text())
           assert r["repository"]=="killjoy00/Ultttt"
           assert r["bundleID"]=="com.killjoy00.ultttt"
-          assert r["appName"]=="Ultimate Tic/Tac/Toe"
+          assert r["appName"]=="Ultimate Tic Tac Toe"
           assert r["target"]=="testflight"
           assert re.fullmatch(r"[0-9a-f]{40}",r["sha"])
           assert r["version"]=="1.2"
@@ -40,7 +40,7 @@ jobs:
           print("version="+r["version"])
           PY
 
-      - name: Checkout reviewed Ultimate Tic/Tac/Toe commit
+      - name: Checkout reviewed Ultimate Tic Tac Toe commit
         uses: actions/checkout@v4
         with:
           repository: killjoy00/Ultttt
@@ -287,7 +287,7 @@ jobs:
         if: success()
         run: |
           {
-            echo "## Ultimate Tic/Tac/Toe TestFlight upload"
+            echo "## Ultimate Tic Tac Toe TestFlight upload"
             echo "- Bundle: com.killjoy00.ultttt"
             echo "- Version: $ULTTTT_VERSION"
             echo "- Build: $ULTTTT_BUILD"

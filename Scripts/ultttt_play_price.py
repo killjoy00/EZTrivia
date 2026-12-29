@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Set the Google Play price of Ultimate Tic Tac Toe's Remove Ads purchase. Nothing else.
+"""Set the Google Play price and app name wording of Ultimate Tic Tac Toe's Remove Ads purchase.
 
-  plan   read the purchase and Google's converted prices, and print the change (saves nothing)
-  apply  save the new prices, then read them back
-The purchase itself, its text, tax settings and the countries it is sold in stay as they are.
+  plan   read the purchase and print what would change (saves nothing)
+  apply  save it, then read it back
+The purchase itself, its tax settings and the countries it is sold in stay as they are.
 """
 import copy
 import json
@@ -72,8 +72,32 @@ def plan(before, converted):
     return options
 
 
-def run(api, mode):
-    require(mode in ("plan", "apply"), "Choose plan or apply")
+def rename(api, mode):
+    """Write the app's name without slashes in the text buyers see."""
+    before = api("GET", READ)
+    prices(before)
+    listings = copy.deepcopy(before["listings"])
+    for listing in listings:
+        for field in ("title", "description"):
+            new = listing[field].replace("Tic/Tac/Toe", "Tic Tac Toe")
+            print(listing["languageCode"], field + ":", listing[field], "" if new == listing[field] else "-> " + new)
+            listing[field] = new
+    if listings == before["listings"]:
+        print("The purchase text needs no change.")
+        return
+    if mode == "plan":
+        print("Plan only; nothing was saved.")
+        return
+    version = quote(before["regionsVersion"]["version"], safe="")
+    api("PATCH", f"{SAVE}?updateMask=listings&regionsVersion.version={version}",
+        {"packageName": before["packageName"], "productId": PRODUCT, "listings": listings})
+    after = api("GET", READ)
+    require(after["listings"] == listings, "The saved text differs")
+    require({**after, "listings": 0} == {**before, "listings": 0}, "Something other than the text changed")
+    print("VERIFIED the purchase text has no slashes")
+
+
+def reprice(api, mode):
     before = api("GET", READ)
     if same(prices(before)[1]["US"]["price"], NEW):
         print("Already US $2.99; nothing to change.")
@@ -92,6 +116,12 @@ def run(api, mode):
     require(all(same(found[code]["price"], price) for code, price in wanted.items()), "A saved price differs")
     require(untouched(after) == untouched(before), "Something other than prices changed")
     print(f"VERIFIED Remove Ads is US $2.99 and active, with prices saved for {len(found)} countries")
+
+
+def run(api, mode):
+    require(mode in ("plan", "apply"), "Choose plan or apply")
+    reprice(api, mode)
+    rename(api, mode)
 
 
 if __name__ == "__main__":
