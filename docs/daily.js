@@ -9,7 +9,7 @@
   'use strict';
 
   // Address of the visit counter. Empty means nothing is counted or sent.
-  const COUNTER = '';
+  const COUNTER = '/daily/count';
   // App Store Connect "provider token" (pt). Apple ignores campaign names without it.
   const APPLE_PROVIDER = '127562299';
 
