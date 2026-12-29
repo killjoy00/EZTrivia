@@ -11,7 +11,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const docs = new URL('../docs/', import.meta.url);
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png' };
 const file = date => JSON.parse(readFileSync(new URL('daily/' + date + '.json', docs), 'utf8'));
-const LINK = 'https://killjoy00.github.io/EZTrivia/daily.html?from=share';
+const LINK = 'https://eztrivia.gamingforward.planitnow.us/daily?from=share';
 
 let browser, server, base;
 before(async () => {
@@ -160,7 +160,7 @@ test('the result matches the apps: words, grid, points, streak and link', async 
   await play(page, file('2026-12-30'), 0, 10);
   await page.locator('#share').click();
   assert.deepEqual(await page.evaluate(() => window.shared),
-    [`EZ Trivia Daily #364 — 10/10\n${'🟩'.repeat(10)}\n1650 points\n2 day streak 🔥\n${LINK}`]);
+    [`EZ Trivia Daily #364 — 10/10\n${'🟩'.repeat(10)}\n1,650 points\n2 day streak 🔥\n${LINK}`]);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320);
 });
 
@@ -170,7 +170,7 @@ test('sharing copies on a computer, and still works with no clipboard', async ()
   await play(desk.page, file('2026-12-29'), 0, 10, [3, 7]);
   await desk.page.locator('#share').click();
   assert.deepEqual(await desk.page.evaluate(() => window.shared),
-    [`EZ Trivia Daily #363 — 8/10\n🟩🟩🟩⬜️🟩🟩🟩⬜️🟩🟩\n1250 points\n${LINK}`]);
+    [`EZ Trivia Daily #363 — 8/10\n🟩🟩🟩⬜️🟩🟩🟩⬜️🟩🟩\n1,250 points\n${LINK}`]);
   await desk.page.waitForFunction(() => /Copied/.test(document.getElementById('share-note').textContent));
   const bare = await visitor('2026-12-29T15:00:00Z', { touch: false, share: 'none' });
   await bare.go();
@@ -316,7 +316,17 @@ test('a pasted link has a title and a picture', async () => {
   const meta = name => page.getAttribute(`meta[property="${name}"]`, 'content');
   assert.equal(await page.title(), await meta('og:title'));
   const image = await meta('og:image');
-  assert.match(image, /^https:\/\/killjoy00\.github\.io\/EZTrivia\//);
-  const png = readFileSync(new URL(image.split('/EZTrivia/')[1], docs));
+  assert.equal(image, 'https://eztrivia.gamingforward.planitnow.us/daily-preview.png');
+  const png = readFileSync(new URL('daily-preview.png', docs));
   assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+});
+
+test('the GitHub Pages copy forwards to the real address and keeps the source', async () => {
+  const { page } = await visitor('2026-12-29T15:00:00Z');
+  const home = 'https://eztrivia.gamingforward.planitnow.us/daily';
+  await page.route('https://killjoy00.github.io/**', route =>
+    route.fulfill({ contentType: 'text/html', body: readFileSync(new URL('daily.html', docs)) }));
+  await page.route(home + '*', route => route.fulfill({ contentType: 'text/html', body: 'here' }));
+  await page.goto('https://killjoy00.github.io/EZTrivia/daily.html?from=dles');
+  await page.waitForURL(home + '?from=dles');
 });

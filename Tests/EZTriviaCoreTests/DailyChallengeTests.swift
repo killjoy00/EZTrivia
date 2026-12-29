@@ -247,21 +247,22 @@ import Testing
     // The grid is squares rather than words precisely so the text can be
     // posted publicly without spoiling the round for anyone who has not
     // played it yet. Nothing question-shaped should survive into it.
-    #expect(!text.contains("?"))
+    #expect(!text.dropLast(RoundSummary.dailyPageURL.count).contains("?"))
 }
 
-@Test func shareTextLinksBackToTheApp() {
-    // The link is the whole growth loop: someone who receives a shared score
-    // and does not have the app needs a way to get it.
+@Test func shareTextLinksToTheBrowserDaily() {
+    // The link is the whole growth loop: whoever receives a shared score can
+    // play today's ten on the spot, whatever phone they have.
+    #expect(RoundSummary.dailyPageURL == "https://eztrivia.gamingforward.planitnow.us/daily?from=share")
     let daily = RoundSummary.daily(day: 3, outcomes: [true, true], points: 200, streak: 1)
     let round = RoundSummary.round(category: .music, difficulty: .easy, outcomes: [true])
 
-    #expect(daily.contains(RoundSummary.appStoreURL))
-    #expect(round.contains(RoundSummary.appStoreURL))
+    #expect(daily.contains(RoundSummary.dailyPageURL))
+    #expect(round.contains(RoundSummary.dailyPageURL))
     // Last line, so the text reads as a result with a link under it rather
     // than an advert with a score attached.
-    #expect(daily.hasSuffix(RoundSummary.appStoreURL))
-    #expect(round.hasSuffix(RoundSummary.appStoreURL))
+    #expect(daily.hasSuffix(RoundSummary.dailyPageURL))
+    #expect(round.hasSuffix(RoundSummary.dailyPageURL))
 }
 
 @Test func aSingleDayIsNotDescribedAsAStreak() {

@@ -2,8 +2,8 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "channel": "testflight",
-  "releaseReason": "contact-address-20261227",
+  "releaseReason": "shared-scores-open-browser-daily-20261229",
   "audit": "QuestionReview.csv",
-  "description": "Question reports go to our new support address. Everything else matches 1.5.0. TestFlight only.",
-  "version": "1.5.1"
+  "description": "Shared scores open today's Daily in any browser. Everything else matches 1.5.1. TestFlight only.",
+  "version": "1.5.2"
 }
