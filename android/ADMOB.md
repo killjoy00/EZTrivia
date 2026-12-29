@@ -46,6 +46,8 @@ Use a Google account that has access to the EZ Trivia AdMob publisher account.
 
 The refresh token is used only to mint short-lived AdMob API access tokens during the manual workflow.
 
+The daily revenue job (`portfolio-admob-numbers.yml`) reads the same secret and needs only `https://www.googleapis.com/auth/admob.readonly`. Authorize that scope alone unless the inventory workflow is needed too. Set the OAuth app's publishing status to **In production** before authorizing: refresh tokens issued while it is in **Testing** expire after 7 days.
+
 ## Automated inventory setup
 
 Run **Actions → Android AdMob Production → Run workflow**.

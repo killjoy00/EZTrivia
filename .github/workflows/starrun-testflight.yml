@@ -40,6 +40,12 @@ jobs:
           assert re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,2}", request.get("version", ""))
           print("sha=" + request["sha"])
           print("version=" + request["version"])
+          # Every request must say which ads it carries. "test" is for private
+          # testing only. Only a "live" build may be selected for the App Store.
+          ads = request.get("ads")
+          assert ads in ("test", "live"), 'Request must set "ads" to "test" or "live"'
+          print("ads=" + ads)
+          print("admob_test_mode=" + ("1" if ads == "test" else "0"))
           PY
 
       - name: Checkout approved immutable StarRun source
@@ -82,8 +88,8 @@ jobs:
       - name: Export iPhone Xcode project from reviewed StarRun source
         working-directory: starrun
         env:
-          # Internal testing should never generate production ad traffic.
-          STARRUN_ADMOB_TEST_MODE: '1'
+          # Set by "ads" in the release request: test = Google sample banners.
+          STARRUN_ADMOB_TEST_MODE: ${{ steps.approved.outputs.admob_test_mode }}
         run: bash tools/ios-export.sh
 
       - name: Check existing shared Apple secrets
@@ -231,6 +237,33 @@ jobs:
           codesign --verify --deep --strict "$app"
           echo "Locally signed archive confirmed for com.rsm.starrun; distribution signing occurs on export."
 
+      - name: Verify the signed app carries the requested ad IDs
+        working-directory: starrun
+        env:
+          ADS: ${{ steps.approved.outputs.ads }}
+        run: |
+          set -euo pipefail
+          app=$(find "$RUNNER_TEMP/StarRun.xcarchive/Products/Applications" -maxdepth 1 -name '*.app' -type d -print -quit)
+          test -n "$app"
+          python3 - "$app" "$ADS" <<'PY'
+          import json, pathlib, plistlib, sys
+          app, ads = pathlib.Path(sys.argv[1]), sys.argv[2]
+          expected = {
+              "live": ("ca-app-pub-1217971050094766~3224267311", "ca-app-pub-1217971050094766/2832230127"),
+              "test": ("ca-app-pub-3940256099942544~1458002511", "ca-app-pub-3940256099942544/2934735716"),
+          }[ads]
+          app_id = plistlib.loads((app / "Info.plist").read_bytes()).get("GADApplicationIdentifier")
+          config = json.loads(pathlib.Path("data/admob.json").read_text())
+          if app_id != expected[0]:
+              raise SystemExit(f"::error::Signed app has AdMob app ID {app_id}, expected {ads} ID {expected[0]}")
+          if (config["enabled"], config["test_mode"], config["app_id"], config["banner_unit_id"]) != (True, ads == "test", *expected):
+              raise SystemExit(f"::error::Exported banner configuration is not the {ads} configuration: {config}")
+          packs = list(app.rglob("*.pck"))
+          if not packs or not any(expected[1].encode() in pack.read_bytes() for pack in packs):
+              raise SystemExit(f"::error::Game data in the signed app does not contain the {ads} banner unit")
+          print(f"Signed app verified with {ads} ads.")
+          PY
+
       - name: Preserve signed archive on failures
         if: always()
         uses: actions/upload-artifact@v4
@@ -270,6 +303,11 @@ jobs:
           echo "## StarRun TestFlight upload" >> "$GITHUB_STEP_SUMMARY"
           echo "- Version: $STARRUN_VERSION ($STARRUN_BUILD)" >> "$GITHUB_STEP_SUMMARY"
           echo "- Source: ${{ steps.approved.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "${{ steps.approved.outputs.ads }}" == live ]]; then
+            echo "- Ads: LIVE. This build can be selected for the App Store." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "- Ads: Google TEST banners. Do NOT select this build for the App Store." >> "$GITHUB_STEP_SUMMARY"
+          fi
           echo "- Apple processing may still be pending." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Print archive and upload errors only

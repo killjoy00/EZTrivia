@@ -2,15 +2,19 @@
 """Check which store numbers the existing keys can read, without printing any.
 
 This repository is public, so logs only ever contain an allowlisted check name,
-an HTTP status and a fixed outcome word. Response bodies are never printed,
+an HTTP status and a fixed outcome word, plus the service account's address
+encrypted to a key given for one manual run. Response bodies are never printed,
 saved or raised. The only write is `apple --request-reports`, which asks Apple
 to start generating the daily analytics reports for our own apps.
 """
 import argparse
+import base64
 import datetime as dt
 import json
 import os
 import re
+import subprocess
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -19,13 +23,15 @@ from portfolio_apple_status import token as apple_token
 
 APPLE = "https://api.appstoreconnect.apple.com/v1"
 ADMOB = "https://admob.googleapis.com/v1"
+PUBLISHER = "pub-1217971050094766"  # Public: it is in app-ads.txt.
 ADMOB_SCOPES = {"https://www.googleapis.com/auth/admob.readonly",
                 "https://www.googleapis.com/auth/admob.report"}
 APPS = {"pack-one": "pro.packone.app", "ez-trivia": "com.rsm.eztrivia",
         "ultimate-ttt": "com.killjoy00.ultttt", "gold-rush": "com.killjoy00.goldrush",
         "pop-legends": "com.rsm.poplegends", "star-run": "com.rsm.starrun"}
 OUTCOMES = {"ok", "denied", "not_found", "api_off", "needs_id", "needs_scope", "no_secret",
-            "exists", "requested", "error"}
+            "exists", "requested", "error", "waiting", "updated", "current", "stopped",
+            "format", "no_report", "empty"}
 RESOURCE = re.compile(r"[A-Za-z0-9_-]{1,64}")
 
 
@@ -43,7 +49,7 @@ def call(url, bearer=None, body=None, form=None):
                                      method="GET" if data is None else "POST")
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
-            status, raw = response.status, response.read(4_000_000)
+            status, raw = response.status, response.read(50_000_000)
     except urllib.error.HTTPError as exc:
         status, raw = exc.code, exc.read(200_000)
     except OSError:
@@ -61,7 +67,7 @@ def outcome(status):
 
 
 def report(name, status, result):
-    """The only function that prints. Everything it prints is allowlisted."""
+    """Print one result. Everything here is allowlisted."""
     if not re.fullmatch(r"[a-z0-9-]+(?: [a-z0-9-]+)*", name) or result not in OUTCOMES:
         raise SystemExit("Refusing to print an unexpected value")
     print(f"{name}: {result} (HTTP {int(status)})")
@@ -133,26 +139,73 @@ def google(bearer, bucket, http=call):
     return results
 
 
-def admob(raw, publisher, http=call):
+def admob_token(raw, http=call):
+    """Turn the owner's saved sign-in into a short-lived token, or report why not."""
     try:
         creds = json.loads(raw)
         creds = creds.get("installed") or creds.get("web") or creds
         form = {k: creds[k] for k in ("client_id", "client_secret", "refresh_token")}
     except (ValueError, KeyError, AttributeError):
-        return report("admob report", 0, "no_secret")
+        return None, report("admob report", 0, "no_secret")
     status, doc = http("https://oauth2.googleapis.com/token",
                        form={**form, "grant_type": "refresh_token"})
     bearer = (doc or {}).get("access_token")
     if status != 200 or not bearer:
-        return report("admob sign-in", status, "denied" if status in (400, 401) else "error")
+        return None, report("admob sign-in", status, "denied" if status in (400, 401) else "error")
     if not ADMOB_SCOPES & set(str(doc.get("scope", "")).split()):
-        return report("admob report", status, "needs_scope")
+        return None, report("admob report", status, "needs_scope")
+    return bearer, "ok"
+
+
+def admob(raw, publisher, http=call):
+    bearer, result = admob_token(raw, http)
+    if not bearer:
+        return result
     end = dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
     day = {"year": end.year, "month": end.month, "day": end.day}
     status, _ = http(f"{ADMOB}/accounts/{publisher}/networkReport:generate", bearer, body={
         "reportSpec": {"dateRange": {"startDate": day, "endDate": day},
                        "dimensions": ["APP"], "metrics": ["ESTIMATED_EARNINGS"]}})
     return report("admob report", status, outcome(status))
+
+
+def manual_input(name, env=os.environ):
+    """Read a manual run's input from the event file, not through `env:`,
+    because Actions prints step environments in this public repository's logs."""
+    try:
+        with open(env.get("GITHUB_EVENT_PATH", ""), encoding="utf-8") as handle:
+            return str((json.load(handle).get("inputs") or {}).get(name) or "").strip()
+    except (OSError, ValueError, AttributeError):
+        return ""
+
+
+def reports_bucket(env=os.environ):
+    return env.get("PLAY_REPORTS_BUCKET", "").strip() or manual_input("play_reports_bucket", env)
+
+
+def seal(text, public_key):
+    """Encrypt a short value to a base64 DER RSA public key."""
+    with tempfile.NamedTemporaryFile(suffix=".der") as handle:
+        handle.write(base64.b64decode(public_key, validate=True))
+        handle.flush()
+        done = subprocess.run(
+            ["openssl", "pkeyutl", "-encrypt", "-pubin", "-keyform", "DER", "-inkey", handle.name,
+             "-pkeyopt", "rsa_padding_mode:oaep"], input=text.encode(), capture_output=True, check=True)
+    return base64.b64encode(done.stdout).decode()
+
+
+def sealed_account(bearer, public_key, http=call):
+    """Print the service account's address so that only the key holder can read
+    it. It is needed once, to share the private numbers sheet with it."""
+    status, doc = http("https://oauth2.googleapis.com/tokeninfo", form={"access_token": bearer})
+    email = str((doc or {}).get("email", ""))
+    if status != 200 or not email.endswith(".gserviceaccount.com"):
+        return report("google account", status, "error")
+    try:
+        print("google account sealed: " + seal(email, public_key))
+    except (ValueError, OSError, subprocess.CalledProcessError):
+        return report("google account", status, "error")
+    return report("google account", status, "ok")
 
 
 def main():
@@ -169,9 +222,12 @@ def main():
             raise SystemExit("Apple authentication configuration unavailable") from None
         apple(bearer, env("ASC_VENDOR_NUMBER", "").strip(), args.request_reports)
     elif args.source == "google":
-        google(os.environ["GOOGLE_ACCESS_TOKEN"], env("PLAY_REPORTS_BUCKET", "").strip())
+        google(os.environ["GOOGLE_ACCESS_TOKEN"], reports_bucket())
+        key = manual_input("seal_public_key")
+        if key:
+            sealed_account(os.environ["GOOGLE_ACCESS_TOKEN"], key)
     else:
-        admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), "pub-1217971050094766")
+        admob(env("ADMOB_OAUTH_CREDENTIALS_JSON", ""), PUBLISHER)
 
 
 if __name__ == "__main__":

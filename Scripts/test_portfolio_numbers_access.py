@@ -1,6 +1,9 @@
+import base64
 import contextlib
 import io
 import json
+import subprocess
+import tempfile
 import unittest
 from unittest import mock
 
@@ -77,6 +80,48 @@ class GoogleTests(unittest.TestCase):
         result, out = quiet(access.google, "t", "gs://bucket-name/", http)
         self.assertEqual(result, {"play": "denied", "sheets": "api_off"})
         self.assertNotIn("bucket-name", out)
+
+
+class BucketTests(unittest.TestCase):
+    def test_manual_input_secret_and_absence(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".json") as event:
+            json.dump({"inputs": {"play_reports_bucket": " bucket-a "}}, event)
+            event.flush()
+            self.assertEqual(access.reports_bucket({"GITHUB_EVENT_PATH": event.name}), "bucket-a")
+            self.assertEqual(access.reports_bucket(
+                {"GITHUB_EVENT_PATH": event.name, "PLAY_REPORTS_BUCKET": "bucket-b"}), "bucket-b")
+        with tempfile.NamedTemporaryFile("w", suffix=".json") as event:
+            json.dump({"inputs": None}, event)
+            event.flush()
+            self.assertEqual(access.reports_bucket({"GITHUB_EVENT_PATH": event.name}), "")
+        self.assertEqual(access.reports_bucket({}), "")
+
+
+class SealTests(unittest.TestCase):
+    EMAIL = "robot@example.iam.gserviceaccount.com"
+
+    def test_address_is_only_readable_with_the_private_key(self):
+        with tempfile.TemporaryDirectory() as folder:
+            key = folder + "/key.pem"
+            subprocess.run(["openssl", "genpkey", "-algorithm", "RSA", "-pkeyopt", "rsa_keygen_bits:2048",
+                            "-out", key], check=True, capture_output=True)
+            public = base64.b64encode(subprocess.run(
+                ["openssl", "pkey", "-in", key, "-pubout", "-outform", "DER"],
+                check=True, capture_output=True).stdout).decode()
+            result, out = quiet(access.sealed_account, "t", public, lambda *a, **k: (200, {"email": self.EMAIL}))
+            self.assertEqual(result, "ok")
+            self.assertNotIn(self.EMAIL, out)
+            sealed = base64.b64decode(out.splitlines()[0].split(": ")[1])
+            opened = subprocess.run(["openssl", "pkeyutl", "-decrypt", "-inkey", key, "-pkeyopt",
+                                     "rsa_padding_mode:oaep"], input=sealed, check=True, capture_output=True)
+            self.assertEqual(opened.stdout.decode(), self.EMAIL)
+
+    def test_failures_print_no_address(self):
+        for key, reply in (("not base64!", (200, {"email": self.EMAIL})), ("AAAA", (200, {"email": self.EMAIL})),
+                           ("AAAA", (400, None)), ("AAAA", (200, {"email": "person@example.com"}))):
+            result, out = quiet(access.sealed_account, "t", key, lambda *a, **k: reply)
+            self.assertEqual(result, "error")
+            self.assertNotIn("@", out)
 
 
 class AdMobTests(unittest.TestCase):
