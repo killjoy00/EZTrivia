@@ -3,9 +3,9 @@
   "bundleID": "com.killjoy00.ultttt",
   "version": "1.2",
   "sha": "5ba971f7657b5a56795268245edde496220f1caf",
-  "stage": "draft",
+  "stage": "submit",
   "build": "100020",
   "screenshotsRun": "52357486127",
   "ownerApproved": true,
-  "note": "Owner approved the corrected sharing line in the description. Updates the draft text only; does not send it to App Review."
+  "note": "The owner approved sending 1.2 to App Review on 2026-12-29. Release is automatic after approval."
 }
