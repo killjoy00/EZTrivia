@@ -14,7 +14,8 @@ from urllib.parse import quote
 from ultttt_play_v13 import APP_ROOT, call, require
 
 PRODUCT = "com.killjoy00.ultttt.remove_ads"
-URL = f"{APP_ROOT}/onetimeproducts/{PRODUCT}"
+READ = f"{APP_ROOT}/oneTimeProducts/{PRODUCT}"  # Google spells these two differently.
+SAVE = f"{APP_ROOT}/onetimeproducts/{PRODUCT}"
 OLD = {"currencyCode": "USD", "units": "1", "nanos": 990000000}
 NEW = {"currencyCode": "USD", "units": "2", "nanos": 990000000}
 
@@ -73,7 +74,7 @@ def plan(before, converted):
 
 def run(api, mode):
     require(mode in ("plan", "apply"), "Choose plan or apply")
-    before = api("GET", URL)
+    before = api("GET", READ)
     if same(prices(before)[1]["US"]["price"], NEW):
         print("Already US $2.99; nothing to change.")
         return
@@ -83,9 +84,9 @@ def run(api, mode):
         print("Plan only; nothing was saved.")
         return
     version = quote(converted["regionVersion"]["version"], safe="")
-    api("PATCH", f"{URL}?updateMask=purchaseOptions&regionsVersion.version={version}",
+    api("PATCH", f"{SAVE}?updateMask=purchaseOptions&regionsVersion.version={version}",
         {"packageName": before["packageName"], "productId": PRODUCT, "purchaseOptions": options})
-    after = api("GET", URL)
+    after = api("GET", READ)
     wanted = {r["regionCode"]: r["price"] for r in options[0]["regionalPricingAndAvailabilityConfigs"]}
     _, found = prices(after)
     require(all(same(found[code]["price"], price) for code, price in wanted.items()), "A saved price differs")

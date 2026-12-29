@@ -32,9 +32,11 @@ class Play:
 
     def __call__(self, method, url, payload=None):
         if method == "GET":
+            assert "/oneTimeProducts/" in url
             return copy.deepcopy(self.product)
         if url.endswith("convertRegionPrices"):
             return copy.deepcopy(self.converted)
+        assert method == "PATCH" and "/onetimeproducts/" in url
         self.writes.append(url)
         self.product["purchaseOptions"] = [dict(copy.deepcopy(o), state="ACTIVE") for o in payload["purchaseOptions"]]
         self.spoil(self.product)
