@@ -69,6 +69,7 @@ After changing question data, regenerate it with:
 
 ```bash
 swift run QuestionCatalogExporter > QuestionReview.csv
+swift run DailyWebExporter docs/daily   # the browser Daily, one file per day
 ```
 
 Useful review checks:

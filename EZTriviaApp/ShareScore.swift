@@ -56,7 +56,7 @@ struct ScoreCard: View {
 
 /// Share button for a finished round.
 ///
-/// Shares the rendered card as the item, with the App Store link left in
+/// Shares the rendered card as the item, with the link to today's ten left in
 /// `message`'s trailing line for Messages to turn into its own link bubble.
 ///
 /// An earlier version tried to make the card itself the tappable thing by

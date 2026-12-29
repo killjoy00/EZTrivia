@@ -32,14 +32,14 @@ import Testing
     }
 }
 
-@Test func quickPlayShareTextIncludesScoreGridPointsAndStoreLink() {
+@Test func quickPlayShareTextIncludesScoreGridPointsAndLink() {
     let outcomes = [true, false, true, true, false, true, false, true, true, true]
     let text = RoundSummary.quickPlay(outcomes: outcomes, points: 1_350)
 
     #expect(text.contains("Quick Play — 7/10"))
     #expect(text.contains(RoundSummary.grid(outcomes)))
     #expect(text.contains("1,350 points"))
-    #expect(text.contains(RoundSummary.appStoreURL))
+    #expect(text.contains(RoundSummary.dailyPageURL))
 }
 
 @Test func friendChallengeDeepLinkRoundTripsTheCode() {

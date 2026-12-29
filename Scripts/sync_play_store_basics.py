@@ -17,8 +17,8 @@ LANGUAGE = "en-US"
 BASE = "https://androidpublisher.googleapis.com/androidpublisher/v3"
 UPLOAD_BASE = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3"
 ICON = Path("play-store-assets/icon.png")
-EXPECTED_TITLE = "EZ Trivia"
-EXPECTED_SHORT = "2,341 questions, Daily Challenge, Quick Play, and head-to-head trivia."
+EXPECTED_TITLE = "EZ Trivia: Daily Quiz Game"
+EXPECTED_SHORT = "Ten new questions every day, the same for everyone. Challenge your friends."
 CONTACT_WEBSITE = "https://killjoy00.github.io/EZTrivia/support.html"
 CONTACT_EMAIL = "gamingforwardllc@gmail.com"
 

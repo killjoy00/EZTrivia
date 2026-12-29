@@ -211,7 +211,7 @@ def main() -> int:
     tagline_font = font(39, bold=True)
     draw.text((text_x, 244), "Play. Learn. Compete.", font=tagline_font, fill=(255, 230, 163))
 
-    detail = "2,341 questions • 16 categories • 3 difficulty levels"
+    detail = "5,001 questions • 18 categories • 3 difficulty levels"
     detail_font = fit_text(draw, detail, max_text_width, start_size=24, min_size=18)
     draw.text((text_x, 309), detail, font=detail_font, fill=SOFT_WHITE)
 

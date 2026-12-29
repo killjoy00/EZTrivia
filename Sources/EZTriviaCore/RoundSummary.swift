@@ -10,12 +10,14 @@ public enum RoundSummary {
     private static let correctMark = "🟩"
     private static let wrongMark = "⬜️"
 
-    /// Where a shared score sends someone who does not have the app.
+    /// Where a shared score sends people: today's ten, playable in any browser.
     ///
-    /// The numeric App Store id is stable from the moment the app record is
-    /// created, so this link is correct in advance of release -- it just
-    /// 404s until the listing goes live. Shipping it now means launch day
-    /// needs no code change and no forgotten follow-up.
+    /// A store link was a dead end for a friend on the other kind of phone.
+    /// `docs/daily.html` works for everyone and offers both stores. Friend
+    /// Challenges keep their own link, which carries the challenge code.
+    public static let dailyPageURL = "https://killjoy00.github.io/EZTrivia/daily.html?from=share"
+
+    /// The App Store listing, for the review link in Settings.
     public static let appStoreURL = "https://apps.apple.com/app/id6804526553"
 
     /// A one-line title for the share sheet's preview of the rendered card.
@@ -59,7 +61,7 @@ public enum RoundSummary {
         if streak > 1 {
             lines.append("\(streak) day streak 🔥")
         }
-        lines.append(appStoreURL)
+        lines.append(dailyPageURL)
         return lines.joined(separator: "\n")
     }
 
@@ -73,7 +75,7 @@ public enum RoundSummary {
             "EZ Trivia — \(category.title), \(difficulty.title)",
             grid(outcomes),
             "\(outcomes.filter { $0 }.count)/\(outcomes.count) correct",
-            appStoreURL
+            dailyPageURL
         ].joined(separator: "\n")
     }
 
@@ -83,7 +85,7 @@ public enum RoundSummary {
             "EZ Trivia Quick Play — \(outcomes.filter { $0 }.count)/\(outcomes.count)",
             grid(outcomes),
             "\(points.formatted()) points",
-            appStoreURL
+            dailyPageURL
         ].joined(separator: "\n")
     }
 }

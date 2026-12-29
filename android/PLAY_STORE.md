@@ -4,23 +4,25 @@ Prepared for the Android package `com.rsm.eztrivia`. Re-check the linked Google 
 
 ## Main store listing
 
-**App name**
+The listing text below is published from `.github/eztrivia-play-listing.json` by the `EZ Trivia Google Play listing` workflow. Change both together; a test compares them.
 
-    EZ Trivia
+**App name** (26 of 30 characters)
+
+    EZ Trivia: Daily Quiz Game
 
 **Category**
 
     Game → Trivia
 
-**Short description** — 70 characters, below Google Play's 80-character limit
+**Short description** (75 of 80 characters)
 
-    2,341 questions, Daily Challenge, Quick Play, and head-to-head trivia.
+    Ten new questions every day, the same for everyone. Challenge your friends.
 
 **Full description**
 
 EZ Trivia makes it easy to play a quick round, test yourself in a favorite category, or settle a score with a friend.
 
-Choose from 16 categories and three difficulty levels, or jump into Quick Play for a ten-question mix that ramps from Easy to Hard. Every answer includes a short explanation, so even a miss can teach you something.
+Choose from 18 categories and three difficulty levels, or jump into Quick Play for a ten-question mix that ramps from Easy to Hard. Every answer includes a short explanation, so even a miss can teach you something.
 
 Come back each day for the Daily Challenge and play the same ten-question set for that day. Build a streak, compare your score, and track your history.
 
@@ -28,7 +30,7 @@ Want a head-to-head round? Create a Friend Challenge and share the link or short
 
 Track question coverage, recent results, lifetime category points, and achievements. When Google Play Games is connected and Saved Games is available, EZ Trivia can synchronize private gameplay progress across your Android devices while also mirroring configured achievements and leaderboard scores. Core trivia play does not require a separate EZ Trivia account or a network connection.
 
-EZ Trivia includes 2,341 questions across 16 categories, including history, science, sports, geography, entertainment, flags, and more.
+EZ Trivia includes 5,001 questions across 18 categories, including history, science, sports, geography, entertainment, flags, and more.
 
 Advertising is limited to a banner on the Play screen. A one-time Remove Ads purchase is available through Google Play.
 
@@ -53,17 +55,18 @@ Required assets:
 - Feature graphic: 1024 × 500 JPEG or 24-bit PNG with no alpha.
 - At least two screenshots are required overall. For a game, target at least three portrait screenshots at 1080 × 1920 or higher so the listing is eligible for the richer recommendation formats.
 
-The automated Play-image workflow now generates and uploads one 1024 × 500 feature graphic plus five 1080 × 1920 en-US phone screenshots, then verifies those images in a fresh Play edit.
+`Android Play Store Images` captures six 1080 × 1920 screens from the real app, adds the same captions as the iPhone set and draws the 1024 × 500 feature graphic. It only makes files. `EZ Trivia Google Play listing` publishes them with the text, after the owner approves, and reads them back.
 
 The Play Store basics workflow generates a deterministic 512 × 512 opaque RGB store icon from the shipped 1024 × 1024 app icon and publishes it together with the developer contact website/email. It independently re-reads Play after commit to verify all three values.
 
-Current phone screenshot sequence:
+Phone screenshot sequence, the same as on the App Store:
 
-1. **Play** — top-level Play screen showing Quick Play plus the category/difficulty entry points.
-2. **Question + explanation** — a real question after answering, with the explanation visible.
-3. **Daily Challenge** — Daily round or result/streak state.
-4. **Friend Challenge** — create/join flow demonstrating the shared-link/code feature.
-5. **Scores** — question coverage, recent results, and lifetime points.
+1. **Challenge your friends**: a finished Friend Challenge, ready to share.
+2. **A new quiz every day**: question 1 of today's Daily.
+3. **Learn something new**: an answered question with its explanation.
+4. **Keep your streak going**: a finished Daily with its grid, points and streak.
+5. **Pick your category**: the category grid.
+6. **Earn achievements**: the achievement list.
 
 Use actual in-game UI. Do not put features in screenshots that are not present in the Android build. Keep the first three images focused on gameplay rather than Settings or purchase UI.
 
@@ -80,7 +83,7 @@ The September 15, 2026 audit established:
 - highest accepted `versionCode`: **2**;
 - Internal track: one completed release containing **versionCode 2**;
 - Production track: **0 releases**;
-- en-US listing: one locale, title `EZ Trivia`, expected short description, and a populated full description;
+- en-US listing: one locale, title `EZ Trivia` (since replaced, see above), expected short description, and a populated full description;
 - developer contact website: `https://killjoy00.github.io/EZTrivia/support.html`;
 - developer contact email: `gamingforwardllc@gmail.com` (changed in this repository after the audit; the live Play value changes when `Sync Play Store basics` is run);
 - Play assets: **1 store icon, 1 feature graphic, 5 phone screenshots**;

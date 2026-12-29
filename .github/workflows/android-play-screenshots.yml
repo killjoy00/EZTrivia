@@ -1,17 +1,9 @@
 name: Android Play Store Images
+# Captures the six Google Play screens on an emulator, captions them and draws
+# the feature graphic. It only makes files: publishing is a separate, approved
+# step in eztrivia-play-listing.yml.
 
 on:
-  push:
-    branches:
-      - android-play-feature-graphic
-    paths:
-      - .github/workflows/android-play-screenshots.yml
-      - android/app/src/androidTest/**
-      - android/app/src/main/**
-      - android/app/build.gradle.kts
-      - EZTriviaApp/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
-      - Scripts/make_play_feature_graphic.py
-      - Scripts/upload_play_screenshots.py
   workflow_dispatch:
 
 permissions:
@@ -38,7 +30,9 @@ jobs:
           gradle-version: "9.6.0"
 
       - name: Install Play image dependencies
-        run: pip install --quiet pillow requests
+        run: |
+          sudo apt-get install -y -qq fonts-inter
+          pip install --quiet pillow
 
       - name: Generate feature graphic
         run: |
@@ -62,7 +56,7 @@ jobs:
           profile: pixel_2
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none -no-metrics
           disable-animations: true
-          script: adb shell rm -rf /sdcard/Download/eztrivia-play-store-screenshots; cd android; gradle connectedDebugAndroidTest --stacktrace; status=$?; cd ..; if [ "$status" -eq 0 ]; then mkdir -p play-store-screenshots; adb shell ls -la /sdcard/Download/eztrivia-play-store-screenshots; adb pull /sdcard/Download/eztrivia-play-store-screenshots/. play-store-screenshots/; file play-store-screenshots/*.png; fi; exit "$status"
+          script: adb shell rm -rf /sdcard/Download/eztrivia-play-store-screenshots; cd android; gradle connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.rsm.eztrivia.PlayStoreScreenshotTest --stacktrace; status=$?; cd ..; if [ "$status" -eq 0 ]; then mkdir -p captures/android-phone; adb shell ls -la /sdcard/Download/eztrivia-play-store-screenshots; adb pull /sdcard/Download/eztrivia-play-store-screenshots/. captures/android-phone/; file captures/android-phone/*.png; fi; exit "$status"
 
       - name: Surface screenshot test results
         if: always()
@@ -73,26 +67,14 @@ jobs:
         if: steps.capture.outcome != 'success'
         run: exit 1
 
-      - name: Authenticate to Google Play Developer API
-        id: auth
-        uses: google-github-actions/auth@v3
-        with:
-          token_format: access_token
-          credentials_json: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
-          create_credentials_file: false
+      - name: Compose captioned listing images
+        run: |
+          python Scripts/compose_eztrivia_screenshots.py captures listing
+          cp play-store-assets/feature-graphic.png listing/
 
-      - name: Upload images to Play listing
-        env:
-          GOOGLE_PLAY_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-        run: python Scripts/upload_play_screenshots.py
-
-      - name: Archive Play listing images
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: android-play-store-images
-          path: |
-            play-store-screenshots/*.png
-            play-store-assets/feature-graphic.png
+          name: play-listing-images
+          path: listing
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90

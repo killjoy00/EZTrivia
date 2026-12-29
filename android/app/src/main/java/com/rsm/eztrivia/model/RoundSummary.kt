@@ -5,8 +5,8 @@ object RoundSummary {
     private const val correctMark = "🟩"
     private const val wrongMark = "⬜️"
 
-    /** Stable package URL; it becomes live automatically when the Play listing exists. */
-    const val playStoreUrl = "https://play.google.com/store/apps/details?id=com.rsm.eztrivia"
+    /** Today's ten in any browser, the same link iOS shares. Friend Challenges keep their own link. */
+    const val dailyPageUrl = "https://killjoy00.github.io/EZTrivia/daily.html?from=share"
 
     fun headline(correct: Int, total: Int): String = "I scored $correct/$total on EZ Trivia"
 
@@ -21,14 +21,14 @@ object RoundSummary {
         "EZ Trivia — ${category.title}, ${difficulty.title}",
         grid(outcomes),
         "${outcomes.count { it }}/${outcomes.size} correct",
-        playStoreUrl,
+        dailyPageUrl,
     ).joinToString("\n")
 
     fun quickPlay(outcomes: List<Boolean>, points: Int): String = listOf(
         "EZ Trivia Quick Play — ${outcomes.count { it }}/${outcomes.size}",
         grid(outcomes),
         "$points points",
-        playStoreUrl,
+        dailyPageUrl,
     ).joinToString("\n")
 
     fun daily(
@@ -43,7 +43,7 @@ object RoundSummary {
             "$points points",
         )
         if (streak > 1) lines += "$streak day streak 🔥"
-        lines += playStoreUrl
+        lines += dailyPageUrl
         return lines.joinToString("\n")
     }
 }

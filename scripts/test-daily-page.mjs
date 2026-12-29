@@ -160,7 +160,7 @@ test('the result matches the apps: words, grid, points, streak and link', async 
   await play(page, file('2026-12-30'), 0, 10);
   await page.locator('#share').click();
   assert.deepEqual(await page.evaluate(() => window.shared),
-    [`EZ Trivia Daily #364 — 10/10\n${'🟩'.repeat(10)}\n1650 points\n2 day streak 🔥\n${LINK}`]);
+    [`EZ Trivia Daily #364 — 10/10\n${'🟩'.repeat(10)}\n1,650 points\n2 day streak 🔥\n${LINK}`]);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320);
 });
 
@@ -170,7 +170,7 @@ test('sharing copies on a computer, and still works with no clipboard', async ()
   await play(desk.page, file('2026-12-29'), 0, 10, [3, 7]);
   await desk.page.locator('#share').click();
   assert.deepEqual(await desk.page.evaluate(() => window.shared),
-    [`EZ Trivia Daily #363 — 8/10\n🟩🟩🟩⬜️🟩🟩🟩⬜️🟩🟩\n1250 points\n${LINK}`]);
+    [`EZ Trivia Daily #363 — 8/10\n🟩🟩🟩⬜️🟩🟩🟩⬜️🟩🟩\n1,250 points\n${LINK}`]);
   await desk.page.waitForFunction(() => /Copied/.test(document.getElementById('share-note').textContent));
   const bare = await visitor('2026-12-29T15:00:00Z', { touch: false, share: 'none' });
   await bare.go();

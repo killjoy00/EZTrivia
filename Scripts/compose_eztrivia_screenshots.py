@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Put a short caption above each real EZ Trivia simulator capture.
+"""Put a short caption above each real EZ Trivia screen capture.
 
 Usage: compose_eztrivia_screenshots.py CAPTURES_DIR OUTPUT_DIR
 
-CAPTURES_DIR holds one folder per device, as the "App Store screenshots"
-workflow uploads them. The app screen is scaled and never cropped, retouched or
+CAPTURES_DIR holds one folder per device, as the "App Store screenshots" and
+"Android Play Store Images" workflows make them. The app screen is scaled and never cropped, retouched or
 drawn, and each output keeps the exact pixel size of its capture, which is a
-size App Store Connect accepts.
+size its store accepts.
 """
 import sys
 from pathlib import Path
@@ -14,10 +14,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 SCENES = [
-    ("01-daily", "A new quiz every day", "Ten questions. Everyone plays the same set.", ("#F97316", "#DB2777")),
-    ("02-answered", "Learn something new", "Every answer comes with an explanation.", ("#2563EB", "#4F46E5")),
-    ("03-daily-result", "Keep your streak going", "Finish the Daily Challenge each day.", ("#F59E0B", "#EA580C")),
-    ("04-friend", "Challenge your friends", "Same ten questions. Who scores higher?", ("#4F46E5", "#0EA5E9")),
+    ("01-friend", "Challenge your friends", "Same ten questions. Who scores higher?", ("#4F46E5", "#0EA5E9")),
+    ("02-daily", "A new quiz every day", "Ten questions. Everyone plays the same set.", ("#F97316", "#DB2777")),
+    ("03-answered", "Learn something new", "Every answer comes with an explanation.", ("#2563EB", "#4F46E5")),
+    ("04-daily-result", "Keep your streak going", "Finish the Daily Challenge each day.", ("#F59E0B", "#EA580C")),
     ("05-categories", "Pick your category", "18 categories, from history to video games.", ("#9333EA", "#4F46E5")),
     ("06-achievements", "Earn achievements", "19 to unlock as you play.", ("#0D9488", "#2563EB")),
 ]

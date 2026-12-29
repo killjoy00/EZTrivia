@@ -158,7 +158,7 @@
     const lines = [
       'EZ Trivia Daily #' + daily.number + ' — ' + correctCount(picks) + '/' + daily.questions.length,
       grid(picks),
-      points(picks) + ' points',
+      points(picks).toLocaleString() + ' points',
     ];
     const run = streak(days, daily.day);
     if (run > 1) lines.push(run + ' day streak 🔥');
