@@ -1,0 +1,84 @@
+import copy
+import unittest
+
+import ultttt_play_price as tool
+
+
+def money(currency, units, nanos=0):
+    return {"currencyCode": currency, "units": str(units), "nanos": nanos}
+
+
+def region(code, price):
+    return {"regionCode": code, "price": price, "availability": "AVAILABLE"}
+
+
+class Play:
+    def __init__(self):
+        self.writes = []
+        self.spoil = lambda product: None
+        self.product = {
+            "packageName": "com.killjoy00.ultttt", "productId": tool.PRODUCT,
+            "listings": [{"languageCode": "en-US", "title": "Remove Ads", "description": "Text"}],
+            "taxAndComplianceSettings": {"isTokenizedDigitalAsset": False}, "regionsVersion": {"version": "old"},
+            "purchaseOptions": [{
+                "purchaseOptionId": "buy", "state": "ACTIVE", "buyOption": {"legacyCompatible": True},
+                "regionalPricingAndAvailabilityConfigs": [region("US", tool.OLD), region("JP", money("JPY", 300))],
+                "newRegionsConfig": {"availability": "AVAILABLE", "usdPrice": tool.OLD, "eurPrice": money("EUR", 2)}}]}
+        self.converted = {
+            "regionVersion": {"version": "2025/03"},
+            "convertedRegionPrices": {c: {"regionCode": c, "price": p} for c, p in
+                                      {"US": tool.NEW, "JP": money("JPY", 480), "ZZ": money("USD", 3)}.items()},
+            "convertedOtherRegionsPrice": {"usdPrice": tool.NEW, "eurPrice": money("EUR", 3)}}
+
+    def __call__(self, method, url, payload=None):
+        if method == "GET":
+            return copy.deepcopy(self.product)
+        if url.endswith("convertRegionPrices"):
+            return copy.deepcopy(self.converted)
+        self.writes.append(url)
+        self.product["purchaseOptions"] = [dict(copy.deepcopy(o), state="ACTIVE") for o in payload["purchaseOptions"]]
+        self.spoil(self.product)
+
+
+class PriceTests(unittest.TestCase):
+    def test_changes_only_prices_and_is_safe_to_repeat(self):
+        play = Play()
+        before = tool.untouched(play.product)
+        tool.run(play, "apply")
+        _, rows = tool.prices(play.product)
+        self.assertEqual([tool.amount(rows[c]["price"]) for c in ("US", "JP")], [2.99, 480])
+        self.assertEqual(sorted(rows), ["JP", "US"])  # No new country is added.
+        self.assertEqual(tool.untouched(play.product), before)
+        self.assertIn("updateMask=purchaseOptions&regionsVersion.version=2025%2F03", play.writes[0])
+        tool.run(play, "apply")
+        self.assertEqual(len(play.writes), 1)
+
+    def test_plan_saves_nothing(self):
+        play = Play()
+        tool.run(play, "plan")
+        self.assertEqual(play.writes, [])
+
+    def test_stops_before_saving(self):
+        def inactive(p): p.product["purchaseOptions"][0]["state"] = "INACTIVE"
+        def other_price(p): p.product["purchaseOptions"][0]["regionalPricingAndAvailabilityConfigs"][0]["price"] = money("USD", 5)
+        def missing(p): del p.converted["convertedRegionPrices"]["JP"]
+        def huge(p): p.converted["convertedRegionPrices"]["JP"]["price"] = money("JPY", 48000)
+        for spoil in (inactive, other_price, missing, huge):
+            with self.subTest(spoil.__name__):
+                play = Play()
+                spoil(play)
+                self.assertRaises(RuntimeError, tool.run, play, "apply")
+                self.assertEqual(play.writes, [])
+
+    def test_reports_a_wrong_readback(self):
+        def text(p): p["listings"][0]["title"] = "Other"
+        def price(p): p["purchaseOptions"][0]["regionalPricingAndAvailabilityConfigs"][1]["price"] = money("JPY", 1)
+        for spoil in (text, price):
+            with self.subTest(spoil.__name__):
+                play = Play()
+                play.spoil = spoil
+                self.assertRaises(RuntimeError, tool.run, play, "apply")
+
+
+if __name__ == "__main__":
+    unittest.main()
