@@ -2,7 +2,7 @@
   "app": "EZTrivia",
   "bundleID": "com.rsm.eztrivia",
   "appStoreId": "6804526553",
-  "mode": "submit",
+  "mode": "release",
   "ownerApproved": true,
   "version": "1.5.2",
   "build": "44",
