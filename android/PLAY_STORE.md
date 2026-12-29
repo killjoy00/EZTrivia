@@ -34,7 +34,7 @@ EZ Trivia includes 5,001 questions across 18 categories, including history, scie
 
 Advertising is limited to a banner on the Play screen. A one-time Remove Ads purchase is available through Google Play.
 
-This description assumes Google Play Games Saved Games is enabled and validated before production. If Saved Games is not enabled for the production PGS project, remove the cross-device progress-sync sentence before publishing the listing.
+This is the wording already live on Google Play, with the counts brought up to date. It does not mention cloud progress sync.
 
 **Privacy policy**
 
