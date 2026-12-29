@@ -1,7 +1,7 @@
 # Ministry mobile releases through EZTrivia
 
 This repository already owns the shared mobile app publishing credentials used
-for EZTrivia, StarRun, and Ultimate Tic/Tac/Toe. Keep them here.
+for EZTrivia, StarRun, and Ultimate Tic Tac Toe. Keep them here.
 
 **The Ministry of Coincidences** lives in `killjoy00/ministry`. Its game CI
 and touch-first Godot 4.7.2 implementation are independent. Only the approved

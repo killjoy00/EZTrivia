@@ -49,7 +49,7 @@ private struct MoreGame: Identifiable {
     // Pop Legends (6843517985) waits until its version 1.1 is public. Anyone
     // who installs 1.0 keeps its paid content for free.
     static let all = [
-        MoreGame(id: 6835609349, name: "Ultimate Tic/Tac/Toe", summary: "Nine-board logic and strategy"),
+        MoreGame(id: 6835609349, name: "Ultimate Tic Tac Toe", summary: "Nine-board logic and strategy"),
         MoreGame(id: 6834231994, name: "Star/Run", summary: "Tactical space auto-shooter")
     ]
 }

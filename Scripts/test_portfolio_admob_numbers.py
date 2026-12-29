@@ -67,7 +67,7 @@ class AdMobTests(unittest.TestCase):
         self.assertEqual(fake.value("2026-12-25", "Ad revenue (USD, Android)"), 6.5)
         self.assertEqual(fake.value("2026-12-27", "Ad revenue (USD, Android)"), 0)
         self.assertIsNone(fake.value("2026-12-24", "Ad revenue (USD, Android)"))
-        self.assertEqual(fake.value("2026-12-26", "Ad revenue (USD, Android)", "Ultimate Tic/Tac/Toe"), 0.00001)
+        self.assertEqual(fake.value("2026-12-26", "Ad revenue (USD, Android)", "Ultimate Tic Tac Toe"), 0.00001)
         self.assertEqual(fake.value("2026-12-26", "Ad revenue (USD, iPhone)", "Deep Trouble"), 0.00002)
         self.assertEqual(fake.value("2026-12-26", "Ad revenue (USD, other)", "x"), 0.00003)
         self.assertEqual(fake.spec["dateRange"]["startDate"], {"year": 2025, "month": 12, "day": 28})

@@ -6,7 +6,7 @@ import urllib.parse
 from portfolio_numbers_access import call, manual_input, report
 
 SHEETS = "https://sheets.googleapis.com/v4/spreadsheets/"
-GAMES = {"pack-one": "Pack One", "ez-trivia": "EZ Trivia", "ultimate-ttt": "Ultimate Tic/Tac/Toe",
+GAMES = {"pack-one": "Pack One", "ez-trivia": "EZ Trivia", "ultimate-ttt": "Ultimate Tic Tac Toe",
          "gold-rush": "Gold Rush", "pop-legends": "Pop Legends", "star-run": "Star/Run"}
 EPOCH = dt.date(1899, 12, 30)  # Day zero of Google Sheets date numbers.
 

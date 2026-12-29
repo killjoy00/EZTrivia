@@ -1,5 +1,5 @@
-name: Ultimate Tic Tac Toe Google Play Remove Ads price
-# A pull request only prints the planned prices. They are saved when the owner-approved change reaches main.
+name: Ultimate Tic Tac Toe Google Play Remove Ads price and text
+# A pull request only prints the planned change. It is saved when the owner-approved change reaches main.
 on:
   pull_request:
     paths:
