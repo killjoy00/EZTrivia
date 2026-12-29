@@ -28,7 +28,7 @@ Come back each day for the Daily Challenge and play the same ten-question set fo
 
 Want a head-to-head round? Create a Friend Challenge and share the link or short code. Your friend gets the exact same questions and answer order.
 
-Track question coverage, recent results, lifetime category points, and achievements. When Google Play Games is connected and Saved Games is available, EZ Trivia can synchronize private gameplay progress across your Android devices while also mirroring configured achievements and leaderboard scores. Core trivia play does not require a separate EZ Trivia account or a network connection.
+Track question coverage, recent results, lifetime category points, and achievements. Google Play Games can mirror configured achievements and leaderboard scores when you are signed in. Core trivia play does not require a separate EZ Trivia account or a network connection.
 
 EZ Trivia includes 5,001 questions across 18 categories, including history, science, sports, geography, entertainment, flags, and more.
 
