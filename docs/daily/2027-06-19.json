@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-19",
+  "day" : 534,
+  "fingerprint" : "107388043330740164",
+  "number" : 535,
+  "questions" : [
+    {
+      "answers" : [
+        "Ten",
+        "Twelve",
+        "Fourteen",
+        "Eight"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A sonnet is a fourteen-line poetic form with several established rhyme and meter patterns.",
+      "id" : "literature-easy-31",
+      "points" : 100,
+      "prompt" : "How many lines are in a sonnet?"
+    },
+    {
+      "answers" : [
+        "A fire station",
+        "A hospital",
+        "A police precinct",
+        "A courthouse"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The comedy follows detectives and staff in a fictional New York City police precinct.",
+      "id" : "tv-easy-18",
+      "points" : 100,
+      "prompt" : "What kind of workplace is at the center of Brooklyn Nine-Nine?"
+    },
+    {
+      "answers" : [
+        "Proxima Centauri",
+        "Polaris",
+        "The Sun",
+        "Sirius"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Sun is about 93 million miles away; the next nearest star is over four light years off.",
+      "id" : "science-easy-25",
+      "points" : 100,
+      "prompt" : "What is the closest star to Earth?"
+    },
+    {
+      "answers" : [
+        "Amelia Earhart",
+        "Bessie Coleman",
+        "Harriet Quimby",
+        "Jacqueline Cochran"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Earhart made the crossing in 1932, five years after Lindbergh.",
+      "id" : "history-medium-6",
+      "points" : 150,
+      "prompt" : "Who was the first woman to fly solo across the Atlantic?"
+    },
+    {
+      "answers" : [
+        "Three",
+        "Four",
+        "One",
+        "Two"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Most soccer leagues give three points for a win, one for a draw, and none for a loss; two points for a win was common in the past.",
+      "id" : "soccer-medium-12",
+      "points" : 150,
+      "prompt" : "In soccer, how many points does a win earn in most league tables?"
+    },
+    {
+      "answers" : [
+        "An improvised run after a pass play breaks down",
+        "A designed handoff to the fullback",
+        "A lateral during a kickoff return",
+        "A quarterback kneeling immediately after the snap to end the game"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The quarterback leaves the intended passing structure to evade pressure or exploit open space.",
+      "id" : "football-medium-38",
+      "points" : 150,
+      "prompt" : "What is a quarterback scramble?"
+    },
+    {
+      "answers" : [
+        "Windhoek",
+        "Gaborone",
+        "Maputo",
+        "Lusaka"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Windhoek is located on Namibia's central plateau.",
+      "id" : "geography-medium-37",
+      "points" : 150,
+      "prompt" : "What is the capital of Namibia?"
+    },
+    {
+      "answers" : [
+        "A frame divided into panels that display simultaneous actions",
+        "An abrupt edit that skips forward within one continuous action",
+        "A gradual transition in which the existing image darkens completely",
+        "A cut linking two shots by visual or aural similarity"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The bone-to-spacecraft cut in 2001: A Space Odyssey is a famous example.",
+      "id" : "movies-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'match cut'?"
+    },
+    {
+      "answers" : [
+        "A rest after mixing flour and water before further kneading",
+        "The addition of steam to an oven to help form a thin, crisp crust",
+        "The final fermentation undergone by shaped dough before it enters the oven",
+        "The period in which a freshly baked loaf cools before it can be sliced"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The rest hydrates flour and allows enzymes to begin modifying starch and proteins.",
+      "id" : "food-hard-35",
+      "points" : 250,
+      "prompt" : "What is an autolyse in bread making?"
+    },
+    {
+      "answers" : [
+        "Banjo-Kazooie",
+        "GoldenEye 007",
+        "Perfect Dark",
+        "Ocarina of Time"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ocarina of Time arrived in 1998 and is routinely placed among the finest games made.",
+      "id" : "videoGames-hard-31",
+      "points" : 250,
+      "prompt" : "Which 1998 Nintendo 64 release is often cited among the finest games made?"
+    }
+  ]
+}

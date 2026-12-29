@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-16",
+  "day" : 470,
+  "fingerprint" : "9375320756400816502",
+  "number" : 471,
+  "questions" : [
+    {
+      "answers" : [
+        "Situational commentary",
+        "Simulated comedy",
+        "Situation comedy",
+        "Single-take comedy"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A sitcom builds recurring comedy around a regular cast and situation.",
+      "id" : "tv-easy-38",
+      "points" : 100,
+      "prompt" : "What does the word sitcom shorten?"
+    },
+    {
+      "answers" : [
+        "Two",
+        "Three",
+        "Five",
+        "One"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Three officials share responsibility for different areas of the floor.",
+      "id" : "basketball-easy-23",
+      "points" : 100,
+      "prompt" : "How many referees officiate a typical NBA game?"
+    },
+    {
+      "answers" : [
+        "Yellow",
+        "White",
+        "Blue",
+        "Green"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The ghosts turn blue after Pac-Man eats a power pellet, and can then be eaten.",
+      "id" : "videoGames-easy-31",
+      "points" : 100,
+      "prompt" : "What color are the ghosts chasing Pac-Man when he can eat them?"
+    },
+    {
+      "answers" : [
+        "Ragtime",
+        "Gospel",
+        "Bluegrass",
+        "Jazz"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "Modern Egypt",
+        "Modern Turkey",
+        "Modern Greece",
+        "Modern Iran"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The empire spanned three continents but was governed from Anatolia and Constantinople.",
+      "id" : "history-medium-9",
+      "points" : 150,
+      "prompt" : "Which country did the Ottoman Empire primarily occupy at its center?"
+    },
+    {
+      "answers" : [
+        "The Horn of Roland",
+        "The Stone of Scone",
+        "The Holy Grail",
+        "The Spear of Lugh"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The knights of the Round Table set out on a quest for the Holy Grail.",
+      "id" : "mythology-medium-39",
+      "points" : 150,
+      "prompt" : "Which object did Arthur's knights famously seek?"
+    },
+    {
+      "answers" : [
+        "3,000 km per second",
+        "30,000 km per second",
+        "300,000 km per hour",
+        "300,000 km per second"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "About 299,792 kilometers per second, a fixed constant in physics.",
+      "id" : "science-medium-7",
+      "points" : 150,
+      "prompt" : "What is the speed of light in a vacuum, approximately?"
+    },
+    {
+      "answers" : [
+        "Rennet",
+        "Amylase",
+        "Lipase",
+        "Polyphenol oxidase"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The enzyme oxidizes phenolic compounds after damaged cells expose them to oxygen.",
+      "id" : "food-hard-32",
+      "points" : 250,
+      "prompt" : "Which enzyme drives much of the browning in a cut apple exposed to air?"
+    },
+    {
+      "answers" : [
+        "Judy Chicago",
+        "Jenny Holzer",
+        "Barbara Kruger",
+        "Miriam Schapiro"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Judy Chicago's triangular ceremonial table commemorates women from history and mythology.",
+      "id" : "art-hard-12",
+      "points" : 250,
+      "prompt" : "Who created the installation The Dinner Party?"
+    },
+    {
+      "answers" : [
+        "Long-distance migration",
+        "The tendency to return to or stay near a birthplace",
+        "Coordinating with other individuals to surround and capture prey",
+        "Defending a fixed home range against members of the same species"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Salmon returning to their natal stream is a striking example.",
+      "id" : "animals-hard-26",
+      "points" : 250,
+      "prompt" : "What is 'philopatry'?"
+    }
+  ]
+}

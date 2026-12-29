@@ -1,0 +1,159 @@
+{
+  "date" : "2026-12-28",
+  "day" : 361,
+  "fingerprint" : "10043891460453551766",
+  "number" : 362,
+  "questions" : [
+    {
+      "answers" : [
+        "Peru",
+        "Mayotte",
+        "Israel",
+        "Russia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Machu Picchu was built by the Inca high in the Andes.",
+      "flag" : "flag-pe",
+      "id" : "flags-easy-pe",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Tarragon",
+        "Chervil",
+        "Dill",
+        "Basil"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Pesto alla genovese combines basil with pine nuts, garlic, cheese, and olive oil.",
+      "id" : "food-easy-23",
+      "points" : 100,
+      "prompt" : "Which herb is a defining ingredient in pesto alla genovese?"
+    },
+    {
+      "answers" : [
+        "A shot taken from the center circle",
+        "A tackle using both feet",
+        "A pass sent from a wide area toward the goalmouth",
+        "A backwards throw-in"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Crosses aim to find attackers in or around the penalty area.",
+      "id" : "soccer-easy-36",
+      "points" : 100,
+      "prompt" : "What is a cross?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "France",
+        "Mexico",
+        "Britain"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The purchase from Napoleonic France roughly doubled the territory of the United States.",
+      "id" : "history-medium-33",
+      "points" : 150,
+      "prompt" : "From which country did the United States acquire the Louisiana Purchase in 1803?"
+    },
+    {
+      "answers" : [
+        "Emily Dickinson",
+        "Marianne Moore",
+        "Christina Rossetti",
+        "Elizabeth Barrett Browning"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Emily Dickinson left bundles of hand-sewn poems that her sister discovered and published posthumously.",
+      "id" : "literature-medium-49",
+      "points" : 150,
+      "prompt" : "Which poet left nearly 1,800 short poems found mostly after her death?"
+    },
+    {
+      "answers" : [
+        "The clarinet",
+        "The flute",
+        "The oboe",
+        "The bassoon"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The others are all reed instruments.",
+      "id" : "music-medium-21",
+      "points" : 150,
+      "prompt" : "Which instrument produces sound by air passing over an opening rather than a reed?"
+    },
+    {
+      "answers" : [
+        "The Canaries",
+        "The Maldives",
+        "The Azores",
+        "The Galápagos"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "His 1835 visit informed his thinking on natural selection.",
+      "id" : "geography-medium-26",
+      "points" : 150,
+      "prompt" : "Which archipelago is Charles Darwin most associated with?"
+    },
+    {
+      "answers" : [
+        "Black-and-white programs gained false color",
+        "Fast movement appeared in slow motion",
+        "The outer edges of the transmitted picture were hidden",
+        "Stereo audio collapsed into silence"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Because CRT displays varied, important action and titles were kept inside safe areas away from the edges.",
+      "id" : "tv-hard-16",
+      "points" : 250,
+      "prompt" : "What did overscan cause on many analog television sets?"
+    },
+    {
+      "answers" : [
+        "A group of genes regulated together under one control system",
+        "A protein that copies an RNA molecule into another identical RNA molecule",
+        "A specialized cellular organelle enclosed by a lipid membrane",
+        "A phase of mitosis during which duplicated chromosomes begin separating"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Operons are especially common in prokaryotes, where related genes may be transcribed into one messenger RNA.",
+      "id" : "science-hard-36",
+      "points" : 250,
+      "prompt" : "What is an operon?"
+    },
+    {
+      "answers" : [
+        "Water pressure",
+        "Chemical signals",
+        "Ultraviolet light",
+        "Electrical fields"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Many reptiles and mammals use it to analyze pheromones and other chemical cues.",
+      "id" : "animals-hard-32",
+      "points" : 250,
+      "prompt" : "What does the vomeronasal, or Jacobson's, organ primarily detect?"
+    }
+  ]
+}

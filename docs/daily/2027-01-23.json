@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-23",
+  "day" : 387,
+  "fingerprint" : "3516273723942778881",
+  "number" : 388,
+  "questions" : [
+    {
+      "answers" : [
+        "Frodo Baggins",
+        "Peregrin Took",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Frodo inherits the Ring from Bilbo at the start of The Fellowship of the Ring.",
+      "id" : "movies-easy-17",
+      "points" : 100,
+      "prompt" : "What is the name of the hobbit who carries the One Ring to Mordor?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Five",
+        "Three",
+        "Two"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Three officials share responsibility for different areas of the floor.",
+      "id" : "basketball-easy-23",
+      "points" : 100,
+      "prompt" : "How many referees officiate a typical NBA game?"
+    },
+    {
+      "answers" : [
+        "A handoff to a running back",
+        "A lateral recovered by the defense",
+        "A pass caught behind the line",
+        "A forward pass that is not legally caught"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An incomplete forward pass falls dead and the next down begins from the previous line of scrimmage, subject to penalties.",
+      "id" : "football-easy-39",
+      "points" : 100,
+      "prompt" : "What is an incomplete pass?"
+    },
+    {
+      "answers" : [
+        "Ezra Pound",
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "Wallace Stevens"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "T. S. Eliot assembled the 1922 poem from fragments, myths, and voices of a broken postwar Europe.",
+      "id" : "literature-medium-46",
+      "points" : 150,
+      "prompt" : "Who wrote the poem The Waste Land?"
+    },
+    {
+      "answers" : [
+        "Hungary",
+        "Malaysia",
+        "Namibia",
+        "Moldova"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Moldova's Mileștii Mici wine cellar has galleries stretching for many kilometers.",
+      "flag" : "flag-md",
+      "id" : "flags-medium-md",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Carbon",
+        "Lithium",
+        "Helium",
+        "Hydrogen"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hydrogen has a single proton and is the most abundant element in the universe.",
+      "id" : "science-medium-6",
+      "points" : 150,
+      "prompt" : "Which element has the atomic number 1?"
+    },
+    {
+      "answers" : [
+        "Margaret Thatcher",
+        "Barbara Castle",
+        "Shirley Williams",
+        "Theresa May"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Thatcher took office in 1979 and served until 1990.",
+      "id" : "history-medium-26",
+      "points" : 150,
+      "prompt" : "Who was the first female prime minister of the United Kingdom?"
+    },
+    {
+      "answers" : [
+        "Hypnos",
+        "Thanatos",
+        "Morpheus",
+        "Charon"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Charon ferried the dead across the river Styx in exchange for a coin.",
+      "id" : "mythology-hard-11",
+      "points" : 250,
+      "prompt" : "Who ferries the dead across the Styx?"
+    },
+    {
+      "answers" : [
+        "Sub-continental",
+        "Interior state",
+        "Doubly landlocked",
+        "Enclave state"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Uzbekistan and Liechtenstein are the only two such countries.",
+      "id" : "geography-hard-4",
+      "points" : 250,
+      "prompt" : "What is a country with no coastline and surrounded only by landlocked countries called?"
+    },
+    {
+      "answers" : [
+        "Northwestern University",
+        "The University of Georgia",
+        "The University of Southern California",
+        "Columbia University"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The awards recognize distinguished work in broadcasting, audio, and digital media.",
+      "id" : "tv-hard-3",
+      "points" : 250,
+      "prompt" : "Which university administers the Peabody Awards?"
+    }
+  ]
+}

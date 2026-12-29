@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-17",
+  "day" : 532,
+  "fingerprint" : "3982504868279641443",
+  "number" : 533,
+  "questions" : [
+    {
+      "answers" : [
+        "Cancún",
+        "Guadalajara",
+        "Mexico City",
+        "Monterrey"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Mexico City was built around the site of the Aztec capital Tenochtitlan.",
+      "id" : "geography-easy-32",
+      "points" : 100,
+      "prompt" : "What is the capital of Mexico?"
+    },
+    {
+      "answers" : [
+        "Reality television",
+        "Sketch comedy",
+        "Soap opera",
+        "Police procedural"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Both programs use unscripted competition formats built around real participants.",
+      "id" : "tv-easy-40",
+      "points" : 100,
+      "prompt" : "Which genre includes competition programs such as Survivor and The Amazing Race?"
+    },
+    {
+      "answers" : [
+        "Polished marble",
+        "Woven fabric",
+        "Colored glass",
+        "Painted wood"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Stained glass windows are built from pieces of colored glass held together by strips of lead.",
+      "id" : "art-easy-46",
+      "points" : 100,
+      "prompt" : "Which material is traditionally used to make stained glass windows?"
+    },
+    {
+      "answers" : [
+        "Distance",
+        "Mass",
+        "Time",
+        "Brightness"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is the distance light travels in one year, about 9.5 trillion kilometers.",
+      "id" : "science-medium-16",
+      "points" : 150,
+      "prompt" : "What is a light year a measure of?"
+    },
+    {
+      "answers" : [
+        "A pass split between defenders for a runner",
+        "A backwards pass",
+        "A restart from the goal area after an attacker last touched the ball",
+        "A kick sent far away from the defense without an intended receiver"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Timing matters as much as weight of pass, because of the offside line.",
+      "id" : "soccer-medium-20",
+      "points" : 150,
+      "prompt" : "What is a 'through ball'?"
+    },
+    {
+      "answers" : [
+        "Dionysus",
+        "Aeolus",
+        "Hypnos",
+        "Asclepius"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Diary entries",
+        "Court transcripts",
+        "Letters",
+        "Newspaper reports"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Alice Walker's novel is largely epistolary, told through Celie's letters.",
+      "id" : "literature-medium-14",
+      "points" : 150,
+      "prompt" : "Which form does much of The Color Purple use?"
+    },
+    {
+      "answers" : [
+        "Choosing a film stock with a particular grain structure and light sensitivity",
+        "Selecting the exact paint colors applied to scenery and physical props",
+        "Setting the brightness and color of every lamp before photography begins",
+        "Adjusting a film's color and contrast in post-production"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Modern grading usually occurs in a color-grading suite as part of the digital-intermediate workflow.",
+      "id" : "movies-hard-23",
+      "points" : 250,
+      "prompt" : "What is color grading?"
+    },
+    {
+      "answers" : [
+        "A julienne cut",
+        "A chiffonade",
+        "A very fine dice",
+        "A rough chop"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is typically about two millimeters on each side.",
+      "id" : "food-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'brunoise'?"
+    },
+    {
+      "answers" : [
+        "Tuning every interval according to exact whole-number acoustic ratios",
+        "A written symbol instructing a performer to change the dynamic level",
+        "Dividing the octave into twelve equal semitones",
+        "A system that organizes named tempo categories from slow to fast"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It makes every key usable at the cost of slightly impure intervals.",
+      "id" : "music-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'equal temperament'?"
+    }
+  ]
+}

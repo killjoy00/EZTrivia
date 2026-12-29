@@ -8,6 +8,7 @@ let package = Package(
     targets: [
         .target(name: "EZTriviaCore"),
         .executableTarget(name: "QuestionCatalogExporter", dependencies: ["EZTriviaCore"]),
+        .executableTarget(name: "DailyWebExporter", dependencies: ["EZTriviaCore"]),
         .testTarget(name: "EZTriviaCoreTests", dependencies: ["EZTriviaCore"])
     ]
 )

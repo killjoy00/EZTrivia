@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-23",
+  "day" : 477,
+  "fingerprint" : "14706621407222128838",
+  "number" : 478,
+  "questions" : [
+    {
+      "answers" : [
+        "256",
+        "226",
+        "186",
+        "206"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Babies are born with about 270, and many fuse together during growth.",
+      "id" : "science-easy-3",
+      "points" : 100,
+      "prompt" : "How many bones are in a typical adult human body?"
+    },
+    {
+      "answers" : [
+        "Belgium",
+        "Ukraine",
+        "Australia",
+        "Iceland"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Geothermal energy heats most homes in Iceland.",
+      "flag" : "flag-is",
+      "id" : "flags-easy-is",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Shel Silverstein",
+        "Maurice Sendak",
+        "E. B. White",
+        "Dr. Seuss"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Dr. Seuss wrote Green Eggs and Ham using a famously limited vocabulary.",
+      "id" : "literature-easy-4",
+      "points" : 100,
+      "prompt" : "Who wrote Green Eggs and Ham?"
+    },
+    {
+      "answers" : [
+        "When the center grips the ball",
+        "When the previous play ends",
+        "When the offense breaks its huddle",
+        "When the referee spots the ball"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The 40-second clock normally starts when the previous play ends; a 25-second clock follows specified administrative stoppages.",
+      "id" : "football-medium-5",
+      "points" : 150,
+      "prompt" : "Under the normal NFL play-clock rule, when does a 40-second clock begin?"
+    },
+    {
+      "answers" : [
+        "Cybermen",
+        "Borg",
+        "Replicators",
+        "Cylons"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Cylons evolve from machines created by humans into humanity's near-destroyers.",
+      "id" : "tv-medium-19",
+      "points" : 150,
+      "prompt" : "What are humanity's machine-created enemies called in Battlestar Galactica?"
+    },
+    {
+      "answers" : [
+        "Venom is delivered into tissue by a bite or sting",
+        "Venom is harmless when injected",
+        "Venom is swallowed, while poison must enter through a bite or sting",
+        "Poison is produced only by plants"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Iceland",
+        "Madagascar",
+        "Greenland",
+        "Australia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Australia is both a country and a continental landmass.",
+      "id" : "geography-medium-19",
+      "points" : 150,
+      "prompt" : "Which country is the only one to occupy an entire continent?"
+    },
+    {
+      "answers" : [
+        "Ice",
+        "Bronze",
+        "Stone",
+        "Living wood"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Talos was a bronze automaton that circled Crete and hurled rocks at approaching ships.",
+      "id" : "mythology-hard-19",
+      "points" : 250,
+      "prompt" : "What was Talos, the guardian of Crete, made from?"
+    },
+    {
+      "answers" : [
+        "Motion blur increases with distance",
+        "Only the nearest face is visible",
+        "Foreground and background remain sharply focused",
+        "The image becomes darker at the edges"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Deep focus lets viewers choose among actions occurring at different depths within the same shot.",
+      "id" : "movies-hard-37",
+      "points" : 250,
+      "prompt" : "What does deep-focus cinematography achieve?"
+    },
+    {
+      "answers" : [
+        "A four-note dissonant chord constructed from stacked minor thirds",
+        "A major chord built on the flattened second degree",
+        "A dominant harmony with its chord tones rearranged above a new bass",
+        "A chord in which the expected third is temporarily replaced by a fourth"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It typically appears in first inversion, moving toward the dominant.",
+      "id" : "music-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'Neapolitan sixth' chord?"
+    }
+  ]
+}

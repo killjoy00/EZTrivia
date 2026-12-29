@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-14",
+  "day" : 651,
+  "fingerprint" : "8027869014516964480",
+  "number" : 652,
+  "questions" : [
+    {
+      "answers" : [
+        "The liver",
+        "The kidneys",
+        "The heart",
+        "The lungs"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The heart beats roughly 100,000 times a day in an average adult.",
+      "id" : "science-easy-9",
+      "points" : 100,
+      "prompt" : "Which organ pumps blood around the body?"
+    },
+    {
+      "answers" : [
+        "Dorrie",
+        "Petey",
+        "Rex",
+        "Yoshi"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Yoshi is the green dinosaur Mario rides, able to swallow enemies with his tongue.",
+      "id" : "videoGames-easy-22",
+      "points" : 100,
+      "prompt" : "Which green dinosaur does Mario ride?"
+    },
+    {
+      "answers" : [
+        "Coffee",
+        "Ginger ale",
+        "Tea",
+        "Cocoa"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Coffee is brewed by pouring hot water through ground roasted beans from the coffee plant.",
+      "id" : "food-easy-44",
+      "points" : 100,
+      "prompt" : "Which drink is brewed from ground roasted beans?"
+    },
+    {
+      "answers" : [
+        "Bes",
+        "Apep",
+        "Aten",
+        "Horus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Horus, shown with a falcon head, avenged Osiris and became a symbol of kingship.",
+      "id" : "mythology-medium-24",
+      "points" : 150,
+      "prompt" : "Which Egyptian god has the head of a falcon?"
+    },
+    {
+      "answers" : [
+        "Combines it with a rival network",
+        "Recasts every regular role",
+        "Licenses episodes to other stations or outlets",
+        "Moves production to another country"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Syndication licenses a series to outlets beyond its original network or distributor, often for rerun packages.",
+      "id" : "tv-medium-43",
+      "points" : 150,
+      "prompt" : "What does syndication usually do with an existing television series?"
+    },
+    {
+      "answers" : [
+        "Trinidad and Tobago",
+        "Andorra",
+        "Paraguay",
+        "Bahrain"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Guaraní is an official language of Paraguay and is spoken by much of the population.",
+      "flag" : "flag-py",
+      "id" : "flags-medium-py",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Ono no Komachi",
+        "Sei Shōnagon",
+        "Murasaki Shikibu",
+        "Izumi Shikibu"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Murasaki Shikibu composed The Tale of Genji at Japan's Heian court.",
+      "id" : "literature-medium-21",
+      "points" : 150,
+      "prompt" : "Who is traditionally credited with writing The Tale of Genji?"
+    },
+    {
+      "answers" : [
+        "Narrower",
+        "Identical",
+        "Wider",
+        "Variable by venue"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "FIBA courts are 28 by 15 meters, slightly shorter and narrower than the NBA's 94 by 50 feet.",
+      "id" : "basketball-hard-21",
+      "points" : 250,
+      "prompt" : "How wide is a FIBA court compared with an NBA court?"
+    },
+    {
+      "answers" : [
+        "Bamako",
+        "Lomé",
+        "Ouagadougou",
+        "Niamey"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ouagadougou became the capital of French Upper Volta and remained the capital after independence.",
+      "id" : "geography-hard-31",
+      "points" : 250,
+      "prompt" : "What is the capital of Burkina Faso?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Any number",
+        "Two",
+        "None"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Only one offensive player may be moving, and not toward the line of scrimmage.",
+      "id" : "football-hard-3",
+      "points" : 250,
+      "prompt" : "How many players may be in motion at the snap in the NFL?"
+    }
+  ]
+}

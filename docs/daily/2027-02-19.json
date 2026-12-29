@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-19",
+  "day" : 414,
+  "fingerprint" : "16407320351830583334",
+  "number" : 415,
+  "questions" : [
+    {
+      "answers" : [
+        "Michael Collins",
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Yuri Gagarin"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Armstrong stepped onto the surface on 20 July 1969, followed by Buzz Aldrin.",
+      "id" : "history-easy-20",
+      "points" : 100,
+      "prompt" : "Who was the first man to walk on the Moon?"
+    },
+    {
+      "answers" : [
+        "The NBA Finals",
+        "The Conference Finals",
+        "The NBA Cup Final",
+        "The Play-In Tournament"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The NBA Finals decide the league champion each season in a best-of-seven series.",
+      "id" : "basketball-easy-43",
+      "points" : 100,
+      "prompt" : "What is the NBA championship series called?"
+    },
+    {
+      "answers" : [
+        "Greece",
+        "Switzerland",
+        "Portugal",
+        "Poland"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Switzerland has four national languages: German, French, Italian, and Romansh.",
+      "flag" : "flag-ch",
+      "id" : "flags-easy-ch",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Lyonesse",
+        "Hy-Brasil",
+        "Thule",
+        "Avalon"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur was borne to the island of Avalon to be healed after the battle of Camlann.",
+      "id" : "mythology-medium-38",
+      "points" : 150,
+      "prompt" : "Which legendary island is Arthur carried to after his last battle?"
+    },
+    {
+      "answers" : [
+        "Chile",
+        "Bolivia",
+        "Peru",
+        "Argentina"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The salt crust covers part of a high plateau left by prehistoric lakes.",
+      "id" : "geography-medium-33",
+      "points" : 150,
+      "prompt" : "Salar de Uyuni, the world's largest salt flat, is in which country?"
+    },
+    {
+      "answers" : [
+        "The osprey",
+        "The sociable weaver",
+        "The stork",
+        "The bald eagle"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A bald eagle pair adds to the same nest yearly until it weighs over a ton.",
+      "id" : "animals-medium-48",
+      "points" : 150,
+      "prompt" : "Which bird builds the heaviest nest of any species?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Vietnam",
+        "Japan",
+        "Korea"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It refers to a family of fermented vegetable dishes, not one recipe.",
+      "id" : "food-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is the origin of kimchi?"
+    },
+    {
+      "answers" : [
+        "An open court surrounded by houses",
+        "A roof supported by many columns",
+        "A dome resting on four arches",
+        "A single nave without supports"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A hypostyle hall uses numerous closely spaced columns to carry its roof.",
+      "id" : "art-hard-35",
+      "points" : 250,
+      "prompt" : "What defines a hypostyle hall?"
+    },
+    {
+      "answers" : [
+        "Rumi",
+        "Saadi",
+        "Ferdowsi",
+        "Attar"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ferdowsi completed the Shahnameh, or Book of Kings, in the early eleventh century.",
+      "id" : "literature-hard-39",
+      "points" : 250,
+      "prompt" : "Who wrote the Persian epic Shahnameh?"
+    },
+    {
+      "answers" : [
+        "Ustream",
+        "Twitch",
+        "Mixer",
+        "Caffeine"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Twitch became the primary platform for streaming games to a live audience.",
+      "id" : "videoGames-hard-30",
+      "points" : 250,
+      "prompt" : "Which live streaming service became the main home of game broadcasting?"
+    }
+  ]
+}

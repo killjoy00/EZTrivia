@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-23",
+  "day" : 660,
+  "fingerprint" : "7784596186028980058",
+  "number" : 661,
+  "questions" : [
+    {
+      "answers" : [
+        "Au",
+        "Ag",
+        "Gd",
+        "Pt"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Au comes from aurum, the Latin word for gold. Ag is silver.",
+      "id" : "science-easy-2",
+      "points" : 100,
+      "prompt" : "What is the chemical symbol for gold?"
+    },
+    {
+      "answers" : [
+        "The meerkat",
+        "The wolf",
+        "The hyena",
+        "The mongoose"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Wolves belong to Canidae, the same family as dogs, foxes, and jackals.",
+      "id" : "animals-easy-39",
+      "points" : 100,
+      "prompt" : "Which of these animals belongs to the canine family?"
+    },
+    {
+      "answers" : [
+        "LPGA",
+        "NWSL",
+        "WNBA",
+        "NPB"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The WNBA began play in 1997.",
+      "id" : "basketball-easy-29",
+      "points" : 100,
+      "prompt" : "What is the women's professional league in the United States called?"
+    },
+    {
+      "answers" : [
+        "When the center grips the ball",
+        "When the offense breaks its huddle",
+        "When the referee spots the ball",
+        "When the previous play ends"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The 40-second clock normally starts when the previous play ends; a 25-second clock follows specified administrative stoppages.",
+      "id" : "football-medium-5",
+      "points" : 150,
+      "prompt" : "Under the normal NFL play-clock rule, when does a 40-second clock begin?"
+    },
+    {
+      "answers" : [
+        "Botswana",
+        "Zimbabwe",
+        "Lesotho",
+        "Eswatini"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Lesotho is one of only three countries entirely enclosed by another.",
+      "id" : "geography-medium-2",
+      "points" : 150,
+      "prompt" : "Which country is landlocked and entirely surrounded by South Africa?"
+    },
+    {
+      "answers" : [
+        "Alfred Hitchcock",
+        "Federico Fellini",
+        "Akira Kurosawa",
+        "Stanley Kubrick"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Spotting the Hitchcock cameo became a game for audiences.",
+      "id" : "movies-medium-15",
+      "points" : 150,
+      "prompt" : "Which director is known for cameo appearances in his own films?"
+    },
+    {
+      "answers" : [
+        "Cuba",
+        "Mexico",
+        "Venezuela",
+        "The Empire of Brazil"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Bolívar led independence movements across several South American nations.",
+      "id" : "history-medium-23",
+      "points" : 150,
+      "prompt" : "Which country did Simón Bolívar help liberate from Spanish rule?"
+    },
+    {
+      "answers" : [
+        "A repeated word at each line's start",
+        "A strong pause within a poetic line",
+        "A final unrhymed couplet",
+        "A poem without a regular meter"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A caesura is a marked pause within a line, often indicated by punctuation.",
+      "id" : "literature-hard-20",
+      "points" : 250,
+      "prompt" : "What is a caesura?"
+    },
+    {
+      "answers" : [
+        "A horizontal beam over columns",
+        "A carved capital with scrolls",
+        "A wedge-shaped block in an arch",
+        "A stone gutter at a roof edge"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Voussoirs are wedge-shaped units whose compression forms a masonry arch.",
+      "id" : "art-hard-32",
+      "points" : 250,
+      "prompt" : "What is a voussoir?"
+    },
+    {
+      "answers" : [
+        "Exposition, development, and recapitulation",
+        "Alternating recurring vocal sections organized as verses and choruses",
+        "A single theme repeated",
+        "A set of variations played above a bass pattern that never changes"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It became the standard first-movement structure in the classical era.",
+      "id" : "music-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'sonata form' built around?"
+    }
+  ]
+}

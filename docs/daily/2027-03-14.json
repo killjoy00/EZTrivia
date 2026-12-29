@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-14",
+  "day" : 437,
+  "fingerprint" : "17615027002435936912",
+  "number" : 438,
+  "questions" : [
+    {
+      "answers" : [
+        "The Heisman Trophy",
+        "The Lamar Hunt Trophy for the AFC champion",
+        "The Halas Trophy",
+        "The Vince Lombardi Trophy"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "It is named for the coach whose Green Bay teams won the first two Super Bowls.",
+      "id" : "football-easy-26",
+      "points" : 100,
+      "prompt" : "What is the trophy awarded to the Super Bowl winner called?"
+    },
+    {
+      "answers" : [
+        "Kenya",
+        "Denmark",
+        "Sweden",
+        "Colombia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Celsius temperature scale is named for Swedish astronomer Anders Celsius.",
+      "flag" : "flag-se",
+      "id" : "flags-easy-se",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A hobbit",
+        "A dwarf",
+        "A wizard",
+        "An elf"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Bilbo is a comfort-loving hobbit drawn into an adventure with thirteen dwarves.",
+      "id" : "literature-easy-7",
+      "points" : 100,
+      "prompt" : "What kind of creature is Bilbo Baggins in The Hobbit?"
+    },
+    {
+      "answers" : [
+        "Dissolving the browned bits",
+        "Removing excess fat",
+        "Cooling the pan quickly",
+        "Seasoning the metal surface"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Splashing in wine or stock dissolves the browned bits stuck to the pan into a sauce.",
+      "id" : "food-medium-46",
+      "points" : 150,
+      "prompt" : "What is the point of deglazing a pan?"
+    },
+    {
+      "answers" : [
+        "The composer's signature",
+        "Numbers identifying the beat unit and number of beats in each measure",
+        "An instruction giving the approximate speed in beats per minute",
+        "Sharps or flats at the start of a staff indicating the key"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It saves writing an accidental on every affected note.",
+      "id" : "music-medium-4",
+      "points" : 150,
+      "prompt" : "What is a 'key signature'?"
+    },
+    {
+      "answers" : [
+        "1066",
+        "1215",
+        "1099",
+        "1348"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "William of Normandy's victory brought Norman rule to England.",
+      "id" : "history-medium-1",
+      "points" : 150,
+      "prompt" : "The Battle of Hastings took place in which year?"
+    },
+    {
+      "answers" : [
+        "Two zones stacked at the arc",
+        "Five defenders in man coverage",
+        "A press across the whole court",
+        "Four in zone, one in man"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A box-and-one puts four defenders in zone and one in man coverage on a scorer.",
+      "id" : "basketball-medium-45",
+      "points" : 150,
+      "prompt" : "What is a box-and-one defense?"
+    },
+    {
+      "answers" : [
+        "Metroidvania",
+        "Roguelite",
+        "Soulslike",
+        "Boomer shooter"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Metroidvania combines Metroid and Castlevania, naming games built on interconnected maps.",
+      "id" : "videoGames-hard-34",
+      "points" : 250,
+      "prompt" : "Which genre name comes from combining two Nintendo series?"
+    },
+    {
+      "answers" : [
+        "Hector",
+        "Priam",
+        "Aeneas",
+        "Paris"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Aeneas escapes Troy and founds the line that Rome claimed as its ancestry.",
+      "id" : "mythology-hard-40",
+      "points" : 250,
+      "prompt" : "Which Greek hero is the ancestor claimed by Rome in the Aeneid?"
+    },
+    {
+      "answers" : [
+        "Carrie Mae Weems",
+        "Lorna Simpson",
+        "Kara Walker",
+        "Kerry James Marshall"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-21",
+  "day" : 444,
+  "fingerprint" : "235090312057118389",
+  "number" : 445,
+  "questions" : [
+    {
+      "answers" : [
+        "Kisumu",
+        "Mombasa",
+        "Nakuru",
+        "Nairobi"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Nairobi grew from a railway depot into Kenya's capital and largest city.",
+      "id" : "geography-easy-48",
+      "points" : 100,
+      "prompt" : "What is the capital of Kenya?"
+    },
+    {
+      "answers" : [
+        "Kenya",
+        "Chile",
+        "Colombia",
+        "Ireland"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Many Halloween traditions trace their roots to the Gaelic festival of Samhain.",
+      "flag" : "flag-ie",
+      "id" : "flags-easy-ie",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Rosalina",
+        "Pauline",
+        "Daisy",
+        "Peach"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Princess Peach rules the Mushroom Kingdom and is the one Mario most often rescues.",
+      "id" : "videoGames-easy-40",
+      "points" : 100,
+      "prompt" : "Which princess does Mario most often rescue?"
+    },
+    {
+      "answers" : [
+        "Asclepius",
+        "Hypnos",
+        "Aeolus",
+        "Dionysus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Documentary prose",
+        "Naturalism",
+        "Social realism",
+        "Magical realism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "A self-contained musical phrase that lasts for eight measures",
+        "The interval between a note and one at double its frequency",
+        "A chord built from eight different pitches sounding together",
+        "An ensemble consisting of exactly eight performing musicians"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Notes an octave apart share a name because they sound so closely related.",
+      "id" : "music-medium-2",
+      "points" : 150,
+      "prompt" : "What does the term 'octave' describe?"
+    },
+    {
+      "answers" : [
+        "Tycho Brahe",
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "The Investiture Controversy",
+        "The Albigensian Crusade",
+        "The Western Schism",
+        "The Hundred Years' War"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The 1122 agreement divided roles in appointing bishops between emperor and pope.",
+      "id" : "history-hard-32",
+      "points" : 250,
+      "prompt" : "The Concordat of Worms settled which medieval struggle?"
+    },
+    {
+      "answers" : [
+        "The reserve goalkeeper named as the first substitute on the bench",
+        "An attacker who leaves the forward line to link play in midfield",
+        "A wide player with both defensive and attacking duties",
+        "A central defender who stays deepest and marks the opposing striker"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Wing-backs are especially common in formations with three central defenders, such as 3-5-2, but the role is not exclusive to them.",
+      "id" : "soccer-hard-27",
+      "points" : 250,
+      "prompt" : "What is a wing-back?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "Mexico",
+        "Germany",
+        "Canada"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The final was played outdoors on a dirt court in heavy rain in Berlin.",
+      "id" : "basketball-hard-29",
+      "points" : 250,
+      "prompt" : "Which country won the first Olympic basketball gold medal in 1936?"
+    }
+  ]
+}

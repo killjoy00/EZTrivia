@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-24",
+  "day" : 388,
+  "fingerprint" : "12996212345867523131",
+  "number" : 389,
+  "questions" : [
+    {
+      "answers" : [
+        "Three",
+        "Five",
+        "Unlimited",
+        "One"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Five substitutions became standard in most competitions after 2020.",
+      "id" : "soccer-easy-20",
+      "points" : 100,
+      "prompt" : "How many substitutes are typically allowed in a competitive match today?"
+    },
+    {
+      "answers" : [
+        "Heinrich Schliemann",
+        "Arthur Evans",
+        "Flinders Petrie",
+        "Howard Carter"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Carter's excavation in Egypt's Valley of the Kings revealed thousands of objects.",
+      "id" : "history-easy-37",
+      "points" : 100,
+      "prompt" : "Who discovered Tutankhamun's largely intact tomb in 1922?"
+    },
+    {
+      "answers" : [
+        "Breakout",
+        "Pong",
+        "Combat",
+        "Tank"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pong is the early arcade game that simulates table tennis with two paddles and a dot.",
+      "id" : "videoGames-easy-25",
+      "points" : 100,
+      "prompt" : "Which early arcade game simulates table tennis?"
+    },
+    {
+      "answers" : [
+        "Istanbul",
+        "Alexandria",
+        "Jerusalem",
+        "Athens"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hagia Sophia was built in Constantinople, now Istanbul, under Emperor Justinian I.",
+      "id" : "art-medium-27",
+      "points" : 150,
+      "prompt" : "In which present-day city is Hagia Sophia?"
+    },
+    {
+      "answers" : [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect.",
+      "id" : "science-medium-22",
+      "points" : 150,
+      "prompt" : "What is the hottest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Documentary prose",
+        "Magical realism",
+        "Naturalism",
+        "Social realism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "Extra points for long shots",
+        "Free throws awarded after enough team fouls",
+        "A period in which every successful basket counts for twice its value",
+        "An additional timeout granted after a team wins a replay challenge"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "After the team-foul limit is reached, most later defensive fouls result in free throws; team-control fouls are an important exception.",
+      "id" : "basketball-medium-12",
+      "points" : 150,
+      "prompt" : "What is the 'bonus' or 'penalty' situation?"
+    },
+    {
+      "answers" : [
+        "Showing relationships between keys and their signatures",
+        "Calculating the number of beats performed during each minute",
+        "Naming intervals only",
+        "Adjusting the tension of drumheads to tune percussion instruments"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Moving clockwise adds a sharp; counterclockwise adds a flat.",
+      "id" : "music-hard-14",
+      "points" : 250,
+      "prompt" : "What is the 'circle of fifths' used for?"
+    },
+    {
+      "answers" : [
+        "The incisors",
+        "All teeth",
+        "The canines",
+        "The premolars"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Continuous gnawing wears rodent incisors down as they grow.",
+      "id" : "animals-hard-14",
+      "points" : 250,
+      "prompt" : "Which teeth grow continuously in rodents?"
+    },
+    {
+      "answers" : [
+        "Inaudible audio watermarks",
+        "Visible QR codes",
+        "Satellite weather beacons",
+        "Telephone caller ID"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Meters can detect inaudible codes embedded in a broadcaster's audio and match viewing to the program.",
+      "id" : "tv-hard-6",
+      "points" : 250,
+      "prompt" : "Which technology can Nielsen use to identify television content in its panel homes?"
+    }
+  ]
+}

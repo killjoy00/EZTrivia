@@ -1,0 +1,158 @@
+{
+  "date" : "2026-12-31",
+  "day" : 364,
+  "fingerprint" : "10430164828155270772",
+  "number" : 365,
+  "questions" : [
+    {
+      "answers" : [
+        "The sparrow",
+        "The pigeon",
+        "The kingfisher",
+        "The parrot"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The parrot can mimic human speech and a wide range of other sounds.",
+      "id" : "animals-easy-43",
+      "points" : 100,
+      "prompt" : "Which bird is known for its ability to mimic speech?"
+    },
+    {
+      "answers" : [
+        "The producer",
+        "The director",
+        "The location manager",
+        "The editor"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The director guides the actors and crew in realizing the film.",
+      "id" : "movies-easy-43",
+      "points" : 100,
+      "prompt" : "Who directs the actors and crew on a film set?"
+    },
+    {
+      "answers" : [
+        "Robert Plant",
+        "Freddie Mercury",
+        "Elton John",
+        "David Bowie"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mercury also wrote Queen songs including 'Bohemian Rhapsody' and 'Somebody to Love.'",
+      "id" : "music-easy-32",
+      "points" : 100,
+      "prompt" : "Who was the lead singer of Queen?"
+    },
+    {
+      "answers" : [
+        "Luxor",
+        "Alexandria",
+        "Giza",
+        "Cairo"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Cairo is the largest city in the Arab world.",
+      "id" : "geography-medium-16",
+      "points" : 150,
+      "prompt" : "What is the capital of Egypt?"
+    },
+    {
+      "answers" : [
+        "Script reading pace",
+        "Camera movement speed",
+        "Local audience viewing",
+        "Broadcast signal strength"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sweeps used Nielsen viewing diaries during selected periods to estimate local audiences and help set advertising rates.",
+      "id" : "tv-medium-46",
+      "points" : 150,
+      "prompt" : "What did television 'sweeps' periods traditionally measure?"
+    },
+    {
+      "answers" : [
+        "The crust",
+        "The outer core",
+        "The mantle",
+        "The inner core"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The mantle makes up roughly 84 percent of Earth's volume.",
+      "id" : "science-medium-15",
+      "points" : 150,
+      "prompt" : "Which layer of Earth is the thickest?"
+    },
+    {
+      "answers" : [
+        "The Enuma Elish",
+        "The Descent of Inanna",
+        "The Epic of Gilgamesh",
+        "The Iliad"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Gilgamesh mourns Enkidu and travels far seeking eternal life, then returns having accepted his mortality.",
+      "id" : "mythology-medium-46",
+      "points" : 150,
+      "prompt" : "Which Mesopotamian epic follows a king's search for immortality?"
+    },
+    {
+      "answers" : [
+        "Milk and gelatin",
+        "Egg and flour",
+        "Chocolate and cream",
+        "Butter and sugar"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The ratio determines whether it sets as a glaze, filling, or truffle.",
+      "id" : "food-hard-14",
+      "points" : 250,
+      "prompt" : "What is 'ganache' made from?"
+    },
+    {
+      "answers" : [
+        "Ten",
+        "Eight",
+        "Nine",
+        "Seven"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A Spenserian stanza has eight lines of iambic pentameter followed by one alexandrine.",
+      "id" : "literature-hard-18",
+      "points" : 250,
+      "prompt" : "How many lines are in a Spenserian stanza?"
+    },
+    {
+      "answers" : [
+        "Preventing the ball carrier from escaping outside",
+        "Guarding the center of the end zone",
+        "Covering the deepest receiver",
+        "Forcing every play toward the sideline"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Maintaining outside leverage turns the runner back toward pursuing teammates.",
+      "id" : "football-hard-38",
+      "points" : 250,
+      "prompt" : "What does an edge defender's 'contain' responsibility mean?"
+    }
+  ]
+}

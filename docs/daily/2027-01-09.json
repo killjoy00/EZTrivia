@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-09",
+  "day" : 373,
+  "fingerprint" : "248852891769575121",
+  "number" : 374,
+  "questions" : [
+    {
+      "answers" : [
+        "District 4",
+        "District 1",
+        "District 12",
+        "District 7"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Katniss volunteers for the Games as the female tribute from coal-mining District 12.",
+      "id" : "literature-easy-17",
+      "points" : 100,
+      "prompt" : "Katniss Everdeen represents which district in The Hunger Games?"
+    },
+    {
+      "answers" : [
+        "Containing no animal products at all",
+        "Containing no meat but allowing dairy",
+        "Low in fat",
+        "Organic"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Vegetarian diets may still include eggs and dairy.",
+      "id" : "food-easy-22",
+      "points" : 100,
+      "prompt" : "What does 'vegan' mean in food terms?"
+    },
+    {
+      "answers" : [
+        "A software company",
+        "A hospital group",
+        "A paper company",
+        "A law firm"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Scranton branch sells paper and, later, printers under the Dunder Mifflin name.",
+      "id" : "tv-easy-3",
+      "points" : 100,
+      "prompt" : "What kind of company is Dunder Mifflin in the U.S. version of The Office?"
+    },
+    {
+      "answers" : [
+        "Aggressive man-marking",
+        "Long direct clearances",
+        "Short passing and movement",
+        "Defending with a deep block"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "The tiger shark",
+        "The basking shark",
+        "The great white",
+        "The whale shark"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Whale sharks are filter feeders that eat plankton and small fish.",
+      "id" : "animals-medium-8",
+      "points" : 150,
+      "prompt" : "What is the largest species of shark?"
+    },
+    {
+      "answers" : [
+        "Thoth",
+        "Min",
+        "Heka",
+        "Sokar"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Thoth was the ibis-headed god of writing, knowledge, and the measuring of time.",
+      "id" : "mythology-medium-25",
+      "points" : 150,
+      "prompt" : "Which Egyptian god is credited with writing?"
+    },
+    {
+      "answers" : [
+        "Nepal",
+        "Bangladesh",
+        "Pakistan",
+        "Sri Lanka"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pakistan was created in two separated regions; its eastern wing became Bangladesh in 1971.",
+      "id" : "history-medium-36",
+      "points" : 150,
+      "prompt" : "The 1947 partition of British India created India and which other new state?"
+    },
+    {
+      "answers" : [
+        "The pianoforte",
+        "The clavichord",
+        "The organ",
+        "The harpsichord"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It was named for its ability to vary volume with touch, unlike the harpsichord.",
+      "id" : "music-hard-16",
+      "points" : 250,
+      "prompt" : "Which instrument's name means 'soft-loud' in Italian?"
+    },
+    {
+      "answers" : [
+        "When a gas is heated into plasma",
+        "When ions in a saturated salt solution arrange into a crystal lattice",
+        "When certain bosons are cooled extremely close to absolute zero",
+        "When nuclei undergo fission"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "At ultralow temperature, many particles occupy the same quantum state and behave collectively.",
+      "id" : "science-hard-34",
+      "points" : 250,
+      "prompt" : "Under what conditions can a Bose-Einstein condensate form?"
+    },
+    {
+      "answers" : [
+        "Nickel",
+        "Prevent",
+        "Dime",
+        "Quarter"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Nickel adds a fifth defensive back; dime adds a sixth.",
+      "id" : "football-hard-12",
+      "points" : 250,
+      "prompt" : "Which defensive scheme uses five defensive backs?"
+    }
+  ]
+}

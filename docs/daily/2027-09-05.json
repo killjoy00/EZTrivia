@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-05",
+  "day" : 612,
+  "fingerprint" : "10874666703381684002",
+  "number" : 613,
+  "questions" : [
+    {
+      "answers" : [
+        "Squirtle",
+        "Pikachu",
+        "Eevee",
+        "Charmander"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pikachu accompanies Ash throughout his long run as the animated series' lead trainer.",
+      "id" : "tv-easy-10",
+      "points" : 100,
+      "prompt" : "Which Pokemon is Ash Ketchum's best-known partner?"
+    },
+    {
+      "answers" : [
+        "The Atlantic Ocean",
+        "The Pacific Ocean",
+        "The Arctic Ocean",
+        "The Indian Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Indian Ocean is bounded by Africa to the west and Australia to the east.",
+      "id" : "geography-easy-36",
+      "points" : 100,
+      "prompt" : "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    {
+      "answers" : [
+        "Galahad",
+        "Bedivere",
+        "Gawain",
+        "Merlin"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Merlin was the wizard who guided King Arthur from boyhood through his reign.",
+      "id" : "mythology-easy-28",
+      "points" : 100,
+      "prompt" : "Who is the wizard who advises King Arthur?"
+    },
+    {
+      "answers" : [
+        "Infrared-sensing facial pits",
+        "Echolocation",
+        "Ultraviolet vision",
+        "Electric fields"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Pit vipers use heat-sensitive facial pits, while snakes more generally use chemical cues gathered by the tongue.",
+      "id" : "animals-medium-19",
+      "points" : 150,
+      "prompt" : "How can pit vipers detect warm-blooded prey in darkness?"
+    },
+    {
+      "answers" : [
+        "Returning the ball behind midcourt after crossing it",
+        "An illegal inbound",
+        "Fouling in the backcourt",
+        "Defending an opponent too closely without allowing room to turn"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Also called over-and-back, it hands possession to the other team.",
+      "id" : "basketball-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'backcourt violation'?"
+    },
+    {
+      "answers" : [
+        "A speaker exaggerates for comic effect",
+        "Two words contradict each other",
+        "A plot ends without resolution",
+        "The audience knows more than a character"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dramatic irony arises when readers or viewers understand something a character does not.",
+      "id" : "literature-medium-33",
+      "points" : 150,
+      "prompt" : "What is dramatic irony?"
+    },
+    {
+      "answers" : [
+        "Holding",
+        "Tripping",
+        "Offside",
+        "Clipping"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "A unit of mass used when weighing extremely small laboratory samples",
+        "An attraction that holds atoms together through shared or transferred electrons",
+        "A measure of concentration only",
+        "A quantity containing Avogadro's number of particles"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "One mole is about 6.022 times ten to the twenty-third particles.",
+      "id" : "science-hard-21",
+      "points" : 250,
+      "prompt" : "What is a mole in chemistry?"
+    },
+    {
+      "answers" : [
+        "Setting jams and jellies",
+        "Tenderising meat",
+        "Leavening bread",
+        "Clarifying stock"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It occurs naturally in fruit, with apples and citrus peel especially rich in it.",
+      "id" : "food-hard-24",
+      "points" : 250,
+      "prompt" : "What is 'pectin' used for?"
+    },
+    {
+      "answers" : [
+        "The Seven Years' War",
+        "The Hussite Wars",
+        "The Great Northern War",
+        "The Thirty Years' War"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Officials were thrown from a castle window in 1618, opening a devastating European war.",
+      "id" : "history-hard-3",
+      "points" : 250,
+      "prompt" : "The Defenestration of Prague helped trigger which conflict?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-29",
+  "day" : 636,
+  "fingerprint" : "9602625959054641336",
+  "number" : 637,
+  "questions" : [
+    {
+      "answers" : [
+        "Rockstar",
+        "Mojang",
+        "Ubisoft",
+        "Valve"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mojang, founded in Sweden by Markus Persson, built Minecraft before Microsoft bought the studio.",
+      "id" : "videoGames-easy-42",
+      "points" : 100,
+      "prompt" : "Which studio created Minecraft?"
+    },
+    {
+      "answers" : [
+        "Sparta",
+        "Athens",
+        "Delphi",
+        "Corinth"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Parthenon crowns the Acropolis of Athens and was dedicated to Athena.",
+      "id" : "art-easy-19",
+      "points" : 100,
+      "prompt" : "Which ancient city is home to the Parthenon?"
+    },
+    {
+      "answers" : [
+        "Penalties",
+        "Corner kicks",
+        "Kick-offs",
+        "Throw-ins"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Opponents must stay outside the circle until the ball is in play.",
+      "id" : "soccer-easy-24",
+      "points" : 100,
+      "prompt" : "What is the center circle used for?"
+    },
+    {
+      "answers" : [
+        "Alice Walker",
+        "Gloria Naylor",
+        "Toni Morrison",
+        "Maya Angelou"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Toni Morrison's Beloved confronts the lasting trauma of American slavery.",
+      "id" : "literature-medium-6",
+      "points" : 150,
+      "prompt" : "Who wrote Beloved?"
+    },
+    {
+      "answers" : [
+        "Every section introduces an unrelated key and entirely new melodic material",
+        "A single harmony is repeated continuously without contrasting material",
+        "A principal section returns between contrasting episodes",
+        "Two themes are continuously transformed but neither one returns unchanged"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A common rondo outline is ABACA, with A serving as the recurring refrain.",
+      "id" : "music-medium-37",
+      "points" : 150,
+      "prompt" : "What structural feature defines a rondo?"
+    },
+    {
+      "answers" : [
+        "The pistol",
+        "The wildcat",
+        "Under center",
+        "The shotgun"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The shotgun gives the passer a head start reading the defense before the rush arrives.",
+      "id" : "football-medium-4",
+      "points" : 150,
+      "prompt" : "What is the offensive formation with the quarterback a few yards behind center called?"
+    },
+    {
+      "answers" : [
+        "Europe",
+        "South America",
+        "Australia",
+        "Antarctica"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Antarctica's climate is far too cold for reptiles.",
+      "id" : "animals-medium-6",
+      "points" : 150,
+      "prompt" : "What is the only continent without native snakes?"
+    },
+    {
+      "answers" : [
+        "The Gadsden Treaty",
+        "The Adams-Onís Treaty",
+        "The Treaty of Ghent",
+        "The Treaty of Guadalupe Hidalgo"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Mexico recognized the annexation of Texas and ceded a vast northern territory to the United States.",
+      "id" : "history-hard-39",
+      "points" : 250,
+      "prompt" : "Which treaty ended the Mexican-American War in 1848?"
+    },
+    {
+      "answers" : [
+        "Malawi",
+        "Anguilla",
+        "French Southern and Antarctic Lands",
+        "Republic of the Congo"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Anguilla was named for its long, eel-like shape.",
+      "flag" : "flag-ai",
+      "id" : "flags-hard-ai",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Maintaining completed dishes at a stable temperature before service",
+        "Reheating leftovers",
+        "Continued cooking from residual heat after removal",
+        "Cooking in batches"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Large roasts can rise several degrees after leaving the oven.",
+      "id" : "food-hard-16",
+      "points" : 250,
+      "prompt" : "What does 'carryover cooking' describe?"
+    }
+  ]
+}

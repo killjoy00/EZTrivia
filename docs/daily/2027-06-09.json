@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-09",
+  "day" : 524,
+  "fingerprint" : "6863505324571382738",
+  "number" : 525,
+  "questions" : [
+    {
+      "answers" : [
+        "Bilbo Baggins",
+        "Samwise Gamgee",
+        "Frodo Baggins",
+        "Peregrin Took"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Frodo inherits the Ring from Bilbo at the start of The Fellowship of the Ring.",
+      "id" : "movies-easy-17",
+      "points" : 100,
+      "prompt" : "What is the name of the hobbit who carries the One Ring to Mordor?"
+    },
+    {
+      "answers" : [
+        "Argentina",
+        "Italy",
+        "Czechia",
+        "Denmark"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Tango developed along the Río de la Plata in Buenos Aires and neighboring Montevideo.",
+      "flag" : "flag-ar",
+      "id" : "flags-easy-ar",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Rex",
+        "Dorrie",
+        "Yoshi",
+        "Petey"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Yoshi is the green dinosaur Mario rides, able to swallow enemies with his tongue.",
+      "id" : "videoGames-easy-22",
+      "points" : 100,
+      "prompt" : "Which green dinosaur does Mario ride?"
+    },
+    {
+      "answers" : [
+        "96",
+        "80",
+        "88",
+        "76"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Fifty-two white keys and thirty-six black ones.",
+      "id" : "music-medium-1",
+      "points" : 150,
+      "prompt" : "How many keys does a standard full-size piano have?"
+    },
+    {
+      "answers" : [
+        "Cordyceps fungus",
+        "A computer virus",
+        "A bacterium",
+        "An alien parasite"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The drama imagines a mutated Cordyceps fungus infecting humans.",
+      "id" : "tv-medium-28",
+      "points" : 150,
+      "prompt" : "Which organism causes the pandemic in The Last of Us?"
+    },
+    {
+      "answers" : [
+        "The Golden Fleece",
+        "The Iron Crown of Lombardy",
+        "The Amber Cup",
+        "The Silver Bough of Dagda"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Jason and the Argonauts sailed in search of the Golden Fleece.",
+      "id" : "mythology-medium-12",
+      "points" : 150,
+      "prompt" : "What treasure did Jason and the Argonauts seek?"
+    },
+    {
+      "answers" : [
+        "Documentary prose",
+        "Social realism",
+        "Naturalism",
+        "Magical realism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "Thebes",
+        "Athens",
+        "Sparta",
+        "Corinth"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Spartan society organized itself around military training from early childhood.",
+      "id" : "history-hard-30",
+      "points" : 250,
+      "prompt" : "Which ancient Greek city-state was known for its military discipline?"
+    },
+    {
+      "answers" : [
+        "Forming liquid into spheres with a gelled skin",
+        "Incorporating tiny air bubbles into a sauce to lighten its texture",
+        "Placing fruit under vacuum so a flavored liquid enters its cells",
+        "Freezing ingredients instantly in liquid nitrogen to make a powder"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Sodium alginate and a calcium bath produce the membrane.",
+      "id" : "food-hard-2",
+      "points" : 250,
+      "prompt" : "What is 'spherification' in modernist cooking?"
+    },
+    {
+      "answers" : [
+        "The creation of heavy elements in supernovae",
+        "A gradual increase in star size",
+        "An extremely rapid early expansion of space",
+        "The slowing of all galaxies"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Inflation helps explain the observable universe's large-scale uniformity and near-flat geometry.",
+      "id" : "science-hard-38",
+      "points" : 250,
+      "prompt" : "What does cosmic inflation propose?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-07-12",
+  "day" : 557,
+  "fingerprint" : "14829063036549179894",
+  "number" : 558,
+  "questions" : [
+    {
+      "answers" : [
+        "J. M. Barrie",
+        "Roald Dahl",
+        "C. S. Lewis",
+        "Kenneth Grahame"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Roald Dahl's novel follows Charlie Bucket through Willy Wonka's extraordinary factory.",
+      "id" : "literature-easy-32",
+      "points" : 100,
+      "prompt" : "Who wrote Charlie and the Chocolate Factory?"
+    },
+    {
+      "answers" : [
+        "A safety",
+        "A field goal",
+        "A touchback",
+        "A touchdown"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The ball must break the plane of the goal line while legally possessed for a touchdown.",
+      "id" : "football-easy-35",
+      "points" : 100,
+      "prompt" : "What scores when a player possessing the ball reaches the opponent's end zone?"
+    },
+    {
+      "answers" : [
+        "The cricket",
+        "The spider",
+        "The beetle",
+        "The moth"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A spider spins silk into a web and waits for insects to become trapped in it.",
+      "id" : "animals-easy-48",
+      "points" : 100,
+      "prompt" : "Which creature spins a silk web to catch its prey?"
+    },
+    {
+      "answers" : [
+        "Rolling it thin",
+        "Kneading it",
+        "Chilling it",
+        "Letting it rise before baking"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Yeast produces carbon dioxide, which expands the gluten network.",
+      "id" : "food-medium-27",
+      "points" : 150,
+      "prompt" : "What is 'proving' or 'proofing' dough?"
+    },
+    {
+      "answers" : [
+        "Hamlin",
+        "McGill",
+        "Wexler",
+        "Ehrmantraut"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Jimmy McGill gradually remakes himself as the lawyer Saul Goodman.",
+      "id" : "tv-medium-1",
+      "points" : 150,
+      "prompt" : "What is Jimmy's surname before he adopts the professional name Saul Goodman in Better Call Saul?"
+    },
+    {
+      "answers" : [
+        "Elaine de Kooning",
+        "Helen Frankenthaler",
+        "Georgia O'Keeffe",
+        "Lee Krasner"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Georgia O'Keeffe painted magnified flowers, bones, and New Mexico landscapes.",
+      "id" : "art-medium-12",
+      "points" : 150,
+      "prompt" : "Which American artist is known for enlarged paintings of flowers and the Southwest?"
+    },
+    {
+      "answers" : [
+        "Speed up",
+        "Gradually get louder",
+        "Stop",
+        "Gradually get quieter"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Diminuendo, or decrescendo, is the opposite.",
+      "id" : "music-medium-15",
+      "points" : 150,
+      "prompt" : "What does 'crescendo' instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "How severe a foul was and which disciplinary sanction it warrants",
+        "Handball decisions",
+        "Whether the whole ball crossed the line",
+        "Offside positions"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It gives the referee an instant automated signal rather than a video review.",
+      "id" : "soccer-hard-13",
+      "points" : 250,
+      "prompt" : "What is goal-line technology used to determine?"
+    },
+    {
+      "answers" : [
+        "Wolfenstein 3D",
+        "Catacomb",
+        "Rise of the Triad",
+        "Hovertank"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Wolfenstein 3D arrived in 1992 and set the template Doom would refine.",
+      "id" : "videoGames-hard-10",
+      "points" : 250,
+      "prompt" : "Which 1992 id Software game preceded Doom?"
+    },
+    {
+      "answers" : [
+        "An early optical sound system that recorded audio along the edge of the film",
+        "A widescreen exhibition method that used several synchronized projectors",
+        "A high-intensity projection lamp designed to display brighter colors",
+        "A method recording three color records on separate film strips"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the saturated look of films such as The Wizard of Oz.",
+      "id" : "movies-hard-18",
+      "points" : 250,
+      "prompt" : "What was the Technicolor three-strip process?"
+    }
+  ]
+}

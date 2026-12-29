@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-05",
+  "day" : 520,
+  "fingerprint" : "5950489829376052599",
+  "number" : 521,
+  "questions" : [
+    {
+      "answers" : [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Four quarters make up regulation. A tie at the end sends the game to overtime.",
+      "id" : "football-easy-7",
+      "points" : 100,
+      "prompt" : "How many quarters are in a regulation game?"
+    },
+    {
+      "answers" : [
+        "The Olmec",
+        "The Aztec",
+        "The Maya",
+        "The Inca"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Inca built the Andean estate in the fifteenth century, probably for the ruler Pachacuti.",
+      "id" : "history-easy-3",
+      "points" : 100,
+      "prompt" : "Which civilization built Machu Picchu?"
+    },
+    {
+      "answers" : [
+        "Argon",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Nitrogen is about 78 percent of the air by volume; oxygen is about 21 percent.",
+      "id" : "science-easy-14",
+      "points" : 100,
+      "prompt" : "What gas makes up most of Earth's atmosphere?"
+    },
+    {
+      "answers" : [
+        "CNN",
+        "MSNBC",
+        "C-SPAN",
+        "CNBC"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "CNN began broadcasting in June 1980 with a schedule devoted to news around the clock.",
+      "id" : "tv-medium-34",
+      "points" : 150,
+      "prompt" : "Which cable news channel launched in 1980 with a 24-hour news format?"
+    },
+    {
+      "answers" : [
+        "Georgia",
+        "Hungary",
+        "El Salvador",
+        "Yemen"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "El Salvador is the smallest country on the mainland of the Americas.",
+      "flag" : "flag-sv",
+      "id" : "flags-medium-sv",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Roland Weary",
+        "Billy Pilgrim",
+        "Bertram Copeland Rumfoord",
+        "Kilgore Trout"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Billy Pilgrim experiences episodes of his life out of sequence, including the bombing of Dresden.",
+      "id" : "literature-medium-10",
+      "points" : 150,
+      "prompt" : "Which character becomes 'unstuck in time' in Slaughterhouse-Five?"
+    },
+    {
+      "answers" : [
+        "Drums",
+        "Electric guitar",
+        "Bass guitar",
+        "Keyboard"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "He often played a right-handed Stratocaster restrung and flipped for left hand.",
+      "id" : "music-medium-12",
+      "points" : 150,
+      "prompt" : "Which instrument did Jimi Hendrix famously play?"
+    },
+    {
+      "answers" : [
+        "A municipal tax charged on revenue earned at a professional arena",
+        "A fine for technical fouls",
+        "A ticket surcharge",
+        "A penalty paid by teams whose payroll exceeds a threshold"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The tax is designed to discourage the wealthiest teams from outspending the rest of the league.",
+      "id" : "basketball-hard-25",
+      "points" : 250,
+      "prompt" : "What is the NBA's 'luxury tax'?"
+    },
+    {
+      "answers" : [
+        "Béchamel, velouté, espagnole, hollandaise, tomato",
+        "Béarnaise, aioli, pesto, ragù, jus",
+        "Roux, stock, glace, fumet, consommé",
+        "Demi-glace, beurre blanc, mayonnaise, gravy, coulis"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Escoffier codified the list, from which most classical sauces are derived.",
+      "id" : "food-hard-1",
+      "points" : 250,
+      "prompt" : "What are the five mother sauces of French cuisine?"
+    },
+    {
+      "answers" : [
+        "A reserve goalkeeper selected as a substitute in the match squad",
+        "A winger who begins near the touchline and cuts inward toward goal",
+        "A sweeper who plays behind the defensive line",
+        "A holding midfielder"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The role was central to Italian catenaccio and to some German sides of the 1970s.",
+      "id" : "soccer-hard-7",
+      "points" : 250,
+      "prompt" : "What is a 'libero'?"
+    }
+  ]
+}

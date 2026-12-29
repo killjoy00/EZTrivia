@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-02",
+  "day" : 609,
+  "fingerprint" : "10730995985150669186",
+  "number" : 610,
+  "questions" : [
+    {
+      "answers" : [
+        "Iron wings",
+        "A single eye",
+        "A fish tail",
+        "Three heads"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A Cyclops was a giant with a single eye set in the middle of its forehead.",
+      "id" : "mythology-easy-5",
+      "points" : 100,
+      "prompt" : "What is a Cyclops best known for having?"
+    },
+    {
+      "answers" : [
+        "Grand Theft Auto",
+        "Watch Dogs",
+        "Saints Row",
+        "Mafia"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Grand Theft Auto drops players into open cities built around crime and driving.",
+      "id" : "videoGames-easy-32",
+      "points" : 100,
+      "prompt" : "Which sandbox series lets players roam a crime-filled city?"
+    },
+    {
+      "answers" : [
+        "Atlantic",
+        "Pacific",
+        "Arctic",
+        "Indian"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Pacific covers about a third of Earth's surface.",
+      "id" : "geography-easy-2",
+      "points" : 100,
+      "prompt" : "Which is the largest ocean on Earth?"
+    },
+    {
+      "answers" : [
+        "Living organisms and their physical environment",
+        "Only animals",
+        "Only the climate",
+        "Only plants"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The interactions between the living and non-living parts define the system.",
+      "id" : "science-medium-30",
+      "points" : 150,
+      "prompt" : "What does an ecosystem consist of?"
+    },
+    {
+      "answers" : [
+        "An alien parasite",
+        "Cordyceps fungus",
+        "A bacterium",
+        "A computer virus"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The drama imagines a mutated Cordyceps fungus infecting humans.",
+      "id" : "tv-medium-28",
+      "points" : 150,
+      "prompt" : "Which organism causes the pandemic in The Last of Us?"
+    },
+    {
+      "answers" : [
+        "The goal area",
+        "The corner area",
+        "The penalty area",
+        "The center circle"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A goal kick may be taken from any point within the defending team's goal area, commonly called the six-yard box.",
+      "id" : "soccer-medium-13",
+      "points" : 150,
+      "prompt" : "From which marked area may a goal kick be taken?"
+    },
+    {
+      "answers" : [
+        "A pass that rolls along the floor",
+        "A defensive slide",
+        "A shot taken after landing",
+        "A soft one-handed shot over taller defenders"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Guards often release a floater in the lane before a rim protector can challenge at full height.",
+      "id" : "basketball-medium-40",
+      "points" : 150,
+      "prompt" : "What is a 'floater' or 'runner'?"
+    },
+    {
+      "answers" : [
+        "A raised second with a minor third",
+        "A flattened second with a major third",
+        "Only whole tones",
+        "A flattened fourth with no seventh"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Its close minor-second opening and major third create a characteristic sound found in several musical traditions.",
+      "id" : "music-hard-34",
+      "points" : 250,
+      "prompt" : "Which interval pattern characterizes the Phrygian dominant scale?"
+    },
+    {
+      "answers" : [
+        "Deep vertical throws",
+        "Frequent onside kicks",
+        "Running the ball almost exclusively",
+        "Short, timing-based passes"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Short high-percentage throws function as an extension of the running game.",
+      "id" : "football-hard-16",
+      "points" : 250,
+      "prompt" : "What does the 'West Coast offense' emphasize?"
+    },
+    {
+      "answers" : [
+        "Yoknapatawpha County",
+        "Trollope's Barsetshire",
+        "Thomas Hardy's Wessex",
+        "Steinbeck's Salinas Valley"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Faulkner mapped Yoknapatawpha County as the shared setting for many novels and stories.",
+      "id" : "literature-hard-15",
+      "points" : 250,
+      "prompt" : "Which fictional region appears throughout William Faulkner's work?"
+    }
+  ]
+}

@@ -19,6 +19,7 @@ on:
       - "Sources/EZTriviaCore/Questions/TechnologyQuestions.swift"
       - "Sources/EZTriviaCore/Questions/WordplayQuestions.swift"
       - "QuestionReview.csv"
+      - "docs/daily/**"
       - ".github/workflows/android-ci.yml"
   pull_request:
     paths:
@@ -37,6 +38,7 @@ on:
       - "Sources/EZTriviaCore/Questions/TechnologyQuestions.swift"
       - "Sources/EZTriviaCore/Questions/WordplayQuestions.swift"
       - "QuestionReview.csv"
+      - "docs/daily/**"
       - ".github/workflows/android-ci.yml"
 
 concurrency:

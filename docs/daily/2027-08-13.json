@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-13",
+  "day" : 589,
+  "fingerprint" : "9792045388052510256",
+  "number" : 590,
+  "questions" : [
+    {
+      "answers" : [
+        "Asia",
+        "Europe",
+        "North America",
+        "Africa"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "European nations have won a majority of the tournaments, with South America second.",
+      "id" : "soccer-easy-21",
+      "points" : 100,
+      "prompt" : "Which continent has won the most men's World Cups?"
+    },
+    {
+      "answers" : [
+        "The Atlantic Ocean",
+        "The Southern Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Arctic Ocean is the smallest and shallowest, covered by sea ice for much of the year.",
+      "id" : "geography-easy-46",
+      "points" : 100,
+      "prompt" : "Which ocean is the smallest?"
+    },
+    {
+      "answers" : [
+        "The Andrea Gail",
+        "The S.S. Minnow",
+        "The Orca",
+        "The Black Pearl"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A three-hour sightseeing tour aboard the S.S. Minnow ends with seven castaways marooned.",
+      "id" : "tv-easy-34",
+      "points" : 100,
+      "prompt" : "What is the name of the boat that strands the castaways in Gilligan's Island?"
+    },
+    {
+      "answers" : [
+        "Force equals mass times acceleration",
+        "Every action has an equal and opposite reaction",
+        "Energy cannot be created or destroyed",
+        "Objects in motion stay in motion"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Forces always occur in pairs acting on different objects.",
+      "id" : "science-medium-13",
+      "points" : 150,
+      "prompt" : "What is Newton's third law of motion?"
+    },
+    {
+      "answers" : [
+        "A period in which every successful basket counts for twice its value",
+        "Extra points for long shots",
+        "An additional timeout granted after a team wins a replay challenge",
+        "Free throws awarded after enough team fouls"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "After the team-foul limit is reached, most later defensive fouls result in free throws; team-control fouls are an important exception.",
+      "id" : "basketball-medium-12",
+      "points" : 150,
+      "prompt" : "What is the 'bonus' or 'penalty' situation?"
+    },
+    {
+      "answers" : [
+        "Faunus",
+        "Portunus",
+        "Silvanus",
+        "Janus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Janus faced both forward and back, presiding over doorways and beginnings.",
+      "id" : "mythology-medium-15",
+      "points" : 150,
+      "prompt" : "Which Roman god has two faces looking opposite ways?"
+    },
+    {
+      "answers" : [
+        "Holding a receiver well beyond the line",
+        "Hitting the quarterback after he throws",
+        "Blocking below the waist",
+        "Crossing the line early"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Roughing the passer penalizes hitting the quarterback after he has released the ball.",
+      "id" : "football-medium-44",
+      "points" : 150,
+      "prompt" : "What does roughing the passer penalize?"
+    },
+    {
+      "answers" : [
+        "New player content",
+        "Native processing core",
+        "Network play client",
+        "Non-player character"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "NPC stands for non-player character, meaning any character the game itself controls.",
+      "id" : "videoGames-hard-35",
+      "points" : 250,
+      "prompt" : "What does the abbreviation NPC stand for?"
+    },
+    {
+      "answers" : [
+        "The Lights of New York",
+        "Don Juan",
+        "The Jazz Singer",
+        "Sunrise"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The 1927 film's spoken sequences helped end the silent era.",
+      "id" : "movies-hard-8",
+      "points" : 250,
+      "prompt" : "Which film is credited as the first feature-length film with synchronized dialogue?"
+    },
+    {
+      "answers" : [
+        "Rennet",
+        "Lipase",
+        "Polyphenol oxidase",
+        "Amylase"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The enzyme oxidizes phenolic compounds after damaged cells expose them to oxygen.",
+      "id" : "food-hard-32",
+      "points" : 250,
+      "prompt" : "Which enzyme drives much of the browning in a cut apple exposed to air?"
+    }
+  ]
+}

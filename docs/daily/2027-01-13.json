@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-13",
+  "day" : 377,
+  "fingerprint" : "18052838500339988068",
+  "number" : 378,
+  "questions" : [
+    {
+      "answers" : [
+        "Pinocchio",
+        "Farquaad",
+        "Donkey",
+        "Puss in Boots"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Donkey accompanies Shrek on the mission to rescue Princess Fiona.",
+      "id" : "movies-easy-37",
+      "points" : 100,
+      "prompt" : "Who is Shrek's talkative traveling companion?"
+    },
+    {
+      "answers" : [
+        "Italy",
+        "Sweden",
+        "Canada",
+        "United Kingdom"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Celsius temperature scale is named for Swedish astronomer Anders Celsius.",
+      "flag" : "flag-se",
+      "id" : "flags-easy-se",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Burgundy",
+        "Brown",
+        "Orange",
+        "Yellow"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A standard basketball is orange with black seams, chosen for visibility on court.",
+      "id" : "basketball-easy-44",
+      "points" : 100,
+      "prompt" : "What color is a standard basketball?"
+    },
+    {
+      "answers" : [
+        "The banjo",
+        "The guitar",
+        "The harp",
+        "The mandolin"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Each of the seven pedals adjusts all strings of one note name.",
+      "id" : "music-medium-25",
+      "points" : 150,
+      "prompt" : "Which instrument has pedals that change the pitch of its strings?"
+    },
+    {
+      "answers" : [
+        "Anthropology",
+        "Archaeology",
+        "Geology",
+        "Paleontology"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeology studies human artifacts; paleontology studies ancient life.",
+      "id" : "science-medium-9",
+      "points" : 150,
+      "prompt" : "What is the study of fossils called?"
+    },
+    {
+      "answers" : [
+        "The caribou",
+        "The monarch butterfly",
+        "The Arctic tern",
+        "The humpback whale"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It flies roughly between the Arctic and the Antarctic each year.",
+      "id" : "animals-medium-24",
+      "points" : 150,
+      "prompt" : "Which animal migrates the longest distance annually?"
+    },
+    {
+      "answers" : [
+        "Hebe",
+        "Hestia",
+        "Nemesis",
+        "Iris"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Hestia tended the hearth fire at the center of every Greek home and city.",
+      "id" : "mythology-medium-41",
+      "points" : 150,
+      "prompt" : "Which Greek goddess tended the sacred hearth fire?"
+    },
+    {
+      "answers" : [
+        "The location of the capital",
+        "The religious use of sacred images",
+        "The language of imperial law",
+        "The taxation of monasteries"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Supporters and opponents of icons disputed whether their veneration was legitimate or idolatrous.",
+      "id" : "history-hard-40",
+      "points" : 250,
+      "prompt" : "The Byzantine Iconoclasm controversy centered on what issue?"
+    },
+    {
+      "answers" : [
+        "Frank Hague",
+        "Boss Tweed",
+        "Tom Pendergast",
+        "Enoch L. Johnson"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The fictional Nucky shares Johnson's nickname, political influence, and Prohibition-era setting.",
+      "id" : "tv-hard-30",
+      "points" : 250,
+      "prompt" : "Boardwalk Empire's Nucky Thompson was modeled partly on which Atlantic City political boss?"
+    },
+    {
+      "answers" : [
+        "Painting mainly in shades of gray",
+        "Carving figures in very low relief",
+        "Glazing pottery with metallic salts",
+        "Drawing with red chalk alone"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Grisaille uses a monochrome gray palette, sometimes to imitate sculpture.",
+      "id" : "art-hard-25",
+      "points" : 250,
+      "prompt" : "What is grisaille?"
+    }
+  ]
+}

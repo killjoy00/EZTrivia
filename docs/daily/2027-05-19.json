@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-19",
+  "day" : 503,
+  "fingerprint" : "635594638451275337",
+  "number" : 504,
+  "questions" : [
+    {
+      "answers" : [
+        "Lewis Carroll",
+        "Robert Louis Stevenson",
+        "Charles Dickens",
+        "Mark Twain"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Charles Dickens published the ghost story in 1843, and Scrooge entered the language at once.",
+      "id" : "literature-easy-42",
+      "points" : 100,
+      "prompt" : "Who wrote A Christmas Carol?"
+    },
+    {
+      "answers" : [
+        "Colombia",
+        "New Zealand",
+        "Ireland",
+        "Mayotte"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "This is an unofficial local flag of Mayotte; the official flag is the French tricolour. Mayotte sits inside one of the world's largest enclosed lagoons.",
+      "flag" : "flag-yt",
+      "id" : "flags-easy-yt",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Bass clef",
+        "Treble clef",
+        "Tablature",
+        "Percussion clef"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "The Championship",
+        "The Eredivisie",
+        "The Bundesliga",
+        "The Primeira Liga"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Bundesliga is Germany's top division, contested by clubs including Bayern Munich.",
+      "id" : "soccer-medium-43",
+      "points" : 150,
+      "prompt" : "Which league is Germany's top division?"
+    },
+    {
+      "answers" : [
+        "Greece",
+        "Turkey",
+        "Georgia",
+        "Russia"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Bosphorus strait runs through Istanbul, separating the two continents.",
+      "id" : "geography-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is both in Europe and Asia and has Istanbul on the divide?"
+    },
+    {
+      "answers" : [
+        "A film festival prize",
+        "A low-budget independent film",
+        "A director's first feature",
+        "A film with very large commercial success"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The term came from wartime slang for a bomb powerful enough to destroy a city block.",
+      "id" : "movies-medium-21",
+      "points" : 150,
+      "prompt" : "What is a 'blockbuster'?"
+    },
+    {
+      "answers" : [
+        "Rainfall",
+        "Wind direction",
+        "Solar activity",
+        "Ground motion"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A seismograph records ground motion produced by seismic waves, including those from earthquakes.",
+      "id" : "science-medium-25",
+      "points" : 150,
+      "prompt" : "What does a seismograph directly record?"
+    },
+    {
+      "answers" : [
+        "The end of the Thirty Years' War",
+        "German unification",
+        "Europe after the Napoleonic Wars",
+        "The partition of Africa"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The 1814-15 congress redrew borders and aimed to restore a balance of power.",
+      "id" : "history-hard-5",
+      "points" : 250,
+      "prompt" : "What was the Congress of Vienna convened to settle?"
+    },
+    {
+      "answers" : [
+        "Robert Smithson",
+        "Richard Long",
+        "Michael Heizer",
+        "Walter De Maria"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Robert Smithson built Spiral Jetty from basalt and earth in Utah's Great Salt Lake.",
+      "id" : "art-hard-10",
+      "points" : 250,
+      "prompt" : "Who created the earthwork Spiral Jetty?"
+    },
+    {
+      "answers" : [
+        "Glucose and fructose",
+        "Lactose and galactose",
+        "Cellulose and pectin",
+        "Amylose and amylopectin"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Their different branching structures influence gelatinization, firmness, and staling.",
+      "id" : "food-hard-34",
+      "points" : 250,
+      "prompt" : "Which two polysaccharides make up most culinary starch?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-04",
+  "day" : 488,
+  "fingerprint" : "13207850107169547536",
+  "number" : 489,
+  "questions" : [
+    {
+      "answers" : [
+        "Jellystone",
+        "Bedrock",
+        "Orbit City",
+        "Duckburg"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Fred and Wilma Flintstone live in Bedrock with their neighbors, the Rubbles.",
+      "id" : "tv-easy-12",
+      "points" : 100,
+      "prompt" : "What is the name of the prehistoric town in The Flintstones?"
+    },
+    {
+      "answers" : [
+        "Five",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A trilogy is a set of three connected novels, plays, films, or other works.",
+      "id" : "literature-easy-28",
+      "points" : 100,
+      "prompt" : "How many works make up a trilogy?"
+    },
+    {
+      "answers" : [
+        "A triangle",
+        "A hexagon",
+        "A circle",
+        "A square"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Each Egyptian pyramid rises from a square base, with four triangular faces meeting at a single point.",
+      "id" : "art-easy-49",
+      "points" : 100,
+      "prompt" : "Which shape forms the base of a traditional Egyptian pyramid?"
+    },
+    {
+      "answers" : [
+        "Kaiser Wilhelm II",
+        "Archduke Franz Ferdinand",
+        "Tsar Nicholas II",
+        "King Peter I"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "His killing set off the chain of alliances that produced the First World War.",
+      "id" : "history-medium-10",
+      "points" : 150,
+      "prompt" : "Who was assassinated in Sarajevo in 1914?"
+    },
+    {
+      "answers" : [
+        "Columbia",
+        "Rapture",
+        "Atlantis",
+        "Hydropolis"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Rapture is the ruined undersea city where the first BioShock takes place.",
+      "id" : "videoGames-medium-6",
+      "points" : 150,
+      "prompt" : "Which underwater city is the setting of BioShock?"
+    },
+    {
+      "answers" : [
+        "Best young player",
+        "Being the leading goalscorer",
+        "Being the goalkeeper who records the greatest number of clean sheets",
+        "Fair play"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is presented in most major leagues and tournaments.",
+      "id" : "soccer-medium-25",
+      "points" : 150,
+      "prompt" : "What is the 'golden boot' awarded for?"
+    },
+    {
+      "answers" : [
+        "The Commonwealth Games",
+        "The NBA Cup",
+        "The EuroLeague Final Four",
+        "The FIBA Basketball World Cup"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The FIBA Basketball World Cup is held every four years and crowns a national-team world champion.",
+      "id" : "basketball-medium-24",
+      "points" : 150,
+      "prompt" : "What is FIBA's flagship global tournament for national basketball teams?"
+    },
+    {
+      "answers" : [
+        "Ingmar Bergman",
+        "Federico Fellini",
+        "Satyajit Ray",
+        "Sergei Eisenstein"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Eisenstein argued that collision between edited shots could create ideas not present in either image alone.",
+      "id" : "movies-hard-32",
+      "points" : 250,
+      "prompt" : "Which filmmaker is most associated with developing Soviet montage theory?"
+    },
+    {
+      "answers" : [
+        "Light from the nearest galaxy",
+        "A stream of charged particles flowing outward from the surface of the Sun",
+        "Radiation from black holes",
+        "Residual radiation from the early universe"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is the oldest light we can observe, released about 380,000 years after the Big Bang.",
+      "id" : "science-hard-25",
+      "points" : 250,
+      "prompt" : "What is the cosmic microwave background?"
+    },
+    {
+      "answers" : [
+        "Saint Pierre and Miquelon",
+        "Bermuda",
+        "Curaçao",
+        "French Polynesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "French Polynesia includes 118 islands spread across a vast area of the South Pacific.",
+      "flag" : "flag-pf",
+      "id" : "flags-hard-pf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-11",
+  "day" : 556,
+  "fingerprint" : "15233362068498712124",
+  "number" : 557,
+  "questions" : [
+    {
+      "answers" : [
+        "The Paraná",
+        "The Orinoco",
+        "The Amazon",
+        "The Magdalena"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Amazon also carries more water than any other river on Earth.",
+      "id" : "geography-easy-4",
+      "points" : 100,
+      "prompt" : "What is the longest river in South America?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Poland",
+        "South Africa",
+        "Brazil"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Astronomer Nicolaus Copernicus was born in the Polish city of Toruń.",
+      "flag" : "flag-pl",
+      "id" : "flags-easy-pl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A leprechaun",
+        "A will-o'-the-wisp",
+        "A troll",
+        "A brownie"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Irish folklore places a leprechaun's hidden gold at the rainbow's end, guarded by a shoemaker.",
+      "id" : "mythology-easy-45",
+      "points" : 100,
+      "prompt" : "Which creature guards a pot of gold at the rainbow's end?"
+    },
+    {
+      "answers" : [
+        "The jellyfish",
+        "The sea horse",
+        "The starfish",
+        "The clam"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Some species can regrow an entire body from a single arm and part of the central disc.",
+      "id" : "animals-medium-14",
+      "points" : 150,
+      "prompt" : "Which sea creature can regenerate lost limbs?"
+    },
+    {
+      "answers" : [
+        "The Triangulum Galaxy",
+        "The Large Magellanic Cloud",
+        "Andromeda",
+        "The Milky Way"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Milky Way is a barred spiral galaxy holding a few hundred billion stars.",
+      "id" : "science-medium-50",
+      "points" : 150,
+      "prompt" : "Which galaxy contains our solar system?"
+    },
+    {
+      "answers" : [
+        "A work usually featuring one or more soloists with an orchestra",
+        "A brief instrumental work based on a repeating social-dance rhythm",
+        "A piece only for solo piano",
+        "An unaccompanied choral work"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Many concertos feature one soloist, while forms such as the concerto grosso feature a group of soloists.",
+      "id" : "music-medium-20",
+      "points" : 150,
+      "prompt" : "What is a concerto?"
+    },
+    {
+      "answers" : [
+        "20th Century Studios",
+        "Paramount Pictures",
+        "Universal Pictures",
+        "Columbia Pictures"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Paramount has used a mountain-and-stars emblem since the silent-film era, with the design evolving over time.",
+      "id" : "movies-medium-24",
+      "points" : 150,
+      "prompt" : "Which studio's logo features a mountain surrounded by stars?"
+    },
+    {
+      "answers" : [
+        "A run made after a third substitution",
+        "A goalkeeper entering the opponent's half",
+        "A run by a player other than the passer and initial receiver",
+        "A defender leaving open play to join the required wall at a free kick"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The initial pass draws attention before the receiver releases the ball into the runner's path.",
+      "id" : "soccer-hard-34",
+      "points" : 250,
+      "prompt" : "What is a third-man run?"
+    },
+    {
+      "answers" : [
+        "Both defenders trap above the screen",
+        "Every defender switches assignments",
+        "The defense intentionally fouls the screener",
+        "The screener's defender retreats toward the basket"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The retreating big protects the rim while the on-ball defender trails or fights over the screen.",
+      "id" : "basketball-hard-32",
+      "points" : 250,
+      "prompt" : "What is 'drop coverage' against a ball screen?"
+    },
+    {
+      "answers" : [
+        "Guarding the center of the end zone",
+        "Covering the deepest receiver",
+        "Preventing the ball carrier from escaping outside",
+        "Forcing every play toward the sideline"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Maintaining outside leverage turns the runner back toward pursuing teammates.",
+      "id" : "football-hard-38",
+      "points" : 250,
+      "prompt" : "What does an edge defender's 'contain' responsibility mean?"
+    }
+  ]
+}

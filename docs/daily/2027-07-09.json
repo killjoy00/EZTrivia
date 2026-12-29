@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-09",
+  "day" : 554,
+  "fingerprint" : "11053401945784832827",
+  "number" : 555,
+  "questions" : [
+    {
+      "answers" : [
+        "The frame stretcher",
+        "The upper rail",
+        "The goal post",
+        "The crossbar"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The crossbar joins the two posts and completes the frame of the goal.",
+      "id" : "soccer-easy-43",
+      "points" : 100,
+      "prompt" : "What is the horizontal bar across the top of the goal called?"
+    },
+    {
+      "answers" : [
+        "Italy",
+        "Spain",
+        "England",
+        "France"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "It began in the Italian city-states, with Florence a particularly important center.",
+      "id" : "history-easy-18",
+      "points" : 100,
+      "prompt" : "The Renaissance began in which country?"
+    },
+    {
+      "answers" : [
+        "Return of the Jedi",
+        "The Empire Strikes Back",
+        "The Phantom Menace",
+        "A New Hope"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "Christo and Jeanne-Claude",
+        "Gilbert and George",
+        "Claes Oldenburg and Coosje van Bruggen",
+        "Bernd and Hilla Becher"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Christo and Jeanne-Claude wrapped the Reichstag and Pont Neuf in fabric as monumental temporary public artworks.",
+      "id" : "art-medium-41",
+      "points" : 150,
+      "prompt" : "Which artist duo wrapped the Reichstag and the Pont Neuf in fabric?"
+    },
+    {
+      "answers" : [
+        "Andromeda",
+        "The Triangulum Galaxy",
+        "The Large Magellanic Cloud",
+        "The Milky Way"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Milky Way is a barred spiral galaxy holding a few hundred billion stars.",
+      "id" : "science-medium-50",
+      "points" : 150,
+      "prompt" : "Which galaxy contains our solar system?"
+    },
+    {
+      "answers" : [
+        "Madagascar",
+        "Yemen",
+        "Fiji",
+        "Tajikistan"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Most of Madagascar's native plants and animals are found nowhere else on Earth.",
+      "flag" : "flag-mg",
+      "id" : "flags-medium-mg",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Crossing the line early",
+        "Blocking below the waist",
+        "Hitting the quarterback after he throws",
+        "Holding a receiver well beyond the line"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Roughing the passer penalizes hitting the quarterback after he has released the ball.",
+      "id" : "football-medium-44",
+      "points" : 150,
+      "prompt" : "What does roughing the passer penalize?"
+    },
+    {
+      "answers" : [
+        "Watch baseball",
+        "Play chess",
+        "Collect clocks",
+        "Read books"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "After finally finding time to read, Bemis breaks the glasses he needs to see the books.",
+      "id" : "tv-hard-21",
+      "points" : 250,
+      "prompt" : "In The Twilight Zone episode Time Enough at Last, what does Henry Bemis most love to do?"
+    },
+    {
+      "answers" : [
+        "Enclave state",
+        "Sub-continental",
+        "Interior state",
+        "Doubly landlocked"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Uzbekistan and Liechtenstein are the only two such countries.",
+      "id" : "geography-hard-4",
+      "points" : 250,
+      "prompt" : "What is a country with no coastline and surrounded only by landlocked countries called?"
+    },
+    {
+      "answers" : [
+        "Latency",
+        "Bitrate",
+        "Draw distance",
+        "Texture depth"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Latency measures the delay between an input and its effect, and competitive players prize low latency.",
+      "id" : "videoGames-hard-40",
+      "points" : 250,
+      "prompt" : "Which input delay measure matters most to competitive players?"
+    }
+  ]
+}

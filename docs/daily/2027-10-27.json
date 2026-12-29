@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-27",
+  "day" : 664,
+  "fingerprint" : "8058681636313741723",
+  "number" : 665,
+  "questions" : [
+    {
+      "answers" : [
+        "The Bill of Rights",
+        "The United States Constitution",
+        "The Gettysburg Address",
+        "The Declaration of Independence"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Preamble opens the Constitution, ratified in 1788.",
+      "id" : "history-easy-30",
+      "points" : 100,
+      "prompt" : "Which document begins 'We the People'?"
+    },
+    {
+      "answers" : [
+        "Honey",
+        "Corn syrup",
+        "Maple syrup",
+        "Molasses"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Bees concentrate flower nectar into honey and store it in wax combs inside the hive.",
+      "id" : "food-easy-49",
+      "points" : 100,
+      "prompt" : "Which sweetener is produced by bees?"
+    },
+    {
+      "answers" : [
+        "Switzerland",
+        "France",
+        "China",
+        "Nigeria"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "China's Grand Canal is the world's longest human-made waterway.",
+      "flag" : "flag-cn",
+      "id" : "flags-easy-cn",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect.",
+      "id" : "science-medium-22",
+      "points" : 150,
+      "prompt" : "What is the hottest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "10 yards",
+        "8 yards",
+        "12 yards",
+        "6 yards"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Eight yards wide and eight feet high.",
+      "id" : "soccer-medium-6",
+      "points" : 150,
+      "prompt" : "How wide must a regulation goal be?"
+    },
+    {
+      "answers" : [
+        "Yoko Ono",
+        "Chiharu Shiota",
+        "Mariko Mori",
+        "Yayoi Kusama"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Yayoi Kusama uses repeated dots, mirrors, and lights to create immersive environments.",
+      "id" : "art-medium-14",
+      "points" : 150,
+      "prompt" : "Which contemporary artist is known for immersive rooms covered in polka dots?"
+    },
+    {
+      "answers" : [
+        "Sethe Suggs",
+        "Janie Crawford",
+        "Sula Peace",
+        "Celie Harris"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Janie Crawford recounts her search for independence, love, and her own voice.",
+      "id" : "literature-medium-13",
+      "points" : 150,
+      "prompt" : "Who is the central heroine of Their Eyes Were Watching God?"
+    },
+    {
+      "answers" : [
+        "A continental divergence zone in East Africa",
+        "A glacial moraine",
+        "A continuous chain of folded mountains along a plate collision",
+        "A shallow submerged platform bordering the edge of a continent"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The African plate is slowly splitting along it.",
+      "id" : "geography-hard-7",
+      "points" : 250,
+      "prompt" : "What geological feature is the Great Rift Valley?"
+    },
+    {
+      "answers" : [
+        "A special-teams play that blocked a potential game-winning field goal",
+        "A safety scored on the final play to decide a championship game",
+        "A famous deflected catch by Franco Harris",
+        "A record punt return"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The 1972 playoff play remains one of the most debated in league history.",
+      "id" : "football-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'the Immaculate Reception' remembered as?"
+    },
+    {
+      "answers" : [
+        "Carrying young in a pouch",
+        "Giving live birth",
+        "Reproducing asexually",
+        "Producing young by laying eggs"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Viviparous animals give birth to live young.",
+      "id" : "animals-hard-30",
+      "points" : 250,
+      "prompt" : "What does 'oviparous' mean?"
+    }
+  ]
+}

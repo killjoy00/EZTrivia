@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-21",
+  "day" : 536,
+  "fingerprint" : "3919064431851545777",
+  "number" : 537,
+  "questions" : [
+    {
+      "answers" : [
+        "The Sphinx",
+        "The Harpy",
+        "The Gorgon",
+        "The Siren"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Sphinx asked travelers a riddle and destroyed those who answered it wrongly.",
+      "id" : "mythology-easy-31",
+      "points" : 100,
+      "prompt" : "What riddle-asking creature guarded the road to Thebes?"
+    },
+    {
+      "answers" : [
+        "Watch Dogs",
+        "Saints Row",
+        "Grand Theft Auto",
+        "Mafia"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Grand Theft Auto drops players into open cities built around crime and driving.",
+      "id" : "videoGames-easy-32",
+      "points" : 100,
+      "prompt" : "Which sandbox series lets players roam a crime-filled city?"
+    },
+    {
+      "answers" : [
+        "Yellow",
+        "Orange",
+        "Brown",
+        "Burgundy"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A standard basketball is orange with black seams, chosen for visibility on court.",
+      "id" : "basketball-easy-44",
+      "points" : 100,
+      "prompt" : "What color is a standard basketball?"
+    },
+    {
+      "answers" : [
+        "They play with one fewer player",
+        "The match is abandoned",
+        "They lose a goal",
+        "A substitute replaces them"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The sent-off player cannot be replaced, so the team is down to ten.",
+      "id" : "soccer-medium-8",
+      "points" : 150,
+      "prompt" : "What happens to a team whose player is sent off?"
+    },
+    {
+      "answers" : [
+        "A defender jumping offside",
+        "A late substitution",
+        "An offensive player moving before the snap",
+        "A missed blocking assignment on special teams"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A false start is called when an offensive player moves before the snap.",
+      "id" : "football-medium-45",
+      "points" : 150,
+      "prompt" : "What does a false start penalize?"
+    },
+    {
+      "answers" : [
+        "The Belnord",
+        "The Arconia",
+        "The Dakota",
+        "The Ansonia"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Three residents of the fictional Arconia investigate deaths while recording a true-crime podcast.",
+      "id" : "tv-medium-26",
+      "points" : 150,
+      "prompt" : "What is the name of the apartment building in Only Murders in the Building?"
+    },
+    {
+      "answers" : [
+        "Sea otters",
+        "Walruses",
+        "Dolphins",
+        "Manatees"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Toothed whales such as dolphins use echolocation to navigate and hunt.",
+      "id" : "animals-medium-33",
+      "points" : 150,
+      "prompt" : "Which marine mammals use clicks and returning echoes to locate objects?"
+    },
+    {
+      "answers" : [
+        "Composition built from recorded natural sounds",
+        "Minimalist piano writing",
+        "Concrete-hall acoustics",
+        "A vocal composition organized according to a serially ordered pitch row"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Pierre Schaeffer pioneered it in Paris in the late 1940s.",
+      "id" : "music-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'musique concrète'?"
+    },
+    {
+      "answers" : [
+        "The barrel specification traditionally used to age a particular wine",
+        "A regional French cheese produced from a protected source of milk",
+        "The environmental factors shaping a food's character",
+        "An earthenware vessel traditionally used for slow braises and stews"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Soil, climate, and local practice are all considered part of it.",
+      "id" : "food-hard-3",
+      "points" : 250,
+      "prompt" : "What does 'terroir' refer to?"
+    },
+    {
+      "answers" : [
+        "Huang Yong Ping",
+        "Ai Weiwei",
+        "Cai Guo-Qiang",
+        "Xu Bing"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ai Weiwei commissioned individually crafted porcelain sunflower seeds for Tate Modern's Turbine Hall.",
+      "id" : "art-hard-11",
+      "points" : 250,
+      "prompt" : "Who created the installation Sunflower Seeds from millions of porcelain pieces?"
+    }
+  ]
+}

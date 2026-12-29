@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-27",
+  "day" : 391,
+  "fingerprint" : "9709127643918232219",
+  "number" : 392,
+  "questions" : [
+    {
+      "answers" : [
+        "The flower",
+        "The roots",
+        "The leaves",
+        "The stem"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Root hairs greatly increase the surface area available for absorption.",
+      "id" : "science-easy-19",
+      "points" : 100,
+      "prompt" : "Which part of a plant absorbs water from the soil?"
+    },
+    {
+      "answers" : [
+        "Belgium",
+        "England",
+        "France",
+        "Croatia"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "France beat Croatia in the 2018 final to win their second men's World Cup.",
+      "id" : "soccer-easy-46",
+      "points" : 100,
+      "prompt" : "Which country won the 2018 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Oz",
+        "Neverland",
+        "Wonderland",
+        "Narnia"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Peter Pan lives in Neverland, where children do not grow up.",
+      "id" : "literature-easy-20",
+      "points" : 100,
+      "prompt" : "Where does Peter Pan live?"
+    },
+    {
+      "answers" : [
+        "Oskar Kokoschka",
+        "Gustav Klimt",
+        "Franz Marc",
+        "Egon Schiele"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gustav Klimt's The Kiss belongs to the artist's celebrated Golden Phase.",
+      "id" : "art-medium-19",
+      "points" : 150,
+      "prompt" : "Who painted The Kiss with a gold-patterned surface?"
+    },
+    {
+      "answers" : [
+        "Berries",
+        "Eucalyptus",
+        "Bamboo",
+        "Acacia leaves"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Giant pandas eat bamboo almost exclusively, spending much of the day chewing to get enough calories.",
+      "id" : "animals-medium-44",
+      "points" : 150,
+      "prompt" : "What makes up almost the entire diet of a giant panda?"
+    },
+    {
+      "answers" : [
+        "The French Revolution",
+        "The Russian Revolution",
+        "The American Revolution",
+        "The Glorious Revolution"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Bastille was stormed on 14 July 1789, still France's national day.",
+      "id" : "history-medium-5",
+      "points" : 150,
+      "prompt" : "Which revolution began with the storming of the Bastille?"
+    },
+    {
+      "answers" : [
+        "Hestia",
+        "Artemis",
+        "Tyche",
+        "Eos"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Artemis was the goddess of the hunt and the moon, always shown with her bow.",
+      "id" : "mythology-medium-3",
+      "points" : 150,
+      "prompt" : "Which Greek goddess hunts with a bow?"
+    },
+    {
+      "answers" : [
+        "Two guards set consecutive screens for the same low-post player",
+        "The screener slips immediately without contacting the on-ball defender",
+        "The action begins from a sideline inbound rather than from a live dribble",
+        "A third offensive player back-screens the roll defender"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The back screen complicates the defense's coverage of both the rolling big and the perimeter shooter.",
+      "id" : "basketball-hard-31",
+      "points" : 250,
+      "prompt" : "What makes a 'Spain pick-and-roll' different from a basic pick-and-roll?"
+    },
+    {
+      "answers" : [
+        "Epic",
+        "3D Realms",
+        "id Software",
+        "Raven"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "id Software created Doom and Quake, defining the early first-person shooter.",
+      "id" : "videoGames-hard-8",
+      "points" : 250,
+      "prompt" : "Which studio created Doom and Quake?"
+    },
+    {
+      "answers" : [
+        "The amount of yeast calculated as a percentage of the flour weight",
+        "The mass of the completed dough including flour, water, salt, and yeast",
+        "The total oven time calculated in relation to the finished loaf weight",
+        "Water weight as a percentage of flour weight"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "High-hydration doughs are wetter and produce a more open crumb.",
+      "id" : "food-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'hydration' in bread baking expressed as?"
+    }
+  ]
+}

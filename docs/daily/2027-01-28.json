@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-28",
+  "day" : 392,
+  "fingerprint" : "1959245068969024215",
+  "number" : 393,
+  "questions" : [
+    {
+      "answers" : [
+        "Harvest Moon",
+        "The Sims",
+        "Animal Crossing",
+        "Stardew Valley"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Sims has players build homes and guide the daily lives of simulated people.",
+      "id" : "videoGames-easy-28",
+      "points" : 100,
+      "prompt" : "Which life simulation game has players build a household?"
+    },
+    {
+      "answers" : [
+        "The Detroit Lions",
+        "The Pittsburgh Steelers",
+        "The Chicago Bears",
+        "The Dallas Cowboys"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Dallas Cowboys have worn the blue star on their helmets for decades.",
+      "id" : "football-easy-43",
+      "points" : 100,
+      "prompt" : "Which NFL team's helmet carries a single blue star?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Indonesia",
+        "Vietnam",
+        "Australia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Vietnam's Sơn Đoòng is the world's largest known cave passage by volume.",
+      "flag" : "flag-vn",
+      "id" : "flags-easy-vn",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Newbery Medal",
+        "The National Book Award for Poetry",
+        "The Carnegie Medal for Excellence",
+        "The Caldecott Medal"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Newbery Medal honors an author; the Caldecott Medal recognizes picture-book illustration.",
+      "id" : "literature-medium-38",
+      "points" : 150,
+      "prompt" : "Which medal recognizes distinguished American children's literature?"
+    },
+    {
+      "answers" : [
+        "A prison cell",
+        "A courtroom",
+        "A jury room",
+        "A police station"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The jurors debate a murder verdict in a confined room during a hot day in New York.",
+      "id" : "movies-medium-31",
+      "points" : 150,
+      "prompt" : "Where does most of 12 Angry Men take place?"
+    },
+    {
+      "answers" : [
+        "Defenders cover fixed areas",
+        "Each defender guards one opponent",
+        "Defenders rotate every possession",
+        "All five defenders press the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "In man-to-man defense each defender guards one assigned opponent rather than an area.",
+      "id" : "basketball-medium-48",
+      "points" : 150,
+      "prompt" : "What defines man-to-man defense?"
+    },
+    {
+      "answers" : [
+        "France",
+        "Germany",
+        "Italy",
+        "Austria"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The mountain rises above Zermatt in Switzerland and Breuil-Cervinia in Italy.",
+      "id" : "geography-medium-38",
+      "points" : 150,
+      "prompt" : "The Matterhorn stands on the border between Switzerland and which country?"
+    },
+    {
+      "answers" : [
+        "The Kingdom of Kush",
+        "The Mali Empire",
+        "The Ashanti Empire",
+        "The Songhai Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "His pilgrimage to Mecca and its lavish spending became legendary in the medieval world.",
+      "id" : "history-hard-25",
+      "points" : 250,
+      "prompt" : "Which empire did Mansa Musa rule in the fourteenth century?"
+    },
+    {
+      "answers" : [
+        "A set-piece routine",
+        "A Brazilian dribbling style",
+        "A Dutch pressing scheme",
+        "A defensive Italian tactical system"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It emphasized a tight, layered defense with a sweeper behind the back line.",
+      "id" : "soccer-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'catenaccio'?"
+    },
+    {
+      "answers" : [
+        "Fertility",
+        "Storms",
+        "Cosmic order",
+        "War"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ma'at embodied cosmic order and truth, and the dead were judged against her feather.",
+      "id" : "mythology-hard-20",
+      "points" : 250,
+      "prompt" : "What concept does the Egyptian goddess Ma'at embody?"
+    }
+  ]
+}

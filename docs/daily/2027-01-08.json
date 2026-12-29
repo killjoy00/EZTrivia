@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-08",
+  "day" : 372,
+  "fingerprint" : "7837885812579650519",
+  "number" : 373,
+  "questions" : [
+    {
+      "answers" : [
+        "Carry",
+        "Turnover",
+        "Screen",
+        "Assist"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The passer is credited with an assist when the teammate scores without creating the shot alone.",
+      "id" : "basketball-easy-9",
+      "points" : 100,
+      "prompt" : "What is a pass that leads directly to a basket called?"
+    },
+    {
+      "answers" : [
+        "Five",
+        "Three",
+        "Unlimited",
+        "One"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Five substitutions became standard in most competitions after 2020.",
+      "id" : "soccer-easy-20",
+      "points" : 100,
+      "prompt" : "How many substitutes are typically allowed in a competitive match today?"
+    },
+    {
+      "answers" : [
+        "Peacock",
+        "Netflix",
+        "Amazon Prime Video",
+        "Hulu"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Netflix released Stranger Things, which became one of its signature series.",
+      "id" : "tv-easy-43",
+      "points" : 100,
+      "prompt" : "Which streaming service released Stranger Things?"
+    },
+    {
+      "answers" : [
+        "Play very softly",
+        "Play very loudly",
+        "Play very quickly",
+        "Play very slowly"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "Taiwan",
+        "Ethiopia",
+        "Barbados",
+        "Sri Lanka"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Gian Lorenzo Bernini",
+        "Lorenzo Ghiberti",
+        "Antonio Canova",
+        "Benvenuto Cellini"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Bernini integrated sculpture, architecture, and hidden light in the Cornaro Chapel.",
+      "id" : "art-medium-18",
+      "points" : 150,
+      "prompt" : "Who sculpted The Ecstasy of Saint Teresa?"
+    },
+    {
+      "answers" : [
+        "The Butkus Award",
+        "The Heisman Trophy",
+        "The Outland Trophy",
+        "The Maxwell Award"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Heisman has been presented annually since 1935.",
+      "id" : "football-medium-3",
+      "points" : 150,
+      "prompt" : "Which award goes to the most outstanding player in U.S. college football?"
+    },
+    {
+      "answers" : [
+        "Bhutan",
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Nepal"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Bhutan's mean elevation exceeds three thousand meters.",
+      "id" : "geography-hard-18",
+      "points" : 250,
+      "prompt" : "Which country has the highest average elevation?"
+    },
+    {
+      "answers" : [
+        "Steam",
+        "Yeast",
+        "Whipped egg whites alone",
+        "Baking powder"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Moisture in the dough turns to steam, inflating the paste before the egg proteins set its structure.",
+      "id" : "food-hard-31",
+      "points" : 250,
+      "prompt" : "What provides most of the leavening in pâte à choux?"
+    },
+    {
+      "answers" : [
+        "Cadmus and Harmonia",
+        "Gog and Magog",
+        "Scylla and Charybdis",
+        "Symplegades and Planctae"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Scylla and Charybdis guarded a narrow strait, forcing Odysseus to choose which to risk.",
+      "id" : "mythology-hard-17",
+      "points" : 250,
+      "prompt" : "Which pair of hazards flanked a narrow strait in the Odyssey?"
+    }
+  ]
+}

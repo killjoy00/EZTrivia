@@ -1,0 +1,158 @@
+{
+  "date" : "2027-07-15",
+  "day" : 560,
+  "fingerprint" : "17299424166450693306",
+  "number" : 561,
+  "questions" : [
+    {
+      "answers" : [
+        "Phobos",
+        "The Moon",
+        "Europa",
+        "Titan"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The others listed orbit Saturn, Jupiter, and Mars.",
+      "id" : "science-easy-10",
+      "points" : 100,
+      "prompt" : "What is Earth's only natural satellite?"
+    },
+    {
+      "answers" : [
+        "Yolk",
+        "Milk",
+        "Nectar",
+        "Pollen"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mammary glands produce milk, the trait for which mammals are named.",
+      "id" : "animals-easy-36",
+      "points" : 100,
+      "prompt" : "What defining food do female mammals produce for their young?"
+    },
+    {
+      "answers" : [
+        "Fruit Ninja",
+        "Doodle Jump",
+        "Cut the Rope",
+        "Angry Birds"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Angry Birds has players launch birds from a slingshot at structures sheltering pigs.",
+      "id" : "videoGames-easy-12",
+      "points" : 100,
+      "prompt" : "Which game has players launch birds at pigs?"
+    },
+    {
+      "answers" : [
+        "Five",
+        "Six",
+        "Four",
+        "Seven"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Six personal fouls sends an NBA player to the bench; college basketball uses five.",
+      "id" : "basketball-medium-4",
+      "points" : 150,
+      "prompt" : "How many fouls before an NBA player is disqualified?"
+    },
+    {
+      "answers" : [
+        "Grinding it very finely",
+        "Storing it in the dark",
+        "Heating it in fat",
+        "Soaking it in water"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Heating whole or ground spices in oil or butter releases their fat-soluble aromas before other ingredients arrive.",
+      "id" : "food-medium-48",
+      "points" : 150,
+      "prompt" : "What does blooming a spice involve?"
+    },
+    {
+      "answers" : [
+        "A cursed island",
+        "A snow giant",
+        "A sea monster",
+        "A ghost ship"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Kraken is an enormous sea monster said to drag ships beneath the waves.",
+      "id" : "mythology-medium-31",
+      "points" : 150,
+      "prompt" : "What is the Kraken in Scandinavian legend?"
+    },
+    {
+      "answers" : [
+        "A criminal defense lawyer",
+        "A retired baseball manager",
+        "A television news anchor",
+        "A fictionalized version of himself"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The comedy exaggerates Larry David's public persona and everyday social conflicts.",
+      "id" : "tv-medium-15",
+      "points" : 150,
+      "prompt" : "Whom does Larry David play in Curb Your Enthusiasm?"
+    },
+    {
+      "answers" : [
+        "The Thirty Years' War",
+        "The Hussite Wars",
+        "The Great Northern War",
+        "The Seven Years' War"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Officials were thrown from a castle window in 1618, opening a devastating European war.",
+      "id" : "history-hard-3",
+      "points" : 250,
+      "prompt" : "The Defenestration of Prague helped trigger which conflict?"
+    },
+    {
+      "answers" : [
+        "A contrapuntal work where a theme is imitated across voices",
+        "A self-contained movement based on the rhythm of a social dance",
+        "A composition written for one singer without independent vocal lines",
+        "A slow introduction"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Bach's The Art of Fugue is the best-known study of the form.",
+      "id" : "music-hard-3",
+      "points" : 250,
+      "prompt" : "What is a 'fugue'?"
+    },
+    {
+      "answers" : [
+        "The UEFA Champions League",
+        "The Super Cup",
+        "The Cup Winners' Cup",
+        "The Europa League"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The rebrand introduced a group stage alongside the knockout rounds.",
+      "id" : "soccer-hard-8",
+      "points" : 250,
+      "prompt" : "Which competition did the European Cup become in 1992?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-20",
+  "day" : 688,
+  "fingerprint" : "2320216008705595848",
+  "number" : 689,
+  "questions" : [
+    {
+      "answers" : [
+        "A perfectly circular canvas",
+        "A rough stone texture",
+        "The illusion of depth",
+        "A brighter pigment"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Linear perspective makes parallel lines appear to converge, creating spatial depth on a flat surface.",
+      "id" : "art-easy-38",
+      "points" : 100,
+      "prompt" : "What does linear perspective help an artist create?"
+    },
+    {
+      "answers" : [
+        "Pong",
+        "Combat",
+        "Breakout",
+        "Tank"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Pong is the early arcade game that simulates table tennis with two paddles and a dot.",
+      "id" : "videoGames-easy-25",
+      "points" : 100,
+      "prompt" : "Which early arcade game simulates table tennis?"
+    },
+    {
+      "answers" : [
+        "France",
+        "England",
+        "Germany",
+        "Spain"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "King John sealed it at Runnymede in 1215 under pressure from rebellious barons.",
+      "id" : "history-easy-4",
+      "points" : 100,
+      "prompt" : "The Magna Carta was sealed in which country?"
+    },
+    {
+      "answers" : [
+        "15 minutes",
+        "8 minutes",
+        "12 minutes",
+        "10 minutes"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Twelve minutes per quarter; international FIBA games use ten.",
+      "id" : "basketball-medium-1",
+      "points" : 150,
+      "prompt" : "How long is a quarter in an NBA game?"
+    },
+    {
+      "answers" : [
+        "A restart after a disputed call",
+        "A set play from a corner",
+        "A defense using every player near its goal",
+        "A rapid attack immediately after winning possession"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Counterattacks exploit space before the opponent can recover its defensive shape.",
+      "id" : "soccer-medium-34",
+      "points" : 150,
+      "prompt" : "What is a counterattack?"
+    },
+    {
+      "answers" : [
+        "The vena cava",
+        "The femoral artery",
+        "The carotid",
+        "The aorta"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The aorta carries oxygenated blood out of the left ventricle to the rest of the body.",
+      "id" : "science-medium-48",
+      "points" : 150,
+      "prompt" : "What is the largest artery in the human body?"
+    },
+    {
+      "answers" : [
+        "Karelia",
+        "Silesia",
+        "Sápmi",
+        "Jutland"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sápmi is the traditional homeland of the Sámi people and crosses four modern national borders.",
+      "id" : "geography-medium-23",
+      "points" : 150,
+      "prompt" : "What is the Sámi cultural region across northern Norway, Sweden, Finland, and Russia called?"
+    },
+    {
+      "answers" : [
+        "Garuda",
+        "Uchchaihshravas",
+        "Airavata",
+        "Nandi"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Garuda, an eagle-like being, carries Vishnu and is the enemy of serpents.",
+      "id" : "mythology-hard-27",
+      "points" : 250,
+      "prompt" : "Which bird-like being serves as the mount of Vishnu?"
+    },
+    {
+      "answers" : [
+        "Quarter",
+        "Dime",
+        "Nickel",
+        "Prevent"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Nickel adds a fifth defensive back; dime adds a sixth.",
+      "id" : "football-hard-12",
+      "points" : 250,
+      "prompt" : "Which defensive scheme uses five defensive backs?"
+    },
+    {
+      "answers" : [
+        "Entering a brief daily period of reduced metabolism after sunset",
+        "Replacing short summer fur with a thicker insulating winter coat",
+        "Dormancy during hot or dry conditions",
+        "Migration to breeding grounds"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Aestivation reduces metabolism and water loss when heat or drought makes activity dangerous.",
+      "id" : "animals-hard-38",
+      "points" : 250,
+      "prompt" : "What is aestivation?"
+    }
+  ]
+}

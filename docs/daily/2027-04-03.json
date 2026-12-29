@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-03",
+  "day" : 457,
+  "fingerprint" : "8788511735441730868",
+  "number" : 458,
+  "questions" : [
+    {
+      "answers" : [
+        "A controller",
+        "A projector",
+        "A memory card",
+        "A microphone"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A controller sends button and stick input to the console so the player can act.",
+      "id" : "videoGames-easy-44",
+      "points" : 100,
+      "prompt" : "Which device do players hold to control a console game?"
+    },
+    {
+      "answers" : [
+        "Finland",
+        "Netherlands",
+        "Australia",
+        "Saudi Arabia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Finland is famous for its thousands of lakes and deeply rooted sauna culture.",
+      "flag" : "flag-fi",
+      "id" : "flags-easy-fi",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A substitution",
+        "A scored basket",
+        "Losing possession to the other team",
+        "A timeout"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Turnovers come from steals, bad passes, and violations.",
+      "id" : "basketball-easy-28",
+      "points" : 100,
+      "prompt" : "What is a 'turnover'?"
+    },
+    {
+      "answers" : [
+        "Min",
+        "Heka",
+        "Thoth",
+        "Sokar"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Thoth was the ibis-headed god of writing, knowledge, and the measuring of time.",
+      "id" : "mythology-medium-25",
+      "points" : 150,
+      "prompt" : "Which Egyptian god is credited with writing?"
+    },
+    {
+      "answers" : [
+        "A sustained or repeated note beneath changing harmony",
+        "A sudden pause before a cadence",
+        "A note played only with the sustain pedal",
+        "The highest note of a melody"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pedal point often remains on the dominant or tonic while tension accumulates above it.",
+      "id" : "music-medium-36",
+      "points" : 150,
+      "prompt" : "What is a pedal point?"
+    },
+    {
+      "answers" : [
+        "Play continues because stopping it would benefit the offending team",
+        "The official match clock must stop and remain stopped until the next restart",
+        "The fouled team has permanently declined every possible disciplinary sanction",
+        "The original foul is converted into a throw-in for the team in possession"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The referee may return to caution or send off an offender at the next stoppage when appropriate.",
+      "id" : "soccer-medium-31",
+      "points" : 150,
+      "prompt" : "What does the referee signal by allowing advantage after a foul?"
+    },
+    {
+      "answers" : [
+        "Classical piano",
+        "Double bass",
+        "Jazz drums",
+        "Trumpet"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Andrew is a conservatory drummer pushed by the abusive bandleader Terence Fletcher.",
+      "id" : "movies-medium-40",
+      "points" : 150,
+      "prompt" : "What instrument does Andrew study in Whiplash?"
+    },
+    {
+      "answers" : [
+        "The species with the greatest population in a biological community",
+        "A species whose removal drastically changes its ecosystem",
+        "The largest predator",
+        "An endangered species"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Sea otters are a classic example because they control sea urchin populations.",
+      "id" : "animals-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'keystone species'?"
+    },
+    {
+      "answers" : [
+        "The Wheel of Fire",
+        "The Understudy Company",
+        "The Traveling Symphony",
+        "The Lakeshore Players"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The troupe circles the Great Lakes performing Shakespeare and music after the pandemic.",
+      "id" : "tv-hard-33",
+      "points" : 250,
+      "prompt" : "What is the name of the traveling theater and music troupe in Station Eleven?"
+    },
+    {
+      "answers" : [
+        "Hans Memling",
+        "Rogier van der Weyden",
+        "Robert Campin",
+        "Jan van Eyck"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Jan van Eyck signed the richly detailed double portrait dated 1434.",
+      "id" : "art-hard-4",
+      "points" : 250,
+      "prompt" : "Who painted the Arnolfini Portrait?"
+    }
+  ]
+}

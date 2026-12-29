@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-16",
+  "day" : 380,
+  "fingerprint" : "8278431472121123528",
+  "number" : 381,
+  "questions" : [
+    {
+      "answers" : [
+        "Half goat, half snake",
+        "Half woman, half fish",
+        "Half man, half horse",
+        "Half lion, half eagle"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A centaur has the upper body of a man joined to the body of a horse.",
+      "id" : "mythology-easy-42",
+      "points" : 100,
+      "prompt" : "What kind of creature is a centaur?"
+    },
+    {
+      "answers" : [
+        "Countertenor",
+        "Bass",
+        "Tenor",
+        "Baritone"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Bass lies below baritone and tenor in the usual classification of adult male voices.",
+      "id" : "music-easy-38",
+      "points" : 100,
+      "prompt" : "What is the lowest common adult male singing voice?"
+    },
+    {
+      "answers" : [
+        "Kurt Russell",
+        "Tom Selleck",
+        "Harrison Ford",
+        "Mel Gibson"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tom Selleck was originally considered but was committed to a television series.",
+      "id" : "movies-easy-15",
+      "points" : 100,
+      "prompt" : "Who plays the title role in the Indiana Jones films?"
+    },
+    {
+      "answers" : [
+        "Canterbury",
+        "York",
+        "Oxford",
+        "Winchester"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Chaucer's pilgrims tell stories while traveling to the shrine of Thomas Becket in Canterbury.",
+      "id" : "literature-medium-25",
+      "points" : 150,
+      "prompt" : "Where are the travelers in The Canterbury Tales headed?"
+    },
+    {
+      "answers" : [
+        "Jed Bartlet",
+        "Frank Underwood",
+        "Selina Meyer",
+        "David Palmer"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Josiah Jed Bartlet is the fictional president whose administration the series follows.",
+      "id" : "tv-medium-7",
+      "points" : 150,
+      "prompt" : "Who is the U.S. president for most of The West Wing?"
+    },
+    {
+      "answers" : [
+        "Modern Egypt",
+        "Modern Iran",
+        "Modern Greece",
+        "Modern Turkey"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The empire spanned three continents but was governed from Anatolia and Constantinople.",
+      "id" : "history-medium-9",
+      "points" : 150,
+      "prompt" : "Which country did the Ottoman Empire primarily occupy at its center?"
+    },
+    {
+      "answers" : [
+        "Uganda",
+        "Tanzania",
+        "Ethiopia",
+        "Kenya"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is the highest mountain in Africa and a free-standing volcano.",
+      "id" : "geography-medium-22",
+      "points" : 150,
+      "prompt" : "Which country is Mount Kilimanjaro in?"
+    },
+    {
+      "answers" : [
+        "Magnavox Odyssey",
+        "Fairchild Channel F",
+        "Intellivision",
+        "Atari 2600"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Magnavox Odyssey reached homes in 1972 and is considered the first home console.",
+      "id" : "videoGames-hard-4",
+      "points" : 250,
+      "prompt" : "Which 1972 device is considered the first home game console?"
+    },
+    {
+      "answers" : [
+        "Ibrahim Mahama",
+        "Yinka Shonibare",
+        "William Kentridge",
+        "El Anatsui"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "El Anatsui assembles discarded metal closures into vast, flexible works resembling textiles.",
+      "id" : "art-hard-13",
+      "points" : 250,
+      "prompt" : "Which artist is known for hanging sculptures made from bottle caps and copper wire?"
+    },
+    {
+      "answers" : [
+        "Mass",
+        "Momentum",
+        "Charge",
+        "Kinetic energy"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Momentum is conserved in both; kinetic energy only in elastic collisions.",
+      "id" : "science-hard-28",
+      "points" : 250,
+      "prompt" : "Which quantity is conserved in an elastic collision but not an inelastic one?"
+    }
+  ]
+}

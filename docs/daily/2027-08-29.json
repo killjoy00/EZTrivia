@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-29",
+  "day" : 605,
+  "fingerprint" : "18021068535267188474",
+  "number" : 606,
+  "questions" : [
+    {
+      "answers" : [
+        "The mouthguard",
+        "The helmet",
+        "The shoulder pad",
+        "The thigh pad"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A helmet includes a hard shell, padding, chinstrap, and usually a face mask.",
+      "id" : "football-easy-36",
+      "points" : 100,
+      "prompt" : "Which piece of equipment primarily protects a football player's head?"
+    },
+    {
+      "answers" : [
+        "A programming block",
+        "A season",
+        "A volume",
+        "A cycle"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A season is a group of episodes released together under one production run.",
+      "id" : "tv-easy-42",
+      "points" : 100,
+      "prompt" : "What is a group of episodes released together usually called?"
+    },
+    {
+      "answers" : [
+        "Sweden",
+        "Spain",
+        "Mexico",
+        "Egypt"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Celsius temperature scale is named for Swedish astronomer Anders Celsius.",
+      "flag" : "flag-se",
+      "id" : "flags-easy-se",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Smell",
+        "Color perception",
+        "Taste",
+        "Hearing"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Sharks have an exceptional sense of smell, detecting traces of blood in water.",
+      "id" : "animals-medium-46",
+      "points" : 150,
+      "prompt" : "Which sense is exceptionally strong in sharks?"
+    },
+    {
+      "answers" : [
+        "Defenders, midfielders and forwards",
+        "Squad numbers",
+        "Substitution order",
+        "Planned movements used by the team during corners and free kicks"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The goalkeeper is assumed and never counted in the notation.",
+      "id" : "soccer-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'formation' such as 4-4-2 describing?"
+    },
+    {
+      "answers" : [
+        "The leaves",
+        "The petals",
+        "The stigmas",
+        "The roots"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Each flower yields only three, which is why saffron is so costly.",
+      "id" : "food-medium-12",
+      "points" : 150,
+      "prompt" : "Which part of the saffron crocus is harvested?"
+    },
+    {
+      "answers" : [
+        "The Godfather",
+        "Scarface",
+        "Casino",
+        "Once Upon a Time in America"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It won Best Picture and its sequel won the award again two years later.",
+      "id" : "movies-medium-17",
+      "points" : 150,
+      "prompt" : "Which 1972 film centers on the Corleone family?"
+    },
+    {
+      "answers" : [
+        "Kinetic energy",
+        "Mass",
+        "Momentum",
+        "Charge"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Momentum is conserved in both; kinetic energy only in elastic collisions.",
+      "id" : "science-hard-28",
+      "points" : 250,
+      "prompt" : "Which quantity is conserved in an elastic collision but not an inelastic one?"
+    },
+    {
+      "answers" : [
+        "Images made without outlines",
+        "Paintings of the imperial court",
+        "Records of ancient battles",
+        "Pictures of the floating world"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ukiyo-e prints depicted the 'floating world' of entertainment, beauty, travel, and urban life.",
+      "id" : "art-hard-19",
+      "points" : 250,
+      "prompt" : "What does the Japanese term ukiyo-e mean?"
+    },
+    {
+      "answers" : [
+        "Somalia",
+        "Eritrea",
+        "Ethiopia",
+        "Djibouti"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Its shore sits about 155 meters below sea level, in the Afar Depression.",
+      "id" : "geography-hard-26",
+      "points" : 250,
+      "prompt" : "Lake Assal, the lowest point in Africa, lies in which country?"
+    }
+  ]
+}

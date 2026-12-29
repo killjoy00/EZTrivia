@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-10",
+  "day" : 494,
+  "fingerprint" : "2357754083056957316",
+  "number" : 495,
+  "questions" : [
+    {
+      "answers" : [
+        "Fruit Ninja",
+        "Angry Birds",
+        "Cut the Rope",
+        "Doodle Jump"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Angry Birds has players launch birds from a slingshot at structures sheltering pigs.",
+      "id" : "videoGames-easy-12",
+      "points" : 100,
+      "prompt" : "Which game has players launch birds at pigs?"
+    },
+    {
+      "answers" : [
+        "The corner",
+        "The arc",
+        "The wing",
+        "The key"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "It is also called the lane or the paint, and offensive players cannot linger there.",
+      "id" : "basketball-easy-21",
+      "points" : 100,
+      "prompt" : "What is the painted area near the basket commonly called?"
+    },
+    {
+      "answers" : [
+        "The Arctic Ocean",
+        "The Indian Ocean",
+        "The Pacific Ocean",
+        "The Atlantic Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Indian Ocean is bounded by Africa to the west and Australia to the east.",
+      "id" : "geography-easy-36",
+      "points" : 100,
+      "prompt" : "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    {
+      "answers" : [
+        "Magnesium",
+        "Copper",
+        "Iron",
+        "Aluminum"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Aluminum makes up about eight percent of the crust by mass.",
+      "id" : "science-medium-12",
+      "points" : 150,
+      "prompt" : "What is the most abundant metal in Earth's crust?"
+    },
+    {
+      "answers" : [
+        "Hayao Miyazaki",
+        "Mamoru Hosoda",
+        "Makoto Shinkai",
+        "Isao Takahata"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It won the Academy Award for Best Animated Feature in 2003.",
+      "id" : "movies-medium-6",
+      "points" : 150,
+      "prompt" : "Who directed Spirited Away?"
+    },
+    {
+      "answers" : [
+        "The sonata",
+        "The rondo",
+        "The fugue",
+        "The blues"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The twelve-bar structure underpins a huge amount of blues and early rock.",
+      "id" : "music-medium-14",
+      "points" : 150,
+      "prompt" : "Which musical form is associated with a repeated twelve-bar chord pattern?"
+    },
+    {
+      "answers" : [
+        "A high kickoff return along the sideline",
+        "A blocked field goal",
+        "A blitz from the slot",
+        "Throwing the ball down to stop the clock"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A spike throws the ball straight down to stop the clock without risking a play.",
+      "id" : "football-medium-48",
+      "points" : 150,
+      "prompt" : "What is a spike in football?"
+    },
+    {
+      "answers" : [
+        "One additional substitution",
+        "Two automatic substitutions",
+        "Unlimited substitutions",
+        "No substitutions"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Laws allow competitions to authorize one additional substitute in extra time; it is an option rather than a universal entitlement.",
+      "id" : "soccer-hard-28",
+      "points" : 250,
+      "prompt" : "What extra substitution may competition rules permit during extra time?"
+    },
+    {
+      "answers" : [
+        "A river troll",
+        "A wind demon",
+        "A fox spirit",
+        "A stone guardian"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A kitsune is a fox spirit said to gain wisdom and extra tails as it ages.",
+      "id" : "mythology-hard-33",
+      "points" : 250,
+      "prompt" : "What is a kitsune in Japanese folklore?"
+    },
+    {
+      "answers" : [
+        "Being nocturnal",
+        "Relying on external heat",
+        "Generating body heat internally",
+        "Living underground"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Mammals and birds are endotherms; most reptiles are ectotherms.",
+      "id" : "animals-hard-12",
+      "points" : 250,
+      "prompt" : "What does 'endothermic' mean?"
+    }
+  ]
+}

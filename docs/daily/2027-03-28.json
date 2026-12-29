@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-28",
+  "day" : 451,
+  "fingerprint" : "17840691719934399333",
+  "number" : 452,
+  "questions" : [
+    {
+      "answers" : [
+        "Peru",
+        "Mexico",
+        "Cuba",
+        "Poland"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Machu Picchu was built by the Inca high in the Andes.",
+      "flag" : "flag-pe",
+      "id" : "flags-easy-pe",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Plants absorb carbon dioxide and release oxygen as a by-product.",
+      "id" : "science-easy-4",
+      "points" : 100,
+      "prompt" : "Which gas do plants take in during photosynthesis?"
+    },
+    {
+      "answers" : [
+        "Italy",
+        "Belgium",
+        "France",
+        "Spain"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "It was built for the 1889 World's Fair in Paris.",
+      "id" : "geography-easy-5",
+      "points" : 100,
+      "prompt" : "Which country is home to the Eiffel Tower?"
+    },
+    {
+      "answers" : [
+        "Phoenicia",
+        "The Indus Valley",
+        "Carthage",
+        "Sumer"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Sumer developed cuneiform, pressing wedge-shaped marks into clay tablets.",
+      "id" : "history-medium-50",
+      "points" : 150,
+      "prompt" : "Which civilization developed cuneiform, one of the earliest writing systems?"
+    },
+    {
+      "answers" : [
+        "Rhyme",
+        "Meter",
+        "Imagery",
+        "Diction"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Meter creates recurring rhythmic patterns from stressed and unstressed syllables.",
+      "id" : "literature-medium-36",
+      "points" : 150,
+      "prompt" : "What organizes recurring patterns of stressed and unstressed syllables in verse?"
+    },
+    {
+      "answers" : [
+        "Microbes converting sugars into acids, alcohol, or gas",
+        "Curdling",
+        "Browning and savoury flavor development",
+        "Emulsification"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It is a reaction between amino acids and reducing sugars under heat.",
+      "id" : "food-medium-15",
+      "points" : 150,
+      "prompt" : "What is the Maillard reaction responsible for?"
+    },
+    {
+      "answers" : [
+        "The jellyfish",
+        "The starfish",
+        "The sea horse",
+        "The clam"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Some species can regrow an entire body from a single arm and part of the central disc.",
+      "id" : "animals-medium-14",
+      "points" : 150,
+      "prompt" : "Which sea creature can regenerate lost limbs?"
+    },
+    {
+      "answers" : [
+        "A frame divided into panels that display simultaneous actions",
+        "An abrupt edit that skips forward within one continuous action",
+        "A cut linking two shots by visual or aural similarity",
+        "A gradual transition in which the existing image darkens completely"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The bone-to-spacecraft cut in 2001: A Space Odyssey is a famous example.",
+      "id" : "movies-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'match cut'?"
+    },
+    {
+      "answers" : [
+        "A keep-away passing exercise with defenders in the middle",
+        "A set-piece wall made of mannequins",
+        "A repeated sprint around the entire field",
+        "A finishing drill in which players shoot unopposed at an empty goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Rondos develop quick passing, support angles, pressing, and decision-making in tight spaces.",
+      "id" : "soccer-hard-38",
+      "points" : 250,
+      "prompt" : "What is a rondo in training?"
+    },
+    {
+      "answers" : [
+        "A vocal method that changes the resonance and placement of the voice",
+        "A rearrangement of chord tones that places a non-root note in the bass",
+        "The relationship between independent simultaneous melodies",
+        "A deliberate stress placed on a weak beat or rhythmic subdivision"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Species counterpoint is the traditional method of teaching it.",
+      "id" : "music-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'counterpoint'?"
+    }
+  ]
+}

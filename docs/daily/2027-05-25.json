@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-25",
+  "day" : 509,
+  "fingerprint" : "8912982525278812521",
+  "number" : 510,
+  "questions" : [
+    {
+      "answers" : [
+        "A volume",
+        "A programming block",
+        "A cycle",
+        "A season"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A season is a group of episodes released together under one production run.",
+      "id" : "tv-easy-42",
+      "points" : 100,
+      "prompt" : "What is a group of episodes released together usually called?"
+    },
+    {
+      "answers" : [
+        "Argentina",
+        "Brazil",
+        "Uruguay",
+        "Italy"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Hosts Uruguay beat Argentina 4-2 in the final in Montevideo.",
+      "id" : "soccer-easy-8",
+      "points" : 100,
+      "prompt" : "Which country won the first men's World Cup in 1930?"
+    },
+    {
+      "answers" : [
+        "Ukraine",
+        "Argentina",
+        "Jamaica",
+        "China"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Kyiv's Saint Sophia Cathedral dates to the eleventh century.",
+      "flag" : "flag-ua",
+      "id" : "flags-easy-ua",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Getting Over It",
+        "Celeste",
+        "Grow Home",
+        "Jump King"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Celeste follows Madeline as she climbs a mountain, with assist options for accessibility.",
+      "id" : "videoGames-medium-26",
+      "points" : 150,
+      "prompt" : "Which platformer follows a climber ascending a mountain?"
+    },
+    {
+      "answers" : [
+        "John Dalton",
+        "Dmitri Mendeleev",
+        "Robert Boyle",
+        "Antoine Lavoisier"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "Italy",
+        "France",
+        "Greece",
+        "Spain"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Mediterranean island lies southeast of mainland France and west of Italy.",
+      "id" : "geography-medium-34",
+      "points" : 150,
+      "prompt" : "The Mediterranean island of Corsica belongs to which country?"
+    },
+    {
+      "answers" : [
+        "Huitzilopochtli",
+        "Quetzalcoatl",
+        "Tlaloc",
+        "Tezcatlipoca"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Quetzalcoatl, the feathered serpent, was linked to wind, learning, and creation.",
+      "id" : "mythology-medium-28",
+      "points" : 150,
+      "prompt" : "Which feathered serpent god appears in Mesoamerican myth?"
+    },
+    {
+      "answers" : [
+        "Replacing a coat or plumage to match a different season",
+        "Bright warning colors",
+        "Dark above and light below to reduce visibility",
+        "Iridescent patterning"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It counteracts the shadow cast by overhead light, flattening an animal's outline.",
+      "id" : "animals-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'countershading'?"
+    },
+    {
+      "answers" : [
+        "Filming in daylight and treating it to look like night",
+        "Returning to the same location on the following day to repeat a scene",
+        "Illuminating a set exclusively with naturally reflected moonlight",
+        "Filming exterior scenes only during the hours between sunset and sunrise"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Underexposure and filtration create the effect; the French title of a Truffaut film refers to it.",
+      "id" : "movies-hard-11",
+      "points" : 250,
+      "prompt" : "What is 'day for night' shooting?"
+    },
+    {
+      "answers" : [
+        "Mocking a tragic hero",
+        "Using deliberately faulty logic",
+        "Giving nature human feelings",
+        "Ending a poem with a question"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The pathetic fallacy attributes human emotion or intention to weather, landscape, or other natural things.",
+      "id" : "literature-hard-24",
+      "points" : 250,
+      "prompt" : "What does the term pathetic fallacy describe?"
+    }
+  ]
+}

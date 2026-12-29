@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-17",
+  "day" : 501,
+  "fingerprint" : "7521383649542643154",
+  "number" : 502,
+  "questions" : [
+    {
+      "answers" : [
+        "Marlin",
+        "Gill",
+        "Crush",
+        "Bruce"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Marlin crosses the ocean with Dory while searching for his son.",
+      "id" : "movies-easy-33",
+      "points" : 100,
+      "prompt" : "What is the name of Nemo's father in Finding Nemo?"
+    },
+    {
+      "answers" : [
+        "The camel",
+        "The donkey",
+        "The dromedary horse",
+        "The llama"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The camel is called the ship of the desert for carrying loads across sand.",
+      "id" : "animals-easy-45",
+      "points" : 100,
+      "prompt" : "Which animal is known as the ship of the desert?"
+    },
+    {
+      "answers" : [
+        "Norway",
+        "The United Kingdom",
+        "Australia",
+        "New Zealand"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "New Zealand granted women the national vote in 1893, ahead of every other self-governing country.",
+      "id" : "history-easy-50",
+      "points" : 100,
+      "prompt" : "Which self-governing country first granted women the vote in national elections?"
+    },
+    {
+      "answers" : [
+        "Seven",
+        "Nine",
+        "Five",
+        "Four"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Seven, with limits on how many can be carried into the final minutes.",
+      "id" : "basketball-medium-8",
+      "points" : 150,
+      "prompt" : "How many timeouts does an NBA team get per game?"
+    },
+    {
+      "answers" : [
+        "Tanzania",
+        "Uganda",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is the highest mountain in Africa and a free-standing volcano.",
+      "id" : "geography-medium-22",
+      "points" : 150,
+      "prompt" : "Which country is Mount Kilimanjaro in?"
+    },
+    {
+      "answers" : [
+        "Metal, mineral, gas",
+        "Acid, base, salt",
+        "Hot, warm, cold",
+        "Solid, liquid, gas"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Plasma is often taught as a fourth state.",
+      "id" : "science-medium-23",
+      "points" : 150,
+      "prompt" : "What are the three states of matter most commonly taught?"
+    },
+    {
+      "answers" : [
+        "Slovakia",
+        "Costa Rica",
+        "Ecuador",
+        "Brunei"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "More than a quarter of Costa Rica's land is protected in parks or reserves.",
+      "flag" : "flag-cr",
+      "id" : "flags-medium-cr",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Eris",
+        "Hebe",
+        "Ate",
+        "Nike"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Eris, goddess of discord, threw a golden apple that set the divine quarrel in motion.",
+      "id" : "mythology-hard-10",
+      "points" : 250,
+      "prompt" : "Which goddess threw the apple that started the Trojan War?"
+    },
+    {
+      "answers" : [
+        "A bass drum pattern",
+        "The lowest note of a chord",
+        "The lowest pitch a string produces without touching the fingerboard",
+        "A repeating bass line over which the upper parts vary"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Purcell's Dido's Lament is a famous example.",
+      "id" : "music-hard-20",
+      "points" : 250,
+      "prompt" : "What is a 'ground bass'?"
+    },
+    {
+      "answers" : [
+        "Westwood Eternal Care",
+        "Diaz Family Mortuary",
+        "Rosewood Memorial Chapel",
+        "Fisher & Sons Funeral Home"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Fishers live above and operate their Los Angeles funeral home.",
+      "id" : "tv-hard-28",
+      "points" : 250,
+      "prompt" : "What is the name of the Fisher family's business in Six Feet Under?"
+    }
+  ]
+}

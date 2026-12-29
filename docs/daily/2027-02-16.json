@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-16",
+  "day" : 411,
+  "fingerprint" : "8005675994718546776",
+  "number" : 412,
+  "questions" : [
+    {
+      "answers" : [
+        "The cell",
+        "The organ",
+        "The molecule",
+        "The atom"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "All living things are made of one or more cells.",
+      "id" : "science-easy-23",
+      "points" : 100,
+      "prompt" : "What is the basic unit of life?"
+    },
+    {
+      "answers" : [
+        "Boston",
+        "Philadelphia",
+        "Seattle",
+        "Chicago"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Cheers is a neighborhood bar in Boston where the regulars know one another's names.",
+      "id" : "tv-easy-15",
+      "points" : 100,
+      "prompt" : "In which city is the bar in Cheers located?"
+    },
+    {
+      "answers" : [
+        "A coordinated end-zone celebration performed after a team scores",
+        "A pile formed after every tackle",
+        "The officials' replay review",
+        "A brief gathering where players receive the play call"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback usually relays the play and snap count before the players approach the line.",
+      "id" : "football-easy-34",
+      "points" : 100,
+      "prompt" : "What is a huddle?"
+    },
+    {
+      "answers" : [
+        "Rodion Raskolnikov",
+        "Yevgeny Bazarov",
+        "Prince Myshkin",
+        "Ivan Karamazov"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Raskolnikov commits a murder and wrestles with guilt, isolation, and moral responsibility.",
+      "id" : "literature-medium-2",
+      "points" : 150,
+      "prompt" : "Which character is the troubled student at the center of Crime and Punishment?"
+    },
+    {
+      "answers" : [
+        "The Epic of Gilgamesh",
+        "The Enuma Elish",
+        "The Descent of Inanna",
+        "The Iliad"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Gilgamesh mourns Enkidu and travels far seeking eternal life, then returns having accepted his mortality.",
+      "id" : "mythology-medium-46",
+      "points" : 150,
+      "prompt" : "Which Mesopotamian epic follows a king's search for immortality?"
+    },
+    {
+      "answers" : [
+        "The First World War",
+        "The Korean War",
+        "The Vietnam War",
+        "The Second World War"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "They established precedents in international criminal law from 1945 onward.",
+      "id" : "history-medium-24",
+      "points" : 150,
+      "prompt" : "The Nuremberg trials followed which conflict?"
+    },
+    {
+      "answers" : [
+        "Uzbekistan",
+        "Tanzania",
+        "Andorra",
+        "Brunei"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Brunei's Istana Nurul Iman is one of the world's largest residential palaces.",
+      "flag" : "flag-bn",
+      "id" : "flags-medium-bn",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Turritopsis dohrnii, a jellyfish",
+        "Balaena mysticetus, the bowhead whale",
+        "The Greenland shark",
+        "The giant tortoise"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Turritopsis dohrnii can reverse its life cycle, but it can still die from disease, injury, or predation.",
+      "id" : "animals-hard-1",
+      "points" : 250,
+      "prompt" : "Which animal is famous for reversing from its adult medusa stage to a juvenile polyp stage?"
+    },
+    {
+      "answers" : [
+        "The reserve goalkeeper named as the first substitute on the bench",
+        "An attacker who leaves the forward line to link play in midfield",
+        "A central defender who stays deepest and marks the opposing striker",
+        "A wide player with both defensive and attacking duties"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Wing-backs are especially common in formations with three central defenders, such as 3-5-2, but the role is not exclusive to them.",
+      "id" : "soccer-hard-27",
+      "points" : 250,
+      "prompt" : "What is a wing-back?"
+    },
+    {
+      "answers" : [
+        "The action begins from a sideline inbound rather than from a live dribble",
+        "The screener slips immediately without contacting the on-ball defender",
+        "Two guards set consecutive screens for the same low-post player",
+        "A third offensive player back-screens the roll defender"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The back screen complicates the defense's coverage of both the rolling big and the perimeter shooter.",
+      "id" : "basketball-hard-31",
+      "points" : 250,
+      "prompt" : "What makes a 'Spain pick-and-roll' different from a basic pick-and-roll?"
+    }
+  ]
+}

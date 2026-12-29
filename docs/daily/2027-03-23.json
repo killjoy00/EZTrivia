@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-23",
+  "day" : 446,
+  "fingerprint" : "3290492796215693752",
+  "number" : 447,
+  "questions" : [
+    {
+      "answers" : [
+        "The higher seed advances",
+        "The game is a draw",
+        "A free-throw contest decides",
+        "Overtime is played"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Overtime is played, and further periods follow until one team leads at the buzzer.",
+      "id" : "basketball-easy-46",
+      "points" : 100,
+      "prompt" : "What happens if an NBA game is tied when regulation ends?"
+    },
+    {
+      "answers" : [
+        "Thailand",
+        "Japan",
+        "Korea",
+        "China"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Modern nigiri developed in Edo, now Tokyo, in the nineteenth century; older fermented fish-and-rice traditions existed elsewhere in Asia.",
+      "id" : "food-easy-17",
+      "points" : 100,
+      "prompt" : "In which country did modern nigiri sushi develop?"
+    },
+    {
+      "answers" : [
+        "The molecule",
+        "The cell",
+        "The organ",
+        "The atom"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "All living things are made of one or more cells.",
+      "id" : "science-easy-23",
+      "points" : 100,
+      "prompt" : "What is the basic unit of life?"
+    },
+    {
+      "answers" : [
+        "Barbados",
+        "Cameroon",
+        "Uganda",
+        "Trinidad and Tobago"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Steelpan music originated in Trinidad and Tobago in the twentieth century.",
+      "flag" : "flag-tt",
+      "id" : "flags-medium-tt",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Berlin",
+        "Paris",
+        "New York",
+        "Mexico City"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Abstract Expressionism shifted the international art world's focus toward postwar New York.",
+      "id" : "art-medium-9",
+      "points" : 150,
+      "prompt" : "Which city became the center of Abstract Expressionism?"
+    },
+    {
+      "answers" : [
+        "Rome",
+        "Vienna",
+        "Paris",
+        "Brussels"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Much of the story unfolds around the Montmartre neighborhood of Paris.",
+      "id" : "movies-medium-33",
+      "points" : 150,
+      "prompt" : "In which city is Amélie primarily set?"
+    },
+    {
+      "answers" : [
+        "Theresa May",
+        "Shirley Williams",
+        "Barbara Castle",
+        "Margaret Thatcher"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Thatcher took office in 1979 and served until 1990.",
+      "id" : "history-medium-26",
+      "points" : 150,
+      "prompt" : "Who was the first female prime minister of the United Kingdom?"
+    },
+    {
+      "answers" : [
+        "Ultraviolet light",
+        "Electrical fields",
+        "Chemical signals",
+        "Water pressure"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Many reptiles and mammals use it to analyze pheromones and other chemical cues.",
+      "id" : "animals-hard-32",
+      "points" : 250,
+      "prompt" : "What does the vomeronasal, or Jacobson's, organ primarily detect?"
+    },
+    {
+      "answers" : [
+        "Maintaining the defensive line near midfield to compress the available space",
+        "Defending with nearly the whole team behind the ball",
+        "Deliberately slowing restarts near the corner to protect a narrow lead",
+        "Replacing regular starters across several fixtures to preserve their fitness"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The phrase entered English soccer vocabulary in the mid-2000s.",
+      "id" : "soccer-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'parking the bus'?"
+    },
+    {
+      "answers" : [
+        "Air forced upward over mountains",
+        "Rising air currents produced by a strong urban heat island",
+        "Warm and cold air masses meeting along a frontal boundary",
+        "Warm, moist air rising by convection over a tropical sea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It produces the wet windward side and the dry rain shadow beyond.",
+      "id" : "geography-hard-23",
+      "points" : 250,
+      "prompt" : "What is orographic rainfall caused by?"
+    }
+  ]
+}

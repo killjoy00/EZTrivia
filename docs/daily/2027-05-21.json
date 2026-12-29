@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-21",
+  "day" : 505,
+  "fingerprint" : "14703863963720852111",
+  "number" : 506,
+  "questions" : [
+    {
+      "answers" : [
+        "10",
+        "11",
+        "9",
+        "12"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Eleven per side, including the goalkeeper.",
+      "id" : "soccer-easy-1",
+      "points" : 100,
+      "prompt" : "How many players does each team start with on the field?"
+    },
+    {
+      "answers" : [
+        "A bear",
+        "A dog",
+        "A fox",
+        "A cat"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tails is a two-tailed fox who can fly by spinning his tails like a propeller.",
+      "id" : "videoGames-easy-43",
+      "points" : 100,
+      "prompt" : "What kind of animal is Sonic's friend Tails?"
+    },
+    {
+      "answers" : [
+        "Cuba",
+        "Trinidad",
+        "Brazil",
+        "Jamaica"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Reggae developed in Jamaica in the 1960s from ska and rocksteady.",
+      "id" : "music-easy-10",
+      "points" : 100,
+      "prompt" : "Which country is reggae music most associated with?"
+    },
+    {
+      "answers" : [
+        "Crushed olives",
+        "Ground chickpeas",
+        "Roasted almonds",
+        "Ground sesame seeds"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Tahini adds a rich sesame flavor to hummus, sauces, and sweets.",
+      "id" : "food-medium-35",
+      "points" : 150,
+      "prompt" : "What is tahini made from?"
+    },
+    {
+      "answers" : [
+        "A padded base wrapped around each goalpost",
+        "A sideline camera mount",
+        "A yard-line indicator",
+        "An orange marker at each end-zone corner"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A pylon is the orange marker standing at each corner of the end zone.",
+      "id" : "football-medium-46",
+      "points" : 150,
+      "prompt" : "What is a pylon on a football field?"
+    },
+    {
+      "answers" : [
+        "Cyprus",
+        "Côte d’Ivoire",
+        "Fiji",
+        "Zimbabwe"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The stone ruins of Great Zimbabwe gave the modern country its name.",
+      "flag" : "flag-zw",
+      "id" : "flags-medium-zw",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Audrey Horne",
+        "Shelly Johnson",
+        "Maddy Ferguson",
+        "Laura Palmer"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "FBI agent Dale Cooper comes to Twin Peaks to investigate Laura Palmer's murder.",
+      "id" : "tv-medium-6",
+      "points" : 150,
+      "prompt" : "Whose death drives the central mystery at the beginning of Twin Peaks?"
+    },
+    {
+      "answers" : [
+        "Third-person narration with a character's idiom",
+        "Two first-person narrators in alternating chapters",
+        "Verse with scholarly footnotes",
+        "Dialogue with stage directions"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Free indirect discourse presents a character's thoughts through third-person narration without a reporting clause.",
+      "id" : "literature-hard-22",
+      "points" : 250,
+      "prompt" : "What does free indirect discourse blend?"
+    },
+    {
+      "answers" : [
+        "It produces body heat",
+        "It dissolves shells",
+        "It conserves water",
+        "It stores oxygen"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Uric acid can leave the body as a concentrated paste, requiring less water than urea or ammonia.",
+      "id" : "animals-hard-35",
+      "points" : 250,
+      "prompt" : "Why do many birds and reptiles excrete nitrogen mainly as uric acid?"
+    },
+    {
+      "answers" : [
+        "The strong nuclear force",
+        "Electromagnetism",
+        "The weak nuclear force",
+        "Gravity"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It overcomes the electrical repulsion between positively charged protons.",
+      "id" : "science-hard-20",
+      "points" : 250,
+      "prompt" : "Which force binds protons and neutrons in the nucleus?"
+    }
+  ]
+}

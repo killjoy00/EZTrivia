@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-06",
+  "day" : 429,
+  "fingerprint" : "1169018715104906545",
+  "number" : 430,
+  "questions" : [
+    {
+      "answers" : [
+        "The Atacama",
+        "The Gobi",
+        "The Sahara",
+        "The Kalahari"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Sahara covers much of North Africa, roughly the size of the United States.",
+      "id" : "geography-easy-7",
+      "points" : 100,
+      "prompt" : "Which desert is the largest hot desert in the world?"
+    },
+    {
+      "answers" : [
+        "Chicago",
+        "Boston",
+        "Philadelphia",
+        "New York"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The statue stands on Liberty Island in New York Harbor, greeting ships entering the city.",
+      "id" : "art-easy-50",
+      "points" : 100,
+      "prompt" : "Which city is home to the Statue of Liberty?"
+    },
+    {
+      "answers" : [
+        "James Cook",
+        "Christopher Columbus",
+        "Marco Polo",
+        "Ferdinand Magellan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Magellan died in the Philippines; Juan Sebastián Elcano completed the voyage in 1522.",
+      "id" : "history-easy-26",
+      "points" : 100,
+      "prompt" : "Which explorer's expedition first sailed around the world?"
+    },
+    {
+      "answers" : [
+        "Taxi Driver",
+        "Mean Streets",
+        "The King of Comedy",
+        "Serpico"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Taxi Driver follows the insomniac cab driver Travis Bickle through a bleak 1970s New York.",
+      "id" : "movies-medium-41",
+      "points" : 150,
+      "prompt" : "Which film follows the insomniac cab driver Travis Bickle?"
+    },
+    {
+      "answers" : [
+        "The Long Walk",
+        "The Corroboree",
+        "The Dreaming",
+        "The Songline"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Dreaming names the time when ancestral beings shaped the land, laws, and living things.",
+      "id" : "mythology-medium-47",
+      "points" : 150,
+      "prompt" : "Which Aboriginal Australian concept describes the creation era of ancestral beings?"
+    },
+    {
+      "answers" : [
+        "The pancreas",
+        "The pituitary gland",
+        "The liver",
+        "The thyroid"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Beta cells in the pancreatic islets release insulin to regulate blood sugar.",
+      "id" : "science-medium-24",
+      "points" : 150,
+      "prompt" : "Which organ produces insulin?"
+    },
+    {
+      "answers" : [
+        "Infrared vision",
+        "Echolocation",
+        "Scent trails",
+        "Magnetic sense only"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "They emit calls and interpret the returning echoes.",
+      "id" : "animals-medium-30",
+      "points" : 150,
+      "prompt" : "How do bats navigate in the dark?"
+    },
+    {
+      "answers" : [
+        "Crossing the ball beyond every attacker",
+        "Using too many substitutes",
+        "Creating a numerical advantage in a chosen area",
+        "Committing two fouls at once"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Extra players in one zone can help a team pass through pressure or free space elsewhere.",
+      "id" : "soccer-hard-39",
+      "points" : 250,
+      "prompt" : "What is an overload in soccer tactics?"
+    },
+    {
+      "answers" : [
+        "The pianoforte",
+        "The organ",
+        "The clavichord",
+        "The harpsichord"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It was named for its ability to vary volume with touch, unlike the harpsichord.",
+      "id" : "music-hard-16",
+      "points" : 250,
+      "prompt" : "Which instrument's name means 'soft-loud' in Italian?"
+    },
+    {
+      "answers" : [
+        "Canton, Ohio",
+        "Springfield, Massachusetts",
+        "Cooperstown, New York",
+        "Chicago, Illinois"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Canton hosted the 1920 meeting where the league that became the NFL was organized.",
+      "id" : "football-hard-14",
+      "points" : 250,
+      "prompt" : "Where is the Pro Football Hall of Fame located?"
+    }
+  ]
+}

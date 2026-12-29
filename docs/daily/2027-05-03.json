@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-03",
+  "day" : 487,
+  "fingerprint" : "7667728424848161469",
+  "number" : 488,
+  "questions" : [
+    {
+      "answers" : [
+        "The outer core",
+        "The mantle",
+        "The inner core",
+        "The crust"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The crust is Earth's thin rocky shell, floating on the far thicker mantle beneath.",
+      "id" : "science-easy-44",
+      "points" : 100,
+      "prompt" : "What is the outermost layer of Earth called?"
+    },
+    {
+      "answers" : [
+        "Breakout",
+        "Pong",
+        "Combat",
+        "Tank"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pong is the early arcade game that simulates table tennis with two paddles and a dot.",
+      "id" : "videoGames-easy-25",
+      "points" : 100,
+      "prompt" : "Which early arcade game simulates table tennis?"
+    },
+    {
+      "answers" : [
+        "A wolf",
+        "A bear",
+        "A lion",
+        "A stag"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Aslan the lion rules Narnia and gives his life on the Stone Table for Edmund.",
+      "id" : "literature-easy-41",
+      "points" : 100,
+      "prompt" : "What kind of animal is Aslan in The Chronicles of Narnia?"
+    },
+    {
+      "answers" : [
+        "Belize",
+        "Guatemala",
+        "Mexico",
+        "Cuba"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The two countries share a border of about 1,950 miles.",
+      "id" : "geography-medium-27",
+      "points" : 150,
+      "prompt" : "Which country is directly south of the United States?"
+    },
+    {
+      "answers" : [
+        "Scoring straight off an offensive rebound",
+        "Resetting the offense after a full timeout",
+        "Returning the ball to the guard",
+        "Passing backward to restart the play"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A putback scores immediately off an offensive rebound without bringing the ball out.",
+      "id" : "basketball-medium-49",
+      "points" : 150,
+      "prompt" : "What is a putback in basketball?"
+    },
+    {
+      "answers" : [
+        "The Temple of Artemis",
+        "The Hanging Gardens",
+        "The Colossus of Rhodes",
+        "The Lighthouse of Alexandria"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Pharos guided ships for centuries before earthquakes destroyed it.",
+      "id" : "history-medium-21",
+      "points" : 150,
+      "prompt" : "Which ancient wonder stood in the harbor of Alexandria?"
+    },
+    {
+      "answers" : [
+        "Chilling it",
+        "Rolling it thin",
+        "Letting it rise before baking",
+        "Kneading it"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Yeast produces carbon dioxide, which expands the gluten network.",
+      "id" : "food-medium-27",
+      "points" : 150,
+      "prompt" : "What is 'proving' or 'proofing' dough?"
+    },
+    {
+      "answers" : [
+        "Blocking the edge rusher",
+        "Kicking off",
+        "Playing the deepest part of the defense",
+        "Snapping on punts"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Free and strong safeties are the last line of defense against deep passes and long runs.",
+      "id" : "football-hard-15",
+      "points" : 250,
+      "prompt" : "What is a 'safety' as a position responsible for?"
+    },
+    {
+      "answers" : [
+        "German Expressionism",
+        "Dogme 95",
+        "Italian neorealism",
+        "The French New Wave"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It used non-professional actors and real locations in postwar Italy.",
+      "id" : "movies-hard-3",
+      "points" : 250,
+      "prompt" : "Which film movement produced Bicycle Thieves and Rome, Open City?"
+    },
+    {
+      "answers" : [
+        "A shell cast as one continuous curve",
+        "A vault formed from wedge-shaped stones",
+        "A wall reinforced by diagonal cables",
+        "A horizontal beam carried by vertical supports"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Post-and-lintel construction spans two upright supports with a horizontal member.",
+      "id" : "art-hard-40",
+      "points" : 250,
+      "prompt" : "What is post-and-lintel construction?"
+    }
+  ]
+}

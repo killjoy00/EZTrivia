@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-29",
+  "day" : 544,
+  "fingerprint" : "10026213943896975739",
+  "number" : 545,
+  "questions" : [
+    {
+      "answers" : [
+        "Seven",
+        "Six",
+        "Four",
+        "Five"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A bass guitar normally has four.",
+      "id" : "music-easy-1",
+      "points" : 100,
+      "prompt" : "How many strings does a standard guitar have?"
+    },
+    {
+      "answers" : [
+        "80 minutes",
+        "90 minutes",
+        "100 minutes",
+        "60 minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Two halves of forty-five minutes, plus whatever time the referee adds on.",
+      "id" : "soccer-easy-3",
+      "points" : 100,
+      "prompt" : "How long is a standard match before stoppage time?"
+    },
+    {
+      "answers" : [
+        "Twelve",
+        "Ten",
+        "Six",
+        "Eight"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Spiders are arachnids, not insects, and insects are the ones with six.",
+      "id" : "science-easy-13",
+      "points" : 100,
+      "prompt" : "How many legs does a spider have?"
+    },
+    {
+      "answers" : [
+        "Stewing",
+        "Braising",
+        "Poaching",
+        "Blanching"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Blanching briefly heats food and then cools it quickly, often in ice water, to halt further cooking.",
+      "id" : "food-medium-21",
+      "points" : 150,
+      "prompt" : "Which technique briefly heats food in boiling water or steam before rapidly cooling it?"
+    },
+    {
+      "answers" : [
+        "Computer-Generated Imagery",
+        "Color Grading Instrument",
+        "Cinema Graphics Interface",
+        "Composite Group Imaging"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "CGI covers everything from creatures to invisible set extensions.",
+      "id" : "movies-medium-16",
+      "points" : 150,
+      "prompt" : "What does 'CGI' stand for?"
+    },
+    {
+      "answers" : [
+        "Bread from the fields",
+        "Pomegranate seeds",
+        "Olives from the grove",
+        "A honeyed barley cake"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Persephone ate pomegranate seeds, which required her to return to the underworld each year.",
+      "id" : "mythology-medium-1",
+      "points" : 150,
+      "prompt" : "What did Persephone eat that bound her to the underworld?"
+    },
+    {
+      "answers" : [
+        "Europe and North America",
+        "Europe and Asia",
+        "Asia and Africa",
+        "Europe and Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Urals are conventionally taken as the boundary between Europe and Asia.",
+      "id" : "geography-medium-29",
+      "points" : 150,
+      "prompt" : "Which two continents are conventionally divided by the Ural Mountains?"
+    },
+    {
+      "answers" : [
+        "Bitrate",
+        "Latency",
+        "Texture depth",
+        "Draw distance"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Latency measures the delay between an input and its effect, and competitive players prize low latency.",
+      "id" : "videoGames-hard-40",
+      "points" : 250,
+      "prompt" : "Which input delay measure matters most to competitive players?"
+    },
+    {
+      "answers" : [
+        "The offense failing to begin the snap before the play clock reaches zero",
+        "The offense leaving its huddle with twelve players still on the field",
+        "Too few players on the line of scrimmage",
+        "An eligible receiver entering without first reporting an unusual jersey number"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The offense must have at least seven players on the line at the snap.",
+      "id" : "football-hard-5",
+      "points" : 250,
+      "prompt" : "What is an 'illegal formation' penalty usually caused by?"
+    },
+    {
+      "answers" : [
+        "Lorna Simpson",
+        "Carrie Mae Weems",
+        "Kara Walker",
+        "Kerry James Marshall"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    }
+  ]
+}

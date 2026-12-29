@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-01",
+  "day" : 638,
+  "fingerprint" : "9820565882855861019",
+  "number" : 639,
+  "questions" : [
+    {
+      "answers" : [
+        "Czechia",
+        "Poland",
+        "Turkey",
+        "Indonesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Astronomer Nicolaus Copernicus was born in the Polish city of Toruń.",
+      "flag" : "flag-pl",
+      "id" : "flags-easy-pl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Japan",
+        "Germany",
+        "The Soviet Union",
+        "China"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "One horn",
+        "Glowing eyes",
+        "A lion's tail",
+        "Feathered wings"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A unicorn is a horse-like creature with one horn rising from its forehead.",
+      "id" : "mythology-easy-19",
+      "points" : 100,
+      "prompt" : "What single feature defines a unicorn?"
+    },
+    {
+      "answers" : [
+        "The scoring team kicks off",
+        "The scoring team receives a free kick",
+        "Play restarts at midfield",
+        "The quarter ends"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The team that was scored upon must free kick the ball back to the team that scored.",
+      "id" : "football-medium-2",
+      "points" : 150,
+      "prompt" : "What happens on a safety after the two points are awarded?"
+    },
+    {
+      "answers" : [
+        "Molting",
+        "Hibernation",
+        "Migration",
+        "Estivation"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Hibernation is a dormant winter state, not a journey.",
+      "id" : "animals-medium-27",
+      "points" : 150,
+      "prompt" : "What do we call the seasonal movement of animals to another region?"
+    },
+    {
+      "answers" : [
+        "Georgia",
+        "Russia",
+        "Turkey",
+        "Greece"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Bosphorus strait runs through Istanbul, separating the two continents.",
+      "id" : "geography-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is both in Europe and Asia and has Istanbul on the divide?"
+    },
+    {
+      "answers" : [
+        "The Silver Bear",
+        "The Golden Bear",
+        "The Golden Palm",
+        "The Golden Lion"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Berlin awards the Golden Bear, while Venice gives the Golden Lion and Cannes the Palme d'Or.",
+      "id" : "movies-medium-49",
+      "points" : 150,
+      "prompt" : "Which prize does the Berlin International Film Festival award?"
+    },
+    {
+      "answers" : [
+        "The center of the black hole",
+        "The boundary beyond which nothing can escape",
+        "A distorted image of a background source produced by intense gravity",
+        "The disc of extremely hot gas orbiting outside a compact object"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The singularity is at the center; the event horizon is the boundary around it.",
+      "id" : "science-hard-11",
+      "points" : 250,
+      "prompt" : "What is the event horizon of a black hole?"
+    },
+    {
+      "answers" : [
+        "A compact defensive shape near one's own goal",
+        "A rehearsed corner routine played a short distance to a nearby teammate",
+        "A defensive substitution",
+        "A defender physically stopping a shot before it can reach the goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It cedes territory in exchange for denying space behind the defense.",
+      "id" : "soccer-hard-23",
+      "points" : 250,
+      "prompt" : "What does a 'low block' describe?"
+    },
+    {
+      "answers" : [
+        "Force a switch onto the center",
+        "Leave the corner shooter open",
+        "Trap at half court",
+        "Force the ball handler toward the baseline"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The on-ball defender denies the middle while the screener's defender contains the baseline drive.",
+      "id" : "basketball-hard-33",
+      "points" : 250,
+      "prompt" : "What does 'ICE' coverage usually try to do against a side pick-and-roll?"
+    }
+  ]
+}

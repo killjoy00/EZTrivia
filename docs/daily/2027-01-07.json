@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-07",
+  "day" : 371,
+  "fingerprint" : "12209979495787598628",
+  "number" : 372,
+  "questions" : [
+    {
+      "answers" : [
+        "Pea",
+        "Broccoli",
+        "Courgette",
+        "Avocado"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Lime, onion, and coriander are common additions.",
+      "id" : "food-easy-2",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in guacamole?"
+    },
+    {
+      "answers" : [
+        "Charles Dickens",
+        "Lewis Carroll",
+        "Mark Twain",
+        "Robert Louis Stevenson"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Charles Dickens published the ghost story in 1843, and Scrooge entered the language at once.",
+      "id" : "literature-easy-42",
+      "points" : 100,
+      "prompt" : "Who wrote A Christmas Carol?"
+    },
+    {
+      "answers" : [
+        "His knee",
+        "His wrist",
+        "His heel",
+        "His shoulder"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Achilles was invulnerable except at his heel, which gives us the phrase Achilles heel.",
+      "id" : "mythology-easy-13",
+      "points" : 100,
+      "prompt" : "Where was Achilles said to be vulnerable?"
+    },
+    {
+      "answers" : [
+        "8 minutes",
+        "10 minutes",
+        "5 minutes",
+        "3 minutes"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Five-minute periods repeat until one team leads at the buzzer.",
+      "id" : "basketball-medium-11",
+      "points" : 150,
+      "prompt" : "How long is overtime in the NBA?"
+    },
+    {
+      "answers" : [
+        "Oblivion",
+        "The Elder Scrolls V",
+        "Morrowind",
+        "Daggerfall"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Elder Scrolls V is subtitled Skyrim and is set in that northern province.",
+      "id" : "videoGames-medium-3",
+      "points" : 150,
+      "prompt" : "Which Bethesda game is set in the province of Skyrim?"
+    },
+    {
+      "answers" : [
+        "Uruguay",
+        "Malta",
+        "Honduras",
+        "Bulgaria"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Maya city of Copán is renowned for its carved stone monuments and hieroglyphic stairway.",
+      "flag" : "flag-hn",
+      "id" : "flags-medium-hn",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Three quarter-note beats per bar",
+        "Three bars per phrase",
+        "A tempo of 34",
+        "Four beats in three bars"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "3/4 is the waltz meter.",
+      "id" : "music-medium-6",
+      "points" : 150,
+      "prompt" : "What does a time signature of 3/4 indicate?"
+    },
+    {
+      "answers" : [
+        "The religious use of sacred images",
+        "The language of imperial law",
+        "The taxation of monasteries",
+        "The location of the capital"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Supporters and opponents of icons disputed whether their veneration was legitimate or idolatrous.",
+      "id" : "history-hard-40",
+      "points" : 250,
+      "prompt" : "The Byzantine Iconoclasm controversy centered on what issue?"
+    },
+    {
+      "answers" : [
+        "Carbon dioxide",
+        "Fluorinated gases",
+        "Methane",
+        "Nitrous oxide"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Carbon dioxide accounts for the largest share of global human-caused greenhouse-gas emissions when gases are compared by carbon-dioxide equivalent.",
+      "id" : "science-hard-23",
+      "points" : 250,
+      "prompt" : "Which gas makes up the largest share of human-caused greenhouse-gas emissions by carbon-dioxide equivalent?"
+    },
+    {
+      "answers" : [
+        "Matthias Grünewald",
+        "Albrecht Dürer",
+        "Lucas Cranach the Elder",
+        "Hans Holbein the Younger"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Matthias Grünewald painted the altarpiece's intense scenes for a hospital monastery at Isenheim.",
+      "id" : "art-hard-5",
+      "points" : 250,
+      "prompt" : "Who painted the Isenheim Altarpiece?"
+    }
+  ]
+}

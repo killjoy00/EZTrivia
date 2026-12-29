@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-07",
+  "day" : 522,
+  "fingerprint" : "44399292498769200",
+  "number" : 523,
+  "questions" : [
+    {
+      "answers" : [
+        "Lungs",
+        "Air sacs",
+        "Spiracles",
+        "Gills"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Water passing over the gills exchanges oxygen and carbon dioxide with the blood.",
+      "id" : "animals-easy-33",
+      "points" : 100,
+      "prompt" : "Which organs allow most fish to extract oxygen from water?"
+    },
+    {
+      "answers" : [
+        "Camille Pissarro",
+        "Claude Monet",
+        "Pierre-Auguste Renoir",
+        "Alfred Sisley"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Claude Monet painted water lilies in the garden he developed at Giverny.",
+      "id" : "art-easy-10",
+      "points" : 100,
+      "prompt" : "Which artist is famous for a series of water-lily paintings?"
+    },
+    {
+      "answers" : [
+        "A nil draw",
+        "A shutout kick",
+        "A clean sheet",
+        "A blank"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Goalkeepers and defenses take particular pride in clean-sheet records.",
+      "id" : "soccer-easy-9",
+      "points" : 100,
+      "prompt" : "What is a match in which a team concedes no goals called?"
+    },
+    {
+      "answers" : [
+        "Changing from man defense to zone",
+        "Running a play after a timeout",
+        "Attacking before the defense is fully set",
+        "Substituting all five players"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Transition offense begins when possession changes and rewards quick advancement of the ball.",
+      "id" : "basketball-medium-38",
+      "points" : 150,
+      "prompt" : "What is transition offense?"
+    },
+    {
+      "answers" : [
+        "Taiwan",
+        "Bahamas",
+        "Malaysia",
+        "Syria"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A colony of swimming pigs has made the Exuma islands famous.",
+      "flag" : "flag-bs",
+      "id" : "flags-medium-bs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Robert Boyle"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "Mexico City",
+        "Kathmandu",
+        "Quito",
+        "La Paz"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "La Paz, Bolivia's seat of government, sits above 3,600 meters; Sucre is Bolivia's constitutional capital.",
+      "id" : "geography-medium-46",
+      "points" : 150,
+      "prompt" : "Which city is the world's highest seat of national government?"
+    },
+    {
+      "answers" : [
+        "Caffeine",
+        "Twitch",
+        "Mixer",
+        "Ustream"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Twitch became the primary platform for streaming games to a live audience.",
+      "id" : "videoGames-hard-30",
+      "points" : 250,
+      "prompt" : "Which live streaming service became the main home of game broadcasting?"
+    },
+    {
+      "answers" : [
+        "A salted water mixture used to season or preserve food before cooking",
+        "A dessert sauce",
+        "An aromatic flavor base of gently cooked vegetables",
+        "A finishing herb oil"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Onion, carrot, and celery is the classic Italian version.",
+      "id" : "food-hard-11",
+      "points" : 250,
+      "prompt" : "What is 'sofrito' or 'soffritto' generally used as?"
+    },
+    {
+      "answers" : [
+        "A melodic line repeated one octave above its original pitch without any rhythmic alteration",
+        "A closing progression that pauses on dominant harmony rather than returning to the tonic",
+        "A vertical sonority constructed from exactly six different notes sounding at the same time",
+        "A rhythmic regrouping that sets two groups of three against three groups of two"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Hemiola temporarily changes the perceived pulse without necessarily changing the written meter.",
+      "id" : "music-hard-31",
+      "points" : 250,
+      "prompt" : "What is a hemiola?"
+    }
+  ]
+}

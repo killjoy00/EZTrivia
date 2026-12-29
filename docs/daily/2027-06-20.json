@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-20",
+  "day" : 535,
+  "fingerprint" : "12393774315461000126",
+  "number" : 536,
+  "questions" : [
+    {
+      "answers" : [
+        "A wedge",
+        "A lever",
+        "A screw",
+        "A pulley"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Changing the distances from the fulcrum lets a lever multiply force or movement.",
+      "id" : "science-easy-37",
+      "points" : 100,
+      "prompt" : "Which simple machine is a rigid bar that pivots around a fulcrum?"
+    },
+    {
+      "answers" : [
+        "Athens",
+        "Sparta",
+        "Crete",
+        "Thessaloniki"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Athens has been Greece's capital since 1834 and still centers on the ancient Acropolis.",
+      "id" : "geography-easy-41",
+      "points" : 100,
+      "prompt" : "What is the capital of Greece?"
+    },
+    {
+      "answers" : [
+        "The referee",
+        "The umpire",
+        "The field marshal",
+        "The side judge"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The referee holds final authority and announces penalties to the stadium.",
+      "id" : "football-easy-44",
+      "points" : 100,
+      "prompt" : "Which official leads the on-field crew in an NFL game?"
+    },
+    {
+      "answers" : [
+        "The Golden Fleece",
+        "The Amber Cup",
+        "The Silver Bough of Dagda",
+        "The Iron Crown of Lombardy"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Jason and the Argonauts sailed in search of the Golden Fleece.",
+      "id" : "mythology-medium-12",
+      "points" : 150,
+      "prompt" : "What treasure did Jason and the Argonauts seek?"
+    },
+    {
+      "answers" : [
+        "The wren",
+        "The bee hummingbird",
+        "The finch",
+        "The goldcrest"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It weighs less than two grams and is found in Cuba.",
+      "id" : "animals-medium-21",
+      "points" : 150,
+      "prompt" : "What is the smallest bird in the world?"
+    },
+    {
+      "answers" : [
+        "The Gold Cup",
+        "The Asian Cup",
+        "The Africa Cup of Nations",
+        "The CAF Champions League"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It is held every two years and organized by CAF.",
+      "id" : "soccer-medium-24",
+      "points" : 150,
+      "prompt" : "Which African tournament is contested by national teams?"
+    },
+    {
+      "answers" : [
+        "Braising",
+        "Blanching",
+        "Confit",
+        "Poaching"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Duck confit is the best-known example.",
+      "id" : "food-medium-1",
+      "points" : 150,
+      "prompt" : "What is the process of cooking food slowly in fat called?"
+    },
+    {
+      "answers" : [
+        "Lóri",
+        "G. H.",
+        "Ana",
+        "Macabéa"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Macabéa is an impoverished typist whose life is mediated by the narrator Rodrigo S. M.",
+      "id" : "literature-hard-12",
+      "points" : 250,
+      "prompt" : "Who is the protagonist of Clarice Lispector's The Hour of the Star?"
+    },
+    {
+      "answers" : [
+        "Independence to the Dutch Republic",
+        "Freedom for enslaved people in French colonies",
+        "Voting rights to French women",
+        "Limited rights to French Protestants"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Henry IV used the edict to reduce France's religious conflict; Louis XIV revoked it in 1685.",
+      "id" : "history-hard-35",
+      "points" : 250,
+      "prompt" : "What protection did the Edict of Nantes grant in 1598?"
+    },
+    {
+      "answers" : [
+        "Only whole tones",
+        "A raised second with a minor third",
+        "A flattened fourth with no seventh",
+        "A flattened second with a major third"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Its close minor-second opening and major third create a characteristic sound found in several musical traditions.",
+      "id" : "music-hard-34",
+      "points" : 250,
+      "prompt" : "Which interval pattern characterizes the Phrygian dominant scale?"
+    }
+  ]
+}

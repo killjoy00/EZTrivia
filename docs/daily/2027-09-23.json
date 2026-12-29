@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-23",
+  "day" : 630,
+  "fingerprint" : "4432240558296143017",
+  "number" : 631,
+  "questions" : [
+    {
+      "answers" : [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Five per side, which is why the sport is sometimes called five-on-five.",
+      "id" : "basketball-easy-2",
+      "points" : 100,
+      "prompt" : "How many players from one team are on the court at once?"
+    },
+    {
+      "answers" : [
+        "The chest or back",
+        "The foot or ankle",
+        "The hand or arm",
+        "The head or neck"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Laws of the Game define the relevant area as the hand or arm, with the arm's upper boundary at the bottom of the armpit.",
+      "id" : "soccer-easy-12",
+      "points" : 100,
+      "prompt" : "Which body area can cause a handball offense when an outfield player handles the ball unlawfully?"
+    },
+    {
+      "answers" : [
+        "Nigeria",
+        "Finland",
+        "Ireland",
+        "Brazil"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Most of the Amazon rainforest lies within Brazil.",
+      "flag" : "flag-br",
+      "id" : "flags-easy-br",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Terry Jones",
+        "Terry Gilliam",
+        "Eric Idle",
+        "Michael Palin"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gilliam, born in Minnesota, made the troupe's cut-out animations before becoming a film director.",
+      "id" : "tv-medium-31",
+      "points" : 150,
+      "prompt" : "Which member of Monty Python was American-born?"
+    },
+    {
+      "answers" : [
+        "Fullback",
+        "Free safety",
+        "Slot corner",
+        "Tight end"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The tight end is a hybrid: an extra blocker on running plays and a receiving target on passes.",
+      "id" : "football-medium-12",
+      "points" : 150,
+      "prompt" : "Which position lines up closest to the offensive tackle and can both block and catch?"
+    },
+    {
+      "answers" : [
+        "For a Russian writer",
+        "For a family village",
+        "For a Hindu festival",
+        "For an Indian emperor"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Gogol Ganguli is named after Russian writer Nikolai Gogol, whose work matters to his father.",
+      "id" : "literature-medium-16",
+      "points" : 150,
+      "prompt" : "Why is the protagonist of The Namesake named Gogol?"
+    },
+    {
+      "answers" : [
+        "Lorna Simpson",
+        "Alma Thomas",
+        "Faith Ringgold",
+        "Betye Saar"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Faith Ringgold combined painted images, fabric, and text in story quilts about history and identity.",
+      "id" : "art-medium-15",
+      "points" : 150,
+      "prompt" : "Which artist is especially known for narrative story quilts?"
+    },
+    {
+      "answers" : [
+        "The Aegean and the Ionian",
+        "The Baltic and the North Sea",
+        "The Black Sea and the Sea of Marmara",
+        "The Red Sea and the Gulf of Aden"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Dardanelles then links the Marmara to the Aegean.",
+      "id" : "geography-hard-30",
+      "points" : 250,
+      "prompt" : "Which two seas does the Bosphorus connect?"
+    },
+    {
+      "answers" : [
+        "Fat turning rancid",
+        "Air becoming trapped during whipping",
+        "Liquid separating from the solid network",
+        "Sugar crystallizing on the surface"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The network contracts and expels liquid, as when whey collects on yogurt.",
+      "id" : "food-hard-37",
+      "points" : 250,
+      "prompt" : "What is syneresis in a gel or cultured dairy product?"
+    },
+    {
+      "answers" : [
+        "Satoru Iwata",
+        "Gunpei Yokoi",
+        "Takashi Tezuka",
+        "Shigeru Miyamoto"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Shigeru Miyamoto designed Super Mario Bros. and The Legend of Zelda for Nintendo.",
+      "id" : "videoGames-hard-1",
+      "points" : 250,
+      "prompt" : "Who designed Super Mario Bros. and The Legend of Zelda?"
+    }
+  ]
+}

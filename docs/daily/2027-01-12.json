@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-12",
+  "day" : 376,
+  "fingerprint" : "11440475314800975951",
+  "number" : 377,
+  "questions" : [
+    {
+      "answers" : [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A bass guitar normally has four.",
+      "id" : "music-easy-1",
+      "points" : 100,
+      "prompt" : "How many strings does a standard guitar have?"
+    },
+    {
+      "answers" : [
+        "Charles Dickens",
+        "Robert Louis Stevenson",
+        "Mark Twain",
+        "Lewis Carroll"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Charles Dickens published the ghost story in 1843, and Scrooge entered the language at once.",
+      "id" : "literature-easy-42",
+      "points" : 100,
+      "prompt" : "Who wrote A Christmas Carol?"
+    },
+    {
+      "answers" : [
+        "An indirect free kick",
+        "A dropped ball restart",
+        "A corner kick",
+        "A penalty kick"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A penalty kick is awarded when a defender commits a direct-free-kick offense inside their own penalty area.",
+      "id" : "soccer-easy-49",
+      "points" : 100,
+      "prompt" : "What is awarded for a direct-free-kick foul by a defender inside their own penalty area?"
+    },
+    {
+      "answers" : [
+        "Blocking a field goal attempt cleanly",
+        "Replacing the placeholder",
+        "Calling timeout just before a kick",
+        "Kicking into a strong wind"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Icing the kicker means calling a timeout just before the kick to unsettle him.",
+      "id" : "football-medium-50",
+      "points" : 150,
+      "prompt" : "What is icing the kicker?"
+    },
+    {
+      "answers" : [
+        "Concludes a storyline",
+        "Tests a series concept",
+        "Introduces a spin-off character",
+        "Recaps the previous season"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A pilot tests a series concept, and networks use it to decide on ordering more.",
+      "id" : "tv-medium-44",
+      "points" : 150,
+      "prompt" : "What does a pilot episode do?"
+    },
+    {
+      "answers" : [
+        "Their young can walk within minutes",
+        "Their young hatch from hard-shelled eggs",
+        "Their young are born with a full coat",
+        "Their young are extremely undeveloped"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Most marsupials give birth after a short pregnancy to tiny, undeveloped young that continue growing while attached to a teat.",
+      "id" : "animals-medium-49",
+      "points" : 150,
+      "prompt" : "What is unusual about the way most marsupials are born?"
+    },
+    {
+      "answers" : [
+        "Guatemala",
+        "Belize",
+        "Cuba",
+        "Mexico"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The two countries share a border of about 1,950 miles.",
+      "id" : "geography-medium-27",
+      "points" : 150,
+      "prompt" : "Which country is directly south of the United States?"
+    },
+    {
+      "answers" : [
+        "The process cannot take place under any possible physical conditions",
+        "The process is thermodynamically spontaneous",
+        "The total entropy of the system and its surroundings must decrease",
+        "The system is unable to exchange either heat or work with its surroundings"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A negative ΔG means the process is favourable under the specified conditions, not necessarily that it occurs quickly.",
+      "id" : "science-hard-37",
+      "points" : 250,
+      "prompt" : "For a process at constant temperature and pressure, what does a negative change in Gibbs free energy indicate?"
+    },
+    {
+      "answers" : [
+        "A sideways screen set by a wing to free the ball handler near the sideline",
+        "A zone alignment assigning one defender to each side of the free-throw lane",
+        "Two lateral steps to avoid a defender after picking up the dribble",
+        "A three-point shot from the corner"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is legal because the steps come after the dribble ends, within the allowed gather.",
+      "id" : "basketball-hard-4",
+      "points" : 250,
+      "prompt" : "What is a 'Euro step'?"
+    },
+    {
+      "answers" : [
+        "Hong Kong",
+        "Belize",
+        "Antigua and Barbuda",
+        "Malawi"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Lake Malawi contains more fish species than any other lake.",
+      "flag" : "flag-mw",
+      "id" : "flags-hard-mw",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

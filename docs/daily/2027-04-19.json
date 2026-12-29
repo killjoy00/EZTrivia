@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-19",
+  "day" : 473,
+  "fingerprint" : "4839144323237490930",
+  "number" : 474,
+  "questions" : [
+    {
+      "answers" : [
+        "Space Invaders",
+        "Galaga",
+        "Asteroids",
+        "Defender"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Space Invaders has players shoot rows of aliens that descend steadily toward the base.",
+      "id" : "videoGames-easy-13",
+      "points" : 100,
+      "prompt" : "Which arcade game has players shoot descending aliens?"
+    },
+    {
+      "answers" : [
+        "Finland",
+        "Norway",
+        "Denmark",
+        "Sweden"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Norway's western coast is cut by deep glacial fjords such as the Sognefjord and Geirangerfjord.",
+      "id" : "geography-easy-49",
+      "points" : 100,
+      "prompt" : "Which country is famous for the fjords along its western coast?"
+    },
+    {
+      "answers" : [
+        "Orange",
+        "Pink",
+        "Purple",
+        "Brown"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Adding white lightens red into pink, and the more white you add the paler the tint.",
+      "id" : "art-easy-43",
+      "points" : 100,
+      "prompt" : "What color do artists get by mixing red and white paint?"
+    },
+    {
+      "answers" : [
+        "Malaysia",
+        "Estonia",
+        "Georgia",
+        "Kazakhstan"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeological evidence in Georgia shows wine-making traditions about eight thousand years old.",
+      "flag" : "flag-ge",
+      "id" : "flags-medium-ge",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Defending fixed areas regardless of movement",
+        "Marking the field before kickoff",
+        "Keeping every player behind the ball",
+        "Assigning a defender to track a particular opponent"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The marker follows the opponent's movement rather than guarding only a zone.",
+      "id" : "soccer-medium-39",
+      "points" : 150,
+      "prompt" : "What is man-marking?"
+    },
+    {
+      "answers" : [
+        "Paramount Pictures",
+        "Columbia Pictures",
+        "20th Century Studios",
+        "Universal Pictures"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Paramount has used a mountain-and-stars emblem since the silent-film era, with the design evolving over time.",
+      "id" : "movies-medium-24",
+      "points" : 150,
+      "prompt" : "Which studio's logo features a mountain surrounded by stars?"
+    },
+    {
+      "answers" : [
+        "Moderato",
+        "Presto",
+        "Andante",
+        "Largo"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Largo sits at the slow end of the tempo range, broader and heavier than andante.",
+      "id" : "music-medium-41",
+      "points" : 150,
+      "prompt" : "Which Italian term marks a broad, slow tempo?"
+    },
+    {
+      "answers" : [
+        "Whale ancestors gradually adapting from terrestrial life back to the ocean",
+        "Modern birds receiving fully developed wings directly from dinosaurs",
+        "Dolphins and sharks evolving similar body shapes",
+        "Domestic cats and dogs retaining traits inherited from a recent ancestor"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "One is a mammal and the other a fish, but both evolved for fast swimming.",
+      "id" : "animals-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'convergent evolution' in animals exemplified by?"
+    },
+    {
+      "answers" : [
+        "A madeleine",
+        "A financier",
+        "A macaron",
+        "A croissant"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The taste of a madeleine dipped in tea unexpectedly restores memories of Combray.",
+      "id" : "literature-hard-16",
+      "points" : 250,
+      "prompt" : "Which food triggers the narrator's rush of memory in In Search of Lost Time?"
+    },
+    {
+      "answers" : [
+        "Two guards set consecutive screens for the same low-post player",
+        "A third offensive player back-screens the roll defender",
+        "The action begins from a sideline inbound rather than from a live dribble",
+        "The screener slips immediately without contacting the on-ball defender"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The back screen complicates the defense's coverage of both the rolling big and the perimeter shooter.",
+      "id" : "basketball-hard-31",
+      "points" : 250,
+      "prompt" : "What makes a 'Spain pick-and-roll' different from a basic pick-and-roll?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-16",
+  "day" : 531,
+  "fingerprint" : "6127860262399949920",
+  "number" : 532,
+  "questions" : [
+    {
+      "answers" : [
+        "100 minutes",
+        "80 minutes",
+        "90 minutes",
+        "60 minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Two halves of forty-five minutes, plus whatever time the referee adds on.",
+      "id" : "soccer-easy-3",
+      "points" : 100,
+      "prompt" : "How long is a standard match before stoppage time?"
+    },
+    {
+      "answers" : [
+        "Designs museum buildings",
+        "Repairs damaged paintings",
+        "Sets ticket prices",
+        "Organizes exhibitions"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A curator organizes exhibitions, choosing which works appear together and writing the labels that explain them.",
+      "id" : "art-easy-48",
+      "points" : 100,
+      "prompt" : "What is a museum curator's main job?"
+    },
+    {
+      "answers" : [
+        "Lime",
+        "Grapefruit",
+        "Lemon",
+        "Orange"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Lemon juice is mixed with water and usually sweetened.",
+      "id" : "food-easy-39",
+      "points" : 100,
+      "prompt" : "Which fruit gives lemonade its name and main flavor?"
+    },
+    {
+      "answers" : [
+        "Tycho Brahe",
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "The peregrine falcon",
+        "The albatross",
+        "The frigatebird",
+        "The common swift"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The common swift holds the record for level flight, distinct from the peregrine's diving speed.",
+      "id" : "animals-medium-50",
+      "points" : 150,
+      "prompt" : "Which bird is fastest in level flight?"
+    },
+    {
+      "answers" : [
+        "The Académie Française",
+        "The Library of Congress",
+        "The Royal Society",
+        "The Swedish Academy"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Swedish Academy selects the recipient of the Nobel Prize in Literature.",
+      "id" : "literature-medium-40",
+      "points" : 150,
+      "prompt" : "Which institution selects the Nobel Prize in Literature?"
+    },
+    {
+      "answers" : [
+        "At the back of the end zone",
+        "Ten yards behind the end zone",
+        "At the goal line",
+        "On the sideline"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The posts sit on the end line, so a 20-yard field goal is really a 37-yard kick.",
+      "id" : "football-medium-26",
+      "points" : 150,
+      "prompt" : "How far back are the goalposts from the goal line in the NFL?"
+    },
+    {
+      "answers" : [
+        "H. G. Tannhaus",
+        "Bartosz Tiedemann",
+        "Bernd Doppler",
+        "Claudia Tiedemann"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Clockmaker H. G. Tannhaus becomes entangled in Winden's repeating cycles of time travel.",
+      "id" : "tv-hard-34",
+      "points" : 250,
+      "prompt" : "Who wrote the fictional book A Journey Through Time in Dark?"
+    },
+    {
+      "answers" : [
+        "Anne of Britain",
+        "Maria Theresa",
+        "Catherine the Great",
+        "Christina of Sweden"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Emperor Charles VI sought European acceptance of his daughter's right to inherit the Habsburg lands.",
+      "id" : "history-hard-31",
+      "points" : 250,
+      "prompt" : "The Pragmatic Sanction of 1713 was intended to secure the succession of which ruler?"
+    },
+    {
+      "answers" : [
+        "Don Juan",
+        "The Jazz Singer",
+        "The Lights of New York",
+        "Sunrise"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1927 film's spoken sequences helped end the silent era.",
+      "id" : "movies-hard-8",
+      "points" : 250,
+      "prompt" : "Which film is credited as the first feature-length film with synchronized dialogue?"
+    }
+  ]
+}

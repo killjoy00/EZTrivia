@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-10",
+  "day" : 586,
+  "fingerprint" : "15898592278420870170",
+  "number" : 587,
+  "questions" : [
+    {
+      "answers" : [
+        "A trailer",
+        "An epilogue",
+        "A promotional insert",
+        "A prologue"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A trailer previews a film to build interest before its release.",
+      "id" : "movies-easy-44",
+      "points" : 100,
+      "prompt" : "What is a short preview shown before a film's release called?"
+    },
+    {
+      "answers" : [
+        "Belgium",
+        "Croatia",
+        "England",
+        "France"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "France beat Croatia in the 2018 final to win their second men's World Cup.",
+      "id" : "soccer-easy-46",
+      "points" : 100,
+      "prompt" : "Which country won the 2018 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Nintendo",
+        "Enix",
+        "Square",
+        "Bandai"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nintendo published The Legend of Zelda, beginning with the 1986 original.",
+      "id" : "videoGames-easy-34",
+      "points" : 100,
+      "prompt" : "Which company published the Legend of Zelda series?"
+    },
+    {
+      "answers" : [
+        "Qo'noS",
+        "Cardassia Prime",
+        "Vulcan",
+        "Bajor"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The station guards a stable wormhole near Bajor and becomes a center of diplomacy and conflict.",
+      "id" : "tv-medium-39",
+      "points" : 150,
+      "prompt" : "The space station in Star Trek: Deep Space Nine is located near which planet?"
+    },
+    {
+      "answers" : [
+        "Hodr",
+        "Heimdall",
+        "Modi",
+        "Magni"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Heimdall watched the Bifrost bridge and would sound his horn at the coming of Ragnarok.",
+      "id" : "mythology-medium-17",
+      "points" : 150,
+      "prompt" : "Which Norse god guards the Bifrost bridge?"
+    },
+    {
+      "answers" : [
+        "9.8 meters per second squared",
+        "98 meters per second squared",
+        "0.98 meters per second squared",
+        "980 meters per second squared"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The value varies slightly with latitude and elevation but is commonly rounded to 9.8 m/s².",
+      "id" : "science-medium-35",
+      "points" : 150,
+      "prompt" : "What is Earth's gravitational acceleration near sea level, approximately?"
+    },
+    {
+      "answers" : [
+        "Algeria",
+        "Bahrain",
+        "Costa Rica",
+        "Bahamas"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bahrain was a center of the ancient Dilmun civilization and Persian Gulf trade.",
+      "flag" : "flag-bh",
+      "id" : "flags-medium-bh",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Glutenin and gliadin proteins hydrated and worked",
+        "Starch and water",
+        "Fat coating particles of flour before any liquid is introduced"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    },
+    {
+      "answers" : [
+        "A cartouche",
+        "A watermark",
+        "A craquelure",
+        "A pentimento"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A pentimento appears when an underlying change in the composition becomes visible.",
+      "id" : "art-hard-26",
+      "points" : 250,
+      "prompt" : "What is evidence of an artist's earlier alteration beneath a painting called?"
+    },
+    {
+      "answers" : [
+        "A map as large as its empire",
+        "A mirror that predicts death",
+        "A book that rewrites itself",
+        "A point containing every place"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Aleph is a point in space from which every other point can be seen simultaneously.",
+      "id" : "literature-hard-5",
+      "points" : 250,
+      "prompt" : "What is the mysterious object in Jorge Luis Borges's story The Aleph?"
+    }
+  ]
+}

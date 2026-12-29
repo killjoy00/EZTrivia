@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-19",
+  "day" : 564,
+  "fingerprint" : "11324183186232348858",
+  "number" : 565,
+  "questions" : [
+    {
+      "answers" : [
+        "Brazil",
+        "Peru",
+        "France",
+        "Finland"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Most of the Amazon rainforest lies within Brazil.",
+      "flag" : "flag-br",
+      "id" : "flags-easy-br",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Long snapper",
+        "Offensive guard",
+        "Defensive tackle",
+        "Wide receiver"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Wide receivers line up split from the formation and run routes to get open.",
+      "id" : "football-easy-25",
+      "points" : 100,
+      "prompt" : "Which position's main job is catching passes downfield?"
+    },
+    {
+      "answers" : [
+        "Wind speed",
+        "Pressure",
+        "Humidity",
+        "Temperature"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A barometer measures pressure and a hygrometer measures humidity.",
+      "id" : "science-easy-21",
+      "points" : 100,
+      "prompt" : "What does a thermometer measure?"
+    },
+    {
+      "answers" : [
+        "The Primeira Liga",
+        "La Liga",
+        "Serie A",
+        "Ligue 1"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Serie A is Italy's top division, home to clubs such as Juventus and Milan.",
+      "id" : "soccer-medium-44",
+      "points" : 150,
+      "prompt" : "Which league is Italy's top division?"
+    },
+    {
+      "answers" : [
+        "A deliberate shot-clock violation",
+        "A full-court trap",
+        "A four-man screen",
+        "A one-on-one matchup"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "An isolation play clears space so one attacker faces a single defender one-on-one.",
+      "id" : "basketball-medium-44",
+      "points" : 150,
+      "prompt" : "What does an isolation play set up?"
+    },
+    {
+      "answers" : [
+        "A caryatid",
+        "An obelisk",
+        "A pediment",
+        "A pilaster"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A caryatid carries the entablature on her head, most famously on the Erechtheion in Athens.",
+      "id" : "art-medium-49",
+      "points" : 150,
+      "prompt" : "What is a supporting column carved as a draped female figure called?"
+    },
+    {
+      "answers" : [
+        "Johannesburg",
+        "Pretoria",
+        "Durban",
+        "Cape Town"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein.",
+      "id" : "geography-medium-25",
+      "points" : 150,
+      "prompt" : "What is the capital of South Africa where the executive branch sits?"
+    },
+    {
+      "answers" : [
+        "Kamakura",
+        "Heian",
+        "Muromachi",
+        "Edo"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Murasaki Shikibu wrote at the imperial court during Japan's Heian period.",
+      "id" : "literature-hard-36",
+      "points" : 250,
+      "prompt" : "During which Japanese period was The Tale of Genji written?"
+    },
+    {
+      "answers" : [
+        "Only twelve-tone rows",
+        "Traditional dance steps",
+        "The acoustic overtone spectrum of sound",
+        "Recorded political speeches"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Spectral composers analyze timbre and derive harmony or form from the internal components of sound.",
+      "id" : "music-hard-36",
+      "points" : 250,
+      "prompt" : "What does spectral music use as a major compositional resource?"
+    },
+    {
+      "answers" : [
+        "A test broadcast hidden from network executives",
+        "The final episode produced before cancellation",
+        "A pilot released only outside its home country",
+        "A regular series episode that introduces a possible spin-off"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The episode tests new characters or a premise within an already established program.",
+      "id" : "tv-hard-10",
+      "points" : 250,
+      "prompt" : "What is a backdoor pilot?"
+    }
+  ]
+}

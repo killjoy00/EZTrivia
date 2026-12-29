@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-14",
+  "day" : 559,
+  "fingerprint" : "16195084067503029179",
+  "number" : 560,
+  "questions" : [
+    {
+      "answers" : [
+        "Air",
+        "Water",
+        "Earth",
+        "Fire"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Aang is an Air Nomad who must learn the other three elements as the Avatar.",
+      "id" : "tv-easy-31",
+      "points" : 100,
+      "prompt" : "Which element can Aang bend at the beginning of Avatar: The Last Airbender?"
+    },
+    {
+      "answers" : [
+        "The Perfect Storm",
+        "Master and Commander",
+        "Titanic",
+        "Life of Pi"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Jack Dawson shouts the line early in James Cameron's 1997 film.",
+      "id" : "movies-easy-11",
+      "points" : 100,
+      "prompt" : "In which film does a character say they are 'king of the world' on a ship's bow?"
+    },
+    {
+      "answers" : [
+        "Stealing gold",
+        "Controlling storms",
+        "Luring sailors with song",
+        "Reading minds"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Sirens lured passing sailors onto the rocks with irresistible singing.",
+      "id" : "mythology-easy-39",
+      "points" : 100,
+      "prompt" : "What are the Sirens known for?"
+    },
+    {
+      "answers" : [
+        "Armenia",
+        "Jordan",
+        "Honduras",
+        "Ghana"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Maya city of Copán is renowned for its carved stone monuments and hieroglyphic stairway.",
+      "flag" : "flag-hn",
+      "id" : "flags-medium-hn",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The NBA Cup",
+        "The Commonwealth Games",
+        "The EuroLeague Final Four",
+        "The FIBA Basketball World Cup"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The FIBA Basketball World Cup is held every four years and crowns a national-team world champion.",
+      "id" : "basketball-medium-24",
+      "points" : 150,
+      "prompt" : "What is FIBA's flagship global tournament for national basketball teams?"
+    },
+    {
+      "answers" : [
+        "Gradually get quieter",
+        "Gradually get louder",
+        "Stop",
+        "Speed up"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Diminuendo, or decrescendo, is the opposite.",
+      "id" : "music-medium-15",
+      "points" : 150,
+      "prompt" : "What does 'crescendo' instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "The Holy Roman Empire",
+        "The Carthaginian Empire",
+        "The Persian Empire",
+        "The Byzantine Empire"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It survived until the Ottoman conquest of Constantinople in 1453.",
+      "id" : "history-medium-7",
+      "points" : 150,
+      "prompt" : "Which empire was centered on Constantinople after Rome's western collapse?"
+    },
+    {
+      "answers" : [
+        "Carbon dioxide",
+        "Nitrous oxide",
+        "Methane",
+        "Fluorinated gases"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Carbon dioxide accounts for the largest share of global human-caused greenhouse-gas emissions when gases are compared by carbon-dioxide equivalent.",
+      "id" : "science-hard-23",
+      "points" : 250,
+      "prompt" : "Which gas makes up the largest share of human-caused greenhouse-gas emissions by carbon-dioxide equivalent?"
+    },
+    {
+      "answers" : [
+        "Arts and Crafts",
+        "Palladianism",
+        "Deconstructivism",
+        "Beaux-Arts"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Deconstructivist architecture uses apparent instability, collision, distortion, and fragmented geometry.",
+      "id" : "art-hard-37",
+      "points" : 250,
+      "prompt" : "Which movement favors fragmented, non-rectilinear architectural forms?"
+    },
+    {
+      "answers" : [
+        "A marsupial",
+        "A flightless bird",
+        "An egg-laying mammal",
+        "A cold-blooded mammal"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Only the platypus and the echidnas remain.",
+      "id" : "animals-hard-2",
+      "points" : 250,
+      "prompt" : "What is a 'monotreme'?"
+    }
+  ]
+}

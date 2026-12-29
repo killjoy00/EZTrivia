@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-30",
+  "day" : 394,
+  "fingerprint" : "15568727514361648100",
+  "number" : 395,
+  "questions" : [
+    {
+      "answers" : [
+        "The prime meridian",
+        "The Tropic of Cancer",
+        "The equator",
+        "The international date line"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The equator sits at zero degrees latitude.",
+      "id" : "geography-easy-22",
+      "points" : 100,
+      "prompt" : "Which imaginary line divides Earth into northern and southern halves?"
+    },
+    {
+      "answers" : [
+        "Philippines",
+        "Brazil",
+        "Argentina",
+        "Indonesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tango developed along the Río de la Plata in Buenos Aires and neighboring Montevideo.",
+      "flag" : "flag-ar",
+      "id" : "flags-easy-ar",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A date",
+        "A fig",
+        "A prune",
+        "A raisin"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A raisin is a grape preserved by drying; a prune is a dried plum.",
+      "id" : "food-easy-18",
+      "points" : 100,
+      "prompt" : "What is a dried grape called?"
+    },
+    {
+      "answers" : [
+        "Origin",
+        "Steam",
+        "Epic Games Store",
+        "GOG"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Valve launched Steam in 2003, and it became the largest PC game storefront.",
+      "id" : "videoGames-medium-40",
+      "points" : 150,
+      "prompt" : "Which digital store did Valve launch in 2003?"
+    },
+    {
+      "answers" : [
+        "He is arrested",
+        "He becomes a giant insect",
+        "He wakes in another century",
+        "He loses his memory"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gregor wakes to find himself transformed into an enormous insect-like creature.",
+      "id" : "literature-medium-8",
+      "points" : 150,
+      "prompt" : "What happens to Gregor Samsa at the start of The Metamorphosis?"
+    },
+    {
+      "answers" : [
+        "The Dardenne brothers",
+        "The Russo brothers",
+        "The Coen brothers",
+        "The Safdie brothers"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The series borrows the 1996 film's setting, tone, and title while telling new stories.",
+      "id" : "tv-medium-30",
+      "points" : 150,
+      "prompt" : "The television anthology Fargo was inspired by a film made by which filmmaking duo?"
+    },
+    {
+      "answers" : [
+        "Coordinating hunts for large prey across the herd's territory",
+        "Protecting a permanent nesting site from rival family groups",
+        "Leading the herd using accumulated knowledge",
+        "Excavating communal underground shelters during the dry season"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The matriarch is generally the oldest female and helps guide the herd to food and water.",
+      "id" : "animals-medium-38",
+      "points" : 150,
+      "prompt" : "What is the usual role of the matriarch in an elephant family group?"
+    },
+    {
+      "answers" : [
+        "1963",
+        "1970",
+        "1975",
+        "1967"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It was played in January 1967 following the 1966 season and was retroactively named Super Bowl I.",
+      "id" : "football-hard-1",
+      "points" : 250,
+      "prompt" : "In what year was the first AFL–NFL World Championship Game played?"
+    },
+    {
+      "answers" : [
+        "The Edo period",
+        "The Meiji period",
+        "The Heian period",
+        "The Nara period"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The sakoku policy restricted foreign contact from the 1630s until the 1850s.",
+      "id" : "history-hard-19",
+      "points" : 250,
+      "prompt" : "Which Japanese period was marked by isolation from most foreign contact?"
+    },
+    {
+      "answers" : [
+        "Storms",
+        "Cosmic order",
+        "Fertility",
+        "War"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ma'at embodied cosmic order and truth, and the dead were judged against her feather.",
+      "id" : "mythology-hard-20",
+      "points" : 250,
+      "prompt" : "What concept does the Egyptian goddess Ma'at embody?"
+    }
+  ]
+}

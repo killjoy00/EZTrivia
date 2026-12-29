@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-12",
+  "day" : 680,
+  "fingerprint" : "16390969099374863418",
+  "number" : 681,
+  "questions" : [
+    {
+      "answers" : [
+        "Technicolor",
+        "IMAX",
+        "Dolby Atmos",
+        "Sensurround"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "IMAX was developed as a large-format motion-picture system and is commonly presented on especially large screens.",
+      "id" : "movies-easy-25",
+      "points" : 100,
+      "prompt" : "Which cinema format is associated with especially large screens and a larger film frame than standard 35 mm?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "United Kingdom",
+        "France",
+        "Canada"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "James Naismith, a Canadian, invented the game in Springfield, Massachusetts in 1891.",
+      "id" : "basketball-easy-22",
+      "points" : 100,
+      "prompt" : "Which country invented basketball?"
+    },
+    {
+      "answers" : [
+        "Florence",
+        "Turin",
+        "Pisa",
+        "Verona"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Leaning Tower of Pisa is the freestanding bell tower of the city's cathedral.",
+      "id" : "art-easy-22",
+      "points" : 100,
+      "prompt" : "Which Italian city has a famous Leaning Tower?"
+    },
+    {
+      "answers" : [
+        "Poaching",
+        "Braising",
+        "Confit",
+        "Blanching"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Duck confit is the best-known example.",
+      "id" : "food-medium-1",
+      "points" : 150,
+      "prompt" : "What is the process of cooking food slowly in fat called?"
+    },
+    {
+      "answers" : [
+        "The Coen brothers",
+        "The Dardenne brothers",
+        "The Safdie brothers",
+        "The Russo brothers"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The series borrows the 1996 film's setting, tone, and title while telling new stories.",
+      "id" : "tv-medium-30",
+      "points" : 150,
+      "prompt" : "The television anthology Fargo was inspired by a film made by which filmmaking duo?"
+    },
+    {
+      "answers" : [
+        "Ultraviolet vision",
+        "Echolocation",
+        "Infrared-sensing facial pits",
+        "Electric fields"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pit vipers use heat-sensitive facial pits, while snakes more generally use chemical cues gathered by the tongue.",
+      "id" : "animals-medium-19",
+      "points" : 150,
+      "prompt" : "How can pit vipers detect warm-blooded prey in darkness?"
+    },
+    {
+      "answers" : [
+        "Woodstock",
+        "Monterey Pop",
+        "Glastonbury",
+        "Coachella"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It drew several hundred thousand people to a dairy farm in New York State.",
+      "id" : "music-medium-27",
+      "points" : 150,
+      "prompt" : "Which festival held in 1969 became a landmark of the counterculture era?"
+    },
+    {
+      "answers" : [
+        "AABCCBDD",
+        "ABBAACCA",
+        "ABCABCAB",
+        "ABABABCC"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ottava rima uses eight hendecasyllabic or iambic lines rhyming ABABABCC.",
+      "id" : "literature-hard-19",
+      "points" : 250,
+      "prompt" : "Which rhyme scheme is characteristic of ottava rima?"
+    },
+    {
+      "answers" : [
+        "Fafnir",
+        "Jormungandr",
+        "Gorm",
+        "Nidhogg"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Jormungandr, the Midgard Serpent, circles the world and is Thor's fated enemy.",
+      "id" : "mythology-hard-5",
+      "points" : 250,
+      "prompt" : "Which serpent encircles the world in Norse myth?"
+    },
+    {
+      "answers" : [
+        "Sequence play",
+        "Ghosting",
+        "Rushing",
+        "Speedrunning"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Speedrunning is the practice of completing a game as quickly as possible, often using glitches.",
+      "id" : "videoGames-hard-29",
+      "points" : 250,
+      "prompt" : "Which term describes completing a game as fast as possible?"
+    }
+  ]
+}

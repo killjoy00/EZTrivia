@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-23",
+  "day" : 599,
+  "fingerprint" : "7526790568803987163",
+  "number" : 600,
+  "questions" : [
+    {
+      "answers" : [
+        "Fire",
+        "Air",
+        "Water",
+        "Earth"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Aang is an Air Nomad who must learn the other three elements as the Avatar.",
+      "id" : "tv-easy-31",
+      "points" : 100,
+      "prompt" : "Which element can Aang bend at the beginning of Avatar: The Last Airbender?"
+    },
+    {
+      "answers" : [
+        "Cuba",
+        "Netherlands",
+        "Belgium",
+        "Austria"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Large parts of the Netherlands were reclaimed from water using dikes and pumps.",
+      "flag" : "flag-nl",
+      "id" : "flags-easy-nl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Alexander the Great",
+        "Julius Caesar",
+        "Nebuchadnezzar the Second",
+        "Philip the Second"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Alexander the Great conquered the Persian Empire before he turned thirty, reaching the edge of India.",
+      "id" : "history-easy-44",
+      "points" : 100,
+      "prompt" : "Which Macedonian king conquered the Persian Empire?"
+    },
+    {
+      "answers" : [
+        "The cat",
+        "The hare",
+        "The ram",
+        "The crane"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Bastet was depicted as a cat, protecting the home and warding off evil.",
+      "id" : "mythology-medium-26",
+      "points" : 150,
+      "prompt" : "Which animal represents the Egyptian goddess Bastet?"
+    },
+    {
+      "answers" : [
+        "A pause used by the band to retune instruments between two sections",
+        "A chorus restated each time with exactly the same lyrics and melody",
+        "A contrasting section connecting or interrupting repeated sections",
+        "The first beat of every bar"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A bridge introduces new harmony, melody, or perspective before the song returns to familiar material.",
+      "id" : "music-medium-40",
+      "points" : 150,
+      "prompt" : "What is a bridge in a popular song?"
+    },
+    {
+      "answers" : [
+        "Ten",
+        "Exactly three defenders in competitions that use video assistance",
+        "There is no fixed limit",
+        "No more than five defenders in any professional league match"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "There is no fixed maximum; when a wall has three or more defenders, attacking players must remain at least one meter away until the ball is in play.",
+      "id" : "soccer-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum number of defenders allowed in a free-kick wall?"
+    },
+    {
+      "answers" : [
+        "Symbolism",
+        "Futurism",
+        "Dada",
+        "Neoclassicism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dada answered the war's senselessness with nonsense, chance, and readymades that mocked the idea of masterpieces.",
+      "id" : "art-medium-42",
+      "points" : 150,
+      "prompt" : "Which movement answered World War I with deliberately absurd, anti-art works?"
+    },
+    {
+      "answers" : [
+        "A madeleine",
+        "A financier",
+        "A macaron",
+        "A croissant"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The taste of a madeleine dipped in tea unexpectedly restores memories of Combray.",
+      "id" : "literature-hard-16",
+      "points" : 250,
+      "prompt" : "Which food triggers the narrator's rush of memory in In Search of Lost Time?"
+    },
+    {
+      "answers" : [
+        "Outside the tight end",
+        "Between the center and a guard",
+        "Between two wide receivers",
+        "Between a guard and tackle"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "There is an A-gap on each side of the center; the next gaps outward are B and C.",
+      "id" : "football-hard-36",
+      "points" : 250,
+      "prompt" : "Where is the A-gap on the offensive line?"
+    },
+    {
+      "answers" : [
+        "Starch and water",
+        "Glutenin and gliadin proteins hydrated and worked",
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Fat coating particles of flour before any liquid is introduced"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    }
+  ]
+}

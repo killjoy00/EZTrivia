@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-04",
+  "day" : 641,
+  "fingerprint" : "17736772329158189272",
+  "number" : 642,
+  "questions" : [
+    {
+      "answers" : [
+        "Three",
+        "Two",
+        "None",
+        "One"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Bactrian camels have two humps.",
+      "id" : "animals-easy-7",
+      "points" : 100,
+      "prompt" : "How many humps does a dromedary camel have?"
+    },
+    {
+      "answers" : [
+        "Treble clef",
+        "Bass clef",
+        "Tablature",
+        "Percussion clef"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "A kettle",
+        "A microwave",
+        "A toaster",
+        "A blender"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A toaster uses hot wires to dry and brown both sides of a bread slice.",
+      "id" : "food-easy-50",
+      "points" : 100,
+      "prompt" : "Which kitchen appliance browns slices of bread?"
+    },
+    {
+      "answers" : [
+        "Sir Isaac Newton",
+        "Albert Einstein",
+        "Niels Bohr",
+        "Max Planck"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Einstein published the general theory in 1915, describing gravity as curved spacetime.",
+      "id" : "science-medium-4",
+      "points" : 150,
+      "prompt" : "Which scientist proposed the theory of general relativity?"
+    },
+    {
+      "answers" : [
+        "Muspelheim",
+        "Jotunheim",
+        "Niflheim",
+        "Alfheim"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Jotunheim is the realm of the giants, set apart from Asgard and the human world.",
+      "id" : "mythology-medium-50",
+      "points" : 150,
+      "prompt" : "Which Norse realm is home to the giants?"
+    },
+    {
+      "answers" : [
+        "An orange marker at each end-zone corner",
+        "A yard-line indicator",
+        "A padded base wrapped around each goalpost",
+        "A sideline camera mount"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pylon is the orange marker standing at each corner of the end zone.",
+      "id" : "football-medium-46",
+      "points" : 150,
+      "prompt" : "What is a pylon on a football field?"
+    },
+    {
+      "answers" : [
+        "A carved wood block",
+        "An engraved copper plate",
+        "A silk screen",
+        "A flat stone"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Traditional lithography uses the repulsion of grease and water on a flat limestone surface.",
+      "id" : "art-medium-39",
+      "points" : 150,
+      "prompt" : "Which surface is traditionally used for lithography?"
+    },
+    {
+      "answers" : [
+        "Ken Kutaragi",
+        "Masayuki Uemura",
+        "Gunpei Yokoi",
+        "Genyo Takeda"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Gunpei Yokoi designed the Game Boy, favoring proven cheap parts over cutting-edge ones.",
+      "id" : "videoGames-hard-18",
+      "points" : 250,
+      "prompt" : "Who designed the Game Boy for Nintendo?"
+    },
+    {
+      "answers" : [
+        "The NBA",
+        "The NBL",
+        "The ABA",
+        "The NCAA"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The American Basketball Association used it from 1967; the NBA adopted it in 1979.",
+      "id" : "basketball-hard-8",
+      "points" : 250,
+      "prompt" : "Which league introduced the three-point line to American professional basketball first?"
+    },
+    {
+      "answers" : [
+        "Réunion",
+        "Turks and Caicos Islands",
+        "Burkina Faso",
+        "Saint Lucia"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The shallow Caicos Banks create the islands' vivid turquoise water.",
+      "flag" : "flag-tc",
+      "id" : "flags-hard-tc",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

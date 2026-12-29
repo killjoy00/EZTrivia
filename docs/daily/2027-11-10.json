@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-10",
+  "day" : 678,
+  "fingerprint" : "7698509641764091096",
+  "number" : 679,
+  "questions" : [
+    {
+      "answers" : [
+        "Gotham City",
+        "Metropolis",
+        "Central City",
+        "New York City"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Peter Parker's New York setting has always distinguished him from Gotham and Metropolis.",
+      "id" : "movies-easy-27",
+      "points" : 100,
+      "prompt" : "Which city does Spider-Man protect?"
+    },
+    {
+      "answers" : [
+        "218",
+        "001",
+        "456",
+        "067"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Gi-hun enters the deadly competition as Player 456.",
+      "id" : "tv-easy-37",
+      "points" : 100,
+      "prompt" : "What player number does Seong Gi-hun wear in Squid Game?"
+    },
+    {
+      "answers" : [
+        "Mount Etna",
+        "Mount Olympus",
+        "Mount Ida",
+        "Mount Athos"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mount Olympus was the home of Zeus and the other principal Greek gods.",
+      "id" : "mythology-easy-33",
+      "points" : 100,
+      "prompt" : "What was the home of the Greek gods?"
+    },
+    {
+      "answers" : [
+        "The area near the basket where big men operate",
+        "The backboard support",
+        "The scorer's table",
+        "The sideline seating area reserved for players and coaching staff"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Low post is near the basket; high post is closer to the free-throw line.",
+      "id" : "basketball-medium-25",
+      "points" : 150,
+      "prompt" : "What is 'the post'?"
+    },
+    {
+      "answers" : [
+        "Venom is harmless when injected",
+        "Poison is produced only by plants",
+        "Venom is delivered into tissue by a bite or sting",
+        "Venom is swallowed, while poison must enter through a bite or sting"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Steel Diver",
+        "Sin and Punishment",
+        "F-Zero",
+        "Star Fox"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Star Fox follows Fox McCloud and his squadron of animal pilots in space combat.",
+      "id" : "videoGames-medium-29",
+      "points" : 150,
+      "prompt" : "Which Nintendo series features a squadron of animal pilots?"
+    },
+    {
+      "answers" : [
+        "East and West",
+        "National and American League",
+        "AFC and NFC",
+        "Premier and Championship"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The American and National Football Conferences date from the 1970 merger.",
+      "id" : "football-medium-7",
+      "points" : 150,
+      "prompt" : "Which two conferences make up the NFL?"
+    },
+    {
+      "answers" : [
+        "A molecule has no carbon atoms",
+        "A chemical reaction releases some of its energy as visible light",
+        "A bond contains shared electrons",
+        "A structure is not superimposable on its mirror image"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Chiral molecules can exist as mirror-image forms called enantiomers.",
+      "id" : "science-hard-31",
+      "points" : 250,
+      "prompt" : "What does chirality mean in chemistry?"
+    },
+    {
+      "answers" : [
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Fat coating particles of flour before any liquid is introduced",
+        "Starch and water",
+        "Glutenin and gliadin proteins hydrated and worked"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    },
+    {
+      "answers" : [
+        "A shallow submerged platform bordering the edge of a continent",
+        "A continental divergence zone in East Africa",
+        "A continuous chain of folded mountains along a plate collision",
+        "A glacial moraine"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The African plate is slowly splitting along it.",
+      "id" : "geography-hard-7",
+      "points" : 250,
+      "prompt" : "What geological feature is the Great Rift Valley?"
+    }
+  ]
+}

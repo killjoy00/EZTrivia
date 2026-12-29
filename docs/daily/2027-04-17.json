@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-17",
+  "day" : 471,
+  "fingerprint" : "3762475008978758814",
+  "number" : 472,
+  "questions" : [
+    {
+      "answers" : [
+        "Delphi",
+        "Corinth",
+        "Sparta",
+        "Athens"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Parthenon crowns the Acropolis of Athens and was dedicated to Athena.",
+      "id" : "art-easy-19",
+      "points" : 100,
+      "prompt" : "Which ancient city is home to the Parthenon?"
+    },
+    {
+      "answers" : [
+        "Kolkata",
+        "Bengaluru",
+        "New Delhi",
+        "Mumbai"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "New Delhi forms part of the larger National Capital Territory of Delhi.",
+      "id" : "geography-easy-35",
+      "points" : 100,
+      "prompt" : "What is the capital of India?"
+    },
+    {
+      "answers" : [
+        "Denmark",
+        "Jamaica",
+        "China",
+        "Pakistan"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "China's Grand Canal is the world's longest human-made waterway.",
+      "flag" : "flag-cn",
+      "id" : "flags-easy-cn",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Two substitutions",
+        "Two clean sheets",
+        "Two yellow cards",
+        "Two goals by one player"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Three goals is a hat-trick; two is a brace.",
+      "id" : "soccer-medium-3",
+      "points" : 150,
+      "prompt" : "What is a 'brace'?"
+    },
+    {
+      "answers" : [
+        "Pepper",
+        "Cinnamon",
+        "Nutmeg",
+        "Clove"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Cloves are flower buds and nutmeg is a seed.",
+      "id" : "food-medium-8",
+      "points" : 150,
+      "prompt" : "Which spice comes from the bark of a tree?"
+    },
+    {
+      "answers" : [
+        "A sponsor's logo that was traditionally placed inside the lane",
+        "The painted rectangle of the free-throw lane",
+        "The glossy finish applied to protect the hardwood beneath the baskets",
+        "The two team colors originally used to decorate that part of the floor"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The lane is painted a contrasting color on most courts.",
+      "id" : "basketball-medium-21",
+      "points" : 150,
+      "prompt" : "What is 'the paint' named after?"
+    },
+    {
+      "answers" : [
+        "Blocking below the waist",
+        "Hitting the quarterback after he throws",
+        "Crossing the line early",
+        "Holding a receiver well beyond the line"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Roughing the passer penalizes hitting the quarterback after he has released the ball.",
+      "id" : "football-medium-44",
+      "points" : 150,
+      "prompt" : "What does roughing the passer penalize?"
+    },
+    {
+      "answers" : [
+        "Sun Yat-sen",
+        "Zeng Guofan",
+        "Yuan Shikai",
+        "Hong Xiuquan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Hong claimed a divine mission and founded the Taiping Heavenly Kingdom in 1851.",
+      "id" : "history-hard-34",
+      "points" : 250,
+      "prompt" : "Who led the Taiping Rebellion against China's Qing dynasty?"
+    },
+    {
+      "answers" : [
+        "Chemical signals",
+        "Ultraviolet light",
+        "Water pressure",
+        "Electrical fields"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Many reptiles and mammals use it to analyze pheromones and other chemical cues.",
+      "id" : "animals-hard-32",
+      "points" : 250,
+      "prompt" : "What does the vomeronasal, or Jacobson's, organ primarily detect?"
+    },
+    {
+      "answers" : [
+        "Returning to the same location on the following day to repeat a scene",
+        "Filming in daylight and treating it to look like night",
+        "Filming exterior scenes only during the hours between sunset and sunrise",
+        "Illuminating a set exclusively with naturally reflected moonlight"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Underexposure and filtration create the effect; the French title of a Truffaut film refers to it.",
+      "id" : "movies-hard-11",
+      "points" : 250,
+      "prompt" : "What is 'day for night' shooting?"
+    }
+  ]
+}

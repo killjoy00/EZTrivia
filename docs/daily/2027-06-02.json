@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-02",
+  "day" : 517,
+  "fingerprint" : "9512242326660571090",
+  "number" : 518,
+  "questions" : [
+    {
+      "answers" : [
+        "Turn invisible",
+        "Freeze rivers",
+        "Rise from ashes",
+        "Grant three wishes"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A phoenix burns and then rises from its own ashes, reborn again and again.",
+      "id" : "mythology-easy-18",
+      "points" : 100,
+      "prompt" : "What does a phoenix famously do?"
+    },
+    {
+      "answers" : [
+        "Sparta",
+        "Babylon",
+        "Athens",
+        "Carthage"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Classical Athens developed direct citizen participation, though citizenship excluded much of the population.",
+      "id" : "history-easy-39",
+      "points" : 100,
+      "prompt" : "Which ancient city is most closely associated with the birth of democracy?"
+    },
+    {
+      "answers" : [
+        "Lawyers",
+        "Physicists",
+        "Surgeons",
+        "Architects"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Both work as physicists at Caltech, though in different specialties.",
+      "id" : "tv-easy-19",
+      "points" : 100,
+      "prompt" : "What profession do Sheldon and Leonard share in The Big Bang Theory?"
+    },
+    {
+      "answers" : [
+        "Grim Dawn",
+        "Torchlight",
+        "Path of Exile",
+        "Diablo"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Diablo sends players through dungeons and hell itself hunting demonic bosses.",
+      "id" : "videoGames-medium-22",
+      "points" : 150,
+      "prompt" : "Which action role-playing series has players fight through hell?"
+    },
+    {
+      "answers" : [
+        "The Milky Way",
+        "The Large Magellanic Cloud",
+        "The Triangulum Galaxy",
+        "Andromeda"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Milky Way is a barred spiral galaxy holding a few hundred billion stars.",
+      "id" : "science-medium-50",
+      "points" : 150,
+      "prompt" : "Which galaxy contains our solar system?"
+    },
+    {
+      "answers" : [
+        "A route ending behind the quarterback",
+        "A deep route straight downfield",
+        "A turn back toward the sideline",
+        "A quick diagonal cut toward the middle"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The receiver attacks inside leverage and gives the passer a fast target between defenders.",
+      "id" : "football-medium-34",
+      "points" : 150,
+      "prompt" : "What is a slant route?"
+    },
+    {
+      "answers" : [
+        "A novel without named characters",
+        "A novel told through documents",
+        "A novel written entirely in rhyme",
+        "A novel adapted from a play"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Epistolary fiction tells its story through letters, diary entries, emails, or other documents.",
+      "id" : "literature-medium-29",
+      "points" : 150,
+      "prompt" : "What is an epistolary novel?"
+    },
+    {
+      "answers" : [
+        "Sustaining one unchanging harmony as the foundation of the entire composition from beginning to end",
+        "Creating every musical section spontaneously at a keyboard during one live performance",
+        "Scoring the work exclusively for a complete symphony orchestra without voices or soloists",
+        "Using new music for successive sections rather than repeating one stanza's music"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Through-composed works can repeat motives or passages, but they do not follow a simple repeated strophic setting.",
+      "id" : "music-hard-18",
+      "points" : 250,
+      "prompt" : "What does through-composed mean?"
+    },
+    {
+      "answers" : [
+        "A filtering agent",
+        "A concentrated flavoring aged before it is added to finished vinegar",
+        "A yeast culture introduced to convert fruit sugars into alcohol",
+        "A bacterial culture that converts alcohol to acetic acid"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Acetobacter forms the cloudy film or mass in unfiltered vinegar.",
+      "id" : "food-hard-20",
+      "points" : 250,
+      "prompt" : "What is 'mother' in vinegar production?"
+    },
+    {
+      "answers" : [
+        "Coordinating with other individuals to surround and capture prey",
+        "Long-distance migration",
+        "The tendency to return to or stay near a birthplace",
+        "Defending a fixed home range against members of the same species"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Salmon returning to their natal stream is a striking example.",
+      "id" : "animals-hard-26",
+      "points" : 250,
+      "prompt" : "What is 'philopatry'?"
+    }
+  ]
+}

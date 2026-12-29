@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-08",
+  "day" : 523,
+  "fingerprint" : "9908950581485372548",
+  "number" : 524,
+  "questions" : [
+    {
+      "answers" : [
+        "Frogger",
+        "Crossy Road",
+        "Leap Day",
+        "Toad Treasure"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Frogger has players guide a frog across traffic and a river to reach safety.",
+      "id" : "videoGames-easy-33",
+      "points" : 100,
+      "prompt" : "Which game has players guide a frog across a busy road?"
+    },
+    {
+      "answers" : [
+        "Deep Blue Sea",
+        "Jaws",
+        "The Meg",
+        "Open Water"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Quint's monologue about the USS Indianapolis is one of the film's best-known scenes.",
+      "id" : "movies-easy-14",
+      "points" : 100,
+      "prompt" : "Which film features a shark hunter named Quint?"
+    },
+    {
+      "answers" : [
+        "Michael Collins",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Armstrong stepped onto the surface on 20 July 1969, followed by Buzz Aldrin.",
+      "id" : "history-easy-20",
+      "points" : 100,
+      "prompt" : "Who was the first man to walk on the Moon?"
+    },
+    {
+      "answers" : [
+        "Tycho Brahe",
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "Oceania",
+        "Gilead",
+        "Panem",
+        "Luthadel"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gilead is the authoritarian theocracy that replaces much of the United States.",
+      "id" : "tv-medium-8",
+      "points" : 150,
+      "prompt" : "What is the name of the regime in The Handmaid's Tale?"
+    },
+    {
+      "answers" : [
+        "Bosnia and Herzegovina",
+        "Luxembourg",
+        "Mozambique",
+        "Paraguay"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Bosnia and Herzegovina contains Perućica, one of Europe's surviving primeval forests.",
+      "flag" : "flag-ba",
+      "id" : "flags-medium-ba",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "3 minutes",
+        "10 minutes",
+        "8 minutes",
+        "5 minutes"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Five-minute periods repeat until one team leads at the buzzer.",
+      "id" : "basketball-medium-11",
+      "points" : 150,
+      "prompt" : "How long is overtime in the NBA?"
+    },
+    {
+      "answers" : [
+        "1948",
+        "1905",
+        "1966",
+        "1925"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The 1925 change sharply increased scoring and helped prompt new defensive systems.",
+      "id" : "soccer-hard-3",
+      "points" : 250,
+      "prompt" : "In what year was the offside law changed to require two opponents rather than three?"
+    },
+    {
+      "answers" : [
+        "The arctic fox",
+        "The sea otter",
+        "The chinchilla",
+        "The polar bear"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Sea otters lack blubber, so their fur must trap air for insulation.",
+      "id" : "animals-hard-25",
+      "points" : 250,
+      "prompt" : "Which animal has the densest fur of any species?"
+    },
+    {
+      "answers" : [
+        "Ate",
+        "Eris",
+        "Nike",
+        "Hebe"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Eris, goddess of discord, threw a golden apple that set the divine quarrel in motion.",
+      "id" : "mythology-hard-10",
+      "points" : 250,
+      "prompt" : "Which goddess threw the apple that started the Trojan War?"
+    }
+  ]
+}

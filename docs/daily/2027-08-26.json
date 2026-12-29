@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-26",
+  "day" : 602,
+  "fingerprint" : "12109501924667764683",
+  "number" : 603,
+  "questions" : [
+    {
+      "answers" : [
+        "An imaginary city",
+        "Arranged objects",
+        "A moving crowd",
+        "A historical battle"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A still life studies arranged objects such as fruit, flowers, vessels, or books.",
+      "id" : "art-easy-32",
+      "points" : 100,
+      "prompt" : "What does a still life usually depict?"
+    },
+    {
+      "answers" : [
+        "The Chupacabra",
+        "The Wendigo",
+        "The Loch Ness Monster",
+        "The Kraken"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Loch Ness Monster is the creature reported to live in Loch Ness in Scotland.",
+      "id" : "mythology-easy-29",
+      "points" : 100,
+      "prompt" : "Which creature is said to live in a Scottish lake?"
+    },
+    {
+      "answers" : [
+        "Gray, from age",
+        "Red, from sunlight",
+        "Pink, from pigments in their food",
+        "White, from their feathers"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Carotenoids in algae and shrimp turn their feathers pink over time.",
+      "id" : "animals-easy-30",
+      "points" : 100,
+      "prompt" : "What color are most flamingos, and why?"
+    },
+    {
+      "answers" : [
+        "The corner of the three-point arc",
+        "Where the free-throw line meets the lane",
+        "The middle of the backboard",
+        "The center of the baseline"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "There is an elbow at each upper corner of the painted lane.",
+      "id" : "basketball-medium-37",
+      "points" : 150,
+      "prompt" : "Where is the 'elbow' on a basketball court?"
+    },
+    {
+      "answers" : [
+        "Peter Jackson",
+        "Neill Blomkamp",
+        "George Miller",
+        "Baz Luhrmann"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Miller also co-created the original Mad Max film series in Australia.",
+      "id" : "movies-medium-37",
+      "points" : 150,
+      "prompt" : "Who directed Mad Max: Fury Road?"
+    },
+    {
+      "answers" : [
+        "The Inca Empire",
+        "The Olmec Empire",
+        "The Aztec Empire",
+        "The Maya city-states"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Hernan Cortes and allied peoples brought down the Aztec Empire and its capital in 1521.",
+      "id" : "history-medium-42",
+      "points" : 150,
+      "prompt" : "Which empire did Hernan Cortes overthrow in Mexico?"
+    },
+    {
+      "answers" : [
+        "Baking powder already contains an acid",
+        "Baking powder contains yeast",
+        "Baking soda contains an acid",
+        "They are identical"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Baking soda needs a separate acidic ingredient to activate.",
+      "id" : "food-medium-23",
+      "points" : 150,
+      "prompt" : "What is the difference between baking soda and baking powder?"
+    },
+    {
+      "answers" : [
+        "The pianoforte",
+        "The clavichord",
+        "The organ",
+        "The harpsichord"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It was named for its ability to vary volume with touch, unlike the harpsichord.",
+      "id" : "music-hard-16",
+      "points" : 250,
+      "prompt" : "Which instrument's name means 'soft-loud' in Italian?"
+    },
+    {
+      "answers" : [
+        "World of Warcraft",
+        "Guild Wars",
+        "City of Heroes",
+        "Lineage II"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "World of Warcraft launched in 2004 and became the defining subscription MMORPG.",
+      "id" : "videoGames-hard-26",
+      "points" : 250,
+      "prompt" : "Which Blizzard MMORPG launched in 2004?"
+    },
+    {
+      "answers" : [
+        "A regular series episode that introduces a possible spin-off",
+        "A test broadcast hidden from network executives",
+        "A pilot released only outside its home country",
+        "The final episode produced before cancellation"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The episode tests new characters or a premise within an already established program.",
+      "id" : "tv-hard-10",
+      "points" : 250,
+      "prompt" : "What is a backdoor pilot?"
+    }
+  ]
+}

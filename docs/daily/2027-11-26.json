@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-26",
+  "day" : 694,
+  "fingerprint" : "16011780611907045627",
+  "number" : 695,
+  "questions" : [
+    {
+      "answers" : [
+        "Part horse, part fish",
+        "Part bull, part man",
+        "Part eagle, part lion",
+        "Part snake, part goat"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A griffin joins an eagle's head and wings to a lion's body, guarding gold in legend.",
+      "id" : "mythology-easy-48",
+      "points" : 100,
+      "prompt" : "What kind of creature is a griffin?"
+    },
+    {
+      "answers" : [
+        "Geology",
+        "Astronomy",
+        "Ecology",
+        "Biology"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Biology is the study of living things, from single cells to whole ecosystems.",
+      "id" : "science-easy-49",
+      "points" : 100,
+      "prompt" : "What is the study of living things called?"
+    },
+    {
+      "answers" : [
+        "A volume",
+        "A cycle",
+        "A programming block",
+        "A season"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A season is a group of episodes released together under one production run.",
+      "id" : "tv-easy-42",
+      "points" : 100,
+      "prompt" : "What is a group of episodes released together usually called?"
+    },
+    {
+      "answers" : [
+        "25 feet",
+        "22 feet",
+        "23 feet 9 inches",
+        "21 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It shortens to 22 feet in the corners, which is why corner threes are prized.",
+      "id" : "basketball-medium-2",
+      "points" : 150,
+      "prompt" : "How far is the NBA three-point line at the top of the arc?"
+    },
+    {
+      "answers" : [
+        "Daniel Craig",
+        "Sean Connery",
+        "Roger Moore",
+        "Pierce Brosnan"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Moore appeared in seven official Eon Productions films.",
+      "id" : "movies-medium-8",
+      "points" : 150,
+      "prompt" : "Which actor has played James Bond in the most official films?"
+    },
+    {
+      "answers" : [
+        "The Carthaginian Empire",
+        "The Byzantine Empire",
+        "The Holy Roman Empire",
+        "The Persian Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It survived until the Ottoman conquest of Constantinople in 1453.",
+      "id" : "history-medium-7",
+      "points" : 150,
+      "prompt" : "Which empire was centered on Constantinople after Rome's western collapse?"
+    },
+    {
+      "answers" : [
+        "Ecuador",
+        "Brunei",
+        "Dominican Republic",
+        "Uzbekistan"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Brunei's Istana Nurul Iman is one of the world's largest residential palaces.",
+      "flag" : "flag-bn",
+      "id" : "flags-medium-bn",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "An apse",
+        "A transept",
+        "A cloister",
+        "A narthex"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "An apse commonly terminates the sanctuary end of a church and may contain the altar.",
+      "id" : "art-hard-29",
+      "points" : 250,
+      "prompt" : "What is the projecting semicircular or polygonal end of a church called?"
+    },
+    {
+      "answers" : [
+        "A delta",
+        "An isthmus",
+        "A peninsula",
+        "A cape"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Isthmus of Panama is the best-known example.",
+      "id" : "geography-hard-21",
+      "points" : 250,
+      "prompt" : "What is the term for a narrow strip of land connecting two larger landmasses?"
+    },
+    {
+      "answers" : [
+        "A solo vocal composition accompanied by a plucked lute",
+        "An orchestral overture",
+        "A polyphonic choral composition, often sacred",
+        "A traditional dance melody passed between members of a community"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The form was central to Renaissance sacred music.",
+      "id" : "music-hard-26",
+      "points" : 250,
+      "prompt" : "What is a 'motet'?"
+    }
+  ]
+}

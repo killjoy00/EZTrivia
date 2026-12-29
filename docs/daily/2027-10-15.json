@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-15",
+  "day" : 652,
+  "fingerprint" : "13528187510201418820",
+  "number" : 653,
+  "questions" : [
+    {
+      "answers" : [
+        "Morocco",
+        "Saudi Arabia",
+        "Pakistan",
+        "Thailand"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Morocco contains both Atlantic and Mediterranean coasts as well as part of the Sahara.",
+      "flag" : "flag-ma",
+      "id" : "flags-easy-ma",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Iris",
+        "Hera",
+        "Selene",
+        "Athena"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Athena was the goddess of wisdom and strategy, and the city of Athens honored her.",
+      "id" : "mythology-easy-10",
+      "points" : 100,
+      "prompt" : "Which Greek goddess is associated with wisdom?"
+    },
+    {
+      "answers" : [
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "Joseph Stalin",
+        "Nikita Khrushchev"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Stalin held power from the late 1920s until his death in 1953.",
+      "id" : "history-easy-8",
+      "points" : 100,
+      "prompt" : "Who led the Soviet Union during most of the Second World War?"
+    },
+    {
+      "answers" : [
+        "Work memories from personal memories",
+        "Facts from emotions",
+        "Childhood memories from adult memories",
+        "Dreams from waking memories"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The procedure creates separate consciousnesses for an employee's work and outside lives.",
+      "id" : "tv-medium-25",
+      "points" : 150,
+      "prompt" : "What does the procedure in Severance separate?"
+    },
+    {
+      "answers" : [
+        "Gregor",
+        "Karl",
+        "Franz",
+        "Josef"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Josef K. is arrested and prosecuted by an inaccessible authority without learning a clear charge.",
+      "id" : "literature-medium-20",
+      "points" : 150,
+      "prompt" : "What is the first name of the accused protagonist in Kafka's The Trial?"
+    },
+    {
+      "answers" : [
+        "Ground sesame seeds",
+        "Crushed olives",
+        "Roasted almonds",
+        "Ground chickpeas"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Tahini adds a rich sesame flavor to hummus, sauces, and sweets.",
+      "id" : "food-medium-35",
+      "points" : 150,
+      "prompt" : "What is tahini made from?"
+    },
+    {
+      "answers" : [
+        "Play very quickly",
+        "Play very loudly",
+        "Play very softly",
+        "Play very slowly"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "A ticket surcharge",
+        "A municipal tax charged on revenue earned at a professional arena",
+        "A penalty paid by teams whose payroll exceeds a threshold",
+        "A fine for technical fouls"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The tax is designed to discourage the wealthiest teams from outspending the rest of the league.",
+      "id" : "basketball-hard-25",
+      "points" : 250,
+      "prompt" : "What is the NBA's 'luxury tax'?"
+    },
+    {
+      "answers" : [
+        "Its original lighting design",
+        "Its chemical pigment recipe",
+        "Its frame's decorative pattern",
+        "Its history of ownership"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Provenance traces ownership and custody and can help establish authenticity and legal title.",
+      "id" : "art-hard-27",
+      "points" : 250,
+      "prompt" : "What does an artwork's provenance document?"
+    },
+    {
+      "answers" : [
+        "Angola",
+        "Zambia",
+        "Namibia",
+        "Botswana"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Instead of reaching the sea, its water spreads into wetlands in the Kalahari Basin.",
+      "id" : "geography-hard-36",
+      "points" : 250,
+      "prompt" : "The Okavango forms a vast inland delta in which country?"
+    }
+  ]
+}

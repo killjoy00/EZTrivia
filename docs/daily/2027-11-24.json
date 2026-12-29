@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-24",
+  "day" : 692,
+  "fingerprint" : "16086457472183133752",
+  "number" : 693,
+  "questions" : [
+    {
+      "answers" : [
+        "Argentina and Chile",
+        "Russia and China",
+        "United States and Mexico",
+        "Canada and United States"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Canada-United States border runs about 5,525 miles including Alaska.",
+      "id" : "geography-easy-25",
+      "points" : 100,
+      "prompt" : "Which two countries share the longest international border?"
+    },
+    {
+      "answers" : [
+        "Thailand",
+        "Chile",
+        "Jamaica",
+        "Japan"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Japan introduced the world's first high-speed bullet-train line in 1964.",
+      "flag" : "flag-jp",
+      "id" : "flags-easy-jp",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Avocado",
+        "Broccoli",
+        "Courgette",
+        "Pea"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Lime, onion, and coriander are common additions.",
+      "id" : "food-easy-2",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in guacamole?"
+    },
+    {
+      "answers" : [
+        "Ivory",
+        "Keratin",
+        "Cartilage",
+        "Bone"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Keratin is also the main structural protein in human hair and fingernails.",
+      "id" : "animals-medium-34",
+      "points" : 150,
+      "prompt" : "What material makes up most of a rhinoceros horn?"
+    },
+    {
+      "answers" : [
+        "Capcom",
+        "Bandai Namco",
+        "Sega",
+        "Konami"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sega created Sonic in 1991 to give the Genesis a mascot to rival Mario.",
+      "id" : "videoGames-medium-41",
+      "points" : 150,
+      "prompt" : "Which company created the Sonic the Hedgehog series?"
+    },
+    {
+      "answers" : [
+        "Defending fixed areas regardless of movement",
+        "Keeping every player behind the ball",
+        "Assigning a defender to track a particular opponent",
+        "Marking the field before kickoff"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The marker follows the opponent's movement rather than guarding only a zone.",
+      "id" : "soccer-medium-39",
+      "points" : 150,
+      "prompt" : "What is man-marking?"
+    },
+    {
+      "answers" : [
+        "Three quarter-note beats per bar",
+        "A tempo of 34",
+        "Three bars per phrase",
+        "Four beats in three bars"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "3/4 is the waltz meter.",
+      "id" : "music-medium-6",
+      "points" : 150,
+      "prompt" : "What does a time signature of 3/4 indicate?"
+    },
+    {
+      "answers" : [
+        "The first stride a player takes after a teammate starts a fast break",
+        "The step that causes a shooter to cross the free-throw line early",
+        "The step taken as a player collects the ball to end the dribble",
+        "The lateral movement a defender uses to stay in front of a dribbler"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The gather is not counted as one of the two steps a player may take.",
+      "id" : "basketball-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'the gather step'?"
+    },
+    {
+      "answers" : [
+        "X-ray",
+        "Beta",
+        "Alpha",
+        "Gamma"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Beta needs thin metal and gamma needs dense shielding such as lead.",
+      "id" : "science-hard-15",
+      "points" : 250,
+      "prompt" : "Which type of radiation is stopped by a sheet of paper?"
+    },
+    {
+      "answers" : [
+        "Sugriva",
+        "Vibhishana",
+        "Hanuman",
+        "Jatayu"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hanuman is the monkey deity whose devotion to Rama drives much of the Ramayana.",
+      "id" : "mythology-hard-26",
+      "points" : 250,
+      "prompt" : "Which Hindu figure is the devoted monkey ally of Rama?"
+    }
+  ]
+}

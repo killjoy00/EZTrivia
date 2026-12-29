@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-02",
+  "day" : 397,
+  "fingerprint" : "2649109923506159934",
+  "number" : 398,
+  "questions" : [
+    {
+      "answers" : [
+        "A white whale",
+        "A giant squid",
+        "A great shark",
+        "A sea serpent"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Captain Ahab obsessively pursues the white sperm whale called Moby Dick.",
+      "id" : "literature-easy-8",
+      "points" : 100,
+      "prompt" : "What kind of animal is pursued in Moby-Dick?"
+    },
+    {
+      "answers" : [
+        "Artemis",
+        "Persephone",
+        "Aphrodite",
+        "Hera"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Aphrodite rose from the sea foam near Cyprus and became the Greek goddess of love.",
+      "id" : "mythology-easy-41",
+      "points" : 100,
+      "prompt" : "Which Greek goddess of love was born from the sea foam?"
+    },
+    {
+      "answers" : [
+        "Philippines",
+        "Mayotte",
+        "Spain",
+        "Kenya"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The modern novel is often traced to Miguel de Cervantes's Don Quixote.",
+      "flag" : "flag-es",
+      "id" : "flags-easy-es",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The electronic device that counts down the time allowed for a possession",
+        "A defender knocking an opponent's shot away before it reaches the rim",
+        "A defensive scheme",
+        "A legal block to free a teammate"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The screener must be stationary or the referee will call an illegal screen.",
+      "id" : "basketball-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'screen'?"
+    },
+    {
+      "answers" : [
+        "Pico de Orizaba",
+        "Mount Logan",
+        "Mount Whitney",
+        "Denali"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Denali in Alaska rises higher than any other peak in North America.",
+      "id" : "geography-medium-50",
+      "points" : 150,
+      "prompt" : "What is the highest mountain in North America?"
+    },
+    {
+      "answers" : [
+        "Take every throw-in",
+        "Stay permanently beside the opposing goalkeeper",
+        "Protect the defense and link possession from deep",
+        "Play only on the touchline"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Holding midfielders screen central spaces, recover loose balls, and offer a safe passing option.",
+      "id" : "soccer-medium-37",
+      "points" : 150,
+      "prompt" : "What is the main role of a holding midfielder?"
+    },
+    {
+      "answers" : [
+        "The chimpanzee",
+        "The koala",
+        "The orangutan",
+        "The gorilla"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Koalas independently evolved fingertip ridges that can look remarkably similar to human fingerprints.",
+      "id" : "animals-medium-18",
+      "points" : 150,
+      "prompt" : "Which animal has fingerprints that closely resemble human fingerprints?"
+    },
+    {
+      "answers" : [
+        "Yuji Horii",
+        "Hironobu Sakaguchi",
+        "Tetsuya Nomura",
+        "Yoshinori Kitase"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Hironobu Sakaguchi created Final Fantasy, naming it for what he expected to be his last game.",
+      "id" : "videoGames-hard-16",
+      "points" : 250,
+      "prompt" : "Who created the original Final Fantasy?"
+    },
+    {
+      "answers" : [
+        "Universal suffrage",
+        "Free trade",
+        "Trial by jury",
+        "State sovereignty"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Westphalia is often portrayed as a milestone in state sovereignty, although historians dispute the simplified idea that it created the modern state system by itself.",
+      "id" : "history-hard-7",
+      "points" : 250,
+      "prompt" : "The Peace of Westphalia in 1648 is often cited as the origin of what concept?"
+    },
+    {
+      "answers" : [
+        "Compresses forms projecting into depth",
+        "Repeats a motif at equal intervals",
+        "Makes distant colors more saturated",
+        "Joins two views at a central seam"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Foreshortening alters proportions so a form extending toward or away from the viewer appears convincing.",
+      "id" : "art-hard-22",
+      "points" : 250,
+      "prompt" : "What does foreshortening do?"
+    }
+  ]
+}

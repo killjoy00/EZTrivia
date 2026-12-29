@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-04",
+  "day" : 672,
+  "fingerprint" : "3107388356075386436",
+  "number" : 673,
+  "questions" : [
+    {
+      "answers" : [
+        "The end of a quarter",
+        "A timeout",
+        "A penalty",
+        "A touchdown"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The yellow flag marks a foul; the official then announces the penalty and its yardage.",
+      "id" : "football-easy-24",
+      "points" : 100,
+      "prompt" : "What does an official throwing a yellow flag indicate?"
+    },
+    {
+      "answers" : [
+        "Bedrock",
+        "Jellystone",
+        "Duckburg",
+        "Orbit City"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Fred and Wilma Flintstone live in Bedrock with their neighbors, the Rubbles.",
+      "id" : "tv-easy-12",
+      "points" : 100,
+      "prompt" : "What is the name of the prehistoric town in The Flintstones?"
+    },
+    {
+      "answers" : [
+        "Take unlimited steps",
+        "Stand outside the court",
+        "Begin a second dribble",
+        "Turn to pass or shoot"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The player may rotate around the pivot foot without committing a traveling violation.",
+      "id" : "basketball-easy-35",
+      "points" : 100,
+      "prompt" : "What may a player do while keeping one pivot foot planted?"
+    },
+    {
+      "answers" : [
+        "Rhea",
+        "Hera",
+        "Leto",
+        "Maia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Hera was the wife of Zeus and the goddess of marriage in Greek myth.",
+      "id" : "mythology-medium-6",
+      "points" : 150,
+      "prompt" : "Who is the wife of Zeus in Greek mythology?"
+    },
+    {
+      "answers" : [
+        "Exposing food to cool wood smoke over a period of several hours",
+        "Sealing food and cooking it in precisely controlled water",
+        "Cooking over an open flame",
+        "Steaming in bamboo"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The French term means 'under vacuum'.",
+      "id" : "food-medium-25",
+      "points" : 150,
+      "prompt" : "What is 'sous vide' cooking?"
+    },
+    {
+      "answers" : [
+        "Lebanon",
+        "Turkmenistan",
+        "Lithuania",
+        "Yemen"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Lebanon's cedar trees have been celebrated since ancient times.",
+      "flag" : "flag-lb",
+      "id" : "flags-medium-lb",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Daggerfall",
+        "Morrowind",
+        "The Elder Scrolls V",
+        "Oblivion"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Elder Scrolls V is subtitled Skyrim and is set in that northern province.",
+      "id" : "videoGames-medium-3",
+      "points" : 150,
+      "prompt" : "Which Bethesda game is set in the province of Skyrim?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "France",
+        "China",
+        "Russia"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "France's overseas departments and territories spread it across a dozen zones.",
+      "id" : "geography-hard-3",
+      "points" : 250,
+      "prompt" : "Which country has the most time zones including its territories?"
+    },
+    {
+      "answers" : [
+        "The harpsichord",
+        "The pianoforte",
+        "The clavichord",
+        "The organ"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It was named for its ability to vary volume with touch, unlike the harpsichord.",
+      "id" : "music-hard-16",
+      "points" : 250,
+      "prompt" : "Which instrument's name means 'soft-loud' in Italian?"
+    },
+    {
+      "answers" : [
+        "Naming something through a related concept",
+        "Repeating an opening consonant",
+        "Replacing a whole with one of its parts",
+        "Comparing two things with like or as"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Metonymy substitutes an associated term, as 'the crown' can stand for monarchical authority.",
+      "id" : "literature-hard-26",
+      "points" : 250,
+      "prompt" : "What is metonymy?"
+    }
+  ]
+}

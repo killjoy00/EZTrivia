@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-20",
+  "day" : 565,
+  "fingerprint" : "9168293135999771475",
+  "number" : 566,
+  "questions" : [
+    {
+      "answers" : [
+        "Close Encounters",
+        "Explorers",
+        "E.T.",
+        "Flight of the Navigator"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "E.T. follows a boy hiding a stranded alien from adults while helping him phone home.",
+      "id" : "movies-easy-45",
+      "points" : 100,
+      "prompt" : "Which film features a boy hiding a stranded alien from adults?"
+    },
+    {
+      "answers" : [
+        "Rome",
+        "Greece",
+        "Egypt",
+        "Persia"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The ancient games were held at Olympia in honor of Zeus.",
+      "id" : "history-easy-31",
+      "points" : 100,
+      "prompt" : "In which ancient civilization did the Olympic Games begin?"
+    },
+    {
+      "answers" : [
+        "Japan",
+        "China",
+        "Thailand",
+        "South Korea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The name reflects Japan's position east of the Asian mainland.",
+      "id" : "geography-easy-23",
+      "points" : 100,
+      "prompt" : "Which country is known as the Land of the Rising Sun?"
+    },
+    {
+      "answers" : [
+        "Offside",
+        "Holding",
+        "Tripping",
+        "Clipping"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "Emily Dickinson",
+        "Marianne Moore",
+        "Christina Rossetti",
+        "Elizabeth Barrett Browning"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Emily Dickinson left bundles of hand-sewn poems that her sister discovered and published posthumously.",
+      "id" : "literature-medium-49",
+      "points" : 150,
+      "prompt" : "Which poet left nearly 1,800 short poems found mostly after her death?"
+    },
+    {
+      "answers" : [
+        "Terry Jones",
+        "Terry Gilliam",
+        "Michael Palin",
+        "Eric Idle"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gilliam, born in Minnesota, made the troupe's cut-out animations before becoming a film director.",
+      "id" : "tv-medium-31",
+      "points" : 150,
+      "prompt" : "Which member of Monty Python was American-born?"
+    },
+    {
+      "answers" : [
+        "A free-throw shooter delaying too long before attempting the shot",
+        "Holding the ball too long",
+        "An offensive player standing in the lane too long",
+        "Taking too long to inbound"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The rule keeps big men from camping directly under the basket.",
+      "id" : "basketball-medium-5",
+      "points" : 150,
+      "prompt" : "What is the three-second violation?"
+    },
+    {
+      "answers" : [
+        "Mauritius",
+        "Chad",
+        "Tonga",
+        "Saint Pierre and Miquelon"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "This is a widely used unofficial local flag; the official flag of Saint Pierre and Miquelon is the French tricolour. Saint Pierre and Miquelon sits just south of Newfoundland and retains a distinctly French culture.",
+      "flag" : "flag-pm",
+      "id" : "flags-hard-pm",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Daniel Rosenfeld",
+        "Carl Manneh",
+        "Markus Persson",
+        "Jens Bergensten"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Markus Persson created Minecraft before Mojang was sold to Microsoft.",
+      "id" : "videoGames-hard-21",
+      "points" : 250,
+      "prompt" : "Who originally created Minecraft?"
+    },
+    {
+      "answers" : [
+        "A wide player whose primary duty is tracking the opposing full-back",
+        "A wide player on the opposite side to their stronger foot",
+        "A full-back who moves into central midfield whenever their team has possession",
+        "A striker who withdraws into the space between the opposing lines"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Cutting inside onto the stronger foot creates shooting angles rather than crossing angles.",
+      "id" : "soccer-hard-21",
+      "points" : 250,
+      "prompt" : "What is an 'inverted winger'?"
+    }
+  ]
+}

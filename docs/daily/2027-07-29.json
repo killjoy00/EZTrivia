@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-29",
+  "day" : 574,
+  "fingerprint" : "13978935816838306229",
+  "number" : 575,
+  "questions" : [
+    {
+      "answers" : [
+        "Atari",
+        "Taito",
+        "Konami",
+        "Namco"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Namco released Pac-Man in Japan in 1980, and it became the best-known arcade game.",
+      "id" : "videoGames-easy-46",
+      "points" : 100,
+      "prompt" : "Which company released the Pac-Man arcade game?"
+    },
+    {
+      "answers" : [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The three-point line rewards longer attempts and has reshaped modern offenses.",
+      "id" : "basketball-easy-4",
+      "points" : 100,
+      "prompt" : "How many points is a shot from beyond the arc worth?"
+    },
+    {
+      "answers" : [
+        "The horse",
+        "The parrot",
+        "The dog",
+        "The cat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Dogs were domesticated at least fifteen thousand years ago and are widely considered the earliest domesticated animal species.",
+      "id" : "animals-easy-4",
+      "points" : 100,
+      "prompt" : "Which animal is known as man's best friend?"
+    },
+    {
+      "answers" : [
+        "The celesta",
+        "The chamber organ",
+        "The harpsichord",
+        "The clavichord"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A harpsichord plucks its strings with quills, so it cannot vary volume the way a piano does.",
+      "id" : "music-medium-47",
+      "points" : 150,
+      "prompt" : "Which keyboard instrument plucks its strings with quills?"
+    },
+    {
+      "answers" : [
+        "Eos",
+        "Hebe",
+        "Iris",
+        "Selene"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Iris carried messages along the rainbow between Olympus and the mortal world below.",
+      "id" : "mythology-medium-48",
+      "points" : 150,
+      "prompt" : "Which Greek goddess carried messages along the rainbow?"
+    },
+    {
+      "answers" : [
+        "It is made without careless, reckless, or excessive force",
+        "The tackler touches the ball first",
+        "It comes only from the front",
+        "The challenge is performed as a slide with one leg extended"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Touching the ball first does not excuse a challenge made carelessly, recklessly, or with excessive force.",
+      "id" : "soccer-medium-17",
+      "points" : 150,
+      "prompt" : "What makes a tackle legal under the Laws of the Game?"
+    },
+    {
+      "answers" : [
+        "Romanesque",
+        "De Stijl",
+        "Minimalism",
+        "Baroque"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Baroque art and architecture often use drama, movement, and rich surfaces to engage viewers.",
+      "id" : "art-medium-5",
+      "points" : 150,
+      "prompt" : "Which style is known for theatrical movement, strong contrasts, and elaborate decoration?"
+    },
+    {
+      "answers" : [
+        "Dr. Lewis Zimmerman",
+        "Dr. Noonien Soong",
+        "Dr. Richard Daystrom",
+        "Dr. Zefram Cochrane"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Soong also created related androids including Lore and B-4.",
+      "id" : "tv-hard-39",
+      "points" : 250,
+      "prompt" : "Who created the android Data in Star Trek: The Next Generation?"
+    },
+    {
+      "answers" : [
+        "Seniority",
+        "Coach's designation only",
+        "Jersey number and position on the line",
+        "Height"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Numbering rules and whether a player is on the end of the line or in the backfield decide eligibility.",
+      "id" : "football-hard-30",
+      "points" : 250,
+      "prompt" : "What is an 'eligible receiver' determined by?"
+    },
+    {
+      "answers" : [
+        "Equatorial Guinea",
+        "Mauritania",
+        "Saint Vincent and the Grenadines",
+        "Democratic Republic of the Congo"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Mauritania's iron-ore railway operates some of the world's longest freight trains.",
+      "flag" : "flag-mr",
+      "id" : "flags-hard-mr",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

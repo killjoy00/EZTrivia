@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-21",
+  "day" : 416,
+  "fingerprint" : "9925865394755900692",
+  "number" : 417,
+  "questions" : [
+    {
+      "answers" : [
+        "A bookcase",
+        "A writing desk",
+        "A wardrobe",
+        "A mirror"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Lucy Pevensie enters Narnia through a wardrobe in the professor's country house.",
+      "id" : "literature-easy-14",
+      "points" : 100,
+      "prompt" : "What piece of furniture leads into Narnia in The Lion, the Witch and the Wardrobe?"
+    },
+    {
+      "answers" : [
+        "The Phantom Menace",
+        "Return of the Jedi",
+        "The Empire Strikes Back",
+        "A New Hope"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Three",
+        "None",
+        "Two"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Bactrian camels have two humps.",
+      "id" : "animals-easy-7",
+      "points" : 100,
+      "prompt" : "How many humps does a dromedary camel have?"
+    },
+    {
+      "answers" : [
+        "Cuphead",
+        "Rayman",
+        "Hollow Knight",
+        "Gris"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Cuphead imitates 1930s rubber-hose animation, drawn and inked by hand.",
+      "id" : "videoGames-medium-12",
+      "points" : 150,
+      "prompt" : "Which hand-drawn game imitates 1930s cartoons?"
+    },
+    {
+      "answers" : [
+        "A substitution at the scorer's table",
+        "A shot motion without releasing",
+        "A deliberate missed free throw",
+        "A pass behind the back"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A pump fake is a shooting motion without releasing, meant to lift the defender.",
+      "id" : "basketball-medium-43",
+      "points" : 150,
+      "prompt" : "What is a pump fake?"
+    },
+    {
+      "answers" : [
+        "Mass",
+        "Brightness",
+        "Distance",
+        "Time"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It is the distance light travels in one year, about 9.5 trillion kilometers.",
+      "id" : "science-medium-16",
+      "points" : 150,
+      "prompt" : "What is a light year a measure of?"
+    },
+    {
+      "answers" : [
+        "A thin chrome plating",
+        "A layer of salt",
+        "A baked-on oil layer",
+        "A protective wax coating"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Repeated heating bakes thin oil films into a hard nonstick layer bonded to the iron.",
+      "id" : "food-medium-49",
+      "points" : 150,
+      "prompt" : "What does seasoning a cast-iron pan build up?"
+    },
+    {
+      "answers" : [
+        "The tonal color that distinguishes instruments",
+        "The frequency heard as the relative highness or lowness of a note",
+        "The amplitude heard as the relative strength or softness of a sound",
+        "The arrangement of durations and accents within the flow of musical time"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is why a violin and a trumpet playing the same note sound different.",
+      "id" : "music-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'timbre'?"
+    },
+    {
+      "answers" : [
+        "Henry II",
+        "Alfred the Great",
+        "Edward I",
+        "William the Conqueror"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The 1086 survey recorded landholdings and taxable resources across England.",
+      "id" : "history-hard-11",
+      "points" : 250,
+      "prompt" : "The Domesday Book was compiled under which English king?"
+    },
+    {
+      "answers" : [
+        "Stone",
+        "Living wood",
+        "Bronze",
+        "Ice"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Talos was a bronze automaton that circled Crete and hurled rocks at approaching ships.",
+      "id" : "mythology-hard-19",
+      "points" : 250,
+      "prompt" : "What was Talos, the guardian of Crete, made from?"
+    }
+  ]
+}

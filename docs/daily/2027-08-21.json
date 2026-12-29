@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-21",
+  "day" : 597,
+  "fingerprint" : "10362522172504474759",
+  "number" : 598,
+  "questions" : [
+    {
+      "answers" : [
+        "Back to the Future",
+        "Star Wars",
+        "The Terminator",
+        "Indiana Jones"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Doc Brown chose the DeLorean partly for its stainless steel body.",
+      "id" : "movies-easy-4",
+      "points" : 100,
+      "prompt" : "Which film series features a DeLorean converted into a time machine?"
+    },
+    {
+      "answers" : [
+        "United States and Mexico",
+        "Canada and United States",
+        "Argentina and Chile",
+        "Russia and China"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Canada-United States border runs about 5,525 miles including Alaska.",
+      "id" : "geography-easy-25",
+      "points" : 100,
+      "prompt" : "Which two countries share the longest international border?"
+    },
+    {
+      "answers" : [
+        "Dessert",
+        "Main",
+        "Soup",
+        "Starter"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "In some traditions cheese is served after dessert or in its place.",
+      "id" : "food-easy-30",
+      "points" : 100,
+      "prompt" : "Which meal course is usually served last?"
+    },
+    {
+      "answers" : [
+        "Take every throw-in",
+        "Play only on the touchline",
+        "Protect the defense and link possession from deep",
+        "Stay permanently beside the opposing goalkeeper"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Holding midfielders screen central spaces, recover loose balls, and offer a safe passing option.",
+      "id" : "soccer-medium-37",
+      "points" : 150,
+      "prompt" : "What is the main role of a holding midfielder?"
+    },
+    {
+      "answers" : [
+        "A boarding school",
+        "A wartime city",
+        "A deserted island",
+        "A desert outpost"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Schoolboys stranded on a deserted island build a society that slides quickly into fear and violence.",
+      "id" : "literature-medium-45",
+      "points" : 150,
+      "prompt" : "Where are the boys stranded in Lord of the Flies?"
+    },
+    {
+      "answers" : [
+        "Romanticism",
+        "Expressionism",
+        "Minimalism",
+        "Photorealism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Minimalism stripped away gesture and symbolism, leaving plain industrial forms arranged in clear repeating order.",
+      "id" : "art-medium-47",
+      "points" : 150,
+      "prompt" : "Which 1960s movement reduced artworks to simple repeated geometric units?"
+    },
+    {
+      "answers" : [
+        "A thin continuous film of adhesive mucus",
+        "Clusters of small muscular suction discs",
+        "Dense rows of curved microscopic claws",
+        "Millions of tiny toe hairs"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Branching toe hairs called setae create weak molecular attractions with the surface.",
+      "id" : "animals-medium-35",
+      "points" : 150,
+      "prompt" : "What microscopic structures help many geckos cling to smooth surfaces?"
+    },
+    {
+      "answers" : [
+        "It is made for syndication before any network run",
+        "Every station broadcasts it live within its market",
+        "It is distributed without local commercial breaks",
+        "It is a network rerun sold only to local stations"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "First-run syndicated shows are offered directly to stations or outlets without an earlier network run.",
+      "id" : "tv-hard-13",
+      "points" : 250,
+      "prompt" : "What distinguishes first-run syndication from off-network syndication?"
+    },
+    {
+      "answers" : [
+        "An insulated cable designed to transmit an extremely high voltage safely",
+        "A material that blocks magnetic fields while retaining ordinary resistance",
+        "A material with zero electrical resistance below a critical temperature",
+        "A very fast semiconductor"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Superconductors also expel magnetic fields through the Meissner–Ochsenfeld effect, commonly shortened to the Meissner effect.",
+      "id" : "science-hard-4",
+      "points" : 250,
+      "prompt" : "What is a superconductor?"
+    },
+    {
+      "answers" : [
+        "The beats of a drum pattern",
+        "Successive notes of a melodic line",
+        "Identical chords in unison",
+        "Only the bass rhythm"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The changing tone colors become part of how the melody is perceived.",
+      "id" : "music-hard-32",
+      "points" : 250,
+      "prompt" : "What does Klangfarbenmelodie distribute among instruments?"
+    }
+  ]
+}

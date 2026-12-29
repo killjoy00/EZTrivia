@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-10",
+  "day" : 525,
+  "fingerprint" : "10175333148497348188",
+  "number" : 526,
+  "questions" : [
+    {
+      "answers" : [
+        "The paint",
+        "The pocket",
+        "The crease",
+        "The red zone"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Red-zone efficiency measures how often a team turns those trips into touchdowns.",
+      "id" : "football-easy-27",
+      "points" : 100,
+      "prompt" : "What is the area inside the opponent's 20-yard line commonly called?"
+    },
+    {
+      "answers" : [
+        "A pack",
+        "A herd",
+        "A school",
+        "A pride"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A tightly coordinated school is different from a looser shoal.",
+      "id" : "animals-easy-24",
+      "points" : 100,
+      "prompt" : "What is a group of fish called?"
+    },
+    {
+      "answers" : [
+        "Hiroshima and Nagasaki",
+        "Tokyo and Osaka",
+        "Sapporo and Sendai",
+        "Kyoto and Kobe"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The bombings took place on 6 and 9 August 1945.",
+      "id" : "history-easy-19",
+      "points" : 100,
+      "prompt" : "Which two cities were struck by atomic bombs in 1945?"
+    },
+    {
+      "answers" : [
+        "Nostromo",
+        "Rocinante",
+        "Serenity",
+        "Daedalus"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The crew renames the Martian ship Tachi after Don Quixote's horse.",
+      "id" : "tv-medium-20",
+      "points" : 150,
+      "prompt" : "What name does the crew give its salvaged warship in The Expanse?"
+    },
+    {
+      "answers" : [
+        "Sri Lanka",
+        "Bangladesh",
+        "Venezuela",
+        "Nepal"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bangladesh sits on the vast delta formed by the Ganges, Brahmaputra, and Meghna rivers.",
+      "flag" : "flag-bd",
+      "id" : "flags-medium-bd",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Limiting charge calls",
+        "Setting inbound positions",
+        "Measuring three-point distance",
+        "Marking the jump circle"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The restricted area limits where a defender can legally draw a charge near the rim.",
+      "id" : "basketball-medium-42",
+      "points" : 150,
+      "prompt" : "What is the restricted area under the basket for?"
+    },
+    {
+      "answers" : [
+        "Tree nuts",
+        "Stone fruits",
+        "Cereal grains",
+        "Legumes"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Peanuts grow in pods and are relatives of beans and peas, despite their culinary treatment as nuts.",
+      "id" : "food-medium-40",
+      "points" : 150,
+      "prompt" : "Botanically, which group does the peanut belong to?"
+    },
+    {
+      "answers" : [
+        "An extreme volume marking requiring the full orchestra to play at maximum force",
+        "Its ambiguous harmony pointing toward modern tonality",
+        "A chord structure whose harmonies appear exclusively in improvised jazz",
+        "A traditional closing progression derived from regional folk music"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Wagner opened Tristan und Isolde with it in 1865.",
+      "id" : "music-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'the Tristan chord' significant for?"
+    },
+    {
+      "answers" : [
+        "The citric acid cycle",
+        "The Calvin cycle",
+        "The nitrogen cycle",
+        "The urea cycle"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The cycle is central to aerobic respiration; it occurs in mitochondria in eukaryotes and in the cytosol of prokaryotes.",
+      "id" : "science-hard-29",
+      "points" : 250,
+      "prompt" : "What is the Krebs cycle also known as?"
+    },
+    {
+      "answers" : [
+        "Michael Heizer",
+        "Richard Long",
+        "Robert Smithson",
+        "Walter De Maria"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Robert Smithson built Spiral Jetty from basalt and earth in Utah's Great Salt Lake.",
+      "id" : "art-hard-10",
+      "points" : 250,
+      "prompt" : "Who created the earthwork Spiral Jetty?"
+    }
+  ]
+}

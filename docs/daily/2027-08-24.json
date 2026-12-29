@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-24",
+  "day" : 600,
+  "fingerprint" : "6136980403528457344",
+  "number" : 601,
+  "questions" : [
+    {
+      "answers" : [
+        "The head or neck",
+        "The foot or ankle",
+        "The chest or back",
+        "The hand or arm"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Laws of the Game define the relevant area as the hand or arm, with the arm's upper boundary at the bottom of the armpit.",
+      "id" : "soccer-easy-12",
+      "points" : 100,
+      "prompt" : "Which body area can cause a handball offense when an outfield player handles the ball unlawfully?"
+    },
+    {
+      "answers" : [
+        "Placekicker",
+        "Quarterback",
+        "Center",
+        "Safety"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback takes the snap and is the primary passer on almost every offense.",
+      "id" : "football-easy-5",
+      "points" : 100,
+      "prompt" : "Which position usually throws the ball?"
+    },
+    {
+      "answers" : [
+        "Monsters University",
+        "Coco",
+        "Ratatouille",
+        "Bolt"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Ratatouille follows Remy, a rat with a refined palate, cooking in a Paris restaurant.",
+      "id" : "movies-easy-47",
+      "points" : 100,
+      "prompt" : "Which Pixar film features a rat who wants to cook?"
+    },
+    {
+      "answers" : [
+        "Smoke from hardwood",
+        "Acid from citrus juice",
+        "Pressure from a weight",
+        "Dry heat from a pan"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Citrus acid denatures surface proteins, changing their texture, but it does not reliably eliminate every food-safety hazard.",
+      "id" : "food-medium-32",
+      "points" : 150,
+      "prompt" : "What changes raw fish in a typical ceviche?"
+    },
+    {
+      "answers" : [
+        "Intercepting a pass thrown by an opponent before it reaches its target",
+        "Recovering a missed shot by one's own team",
+        "Controlling the ball after the referee tosses the opening jump ball",
+        "Deflecting an opponent's shot out of bounds before it reaches the rim"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "An offensive rebound extends the possession and often creates a close second-chance attempt.",
+      "id" : "basketball-medium-31",
+      "points" : 150,
+      "prompt" : "What is an offensive rebound?"
+    },
+    {
+      "answers" : [
+        "Thief",
+        "Dishonored",
+        "Hitman",
+        "Assassin's Creed"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Assassin's Creed sends players through historical cities as members of an assassin order.",
+      "id" : "videoGames-medium-4",
+      "points" : 150,
+      "prompt" : "Which series follows assassins through historical settings?"
+    },
+    {
+      "answers" : [
+        "CNN",
+        "CNBC",
+        "MSNBC",
+        "C-SPAN"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "CNN began broadcasting in June 1980 with a schedule devoted to news around the clock.",
+      "id" : "tv-medium-34",
+      "points" : 150,
+      "prompt" : "Which cable news channel launched in 1980 with a 24-hour news format?"
+    },
+    {
+      "answers" : [
+        "Franz Kline",
+        "Clyfford Still",
+        "Jackson Pollock",
+        "Willem de Kooning"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Jackson Pollock layered poured and dripped paint across the large fiberboard surface.",
+      "id" : "art-hard-9",
+      "points" : 250,
+      "prompt" : "Which artist painted Number 5, 1948?"
+    },
+    {
+      "answers" : [
+        "Edward I",
+        "Alfred the Great",
+        "Henry II",
+        "William the Conqueror"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The 1086 survey recorded landholdings and taxable resources across England.",
+      "id" : "history-hard-11",
+      "points" : 250,
+      "prompt" : "The Domesday Book was compiled under which English king?"
+    },
+    {
+      "answers" : [
+        "Replacing short summer fur with a thicker insulating winter coat",
+        "Migration to breeding grounds",
+        "Dormancy during hot or dry conditions",
+        "Entering a brief daily period of reduced metabolism after sunset"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Aestivation reduces metabolism and water loss when heat or drought makes activity dangerous.",
+      "id" : "animals-hard-38",
+      "points" : 250,
+      "prompt" : "What is aestivation?"
+    }
+  ]
+}

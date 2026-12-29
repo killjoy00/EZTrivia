@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-28",
+  "day" : 512,
+  "fingerprint" : "4921592935424845763",
+  "number" : 513,
+  "questions" : [
+    {
+      "answers" : [
+        "Dynamics",
+        "Tempo",
+        "Pitch",
+        "Timbre"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tempo is often marked in beats per minute.",
+      "id" : "music-easy-13",
+      "points" : 100,
+      "prompt" : "What is the term for how fast a piece of music is played?"
+    },
+    {
+      "answers" : [
+        "A colored card",
+        "A different shirt number",
+        "A whistle",
+        "An armband"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The captain wears an armband and serves as a team representative, but has no special authority under the Laws.",
+      "id" : "soccer-easy-32",
+      "points" : 100,
+      "prompt" : "What usually identifies a team's captain on the field?"
+    },
+    {
+      "answers" : [
+        "Jamaica",
+        "Norway",
+        "Indonesia",
+        "Thailand"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Reggae music developed in Jamaica in the late 1960s.",
+      "flag" : "flag-jm",
+      "id" : "flags-easy-jm",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "O negative",
+        "A positive",
+        "B negative",
+        "AB positive"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "O negative red cells lack the A, B, and RhD antigens that trigger common reactions.",
+      "id" : "science-medium-17",
+      "points" : 150,
+      "prompt" : "Which blood type is often called the universal donor for red cells?"
+    },
+    {
+      "answers" : [
+        "Underwater gliding",
+        "Hovering",
+        "Thermal burrowing",
+        "Dynamic soaring"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dynamic soaring extracts energy from differences in wind speed just above the ocean.",
+      "id" : "animals-medium-40",
+      "points" : 150,
+      "prompt" : "What technique lets albatrosses travel long distances while rarely flapping?"
+    },
+    {
+      "answers" : [
+        "Demeter",
+        "Hebe",
+        "Themis",
+        "Nike"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Demeter governed grain and the harvest, and her grief caused the barren winter.",
+      "id" : "mythology-medium-4",
+      "points" : 150,
+      "prompt" : "Which Greek goddess governs the harvest?"
+    },
+    {
+      "answers" : [
+        "Offside",
+        "Tripping",
+        "Clipping",
+        "Holding"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "Tiered ornamental niches",
+        "Walled palace gardens",
+        "Freestanding prayer towers",
+        "Painted ceramic floor tiles"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Muqarnas form intricate, tiered transitions in domes, vaults, portals, and cornices in Islamic architecture.",
+      "id" : "art-hard-34",
+      "points" : 250,
+      "prompt" : "What are muqarnas?"
+    },
+    {
+      "answers" : [
+        "A Mughal administrative system for assessing and collecting land revenue",
+        "A nineteenth-century Ottoman modernization program",
+        "A nineteenth-century Russian rural rebellion against serfdom and taxes",
+        "A Japanese isolation policy"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The reforms reorganized administration, law, taxation, education, and military service.",
+      "id" : "history-hard-37",
+      "points" : 250,
+      "prompt" : "What were the Tanzimat reforms?"
+    },
+    {
+      "answers" : [
+        "Anatole Litvak",
+        "Howard Hawks",
+        "Fred Zinnemann",
+        "Joseph L. Mankiewicz"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Joseph L. Mankiewicz received the guild's first annual directing award for A Letter to Three Wives.",
+      "id" : "movies-hard-15",
+      "points" : 250,
+      "prompt" : "Who received the first annual Directors Guild award for feature-film directing?"
+    }
+  ]
+}

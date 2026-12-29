@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-22",
+  "day" : 690,
+  "fingerprint" : "15103390726322697519",
+  "number" : 691,
+  "questions" : [
+    {
+      "answers" : [
+        "Oceanus",
+        "Atlas",
+        "Hyperion",
+        "Cronus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Atlas was condemned to hold up the sky, which is why map books bear his name.",
+      "id" : "mythology-easy-21",
+      "points" : 100,
+      "prompt" : "Which Titan is said to hold up the sky?"
+    },
+    {
+      "answers" : [
+        "Iceland",
+        "Ukraine",
+        "Australia",
+        "Italy"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Kyiv's Saint Sophia Cathedral dates to the eleventh century.",
+      "flag" : "flag-ua",
+      "id" : "flags-easy-ua",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "3DS",
+        "Wii",
+        "DS",
+        "GameCube"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Wii launched in 2006 and used a motion-sensing remote as its main controller.",
+      "id" : "videoGames-easy-39",
+      "points" : 100,
+      "prompt" : "Which console did Nintendo release with motion controls in 2006?"
+    },
+    {
+      "answers" : [
+        "Neill Blomkamp",
+        "George Miller",
+        "Baz Luhrmann",
+        "Peter Jackson"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Miller also co-created the original Mad Max film series in Australia.",
+      "id" : "movies-medium-37",
+      "points" : 150,
+      "prompt" : "Who directed Mad Max: Fury Road?"
+    },
+    {
+      "answers" : [
+        "Pressure defense applied across the whole floor",
+        "A shot from beyond half court",
+        "A formal media interview conducted with players immediately after a game",
+        "An offense using five shooters"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The defense contests ball movement immediately after the inbound instead of retreating to half court.",
+      "id" : "basketball-medium-33",
+      "points" : 150,
+      "prompt" : "What is a full-court press?"
+    },
+    {
+      "answers" : [
+        "Eulogy",
+        "Elegy",
+        "Anthology",
+        "Parody"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A parody copies another work's style closely enough to expose and mock its habits.",
+      "id" : "literature-medium-50",
+      "points" : 150,
+      "prompt" : "Which term describes a work that mocks another by imitating its style?"
+    },
+    {
+      "answers" : [
+        "Defenders, midfielders and forwards",
+        "Planned movements used by the team during corners and free kicks",
+        "Squad numbers",
+        "Substitution order"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The goalkeeper is assumed and never counted in the notation.",
+      "id" : "soccer-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'formation' such as 4-4-2 describing?"
+    },
+    {
+      "answers" : [
+        "Every station broadcasts it live within its market",
+        "It is a network rerun sold only to local stations",
+        "It is made for syndication before any network run",
+        "It is distributed without local commercial breaks"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "First-run syndicated shows are offered directly to stations or outlets without an earlier network run.",
+      "id" : "tv-hard-13",
+      "points" : 250,
+      "prompt" : "What distinguishes first-run syndication from off-network syndication?"
+    },
+    {
+      "answers" : [
+        "Christina of Sweden",
+        "Catherine the Great",
+        "Maria Theresa",
+        "Anne of Britain"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Emperor Charles VI sought European acceptance of his daughter's right to inherit the Habsburg lands.",
+      "id" : "history-hard-31",
+      "points" : 250,
+      "prompt" : "The Pragmatic Sanction of 1713 was intended to secure the succession of which ruler?"
+    },
+    {
+      "answers" : [
+        "Sugar crystallizing on the surface",
+        "Liquid separating from the solid network",
+        "Fat turning rancid",
+        "Air becoming trapped during whipping"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The network contracts and expels liquid, as when whey collects on yogurt.",
+      "id" : "food-hard-37",
+      "points" : 250,
+      "prompt" : "What is syneresis in a gel or cultured dairy product?"
+    }
+  ]
+}

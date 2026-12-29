@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-10",
+  "day" : 555,
+  "fingerprint" : "3746603249959843124",
+  "number" : 556,
+  "questions" : [
+    {
+      "answers" : [
+        "Red, green, and blue",
+        "Black, white, and gray",
+        "Orange, green, and violet",
+        "Red, yellow, and blue"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The traditional RYB model treats red, yellow, and blue as primary mixing colors.",
+      "id" : "art-easy-37",
+      "points" : 100,
+      "prompt" : "In traditional painting, which set contains the three primary colors?"
+    },
+    {
+      "answers" : [
+        "Excitebike",
+        "F-Zero",
+        "Wave Race",
+        "Mario Kart"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mario Kart is the racing series where drivers grab item boxes and fire shells.",
+      "id" : "videoGames-easy-24",
+      "points" : 100,
+      "prompt" : "Which Nintendo racing game features item boxes and shells?"
+    },
+    {
+      "answers" : [
+        "The side judge",
+        "The referee",
+        "The field marshal",
+        "The umpire"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The referee holds final authority and announces penalties to the stadium.",
+      "id" : "football-easy-44",
+      "points" : 100,
+      "prompt" : "Which official leads the on-field crew in an NFL game?"
+    },
+    {
+      "answers" : [
+        "Iraq",
+        "Venezuela",
+        "Barbados",
+        "Ethiopia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Ancient Mesopotamia grew between the Tigris and Euphrates rivers in present-day Iraq.",
+      "flag" : "flag-iq",
+      "id" : "flags-medium-iq",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Tuning the low E",
+        "Amplifying the sound",
+        "Muting the strings",
+        "Raising the pitch of all strings"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It clamps across a fret, effectively shortening every string at once.",
+      "id" : "music-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'capo' used for on a guitar?"
+    },
+    {
+      "answers" : [
+        "The Rigveda",
+        "The Mahabharata",
+        "The Ramayana",
+        "The Bhagavad Gita"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Ramayana follows Rama, Sita, and Hanuman through exile, abduction, and the war against Ravana.",
+      "id" : "mythology-medium-43",
+      "points" : 150,
+      "prompt" : "Which Hindu epic tells of Rama's search for Sita?"
+    },
+    {
+      "answers" : [
+        "1099",
+        "1348",
+        "1066",
+        "1215"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "William of Normandy's victory brought Norman rule to England.",
+      "id" : "history-medium-1",
+      "points" : 150,
+      "prompt" : "The Battle of Hastings took place in which year?"
+    },
+    {
+      "answers" : [
+        "The grape skins left after the pressed juice has been separated",
+        "Sediment of dead yeast and grape solids",
+        "The toasted interior surface of an oak barrel used for ageing wine",
+        "Bottle sediment only"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ageing on the lees adds texture and bready flavors.",
+      "id" : "food-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'lees' in winemaking?"
+    },
+    {
+      "answers" : [
+        "The downslope boundary where a moving glacier ends and begins melting",
+        "The highest line connecting mountain peaks along the divide between drainage basins",
+        "The line of lowest elevation along a valley or river channel",
+        "A persistent flow of seawater moving parallel to a nearby shoreline"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is often used to define river boundaries between states.",
+      "id" : "geography-hard-19",
+      "points" : 250,
+      "prompt" : "What is a 'thalweg' in geography?"
+    },
+    {
+      "answers" : [
+        "A handwritten scroll from antiquity",
+        "A book banned by a royal court",
+        "An author's corrected proof copy",
+        "A European book printed before 1501"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Incunabula are works printed during Europe's earliest period of movable-type printing, through 1500.",
+      "id" : "literature-hard-32",
+      "points" : 250,
+      "prompt" : "What is an incunabulum?"
+    }
+  ]
+}

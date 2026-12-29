@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-16",
+  "day" : 714,
+  "fingerprint" : "8852892167656318231",
+  "number" : 715,
+  "questions" : [
+    {
+      "answers" : [
+        "Naples",
+        "Turin",
+        "Milan",
+        "Rome"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Vatican City is an independent state entirely within Rome.",
+      "id" : "geography-easy-21",
+      "points" : 100,
+      "prompt" : "What is the capital of Italy?"
+    },
+    {
+      "answers" : [
+        "Cronus",
+        "Hyperion",
+        "Oceanus",
+        "Atlas"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Atlas was condemned to hold up the sky, which is why map books bear his name.",
+      "id" : "mythology-easy-21",
+      "points" : 100,
+      "prompt" : "Which Titan is said to hold up the sky?"
+    },
+    {
+      "answers" : [
+        "Rugby",
+        "Soccer",
+        "Cricket",
+        "Basketball"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The American football coach is hired to manage the fictional soccer club AFC Richmond.",
+      "id" : "tv-easy-28",
+      "points" : 100,
+      "prompt" : "Which sport does Ted Lasso coach in England?"
+    },
+    {
+      "answers" : [
+        "Fifteen minutes",
+        "Ten minutes",
+        "Twenty-five minutes",
+        "Thirty minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Extra time runs two halves of fifteen minutes each before a penalty shootout decides matters.",
+      "id" : "soccer-medium-41",
+      "points" : 150,
+      "prompt" : "How long is each period of extra time in a knockout match?"
+    },
+    {
+      "answers" : [
+        "A type of brass mute",
+        "A twelve-string guitar",
+        "A vocal range",
+        "A recurring organizing rhythm"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Two-bar patterns such as son clave guide the relationship among percussion, bass, and melody.",
+      "id" : "music-medium-38",
+      "points" : 150,
+      "prompt" : "What is clave in Afro-Cuban music?"
+    },
+    {
+      "answers" : [
+        "Distance",
+        "Brightness",
+        "Time",
+        "Mass"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is the distance light travels in one year, about 9.5 trillion kilometers.",
+      "id" : "science-medium-16",
+      "points" : 150,
+      "prompt" : "What is a light year a measure of?"
+    },
+    {
+      "answers" : [
+        "Illegal formation",
+        "Delay of game",
+        "Pass interference",
+        "Encroachment"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "In the NFL, defensive pass interference is a spot foul, so it can move the ball a long way.",
+      "id" : "football-medium-6",
+      "points" : 150,
+      "prompt" : "What penalty is called when a defender contacts a receiver illegally before the ball arrives?"
+    },
+    {
+      "answers" : [
+        "A heavy copper saucepan designed for confectionery work",
+        "A water bath for gentle, even heating",
+        "A hinged metal mold used to shape a filled pastry",
+        "A type of whisk"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Custards and delicate sauces are cooked this way to avoid curdling.",
+      "id" : "food-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'a bain-marie'?"
+    },
+    {
+      "answers" : [
+        "It dissolves shells",
+        "It stores oxygen",
+        "It conserves water",
+        "It produces body heat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Uric acid can leave the body as a concentrated paste, requiring less water than urea or ammonia.",
+      "id" : "animals-hard-35",
+      "points" : 250,
+      "prompt" : "Why do many birds and reptiles excrete nitrogen mainly as uric acid?"
+    },
+    {
+      "answers" : [
+        "A dome resting on four arches",
+        "A roof supported by many columns",
+        "An open court surrounded by houses",
+        "A single nave without supports"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A hypostyle hall uses numerous closely spaced columns to carry its roof.",
+      "id" : "art-hard-35",
+      "points" : 250,
+      "prompt" : "What defines a hypostyle hall?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-24",
+  "day" : 539,
+  "fingerprint" : "7691660513446321976",
+  "number" : 540,
+  "questions" : [
+    {
+      "answers" : [
+        "A shortened version",
+        "A film continuing an earlier story",
+        "A foreign-language remake",
+        "A film shown before the main feature"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A prequel, by contrast, is set before the events of the original.",
+      "id" : "movies-easy-28",
+      "points" : 100,
+      "prompt" : "What is a film's 'sequel'?"
+    },
+    {
+      "answers" : [
+        "A lion's tail",
+        "Feathered wings",
+        "One horn",
+        "Glowing eyes"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A unicorn is a horse-like creature with one horn rising from its forehead.",
+      "id" : "mythology-easy-19",
+      "points" : 100,
+      "prompt" : "What single feature defines a unicorn?"
+    },
+    {
+      "answers" : [
+        "Milan",
+        "Turin",
+        "Rome",
+        "Naples"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Vatican City is an independent state entirely within Rome.",
+      "id" : "geography-easy-21",
+      "points" : 100,
+      "prompt" : "What is the capital of Italy?"
+    },
+    {
+      "answers" : [
+        "Mario Party",
+        "Mario Tennis",
+        "Mario Golf",
+        "Mario Strikers"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mario Party turns the Mushroom Kingdom into a board game punctuated by minigames.",
+      "id" : "videoGames-medium-34",
+      "points" : 150,
+      "prompt" : "Which game series is set in the Mushroom Kingdom's board-game spinoffs?"
+    },
+    {
+      "answers" : [
+        "Jeanne Gang",
+        "Lina Bo Bardi",
+        "Zaha Hadid",
+        "Kazuyo Sejima"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Zaha Hadid Architects designed the center's sweeping, continuous exterior and interior surfaces.",
+      "id" : "art-medium-26",
+      "points" : 150,
+      "prompt" : "Which architect designed the Heydar Aliyev Center in Baku?"
+    },
+    {
+      "answers" : [
+        "Wexler",
+        "Ehrmantraut",
+        "Hamlin",
+        "McGill"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Jimmy McGill gradually remakes himself as the lawyer Saul Goodman.",
+      "id" : "tv-medium-1",
+      "points" : 150,
+      "prompt" : "What is Jimmy's surname before he adopts the professional name Saul Goodman in Better Call Saul?"
+    },
+    {
+      "answers" : [
+        "Laos",
+        "Namibia",
+        "Slovenia",
+        "Brunei"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "More than half of Slovenia is covered by forest.",
+      "flag" : "flag-si",
+      "id" : "flags-medium-si",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "At the center-circle logo",
+        "At the top of the three-point arc",
+        "At the free-throw-line elbow",
+        "Along the baseline just outside the lane"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A player stationed there can cut behind the defense for a close finish without crowding the paint.",
+      "id" : "basketball-hard-37",
+      "points" : 250,
+      "prompt" : "Where is the offensive 'dunker spot'?"
+    },
+    {
+      "answers" : [
+        "Concrete-hall acoustics",
+        "A vocal composition organized according to a serially ordered pitch row",
+        "Composition built from recorded natural sounds",
+        "Minimalist piano writing"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Pierre Schaeffer pioneered it in Paris in the late 1940s.",
+      "id" : "music-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'musique concrète'?"
+    },
+    {
+      "answers" : [
+        "A repeated word at each line's start",
+        "A final unrhymed couplet",
+        "A strong pause within a poetic line",
+        "A poem without a regular meter"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A caesura is a marked pause within a line, often indicated by punctuation.",
+      "id" : "literature-hard-20",
+      "points" : 250,
+      "prompt" : "What is a caesura?"
+    }
+  ]
+}

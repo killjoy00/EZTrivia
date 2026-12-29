@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-12",
+  "day" : 588,
+  "fingerprint" : "12880110288170556756",
+  "number" : 589,
+  "questions" : [
+    {
+      "answers" : [
+        "China",
+        "The Soviet Union",
+        "Japan",
+        "Germany"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "The third",
+        "The fourth",
+        "The first",
+        "The second"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The game breaks at the midpoint, after two quarters.",
+      "id" : "football-easy-21",
+      "points" : 100,
+      "prompt" : "Halftime comes after which quarter?"
+    },
+    {
+      "answers" : [
+        "A leopard",
+        "A tiger",
+        "A cheetah",
+        "A lion"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "His name means lion in Swahili.",
+      "id" : "movies-easy-21",
+      "points" : 100,
+      "prompt" : "What animal is Simba?"
+    },
+    {
+      "answers" : [
+        "Refrain",
+        "Caesura",
+        "Enjambment",
+        "Alliteration"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Enjambment carries syntax past the end of a poetic line without a terminal pause.",
+      "id" : "literature-medium-35",
+      "points" : 150,
+      "prompt" : "What is it called when a sentence continues past the end of a poetic line?"
+    },
+    {
+      "answers" : [
+        "The area behind the free-throw line",
+        "The team's defensive basket",
+        "The side with the shorter player",
+        "The side away from the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Off-ball cuts and rotations often come from the weak side while attention follows the ball.",
+      "id" : "basketball-medium-36",
+      "points" : 150,
+      "prompt" : "What does the 'weak side' mean in half-court basketball?"
+    },
+    {
+      "answers" : [
+        "The swift",
+        "The kingfisher",
+        "The sparrow",
+        "The hummingbird"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its figure-eight wing motion generates lift on both strokes.",
+      "id" : "animals-medium-7",
+      "points" : 150,
+      "prompt" : "Which bird can fly backwards?"
+    },
+    {
+      "answers" : [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect.",
+      "id" : "science-medium-22",
+      "points" : 150,
+      "prompt" : "What is the hottest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Thanatos",
+        "Morpheus",
+        "Hypnos",
+        "Charon"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Charon ferried the dead across the river Styx in exchange for a coin.",
+      "id" : "mythology-hard-11",
+      "points" : 250,
+      "prompt" : "Who ferries the dead across the Styx?"
+    },
+    {
+      "answers" : [
+        "A set-piece routine",
+        "A Dutch pressing scheme",
+        "A defensive Italian tactical system",
+        "A Brazilian dribbling style"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It emphasized a tight, layered defense with a sweeper behind the back line.",
+      "id" : "soccer-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'catenaccio'?"
+    },
+    {
+      "answers" : [
+        "Intervals of a fourth",
+        "Only perfect octaves",
+        "Intervals of a third",
+        "Alternating whole and half steps"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Stacked fourths create a more open sonority than conventional triads built from thirds.",
+      "id" : "music-hard-39",
+      "points" : 250,
+      "prompt" : "What is quartal harmony built from?"
+    }
+  ]
+}

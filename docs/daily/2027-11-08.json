@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-08",
+  "day" : 676,
+  "fingerprint" : "3530712171568210055",
+  "number" : 677,
+  "questions" : [
+    {
+      "answers" : [
+        "Plasma cells",
+        "Platelets",
+        "White blood cells",
+        "Red blood cells"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Haemoglobin inside red cells binds oxygen in the lungs and releases it in tissues.",
+      "id" : "science-easy-30",
+      "points" : 100,
+      "prompt" : "Which blood cells carry oxygen?"
+    },
+    {
+      "answers" : [
+        "Sheba",
+        "Canaan",
+        "Babylon",
+        "Eden"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Garden of Eden is where Adam and Eve lived before their expulsion.",
+      "id" : "mythology-easy-40",
+      "points" : 100,
+      "prompt" : "Which garden did Adam and Eve inhabit in the Bible?"
+    },
+    {
+      "answers" : [
+        "The emu",
+        "The ostrich",
+        "The cassowary",
+        "The stork"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Ostriches also lay the largest eggs of any living bird.",
+      "id" : "animals-easy-22",
+      "points" : 100,
+      "prompt" : "Which animal is the tallest bird?"
+    },
+    {
+      "answers" : [
+        "French",
+        "Greek",
+        "Spanish",
+        "Italian"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Moussaka has many regional forms, but the layered aubergine-and-béchamel version is especially associated with Greece.",
+      "id" : "food-medium-20",
+      "points" : 150,
+      "prompt" : "The modern layered moussaka topped with béchamel is most associated with which cuisine?"
+    },
+    {
+      "answers" : [
+        "Gene Roddenberry",
+        "Alfred Hitchcock",
+        "Rod Serling",
+        "Norman Lear"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Serling wrote many episodes and delivered the show's famous on-screen introductions.",
+      "id" : "tv-medium-33",
+      "points" : 150,
+      "prompt" : "Who created and hosted the original The Twilight Zone?"
+    },
+    {
+      "answers" : [
+        "Enjambment",
+        "Alliteration",
+        "Refrain",
+        "Caesura"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Enjambment carries syntax past the end of a poetic line without a terminal pause.",
+      "id" : "literature-medium-35",
+      "points" : 150,
+      "prompt" : "What is it called when a sentence continues past the end of a poetic line?"
+    },
+    {
+      "answers" : [
+        "To dissolve monastic orders and transfer their property to secular rulers",
+        "To unite the Roman and Byzantine empires",
+        "To coordinate a European military campaign to recapture Jerusalem",
+        "To direct Catholic reform and answer the Protestant Reformation"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Meeting between 1545 and 1563, the council clarified doctrine and reformed church practice.",
+      "id" : "history-medium-32",
+      "points" : 150,
+      "prompt" : "What was the main purpose of the Council of Trent?"
+    },
+    {
+      "answers" : [
+        "Maldives",
+        "French Polynesia",
+        "Guinea",
+        "Curaçao"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Several major West African rivers, including the Niger, rise in Guinea's highlands.",
+      "flag" : "flag-gn",
+      "id" : "flags-hard-gn",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "30 seconds",
+        "35 seconds",
+        "24 seconds",
+        "20 seconds"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "FIBA matches the NBA at twenty-four seconds, with a fourteen-second reset on offensive rebounds.",
+      "id" : "basketball-hard-17",
+      "points" : 250,
+      "prompt" : "What is the FIBA shot clock length?"
+    },
+    {
+      "answers" : [
+        "Club solvency, financial stability, and squad costs",
+        "The maximum amount clubs may charge for general-admission tickets",
+        "Stadium capacity only",
+        "National-team selection"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The current framework evolved from Financial Fair Play and includes solvency, stability, and squad-cost controls.",
+      "id" : "soccer-hard-15",
+      "points" : 250,
+      "prompt" : "What do UEFA's financial sustainability regulations govern?"
+    }
+  ]
+}

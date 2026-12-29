@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-07",
+  "day" : 583,
+  "fingerprint" : "15820258865583302972",
+  "number" : 584,
+  "questions" : [
+    {
+      "answers" : [
+        "A fumble",
+        "A huddle",
+        "A sack",
+        "An interception"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A sack costs the offense yardage and counts against its passing total.",
+      "id" : "football-easy-9",
+      "points" : 100,
+      "prompt" : "What is it called when the quarterback is tackled behind the line of scrimmage?"
+    },
+    {
+      "answers" : [
+        "Paul Klee",
+        "Egon Schiele",
+        "Edvard Munch",
+        "Gustav Klimt"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Edvard Munch made several painted and printed versions of The Scream.",
+      "id" : "art-easy-9",
+      "points" : 100,
+      "prompt" : "Who created The Scream?"
+    },
+    {
+      "answers" : [
+        "Baking cakes",
+        "Painting portraits",
+        "Reading books",
+        "Playing football"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Matilda loves reading, working through the library's books long before she is old enough for school.",
+      "id" : "literature-easy-46",
+      "points" : 100,
+      "prompt" : "What does the title character of Matilda love most?"
+    },
+    {
+      "answers" : [
+        "Two defenders exchanging their assigned players during a screen",
+        "A type of rebound",
+        "An inbounds play only",
+        "A screen followed by the screener cutting to the basket"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It remains the most common action in professional basketball.",
+      "id" : "basketball-medium-9",
+      "points" : 150,
+      "prompt" : "What is a 'pick and roll'?"
+    },
+    {
+      "answers" : [
+        "Iran",
+        "Qatar",
+        "Costa Rica",
+        "North Korea"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "More than a quarter of Costa Rica's land is protected in parks or reserves.",
+      "flag" : "flag-cr",
+      "id" : "flags-medium-cr",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Setting the scene's location",
+        "Ending a sequence quickly",
+        "Marking a flashback",
+        "Introducing the closing credits"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "An establishing shot opens a scene by setting its location before the camera moves closer.",
+      "id" : "movies-medium-46",
+      "points" : 150,
+      "prompt" : "What is an establishing shot for?"
+    },
+    {
+      "answers" : [
+        "Every section introduces an unrelated key and entirely new melodic material",
+        "A single harmony is repeated continuously without contrasting material",
+        "Two themes are continuously transformed but neither one returns unchanged",
+        "A principal section returns between contrasting episodes"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A common rondo outline is ABACA, with A serving as the recurring refrain.",
+      "id" : "music-medium-37",
+      "points" : 150,
+      "prompt" : "What structural feature defines a rondo?"
+    },
+    {
+      "answers" : [
+        "Sediment of dead yeast and grape solids",
+        "The toasted interior surface of an oak barrel used for ageing wine",
+        "The grape skins left after the pressed juice has been separated",
+        "Bottle sediment only"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Ageing on the lees adds texture and bready flavors.",
+      "id" : "food-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'lees' in winemaking?"
+    },
+    {
+      "answers" : [
+        "A rehearsed corner routine played a short distance to a nearby teammate",
+        "A defender physically stopping a shot before it can reach the goal",
+        "A compact defensive shape near one's own goal",
+        "A defensive substitution"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It cedes territory in exchange for denying space behind the defense.",
+      "id" : "soccer-hard-23",
+      "points" : 250,
+      "prompt" : "What does a 'low block' describe?"
+    },
+    {
+      "answers" : [
+        "Eating one's own young",
+        "Laying eggs in another species' nest",
+        "Living as a parasite on newly hatched nestlings",
+        "Sharing a nest cooperatively"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Cuckoos are the best-known practitioners.",
+      "id" : "animals-hard-10",
+      "points" : 250,
+      "prompt" : "What is 'brood parasitism'?"
+    }
+  ]
+}

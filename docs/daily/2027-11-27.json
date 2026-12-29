@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-27",
+  "day" : 695,
+  "fingerprint" : "7564329137612948916",
+  "number" : 696,
+  "questions" : [
+    {
+      "answers" : [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Any field goal inside the three-point line counts for two.",
+      "id" : "basketball-easy-17",
+      "points" : 100,
+      "prompt" : "How many points is a shot from inside the arc worth?"
+    },
+    {
+      "answers" : [
+        "Part eagle, part lion",
+        "Part horse, part fish",
+        "Part bull, part man",
+        "Part snake, part goat"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A griffin joins an eagle's head and wings to a lion's body, guarding gold in legend.",
+      "id" : "mythology-easy-48",
+      "points" : 100,
+      "prompt" : "What kind of creature is a griffin?"
+    },
+    {
+      "answers" : [
+        "The Austrian Empire",
+        "The Russian Empire",
+        "The Ottoman Empire",
+        "The Persian Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tsars ruled the Russian Empire until the revolution of 1917 removed Nicholas the Second.",
+      "id" : "history-easy-43",
+      "points" : 100,
+      "prompt" : "Which empire did the tsars rule?"
+    },
+    {
+      "answers" : [
+        "The Maltese Falcon",
+        "Gone with the Wind",
+        "Casablanca",
+        "Key Largo"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Humphrey Bogart says it to Ingrid Bergman in the 1942 film.",
+      "id" : "movies-medium-26",
+      "points" : 150,
+      "prompt" : "Which film features the line 'Here's looking at you, kid'?"
+    },
+    {
+      "answers" : [
+        "A river delta",
+        "A desert basin",
+        "A volcanic crater lake",
+        "A deep glacially carved coastal inlet"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Norway's coastline is famous for them.",
+      "id" : "geography-medium-28",
+      "points" : 150,
+      "prompt" : "What is a fjord?"
+    },
+    {
+      "answers" : [
+        "Characters from another show",
+        "A canceled pilot script",
+        "An unused film screenplay",
+        "A rival network's competing format"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A spin-off takes characters from another show and gives them their own series.",
+      "id" : "tv-medium-48",
+      "points" : 150,
+      "prompt" : "What is a spin-off series built from?"
+    },
+    {
+      "answers" : [
+        "Every action has an equal and opposite reaction",
+        "Force equals mass times acceleration",
+        "Objects in motion stay in motion",
+        "Energy cannot be created or destroyed"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Forces always occur in pairs acting on different objects.",
+      "id" : "science-medium-13",
+      "points" : 150,
+      "prompt" : "What is Newton's third law of motion?"
+    },
+    {
+      "answers" : [
+        "A horizontal beam over columns",
+        "A wedge-shaped block in an arch",
+        "A carved capital with scrolls",
+        "A stone gutter at a roof edge"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Voussoirs are wedge-shaped units whose compression forms a masonry arch.",
+      "id" : "art-hard-32",
+      "points" : 250,
+      "prompt" : "What is a voussoir?"
+    },
+    {
+      "answers" : [
+        "A clarified stock",
+        "A cold soup",
+        "A reduction sauce",
+        "A thick puree"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A raft of egg white and mirepoix traps particles as it cooks.",
+      "id" : "food-hard-10",
+      "points" : 250,
+      "prompt" : "What is a 'consommé'?"
+    },
+    {
+      "answers" : [
+        "French Southern and Antarctic Lands",
+        "United States Virgin Islands",
+        "Togo",
+        "Palau"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The French Southern and Antarctic Lands have no permanent civilian population.",
+      "flag" : "flag-tf",
+      "id" : "flags-hard-tf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-20",
+  "day" : 596,
+  "fingerprint" : "12189620330361054373",
+  "number" : 597,
+  "questions" : [
+    {
+      "answers" : [
+        "The printing press",
+        "The telegraph",
+        "The radio",
+        "The steam engine"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Improved steam engines powered factories, mines, locomotives, and ships.",
+      "id" : "history-easy-40",
+      "points" : 100,
+      "prompt" : "Which machine became a major power source of the Industrial Revolution?"
+    },
+    {
+      "answers" : [
+        "Lewis Carroll",
+        "Mark Twain",
+        "Charles Dickens",
+        "Robert Louis Stevenson"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Charles Dickens published the ghost story in 1843, and Scrooge entered the language at once.",
+      "id" : "literature-easy-42",
+      "points" : 100,
+      "prompt" : "Who wrote A Christmas Carol?"
+    },
+    {
+      "answers" : [
+        "Tea",
+        "Ginger ale",
+        "Cocoa",
+        "Coffee"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Coffee is brewed by pouring hot water through ground roasted beans from the coffee plant.",
+      "id" : "food-easy-44",
+      "points" : 100,
+      "prompt" : "Which drink is brewed from ground roasted beans?"
+    },
+    {
+      "answers" : [
+        "The city's hospitals",
+        "Baltimore's public schools",
+        "The port authority",
+        "The state legislature"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Season four follows students, teachers, police, and politics surrounding the school system.",
+      "id" : "tv-medium-4",
+      "points" : 150,
+      "prompt" : "Which institution becomes a major focus of The Wire's fourth season?"
+    },
+    {
+      "answers" : [
+        "A pilaster",
+        "An obelisk",
+        "A pediment",
+        "A caryatid"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A caryatid carries the entablature on her head, most famously on the Erechtheion in Athens.",
+      "id" : "art-medium-49",
+      "points" : 150,
+      "prompt" : "What is a supporting column carved as a draped female figure called?"
+    },
+    {
+      "answers" : [
+        "A set play from a corner",
+        "A rapid attack immediately after winning possession",
+        "A restart after a disputed call",
+        "A defense using every player near its goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Counterattacks exploit space before the opponent can recover its defensive shape.",
+      "id" : "soccer-medium-34",
+      "points" : 150,
+      "prompt" : "What is a counterattack?"
+    },
+    {
+      "answers" : [
+        "Shu",
+        "Nut",
+        "Osiris",
+        "Khnum"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Osiris was killed by Set, restored by Isis, and became ruler of the dead.",
+      "id" : "mythology-medium-22",
+      "points" : 150,
+      "prompt" : "Which Egyptian god was killed and restored to rule the dead?"
+    },
+    {
+      "answers" : [
+        "Fluorine",
+        "Chlorine",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Fluorine sits at the top of the Pauling electronegativity scale.",
+      "id" : "science-hard-5",
+      "points" : 250,
+      "prompt" : "Which element is the most electronegative?"
+    },
+    {
+      "answers" : [
+        "A penalty paid by teams whose payroll exceeds a threshold",
+        "A fine for technical fouls",
+        "A municipal tax charged on revenue earned at a professional arena",
+        "A ticket surcharge"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The tax is designed to discourage the wealthiest teams from outspending the rest of the league.",
+      "id" : "basketball-hard-25",
+      "points" : 250,
+      "prompt" : "What is the NBA's 'luxury tax'?"
+    },
+    {
+      "answers" : [
+        "432 Hz",
+        "460 Hz",
+        "415 Hz",
+        "440 Hz"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A440 was adopted as an international standard in the twentieth century.",
+      "id" : "music-hard-7",
+      "points" : 250,
+      "prompt" : "Which frequency is the modern standard concert pitch for A above middle C?"
+    }
+  ]
+}

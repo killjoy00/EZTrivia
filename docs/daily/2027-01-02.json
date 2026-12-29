@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-02",
+  "day" : 366,
+  "fingerprint" : "1112340774830313927",
+  "number" : 367,
+  "questions" : [
+    {
+      "answers" : [
+        "Morocco",
+        "Egypt",
+        "Portugal",
+        "China"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Morocco contains both Atlantic and Mediterranean coasts as well as part of the Sahara.",
+      "flag" : "flag-ma",
+      "id" : "flags-easy-ma",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The team captain",
+        "The referee",
+        "The fourth official",
+        "The stadium announcer"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The referee enforces the Laws of the Game, keeps the official time, and makes the final on-field decisions.",
+      "id" : "soccer-easy-27",
+      "points" : 100,
+      "prompt" : "Which match official keeps time and has final authority over decisions on the field?"
+    },
+    {
+      "answers" : [
+        "North and south poles",
+        "Anode and cathode",
+        "East and west faces",
+        "Positive and negative cells"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Opposite magnetic poles attract, while like poles repel.",
+      "id" : "science-easy-40",
+      "points" : 100,
+      "prompt" : "What are the two ends of a magnet called?"
+    },
+    {
+      "answers" : [
+        "Tanzania",
+        "Kenya",
+        "Uganda",
+        "Ethiopia"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is the highest mountain in Africa and a free-standing volcano.",
+      "id" : "geography-medium-22",
+      "points" : 150,
+      "prompt" : "Which country is Mount Kilimanjaro in?"
+    },
+    {
+      "answers" : [
+        "A criminal defense lawyer",
+        "A television news anchor",
+        "A fictionalized version of himself",
+        "A retired baseball manager"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The comedy exaggerates Larry David's public persona and everyday social conflicts.",
+      "id" : "tv-medium-15",
+      "points" : 150,
+      "prompt" : "Whom does Larry David play in Curb Your Enthusiasm?"
+    },
+    {
+      "answers" : [
+        "Celie Harris",
+        "Sula Peace",
+        "Sethe Suggs",
+        "Janie Crawford"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Janie Crawford recounts her search for independence, love, and her own voice.",
+      "id" : "literature-medium-13",
+      "points" : 150,
+      "prompt" : "Who is the central heroine of Their Eyes Were Watching God?"
+    },
+    {
+      "answers" : [
+        "A young deer",
+        "A young fox",
+        "A young kangaroo",
+        "A young owl"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The term covers the young of most marsupials.",
+      "id" : "animals-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'joey'?"
+    },
+    {
+      "answers" : [
+        "Zone defense in the pre-2001 NBA",
+        "A substitute entering after the ball has already been put into play",
+        "A player wearing equipment that was not recorded in the scorebook",
+        "A player leaving the game after committing a sixth personal foul"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Before 2001 the NBA required man-to-man principles and penalized zone alignments.",
+      "id" : "basketball-hard-18",
+      "points" : 250,
+      "prompt" : "What is an 'illegal defense' violation historically associated with?"
+    },
+    {
+      "answers" : [
+        "The taxation of monasteries",
+        "The language of imperial law",
+        "The religious use of sacred images",
+        "The location of the capital"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Supporters and opponents of icons disputed whether their veneration was legitimate or idolatrous.",
+      "id" : "history-hard-40",
+      "points" : 250,
+      "prompt" : "The Byzantine Iconoclasm controversy centered on what issue?"
+    },
+    {
+      "answers" : [
+        "Deep vertical throws",
+        "Short, timing-based passes",
+        "Frequent onside kicks",
+        "Running the ball almost exclusively"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Short high-percentage throws function as an extension of the running game.",
+      "id" : "football-hard-16",
+      "points" : 250,
+      "prompt" : "What does the 'West Coast offense' emphasize?"
+    }
+  ]
+}

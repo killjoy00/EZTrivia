@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-16",
+  "day" : 684,
+  "fingerprint" : "4665545872940072757",
+  "number" : 685,
+  "questions" : [
+    {
+      "answers" : [
+        "Boston",
+        "New York City",
+        "San Francisco",
+        "Washington, D.C."
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Jerry and his friends live on Manhattan's Upper West Side.",
+      "id" : "tv-easy-16",
+      "points" : 100,
+      "prompt" : "Which city is the main setting of Seinfeld?"
+    },
+    {
+      "answers" : [
+        "With an inbound from the baseline",
+        "With a jump ball",
+        "With a coin toss",
+        "With a free throw"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "An official tosses the ball between two opponents in the center circle for the opening tip.",
+      "id" : "basketball-easy-36",
+      "points" : 100,
+      "prompt" : "How does an NBA game begin?"
+    },
+    {
+      "answers" : [
+        "Bread",
+        "Sausage",
+        "Pastry",
+        "Cheese"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "It is named after a village in Somerset, England.",
+      "id" : "food-easy-12",
+      "points" : 100,
+      "prompt" : "What kind of food is cheddar?"
+    },
+    {
+      "answers" : [
+        "John Dalton",
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier",
+        "Robert Boyle"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "Heka",
+        "Min",
+        "Thoth",
+        "Sokar"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Thoth was the ibis-headed god of writing, knowledge, and the measuring of time.",
+      "id" : "mythology-medium-25",
+      "points" : 150,
+      "prompt" : "Which Egyptian god is credited with writing?"
+    },
+    {
+      "answers" : [
+        "Kazakhstan",
+        "Nicaragua",
+        "Tajikistan",
+        "Bahamas"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A colony of swimming pigs has made the Exuma islands famous.",
+      "flag" : "flag-bs",
+      "id" : "flags-medium-bs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The mandolin",
+        "The harp",
+        "The guitar",
+        "The banjo"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Each of the seven pedals adjusts all strings of one note name.",
+      "id" : "music-medium-25",
+      "points" : 150,
+      "prompt" : "Which instrument has pedals that change the pitch of its strings?"
+    },
+    {
+      "answers" : [
+        "A Mediterranean fault line",
+        "A submarine mountain chain extending down the middle of the Atlantic",
+        "A zone of crustal stretching running through eastern Africa",
+        "A belt of volcanoes and earthquakes around the Pacific"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Around three quarters of the world's active volcanoes lie along it.",
+      "id" : "geography-hard-15",
+      "points" : 250,
+      "prompt" : "What is the Ring of Fire?"
+    },
+    {
+      "answers" : [
+        "The Marist College offense",
+        "A prayer, describing a desperate long pass",
+        "A former coach named Mary who was believed to have popularized the play",
+        "A Texas stadium where desperate long passes were first attempted"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The religious phrase appeared in football earlier, but Roger Staubach's comment after a 1975 playoff game popularized its modern passing meaning.",
+      "id" : "football-hard-29",
+      "points" : 250,
+      "prompt" : "What is a football 'Hail Mary' named for?"
+    },
+    {
+      "answers" : [
+        "Athens",
+        "Sparta",
+        "Corinth",
+        "Thebes"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Spartan society organized itself around military training from early childhood.",
+      "id" : "history-hard-30",
+      "points" : 250,
+      "prompt" : "Which ancient Greek city-state was known for its military discipline?"
+    }
+  ]
+}

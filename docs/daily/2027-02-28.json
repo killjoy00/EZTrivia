@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-28",
+  "day" : 423,
+  "fingerprint" : "13293075445428270837",
+  "number" : 424,
+  "questions" : [
+    {
+      "answers" : [
+        "The shoulder pad",
+        "The mouthguard",
+        "The thigh pad",
+        "The helmet"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A helmet includes a hard shell, padding, chinstrap, and usually a face mask.",
+      "id" : "football-easy-36",
+      "points" : 100,
+      "prompt" : "Which piece of equipment primarily protects a football player's head?"
+    },
+    {
+      "answers" : [
+        "Oats",
+        "Rice",
+        "Rye",
+        "Barley"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Short- or medium-grain varieties such as Arborio release starch as they cook, creating a creamy texture.",
+      "id" : "food-easy-34",
+      "points" : 100,
+      "prompt" : "Which grain is the base of risotto?"
+    },
+    {
+      "answers" : [
+        "A flautist",
+        "A percussionist",
+        "A violinist",
+        "A pianist"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Pianists may perform solo, accompany singers, or play within ensembles.",
+      "id" : "music-easy-33",
+      "points" : 100,
+      "prompt" : "What do you call a person who plays the piano?"
+    },
+    {
+      "answers" : [
+        "Ori",
+        "Celeste",
+        "Undertale",
+        "Hollow Knight"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Undertale follows a child who falls underground and may spare every monster met.",
+      "id" : "videoGames-medium-11",
+      "points" : 150,
+      "prompt" : "Which indie game features a child fallen into a monster-filled underground?"
+    },
+    {
+      "answers" : [
+        "Sofia Coppola",
+        "Wes Anderson",
+        "Alexander Payne",
+        "Richard Linklater"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The film uses nested narrators and changing aspect ratios to distinguish its time periods.",
+      "id" : "movies-medium-38",
+      "points" : 150,
+      "prompt" : "Which director made The Grand Budapest Hotel?"
+    },
+    {
+      "answers" : [
+        "Defend set pieces",
+        "Create chances for others",
+        "Organize the defensive line",
+        "Mark the opposing striker"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A playmaker creates chances for others, dictating tempo from midfield or just behind.",
+      "id" : "soccer-medium-48",
+      "points" : 150,
+      "prompt" : "What is a playmaker expected to do?"
+    },
+    {
+      "answers" : [
+        "Goaltending",
+        "A backcourt violation",
+        "A held ball",
+        "A reach-in foul"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "This is one form of defensive goaltending; professional rules also prohibit certain touches around the rim and backboard.",
+      "id" : "basketball-medium-7",
+      "points" : 150,
+      "prompt" : "Touching a shot after it begins descending toward the rim is normally called what?"
+    },
+    {
+      "answers" : [
+        "Free trade",
+        "Trial by jury",
+        "Universal suffrage",
+        "State sovereignty"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Westphalia is often portrayed as a milestone in state sovereignty, although historians dispute the simplified idea that it created the modern state system by itself.",
+      "id" : "history-hard-7",
+      "points" : 250,
+      "prompt" : "The Peace of Westphalia in 1648 is often cited as the origin of what concept?"
+    },
+    {
+      "answers" : [
+        "The nitrogen cycle",
+        "The citric acid cycle",
+        "The Calvin cycle",
+        "The urea cycle"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The cycle is central to aerobic respiration; it occurs in mitochondria in eukaryotes and in the cytosol of prokaryotes.",
+      "id" : "science-hard-29",
+      "points" : 250,
+      "prompt" : "What is the Krebs cycle also known as?"
+    },
+    {
+      "answers" : [
+        "A resonating beak",
+        "A tymbal",
+        "A syrinx",
+        "A stridulating wing"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Muscles rapidly buckle ribbed membranes called tymbals on the abdomen.",
+      "id" : "animals-hard-36",
+      "points" : 250,
+      "prompt" : "Which organ produces the loud calling sound of most cicadas?"
+    }
+  ]
+}

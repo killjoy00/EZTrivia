@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-19",
+  "day" : 717,
+  "fingerprint" : "4370391604558480128",
+  "number" : 718,
+  "questions" : [
+    {
+      "answers" : [
+        "88",
+        "47",
+        "32",
+        "40"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A standard concert pedal harp usually has forty-seven strings and seven pedals.",
+      "id" : "music-easy-19",
+      "points" : 100,
+      "prompt" : "How many strings does a standard modern concert pedal harp usually have?"
+    },
+    {
+      "answers" : [
+        "Precipitation",
+        "Evaporation",
+        "Condensation",
+        "Sublimation"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Condensation is the reverse, when vapor cools back into liquid.",
+      "id" : "science-easy-18",
+      "points" : 100,
+      "prompt" : "What is the process by which water turns into vapor?"
+    },
+    {
+      "answers" : [
+        "Oceanus",
+        "Atlas",
+        "Cronus",
+        "Hyperion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Atlas was condemned to hold up the sky, which is why map books bear his name.",
+      "id" : "mythology-easy-21",
+      "points" : 100,
+      "prompt" : "Which Titan is said to hold up the sky?"
+    },
+    {
+      "answers" : [
+        "A grand slam",
+        "A hat trick",
+        "A pick six",
+        "A double play"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The name comes from the six points the return is worth.",
+      "id" : "football-medium-11",
+      "points" : 150,
+      "prompt" : "What is it called when the defense scores by returning an interception to the end zone?"
+    },
+    {
+      "answers" : [
+        "Zimbabwe",
+        "Namibia",
+        "Kenya",
+        "South Africa"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Nelson Mandela was released in 1990 and elected president in 1994.",
+      "id" : "history-medium-15",
+      "points" : 150,
+      "prompt" : "Which country was ruled by apartheid until the early 1990s?"
+    },
+    {
+      "answers" : [
+        "Alvar Aalto",
+        "Walter Gropius",
+        "Le Corbusier",
+        "Marcel Breuer"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Villa Savoye demonstrates Le Corbusier's five points of modern architecture.",
+      "id" : "art-medium-25",
+      "points" : 150,
+      "prompt" : "Which architect designed Villa Savoye near Paris?"
+    },
+    {
+      "answers" : [
+        "Returning the ball to the guard",
+        "Scoring straight off an offensive rebound",
+        "Passing backward to restart the play",
+        "Resetting the offense after a full timeout"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A putback scores immediately off an offensive rebound without bringing the ball out.",
+      "id" : "basketball-medium-49",
+      "points" : 150,
+      "prompt" : "What is a putback in basketball?"
+    },
+    {
+      "answers" : [
+        "Natsume Sōseki",
+        "Kōbō Abe",
+        "Osamu Dazai",
+        "Ryūnosuke Akutagawa"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Natsume Sōseki's Kokoro explores isolation and generational change near the end of the Meiji era.",
+      "id" : "literature-hard-11",
+      "points" : 250,
+      "prompt" : "Which Japanese author wrote Kokoro?"
+    },
+    {
+      "answers" : [
+        "Andorra, Monaco, Malta",
+        "Nepal, Bhutan, Laos",
+        "Lesotho, San Marino, Vatican City",
+        "Luxembourg, Liechtenstein, Andorra"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Lesotho is surrounded by South Africa; San Marino and Vatican City by Italy.",
+      "id" : "geography-hard-1",
+      "points" : 250,
+      "prompt" : "Which three countries are entirely enclosed by a single other country?"
+    },
+    {
+      "answers" : [
+        "Niger",
+        "Marshall Islands",
+        "Saint Pierre and Miquelon",
+        "Hong Kong"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "This is a widely used unofficial local flag; the official flag of Saint Pierre and Miquelon is the French tricolour. Saint Pierre and Miquelon sits just south of Newfoundland and retains a distinctly French culture.",
+      "flag" : "flag-pm",
+      "id" : "flags-hard-pm",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

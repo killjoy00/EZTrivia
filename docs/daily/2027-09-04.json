@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-04",
+  "day" : 611,
+  "fingerprint" : "10861439583474251731",
+  "number" : 612,
+  "questions" : [
+    {
+      "answers" : [
+        "Ezra Jack Keats",
+        "Leo Lionni",
+        "Chris Van Allsburg",
+        "Eric Carle"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Eric Carle wrote and illustrated The Very Hungry Caterpillar using his distinctive collage style.",
+      "id" : "literature-easy-40",
+      "points" : 100,
+      "prompt" : "Who wrote The Very Hungry Caterpillar?"
+    },
+    {
+      "answers" : [
+        "Roy Lichtenstein",
+        "Andy Warhol",
+        "Robert Rauschenberg",
+        "Jasper Johns"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Andy Warhol exhibited thirty-two canvases of Campbell's soup varieties in 1962.",
+      "id" : "art-easy-11",
+      "points" : 100,
+      "prompt" : "Who made the Campbell's Soup Cans artwork?"
+    },
+    {
+      "answers" : [
+        "Monster Rancher",
+        "Yo-kai Watch",
+        "Pokemon",
+        "Digimon"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pokemon has trainers catch creatures in Poke Balls and battle with them.",
+      "id" : "videoGames-easy-20",
+      "points" : 100,
+      "prompt" : "Which game series features trainers catching creatures in balls?"
+    },
+    {
+      "answers" : [
+        "Brazil",
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "France beat Brazil 3-0 in the final in Saint-Denis.",
+      "id" : "soccer-medium-27",
+      "points" : 150,
+      "prompt" : "Which country hosted and won the 1998 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Bluegrass",
+        "Jazz",
+        "Gospel",
+        "Ragtime"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "Nephthys",
+        "Isis",
+        "Neith",
+        "Hathor"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Isis gathered the pieces of Osiris and restored him through her magic.",
+      "id" : "mythology-medium-23",
+      "points" : 150,
+      "prompt" : "Which Egyptian goddess gathered her husband's scattered body?"
+    },
+    {
+      "answers" : [
+        "Pearson",
+        "Crane",
+        "Rose",
+        "Brady"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The formerly wealthy Rose family rebuilds its life in the town it once bought as a joke.",
+      "id" : "tv-medium-10",
+      "points" : 150,
+      "prompt" : "What is the surname of the family forced to move to Schitt's Creek?"
+    },
+    {
+      "answers" : [
+        "Marshall Islands",
+        "British Indian Ocean Territory",
+        "Pitcairn Islands",
+        "Chad"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The bikini swimsuit was named after Bikini Atoll.",
+      "flag" : "flag-mh",
+      "id" : "flags-hard-mh",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A specialized skin gland that releases chemicals used in marking",
+        "A facial organ that detects infrared radiation from warm prey",
+        "A reflective layer behind the retina",
+        "A membrane over the ear"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It reflects light back through the retina, improving dim-light vision and causing eyeshine.",
+      "id" : "animals-hard-40",
+      "points" : 250,
+      "prompt" : "What is the tapetum lucidum found in many nocturnal animals?"
+    },
+    {
+      "answers" : [
+        "Disputes over Christian doctrine",
+        "Roman tax policy",
+        "The division of the empire",
+        "Barbarian invasions"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the Nicene Creed and addressed the Arian controversy.",
+      "id" : "history-hard-14",
+      "points" : 250,
+      "prompt" : "The Council of Nicaea in AD 325 was convened to address what?"
+    }
+  ]
+}

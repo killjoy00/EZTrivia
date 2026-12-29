@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-06",
+  "day" : 401,
+  "fingerprint" : "3422158338857081499",
+  "number" : 402,
+  "questions" : [
+    {
+      "answers" : [
+        "The telegraph",
+        "The radio",
+        "The printing press",
+        "The steam engine"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Improved steam engines powered factories, mines, locomotives, and ships.",
+      "id" : "history-easy-40",
+      "points" : 100,
+      "prompt" : "Which machine became a major power source of the Industrial Revolution?"
+    },
+    {
+      "answers" : [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Free throws are worth a single point each and are taken from the foul line.",
+      "id" : "basketball-easy-1",
+      "points" : 100,
+      "prompt" : "How many points is a free throw worth?"
+    },
+    {
+      "answers" : [
+        "The pigeon",
+        "The parrot",
+        "The kingfisher",
+        "The sparrow"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The parrot can mimic human speech and a wide range of other sounds.",
+      "id" : "animals-easy-43",
+      "points" : 100,
+      "prompt" : "Which bird is known for its ability to mimic speech?"
+    },
+    {
+      "answers" : [
+        "Onion, carrot, and celery",
+        "Tomato, pepper, and garlic",
+        "Mushroom, fennel, and spinach",
+        "Potato, leek, and cabbage"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The aromatic mixture is gently cooked as a flavor base for soups, stocks, sauces, and stews.",
+      "id" : "food-medium-31",
+      "points" : 150,
+      "prompt" : "Which vegetables make up a classic French mirepoix?"
+    },
+    {
+      "answers" : [
+        "The width of the field",
+        "The remaining game time",
+        "The line to gain for a first down",
+        "The height of the goalposts"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The two poles are connected by a ten-yard chain used when a close first-down measurement is needed.",
+      "id" : "football-medium-37",
+      "points" : 150,
+      "prompt" : "What does the chain crew measure?"
+    },
+    {
+      "answers" : [
+        "Vatican City",
+        "Yemen",
+        "Uzbekistan",
+        "Serbia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Uzbekistan is one of only two doubly landlocked countries.",
+      "flag" : "flag-uz",
+      "id" : "flags-medium-uz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Long direct clearances",
+        "Short passing and movement",
+        "Aggressive man-marking",
+        "Defending with a deep block"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "Dike",
+        "Nemesis",
+        "Eirene",
+        "Harmonia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Nemesis delivered retribution to those whose arrogance outgrew their place.",
+      "id" : "mythology-hard-9",
+      "points" : 250,
+      "prompt" : "Which Greek goddess punishes excessive pride?"
+    },
+    {
+      "answers" : [
+        "Lóri",
+        "Macabéa",
+        "G. H.",
+        "Ana"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Macabéa is an impoverished typist whose life is mediated by the narrator Rodrigo S. M.",
+      "id" : "literature-hard-12",
+      "points" : 250,
+      "prompt" : "Who is the protagonist of Clarice Lispector's The Hour of the Star?"
+    },
+    {
+      "answers" : [
+        "H. G. Tannhaus",
+        "Bartosz Tiedemann",
+        "Claudia Tiedemann",
+        "Bernd Doppler"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Clockmaker H. G. Tannhaus becomes entangled in Winden's repeating cycles of time travel.",
+      "id" : "tv-hard-34",
+      "points" : 250,
+      "prompt" : "Who wrote the fictional book A Journey Through Time in Dark?"
+    }
+  ]
+}

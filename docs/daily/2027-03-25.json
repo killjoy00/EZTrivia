@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-25",
+  "day" : 448,
+  "fingerprint" : "128531231267950654",
+  "number" : 449,
+  "questions" : [
+    {
+      "answers" : [
+        "Morpheus",
+        "Pan",
+        "Triton",
+        "Apollo"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Apollo was the god of music, light, and prophecy, and the oracle at Delphi served him.",
+      "id" : "mythology-easy-34",
+      "points" : 100,
+      "prompt" : "Which Greek god is linked to music and prophecy?"
+    },
+    {
+      "answers" : [
+        "Architect",
+        "Archaeologist",
+        "Astronomer",
+        "Biologist"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Between adventures, Indiana Jones teaches archaeology at a university.",
+      "id" : "movies-easy-40",
+      "points" : 100,
+      "prompt" : "What is Indiana Jones's academic profession?"
+    },
+    {
+      "answers" : [
+        "Steam",
+        "Roblox",
+        "Origin",
+        "Itch"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Roblox lets users build and publish their own games for other players.",
+      "id" : "videoGames-easy-30",
+      "points" : 100,
+      "prompt" : "Which platform lets users publish and play user-made games?"
+    },
+    {
+      "answers" : [
+        "KCl",
+        "NaHCO3",
+        "NaCl",
+        "CaCO3"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sodium chloride. NaHCO3 is baking soda.",
+      "id" : "science-medium-18",
+      "points" : 150,
+      "prompt" : "What is the chemical formula for table salt?"
+    },
+    {
+      "answers" : [
+        "Macadamias only",
+        "Peanuts only",
+        "Cashews only",
+        "Pistachios or walnuts"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Regional versions favor pistachios, walnuts, or sometimes other nuts layered between filo and syrup.",
+      "id" : "food-medium-28",
+      "points" : 150,
+      "prompt" : "Which nuts are commonly used in traditional regional versions of baklava?"
+    },
+    {
+      "answers" : [
+        "The Congress of Vienna",
+        "The Peace of Westphalia",
+        "The Treaty of Aix-la-Chapelle",
+        "The Treaty of Utrecht"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Peace of Westphalia ended the Thirty Years' War in 1648 and reshaped European sovereignty.",
+      "id" : "history-medium-48",
+      "points" : 150,
+      "prompt" : "Which 1648 settlement ended the Thirty Years' War?"
+    },
+    {
+      "answers" : [
+        "A weekly variety program",
+        "A story told in few episodes",
+        "A daily continuing drama",
+        "An unscripted travel documentary"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A miniseries tells a complete story across a small, fixed number of episodes.",
+      "id" : "tv-medium-50",
+      "points" : 150,
+      "prompt" : "What is a miniseries?"
+    },
+    {
+      "answers" : [
+        "A melody split between voices that alternate notes or phrases",
+        "A harmony constructed entirely from a succession of perfect fifths",
+        "A sustained drone under a melody",
+        "An improvised instrumental passage inserted before the chorus begins"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The rapid exchange can make one line seem to jump between performers.",
+      "id" : "music-hard-38",
+      "points" : 250,
+      "prompt" : "What is hocket?"
+    },
+    {
+      "answers" : [
+        "Counter-attacking only",
+        "Short passing and sustained possession",
+        "Immediate forward passes and aerial balls intended to bypass midfield",
+        "Assigning each defender to follow one particular opponent around the field"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It is associated with Barcelona and the Spanish national side of the late 2000s.",
+      "id" : "soccer-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'tiki-taka' characterized by?"
+    },
+    {
+      "answers" : [
+        "The sideline at half court",
+        "The low block",
+        "The center of the free-throw line",
+        "The front of the rim"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The name comes from the small floor marker traditionally placed at the midpoint of the free-throw line.",
+      "id" : "basketball-hard-34",
+      "points" : 250,
+      "prompt" : "Where is 'the nail' in basketball terminology?"
+    }
+  ]
+}

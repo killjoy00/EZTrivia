@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-05",
+  "day" : 703,
+  "fingerprint" : "11486920219989949564",
+  "number" : 704,
+  "questions" : [
+    {
+      "answers" : [
+        "A storyboard",
+        "A screenplay",
+        "A production ledger",
+        "A shot list"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A screenplay sets out the dialogue and action a film will follow.",
+      "id" : "movies-easy-42",
+      "points" : 100,
+      "prompt" : "What is a film's written script also known as?"
+    },
+    {
+      "answers" : [
+        "The Spanish-American War",
+        "The Revolutionary War",
+        "The War of 1812",
+        "The Civil War"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Union victory ended slavery and preserved the United States as one country.",
+      "id" : "history-easy-28",
+      "points" : 100,
+      "prompt" : "Which war was fought between the North and South in the United States?"
+    },
+    {
+      "answers" : [
+        "A blurb",
+        "A citation",
+        "A footnote",
+        "A caption"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A blurb briefly describes or recommends a book for prospective readers.",
+      "id" : "literature-easy-39",
+      "points" : 100,
+      "prompt" : "What is a short description printed on a book's cover commonly called?"
+    },
+    {
+      "answers" : [
+        "The Apennine Peninsula",
+        "The Iberian Peninsula",
+        "The Anatolian Peninsula",
+        "The Balkan Peninsula"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Iberia is separated from the rest of Europe by the Pyrenees.",
+      "id" : "geography-medium-17",
+      "points" : 150,
+      "prompt" : "Which peninsula is Spain and Portugal located on?"
+    },
+    {
+      "answers" : [
+        "O negative",
+        "B negative",
+        "AB positive",
+        "A positive"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "O negative red cells lack the A, B, and RhD antigens that trigger common reactions.",
+      "id" : "science-medium-17",
+      "points" : 150,
+      "prompt" : "Which blood type is often called the universal donor for red cells?"
+    },
+    {
+      "answers" : [
+        "Sending two defenders to pressure the player who currently has the ball",
+        "Assigning each defender one opponent for the entire length of the court",
+        "Guarding an area rather than a specific player",
+        "Stopping play so the coaching staff can change the team's defensive plan"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Zone was illegal in the NBA for decades before defensive rules changed in 2001.",
+      "id" : "basketball-medium-18",
+      "points" : 150,
+      "prompt" : "What is 'zone defense'?"
+    },
+    {
+      "answers" : [
+        "A Korean fermented chilli paste",
+        "A Japanese noodle",
+        "A Chinese tea",
+        "A Thai coconut soup"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The paste traditionally combines chilli powder, fermented soybean, rice, and salt.",
+      "id" : "food-medium-33",
+      "points" : 150,
+      "prompt" : "What is gochujang?"
+    },
+    {
+      "answers" : [
+        "Willem de Kooning",
+        "Clyfford Still",
+        "Franz Kline",
+        "Jackson Pollock"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Jackson Pollock layered poured and dripped paint across the large fiberboard surface.",
+      "id" : "art-hard-9",
+      "points" : 250,
+      "prompt" : "Which artist painted Number 5, 1948?"
+    },
+    {
+      "answers" : [
+        "Roughing the passer",
+        "Delay of game",
+        "False start",
+        "Offensive holding"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Roughing the passer normally costs fifteen yards and awards the offense an automatic first down.",
+      "id" : "football-hard-20",
+      "points" : 250,
+      "prompt" : "Which NFL foul normally carries both a 15-yard penalty and an automatic first down?"
+    },
+    {
+      "answers" : [
+        "Iron",
+        "Magnesium",
+        "Copper",
+        "Zinc"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Copper-containing hemocyanin gives the blood of many molluscs and arthropods a blue appearance when oxygenated.",
+      "id" : "animals-hard-34",
+      "points" : 250,
+      "prompt" : "Which metal is present in the oxygen-carrying pigment hemocyanin?"
+    }
+  ]
+}

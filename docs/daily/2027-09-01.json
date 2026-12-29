@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-01",
+  "day" : 608,
+  "fingerprint" : "319382100636621901",
+  "number" : 609,
+  "questions" : [
+    {
+      "answers" : [
+        "Rolled oats",
+        "Pearl barley",
+        "Cornmeal",
+        "Rye flour"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Polenta is a northern Italian dish made by simmering coarsely ground cornmeal.",
+      "id" : "food-easy-16",
+      "points" : 100,
+      "prompt" : "What is polenta traditionally made from?"
+    },
+    {
+      "answers" : [
+        "The giraffe",
+        "The camel",
+        "The ostrich",
+        "The llama"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Despite its length, a giraffe's neck has the same seven vertebrae as a human's.",
+      "id" : "animals-easy-25",
+      "points" : 100,
+      "prompt" : "Which animal has the longest neck?"
+    },
+    {
+      "answers" : [
+        "Kenneth Grahame",
+        "Roald Dahl",
+        "J. M. Barrie",
+        "C. S. Lewis"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Roald Dahl's novel follows Charlie Bucket through Willy Wonka's extraordinary factory.",
+      "id" : "literature-easy-32",
+      "points" : 100,
+      "prompt" : "Who wrote Charlie and the Chocolate Factory?"
+    },
+    {
+      "answers" : [
+        "Berlin",
+        "New York",
+        "Mexico City",
+        "Paris"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Abstract Expressionism shifted the international art world's focus toward postwar New York.",
+      "id" : "art-medium-9",
+      "points" : 150,
+      "prompt" : "Which city became the center of Abstract Expressionism?"
+    },
+    {
+      "answers" : [
+        "Ghana",
+        "Tanzania",
+        "Iran",
+        "Georgia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeological evidence in Georgia shows wine-making traditions about eight thousand years old.",
+      "flag" : "flag-ge",
+      "id" : "flags-medium-ge",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Defending with a deep block",
+        "Short passing and movement",
+        "Long direct clearances",
+        "Aggressive man-marking"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "Studio 8H",
+        "Studio 21",
+        "Studio 54",
+        "Studio 6B"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Studio 8H is located at NBC's headquarters in 30 Rockefeller Plaza.",
+      "id" : "tv-medium-32",
+      "points" : 150,
+      "prompt" : "From which studio is Saturday Night Live broadcast?"
+    },
+    {
+      "answers" : [
+        "Recorded political speeches",
+        "Traditional dance steps",
+        "The acoustic overtone spectrum of sound",
+        "Only twelve-tone rows"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Spectral composers analyze timbre and derive harmony or form from the internal components of sound.",
+      "id" : "music-hard-36",
+      "points" : 250,
+      "prompt" : "What does spectral music use as a major compositional resource?"
+    },
+    {
+      "answers" : [
+        "Converting energy from nutrients into ATP that a cell can use",
+        "Assembling proteins from amino acids",
+        "Storing genetic material",
+        "Breaking down damaged macromolecules inside cellular compartments"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "They read messenger RNA and link amino acids in the specified order.",
+      "id" : "science-hard-13",
+      "points" : 250,
+      "prompt" : "What is the function of ribosomes?"
+    },
+    {
+      "answers" : [
+        "Zambia",
+        "Botswana",
+        "Namibia",
+        "Angola"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Instead of reaching the sea, its water spreads into wetlands in the Kalahari Basin.",
+      "id" : "geography-hard-36",
+      "points" : 250,
+      "prompt" : "The Okavango forms a vast inland delta in which country?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-18",
+  "day" : 716,
+  "fingerprint" : "7919997890045256037",
+  "number" : 717,
+  "questions" : [
+    {
+      "answers" : [
+        "A restart awarded after a foul",
+        "A penalty",
+        "A throw-in taken from the touchline",
+        "A corner"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Free kicks are direct or indirect depending on the offense committed.",
+      "id" : "soccer-easy-30",
+      "points" : 100,
+      "prompt" : "What is a 'free kick'?"
+    },
+    {
+      "answers" : [
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Each team lines up eleven players. Having twelve on the field draws a penalty.",
+      "id" : "football-easy-2",
+      "points" : 100,
+      "prompt" : "How many players from one team are on the field during a play?"
+    },
+    {
+      "answers" : [
+        "The Grammy",
+        "The Mercury Prize",
+        "The Emmy",
+        "The Tony"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Grammy honors achievement in the recording industry each year.",
+      "id" : "music-easy-49",
+      "points" : 100,
+      "prompt" : "Which award honors achievement in the recording industry?"
+    },
+    {
+      "answers" : [
+        "Yoshi",
+        "Chibi-Robo",
+        "Pikmin",
+        "Kirby"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pikmin has players direct swarms of small plant-like creatures to solve tasks.",
+      "id" : "videoGames-medium-28",
+      "points" : 150,
+      "prompt" : "Which Nintendo series has players command small plant-like creatures?"
+    },
+    {
+      "answers" : [
+        "WKRP",
+        "WNYX",
+        "KACL",
+        "WJM-TV"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Mary Richards produces the evening news at Minneapolis station WJM-TV.",
+      "id" : "tv-medium-36",
+      "points" : 150,
+      "prompt" : "At which fictional station does Mary work in The Mary Tyler Moore Show?"
+    },
+    {
+      "answers" : [
+        "Hypnos",
+        "Aeolus",
+        "Dionysus",
+        "Asclepius"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Precipitation",
+        "Condensation",
+        "Sublimation",
+        "Deposition"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Deposition skips the liquid stage entirely, as when water vapor forms frost on cold glass.",
+      "id" : "science-medium-46",
+      "points" : 150,
+      "prompt" : "Which process turns a gas directly into a solid?"
+    },
+    {
+      "answers" : [
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Glutenin and gliadin proteins hydrated and worked",
+        "Starch and water",
+        "Fat coating particles of flour before any liquid is introduced"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    },
+    {
+      "answers" : [
+        "New York Knicks",
+        "Philadelphia Warriors",
+        "Boston Celtics",
+        "Minneapolis Lakers"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Philadelphia Warriors won the first BAA title; the BAA later merged with the NBL to form the NBA.",
+      "id" : "basketball-hard-13",
+      "points" : 250,
+      "prompt" : "Which team won the inaugural Basketball Association of America championship in 1947?"
+    },
+    {
+      "answers" : [
+        "Andorra, Monaco, Malta",
+        "Lesotho, San Marino, Vatican City",
+        "Luxembourg, Liechtenstein, Andorra",
+        "Nepal, Bhutan, Laos"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Lesotho is surrounded by South Africa; San Marino and Vatican City by Italy.",
+      "id" : "geography-hard-1",
+      "points" : 250,
+      "prompt" : "Which three countries are entirely enclosed by a single other country?"
+    }
+  ]
+}

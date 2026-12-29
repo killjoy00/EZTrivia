@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-25",
+  "day" : 420,
+  "fingerprint" : "6108790591682361147",
+  "number" : 421,
+  "questions" : [
+    {
+      "answers" : [
+        "The Lion King",
+        "The Jungle Book",
+        "Tarzan",
+        "Madagascar"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Lion King follows Simba from cub to king after his father Mufasa dies.",
+      "id" : "movies-easy-49",
+      "points" : 100,
+      "prompt" : "Which film follows a young lion named Simba?"
+    },
+    {
+      "answers" : [
+        "Center",
+        "Small forward",
+        "Point guard",
+        "Shooting guard"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The center generally plays nearest the basket at both ends.",
+      "id" : "basketball-easy-18",
+      "points" : 100,
+      "prompt" : "What is the tallest position usually called?"
+    },
+    {
+      "answers" : [
+        "Roy Lichtenstein",
+        "Robert Rauschenberg",
+        "Andy Warhol",
+        "Jasper Johns"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Andy Warhol exhibited thirty-two canvases of Campbell's soup varieties in 1962.",
+      "id" : "art-easy-11",
+      "points" : 100,
+      "prompt" : "Who made the Campbell's Soup Cans artwork?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Three",
+        "Two",
+        "Six"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A couplet consists of two successive poetic lines, often sharing meter and rhyme.",
+      "id" : "literature-medium-37",
+      "points" : 150,
+      "prompt" : "How many lines are in a couplet?"
+    },
+    {
+      "answers" : [
+        "Terry Gilliam",
+        "Eric Idle",
+        "Michael Palin",
+        "Terry Jones"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Gilliam, born in Minnesota, made the troupe's cut-out animations before becoming a film director.",
+      "id" : "tv-medium-31",
+      "points" : 150,
+      "prompt" : "Which member of Monty Python was American-born?"
+    },
+    {
+      "answers" : [
+        "Ten minutes",
+        "Thirty minutes",
+        "Fifteen minutes",
+        "Twenty-five minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Extra time runs two halves of fifteen minutes each before a penalty shootout decides matters.",
+      "id" : "soccer-medium-41",
+      "points" : 150,
+      "prompt" : "How long is each period of extra time in a knockout match?"
+    },
+    {
+      "answers" : [
+        "Freya",
+        "Idun",
+        "Nanna",
+        "Sif"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Freya was the Norse goddess of love and war, and Brisingamen was her famous necklace.",
+      "id" : "mythology-medium-16",
+      "points" : 150,
+      "prompt" : "Which Norse goddess is linked to love and the necklace Brisingamen?"
+    },
+    {
+      "answers" : [
+        "The weak nuclear force",
+        "Gravity",
+        "The strong nuclear force",
+        "Electromagnetism"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It overcomes the electrical repulsion between positively charged protons.",
+      "id" : "science-hard-20",
+      "points" : 250,
+      "prompt" : "Which force binds protons and neutrons in the nucleus?"
+    },
+    {
+      "answers" : [
+        "Zambia",
+        "Botswana",
+        "Namibia",
+        "Angola"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The corridor was created during German colonial rule to provide access toward the Zambezi River.",
+      "id" : "geography-hard-39",
+      "points" : 250,
+      "prompt" : "The Caprivi Strip is a narrow extension of which country?"
+    },
+    {
+      "answers" : [
+        "A numerical panel score reflecting the overall sensory quality of a product",
+        "A protected designation tied to origin and method",
+        "A certification that ingredients were grown without prohibited chemicals",
+        "A restaurant rating"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It governs which products may carry names like Roquefort or Champagne.",
+      "id" : "food-hard-7",
+      "points" : 250,
+      "prompt" : "What does 'AOC' or 'AOP' certification indicate in France?"
+    }
+  ]
+}

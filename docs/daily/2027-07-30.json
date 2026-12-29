@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-30",
+  "day" : 575,
+  "fingerprint" : "2104071146102600721",
+  "number" : 576,
+  "questions" : [
+    {
+      "answers" : [
+        "The swan",
+        "The turkey",
+        "The peacock",
+        "The pheasant"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A male peacock fans a long train of iridescent feathers to attract a peahen.",
+      "id" : "animals-easy-50",
+      "points" : 100,
+      "prompt" : "Which bird fans a colorful train of feathers to display?"
+    },
+    {
+      "answers" : [
+        "Alaska",
+        "Texas",
+        "Montana",
+        "California"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Alaska is more than twice the size of Texas.",
+      "id" : "geography-easy-15",
+      "points" : 100,
+      "prompt" : "Which US state is the largest by area?"
+    },
+    {
+      "answers" : [
+        "Japan",
+        "Thailand",
+        "Korea",
+        "China"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Modern nigiri developed in Edo, now Tokyo, in the nineteenth century; older fermented fish-and-rice traditions existed elsewhere in Asia.",
+      "id" : "food-easy-17",
+      "points" : 100,
+      "prompt" : "In which country did modern nigiri sushi develop?"
+    },
+    {
+      "answers" : [
+        "Replacing the dialogue track",
+        "Adding subtitles to prints",
+        "Duplicating film negatives",
+        "Recording a second camera angle"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dubbing replaces the dialogue track, often to present a film in another language.",
+      "id" : "movies-medium-50",
+      "points" : 150,
+      "prompt" : "What is dubbing in film production?"
+    },
+    {
+      "answers" : [
+        "15 minutes",
+        "12 minutes",
+        "10 minutes",
+        "8 minutes"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Twelve minutes per quarter; international FIBA games use ten.",
+      "id" : "basketball-medium-1",
+      "points" : 150,
+      "prompt" : "How long is a quarter in an NBA game?"
+    },
+    {
+      "answers" : [
+        "Sulla",
+        "Mark Antony",
+        "Julius Caesar",
+        "Pompey the Great"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Julius Caesar crossed the Rubicon with his army in 49 BC, starting a civil war.",
+      "id" : "history-medium-47",
+      "points" : 150,
+      "prompt" : "Which Roman general crossed the Rubicon in 49 BC?"
+    },
+    {
+      "answers" : [
+        "Andante",
+        "Moderato",
+        "Presto",
+        "Largo"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Largo sits at the slow end of the tempo range, broader and heavier than andante.",
+      "id" : "music-medium-41",
+      "points" : 150,
+      "prompt" : "Which Italian term marks a broad, slow tempo?"
+    },
+    {
+      "answers" : [
+        "Solomon Islands",
+        "Nauru",
+        "Burkina Faso",
+        "Wallis and Futuna"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Nauru is the world's smallest island republic.",
+      "flag" : "flag-nr",
+      "id" : "flags-hard-nr",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Reviving medieval mystery plays",
+        "Writing under formal constraints",
+        "Translating epics into invented languages",
+        "Publishing anonymous manifestos"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Oulipo writers explore structures and constraints such as lipograms and mathematical patterns.",
+      "id" : "literature-hard-28",
+      "points" : 250,
+      "prompt" : "What is Oulipo known for?"
+    },
+    {
+      "answers" : [
+        "The maintenance of studio cameras",
+        "The network's advertising sales and affiliate scheduling",
+        "Only the opening-title design",
+        "The series' overall creative and production work"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A showrunner is commonly a senior writer-producer with both creative and managerial authority.",
+      "id" : "tv-hard-8",
+      "points" : 250,
+      "prompt" : "In U.S. scripted television, what does a showrunner usually oversee?"
+    }
+  ]
+}

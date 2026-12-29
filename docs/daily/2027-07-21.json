@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-21",
+  "day" : 566,
+  "fingerprint" : "11741171228198779196",
+  "number" : 567,
+  "questions" : [
+    {
+      "answers" : [
+        "The Soviet Union",
+        "Germany",
+        "Japan",
+        "China"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "Kenneth Grahame",
+        "Roald Dahl",
+        "J. M. Barrie",
+        "C. S. Lewis"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Roald Dahl's novel follows Charlie Bucket through Willy Wonka's extraordinary factory.",
+      "id" : "literature-easy-32",
+      "points" : 100,
+      "prompt" : "Who wrote Charlie and the Chocolate Factory?"
+    },
+    {
+      "answers" : [
+        "Plum",
+        "Grape",
+        "Fig",
+        "Apricot"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A prune is simply a dried plum, sweeter and chewier than the fresh fruit it came from.",
+      "id" : "food-easy-45",
+      "points" : 100,
+      "prompt" : "Which fruit is dried to make a prune?"
+    },
+    {
+      "answers" : [
+        "About 8 seconds",
+        "About 8 hours",
+        "About 8 minutes",
+        "About 8 days"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Roughly eight minutes and twenty seconds at Earth's average distance.",
+      "id" : "science-medium-2",
+      "points" : 150,
+      "prompt" : "How long does light from the Sun take to reach Earth?"
+    },
+    {
+      "answers" : [
+        "Defending with everyone behind the ball",
+        "Pressing high up the pitch",
+        "Rotating the squad heavily",
+        "Playing three strikers at once from kickoff"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Parking the bus describes defending with nearly everyone behind the ball.",
+      "id" : "soccer-medium-46",
+      "points" : 150,
+      "prompt" : "What does parking the bus describe?"
+    },
+    {
+      "answers" : [
+        "San Marino",
+        "Bulgaria",
+        "Nicaragua",
+        "Syria"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The ancient caravan city of Palmyra linked Mediterranean and Asian trade routes.",
+      "flag" : "flag-sy",
+      "id" : "flags-medium-sy",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "When the offense breaks its huddle",
+        "When the center grips the ball",
+        "When the previous play ends",
+        "When the referee spots the ball"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The 40-second clock normally starts when the previous play ends; a 25-second clock follows specified administrative stoppages.",
+      "id" : "football-medium-5",
+      "points" : 150,
+      "prompt" : "Under the normal NFL play-clock rule, when does a 40-second clock begin?"
+    },
+    {
+      "answers" : [
+        "A save and checkpoint system",
+        "A free-form world",
+        "A tutorial area",
+        "A testing build"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A sandbox is a free-form world where players set their own goals rather than follow a fixed path.",
+      "id" : "videoGames-hard-33",
+      "points" : 250,
+      "prompt" : "What does the term sandbox describe in game design?"
+    },
+    {
+      "answers" : [
+        "The shrew",
+        "The slow loris",
+        "The male platypus",
+        "The vampire bat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The venom is painful to humans but not usually life-threatening.",
+      "id" : "animals-hard-27",
+      "points" : 250,
+      "prompt" : "Which venomous mammal uses spurs on its hind legs?"
+    },
+    {
+      "answers" : [
+        "A test screening report",
+        "An early assembly of a film before fine editing",
+        "A short edited preview assembled to advertise the forthcoming feature",
+        "The final release version"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It follows the assembly edit and precedes the fine cut and picture lock.",
+      "id" : "movies-hard-24",
+      "points" : 250,
+      "prompt" : "What is a 'rough cut'?"
+    }
+  ]
+}

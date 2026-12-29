@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-07",
+  "day" : 402,
+  "fingerprint" : "4307105177078104810",
+  "number" : 403,
+  "questions" : [
+    {
+      "answers" : [
+        "Fruit Ninja",
+        "Doodle Jump",
+        "Angry Birds",
+        "Cut the Rope"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Angry Birds has players launch birds from a slingshot at structures sheltering pigs.",
+      "id" : "videoGames-easy-12",
+      "points" : 100,
+      "prompt" : "Which game has players launch birds at pigs?"
+    },
+    {
+      "answers" : [
+        "Netflix",
+        "Amazon Prime Video",
+        "Hulu",
+        "Peacock"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Netflix released Stranger Things, which became one of its signature series.",
+      "id" : "tv-easy-43",
+      "points" : 100,
+      "prompt" : "Which streaming service released Stranger Things?"
+    },
+    {
+      "answers" : [
+        "A promoter",
+        "An impresario",
+        "A composer",
+        "A conductor"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A conductor coordinates the orchestra's tempo, entrances, dynamics, and interpretation.",
+      "id" : "music-easy-7",
+      "points" : 100,
+      "prompt" : "Who usually directs an orchestra during a performance?"
+    },
+    {
+      "answers" : [
+        "Egon Schiele",
+        "Franz Marc",
+        "Gustav Klimt",
+        "Oskar Kokoschka"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Gustav Klimt's The Kiss belongs to the artist's celebrated Golden Phase.",
+      "id" : "art-medium-19",
+      "points" : 150,
+      "prompt" : "Who painted The Kiss with a gold-patterned surface?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Two pump blood to the gills and one pumps it to the rest of the body.",
+      "id" : "animals-medium-4",
+      "points" : 150,
+      "prompt" : "How many hearts does an octopus have?"
+    },
+    {
+      "answers" : [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin K"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Scurvy follows a lack of vitamin C, which the body needs to build collagen.",
+      "id" : "science-medium-47",
+      "points" : 150,
+      "prompt" : "Which vitamin deficiency causes scurvy?"
+    },
+    {
+      "answers" : [
+        "Moscow",
+        "St. Petersburg",
+        "Kyiv",
+        "Prague"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The devil and his entourage disrupt Soviet Moscow in Mikhail Bulgakov's novel.",
+      "id" : "literature-medium-19",
+      "points" : 150,
+      "prompt" : "In which city is much of The Master and Margarita set?"
+    },
+    {
+      "answers" : [
+        "The offense moving the ball from the strong side to the opposite wing",
+        "The entire team changing between zone and man-to-man coverage",
+        "A coach replacing one player with another during a dead ball",
+        "Two defenders trading assignments on a screen"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Switch-heavy defenses need players who can guard several positions.",
+      "id" : "basketball-hard-23",
+      "points" : 250,
+      "prompt" : "What does 'switching' mean defensively?"
+    },
+    {
+      "answers" : [
+        "A salted water mixture used to season or preserve food before cooking",
+        "A dessert sauce",
+        "An aromatic flavor base of gently cooked vegetables",
+        "A finishing herb oil"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Onion, carrot, and celery is the classic Italian version.",
+      "id" : "food-hard-11",
+      "points" : 250,
+      "prompt" : "What is 'sofrito' or 'soffritto' generally used as?"
+    },
+    {
+      "answers" : [
+        "Advanced digital rendering",
+        "Automated dialogue replacement",
+        "Ambient degree recording",
+        "Audio dynamic range"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Actors re-record lines in a studio to replace unusable production sound.",
+      "id" : "movies-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'ADR' in post-production?"
+    }
+  ]
+}

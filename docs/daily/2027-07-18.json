@@ -1,0 +1,158 @@
+{
+  "date" : "2027-07-18",
+  "day" : 563,
+  "fingerprint" : "4819197544068463245",
+  "number" : 564,
+  "questions" : [
+    {
+      "answers" : [
+        "50 feet",
+        "60 feet",
+        "40 feet",
+        "70 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "An NBA court measures 94 feet by 50 feet.",
+      "id" : "basketball-easy-27",
+      "points" : 100,
+      "prompt" : "How wide is a regulation NBA court?"
+    },
+    {
+      "answers" : [
+        "Frodo Baggins",
+        "Peregrin Took",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Frodo inherits the Ring from Bilbo at the start of The Fellowship of the Ring.",
+      "id" : "movies-easy-17",
+      "points" : 100,
+      "prompt" : "What is the name of the hobbit who carries the One Ring to Mordor?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Eight",
+        "Five",
+        "Six"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The strings are normally tuned G, D, A, and E from lowest to highest.",
+      "id" : "music-easy-34",
+      "points" : 100,
+      "prompt" : "How many strings does a standard violin have?"
+    },
+    {
+      "answers" : [
+        "Moving the ball quickly from one side of the field to the other",
+        "Changing from the home uniform to the away uniform during halftime",
+        "Moving an attacker into a defensive role while making a substitution",
+        "Replacing the current goalkeeper with another player during live play"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A switch can escape pressure and exploit space on the far side.",
+      "id" : "soccer-medium-40",
+      "points" : 150,
+      "prompt" : "What is a switch of play?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Three per half, and they do not carry over from the first half to the second.",
+      "id" : "football-medium-23",
+      "points" : 150,
+      "prompt" : "What is the maximum number of timeouts a team gets per half?"
+    },
+    {
+      "answers" : [
+        "W. B. Yeats",
+        "Wallace Stevens",
+        "Ezra Pound",
+        "T. S. Eliot"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "T. S. Eliot assembled the 1922 poem from fragments, myths, and voices of a broken postwar Europe.",
+      "id" : "literature-medium-46",
+      "points" : 150,
+      "prompt" : "Who wrote the poem The Waste Land?"
+    },
+    {
+      "answers" : [
+        "Arranging finished components decoratively on a serving plate",
+        "Preparing and arranging ingredients before cooking",
+        "A French sauce",
+        "A named portion cut from a particular section of a beef carcass"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The phrase means 'putting in place' and is fundamental to professional kitchens.",
+      "id" : "food-medium-5",
+      "points" : 150,
+      "prompt" : "What is 'mise en place'?"
+    },
+    {
+      "answers" : [
+        "Knock-on ecosystem effects from a change at one feeding level",
+        "A breeding cycle",
+        "A temporary decline in available food across an entire ecosystem",
+        "A migration route"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The return of wolves to Yellowstone is the most cited case study.",
+      "id" : "animals-hard-28",
+      "points" : 250,
+      "prompt" : "What is a 'trophic cascade'?"
+    },
+    {
+      "answers" : [
+        "The Ashanti Empire",
+        "The Kingdom of Benin",
+        "The Kingdom of Kongo",
+        "The Mali Empire"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Royal guilds made brass plaques and sculptures for the palace in Benin City.",
+      "id" : "art-hard-16",
+      "points" : 250,
+      "prompt" : "The objects called the Benin Bronzes were primarily made for which kingdom?"
+    },
+    {
+      "answers" : [
+        "Adrian Carmack",
+        "John Carmack",
+        "John Romero",
+        "Tom Hall"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "John Carmack wrote the engines behind Doom and Quake at id Software.",
+      "id" : "videoGames-hard-9",
+      "points" : 250,
+      "prompt" : "Which programmer was id Software's lead engine developer?"
+    }
+  ]
+}

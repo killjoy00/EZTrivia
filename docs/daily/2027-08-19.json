@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-19",
+  "day" : 595,
+  "fingerprint" : "1566996942421959427",
+  "number" : 596,
+  "questions" : [
+    {
+      "answers" : [
+        "It is taken before the buzzer",
+        "It uses the backboard",
+        "It follows a timeout",
+        "It is shot with one hand"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A bank shot rebounds from the backboard into the basket.",
+      "id" : "basketball-easy-32",
+      "points" : 100,
+      "prompt" : "What makes a shot a 'bank shot'?"
+    },
+    {
+      "answers" : [
+        "The Rolling Stones",
+        "Led Zeppelin",
+        "The Beatles",
+        "The Who"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Its cover photograph of the zebra crossing is one of the most imitated images in music.",
+      "id" : "music-easy-3",
+      "points" : 100,
+      "prompt" : "Which band released the album Abbey Road?"
+    },
+    {
+      "answers" : [
+        "Pastry",
+        "Cheese",
+        "Sausage",
+        "Bread"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "It is named after a village in Somerset, England.",
+      "id" : "food-easy-12",
+      "points" : 100,
+      "prompt" : "What kind of food is cheddar?"
+    },
+    {
+      "answers" : [
+        "Grisaille",
+        "Trompe l'oeil",
+        "Pointillism",
+        "Sfumato"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pointillism relies on the eye to blend adjacent dots, a method Georges Seurat developed systematically.",
+      "id" : "art-medium-50",
+      "points" : 150,
+      "prompt" : "Which painting technique builds tone from tiny dots of pure color?"
+    },
+    {
+      "answers" : [
+        "A post",
+        "A slant",
+        "A fade",
+        "A screen"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "On a designed screen, blockers release into space ahead of the receiver; merely catching a pass behind the line does not make it a screen.",
+      "id" : "football-medium-17",
+      "points" : 150,
+      "prompt" : "Which pass play invites the rush before throwing short to a receiver behind blockers?"
+    },
+    {
+      "answers" : [
+        "Osiris",
+        "Shu",
+        "Khnum",
+        "Nut"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Osiris was killed by Set, restored by Isis, and became ruler of the dead.",
+      "id" : "mythology-medium-22",
+      "points" : 150,
+      "prompt" : "Which Egyptian god was killed and restored to rule the dead?"
+    },
+    {
+      "answers" : [
+        "Linear B",
+        "Cuneiform",
+        "Egyptian hieroglyphs",
+        "Mayan glyphs"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Its parallel Greek text gave Jean-François Champollion the key in the 1820s.",
+      "id" : "history-medium-8",
+      "points" : 150,
+      "prompt" : "The Rosetta Stone was key to deciphering which writing system?"
+    },
+    {
+      "answers" : [
+        "Scenes are filmed setup by setup, much like a feature film",
+        "Only security-camera footage is used",
+        "Actors perform each episode in chronological order",
+        "Every episode is broadcast live from one fixed camera"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The label describes a production style, even when more than one physical camera is occasionally used.",
+      "id" : "tv-hard-15",
+      "points" : 250,
+      "prompt" : "How is a single-camera television comedy typically produced?"
+    },
+    {
+      "answers" : [
+        "A shallow submerged platform bordering the edge of a continent",
+        "A glacial moraine",
+        "A continental divergence zone in East Africa",
+        "A continuous chain of folded mountains along a plate collision"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The African plate is slowly splitting along it.",
+      "id" : "geography-hard-7",
+      "points" : 250,
+      "prompt" : "What geological feature is the Great Rift Valley?"
+    },
+    {
+      "answers" : [
+        "Rogue",
+        "NetHack",
+        "Moria",
+        "Angband"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Rogue, released around 1980, gave the roguelike genre its name and its permadeath.",
+      "id" : "videoGames-hard-23",
+      "points" : 250,
+      "prompt" : "Which 1980 game is the ancestor of the roguelike genre?"
+    }
+  ]
+}

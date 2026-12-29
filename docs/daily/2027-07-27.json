@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-27",
+  "day" : 572,
+  "fingerprint" : "2604214163098983485",
+  "number" : 573,
+  "questions" : [
+    {
+      "answers" : [
+        "Choose first at the start of the second half",
+        "Start the game with a penalty",
+        "Let the referee choose both goals",
+        "Give up all kickoff choices"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A team that defers postpones its first choice until the second half; the opponent chooses first for the opening kickoff.",
+      "id" : "football-easy-18",
+      "points" : 100,
+      "prompt" : "What does it mean to defer after winning the opening coin toss?"
+    },
+    {
+      "answers" : [
+        "Cassandra",
+        "Hecuba",
+        "Penelope",
+        "Andromache"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Apollo gave Cassandra true prophecy and the curse that nobody would ever believe her warnings.",
+      "id" : "mythology-easy-47",
+      "points" : 100,
+      "prompt" : "Which Trojan princess could foresee the future but was never believed?"
+    },
+    {
+      "answers" : [
+        "The Wizard of Oz",
+        "Alice in Wonderland",
+        "The NeverEnding Story",
+        "Mary Poppins"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The 1939 film famously shifts from sepia to Technicolor when Dorothy reaches Oz.",
+      "id" : "movies-easy-30",
+      "points" : 100,
+      "prompt" : "Which film features a young girl named Dorothy and a yellow brick road?"
+    },
+    {
+      "answers" : [
+        "Christina Rossetti",
+        "Marianne Moore",
+        "Emily Dickinson",
+        "Elizabeth Barrett Browning"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Emily Dickinson left bundles of hand-sewn poems that her sister discovered and published posthumously.",
+      "id" : "literature-medium-49",
+      "points" : 150,
+      "prompt" : "Which poet left nearly 1,800 short poems found mostly after her death?"
+    },
+    {
+      "answers" : [
+        "The Anatolian Peninsula",
+        "The Balkan Peninsula",
+        "The Italian Peninsula",
+        "The Crimean Peninsula"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Italian Peninsula reaches southeast into the Mediterranean, carrying Rome, Naples, and the Apennine mountains.",
+      "id" : "geography-medium-49",
+      "points" : 150,
+      "prompt" : "Which peninsula reaches into the Mediterranean and contains Rome?"
+    },
+    {
+      "answers" : [
+        "Intercepting a pass thrown by an opponent before it reaches its target",
+        "Recovering a missed shot by one's own team",
+        "Controlling the ball after the referee tosses the opening jump ball",
+        "Deflecting an opponent's shot out of bounds before it reaches the rim"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "An offensive rebound extends the possession and often creates a close second-chance attempt.",
+      "id" : "basketball-medium-31",
+      "points" : 150,
+      "prompt" : "What is an offensive rebound?"
+    },
+    {
+      "answers" : [
+        "F-Zero",
+        "Ridge Racer",
+        "Burnout",
+        "Wipeout"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "F-Zero is Nintendo's anti-gravity racing series known for extreme speed.",
+      "id" : "videoGames-medium-30",
+      "points" : 150,
+      "prompt" : "Which racing series is known for extreme speed and anti-gravity craft?"
+    },
+    {
+      "answers" : [
+        "The arctic fox",
+        "The polar bear",
+        "The chinchilla",
+        "The sea otter"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Sea otters lack blubber, so their fur must trap air for insulation.",
+      "id" : "animals-hard-25",
+      "points" : 250,
+      "prompt" : "Which animal has the densest fur of any species?"
+    },
+    {
+      "answers" : [
+        "Guam",
+        "French Polynesia",
+        "Réunion",
+        "Gibraltar"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "French Polynesia includes 118 islands spread across a vast area of the South Pacific.",
+      "flag" : "flag-pf",
+      "id" : "flags-hard-pf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Japan",
+        "Korea",
+        "The Philippines"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The anti-foreign uprising of 1899-1901 was suppressed by an eight-nation alliance.",
+      "id" : "history-hard-26",
+      "points" : 250,
+      "prompt" : "The Boxer Rebellion took place in which country?"
+    }
+  ]
+}

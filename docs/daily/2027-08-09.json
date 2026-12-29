@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-09",
+  "day" : 585,
+  "fingerprint" : "6703324635297488614",
+  "number" : 586,
+  "questions" : [
+    {
+      "answers" : [
+        "Luke's Diner",
+        "Monk's Cafe",
+        "Central Perk",
+        "Cafe Nervosa"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Central Perk is the Greenwich Village coffee shop where the six friends regularly gather.",
+      "id" : "tv-easy-1",
+      "points" : 100,
+      "prompt" : "In Friends, what is the name of the coffee shop the group visits?"
+    },
+    {
+      "answers" : [
+        "True crime",
+        "Biography",
+        "Science fiction",
+        "Historical romance"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Science fiction builds stories on invented technology, distant planets, and futures that have not happened yet.",
+      "id" : "literature-easy-50",
+      "points" : 100,
+      "prompt" : "Which genre tells stories about imagined technology and space travel?"
+    },
+    {
+      "answers" : [
+        "Atlantic",
+        "Arctic",
+        "Indian",
+        "Pacific"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Pacific lies to the west.",
+      "id" : "geography-easy-26",
+      "points" : 100,
+      "prompt" : "Which ocean lies east of the United States?"
+    },
+    {
+      "answers" : [
+        "Magnesium",
+        "Copper",
+        "Aluminum",
+        "Iron"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Aluminum makes up about eight percent of the crust by mass.",
+      "id" : "science-medium-12",
+      "points" : 150,
+      "prompt" : "What is the most abundant metal in Earth's crust?"
+    },
+    {
+      "answers" : [
+        "Studio Ghibli",
+        "Production I.G",
+        "Toei Animation",
+        "Madhouse"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Studio Ghibli produced Spirited Away, My Neighbor Totoro, and Princess Mononoke under Hayao Miyazaki.",
+      "id" : "movies-medium-47",
+      "points" : 150,
+      "prompt" : "Which Japanese animation studio produced Spirited Away?"
+    },
+    {
+      "answers" : [
+        "The Peace of Augsburg",
+        "The Treaty of Utrecht",
+        "The Treaty of Tordesillas",
+        "The Treaty of Versailles"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Treaty of Tordesillas drew a north-south line that allocated most of the Americas to Spain and territory including Brazil to Portugal.",
+      "id" : "history-medium-25",
+      "points" : 150,
+      "prompt" : "Which 1494 treaty divided newly claimed lands outside Europe between Spain and Portugal?"
+    },
+    {
+      "answers" : [
+        "Konami",
+        "Capcom",
+        "Sega",
+        "Bandai Namco"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sega created Sonic in 1991 to give the Genesis a mascot to rival Mario.",
+      "id" : "videoGames-medium-41",
+      "points" : 150,
+      "prompt" : "Which company created the Sonic the Hedgehog series?"
+    },
+    {
+      "answers" : [
+        "Tokelau",
+        "Niue",
+        "Eswatini",
+        "Kiribati"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Eswatini's annual Umhlanga reed dance is one of its best-known cultural events.",
+      "flag" : "flag-sz",
+      "id" : "flags-hard-sz",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Rogier van der Weyden",
+        "Jan van Eyck",
+        "Robert Campin",
+        "Hans Memling"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Jan van Eyck signed the richly detailed double portrait dated 1434.",
+      "id" : "art-hard-4",
+      "points" : 250,
+      "prompt" : "Who painted the Arnolfini Portrait?"
+    },
+    {
+      "answers" : [
+        "The entire team changing between zone and man-to-man coverage",
+        "A coach replacing one player with another during a dead ball",
+        "The offense moving the ball from the strong side to the opposite wing",
+        "Two defenders trading assignments on a screen"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Switch-heavy defenses need players who can guard several positions.",
+      "id" : "basketball-hard-23",
+      "points" : 250,
+      "prompt" : "What does 'switching' mean defensively?"
+    }
+  ]
+}

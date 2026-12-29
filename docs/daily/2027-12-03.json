@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-03",
+  "day" : 701,
+  "fingerprint" : "12463009911487100247",
+  "number" : 702,
+  "questions" : [
+    {
+      "answers" : [
+        "Zeus",
+        "Apollo",
+        "Hades",
+        "Hermes"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Zeus ruled from Mount Olympus and carried the thunderbolt as his weapon.",
+      "id" : "mythology-easy-1",
+      "points" : 100,
+      "prompt" : "Who is the king of the gods in Greek mythology?"
+    },
+    {
+      "answers" : [
+        "The proton",
+        "The photon",
+        "The electron",
+        "The neutron"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Protons are positive and neutrons carry no charge.",
+      "id" : "science-easy-12",
+      "points" : 100,
+      "prompt" : "Which subatomic particle carries a negative charge?"
+    },
+    {
+      "answers" : [
+        "It is shot with one hand",
+        "It uses the backboard",
+        "It follows a timeout",
+        "It is taken before the buzzer"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A bank shot rebounds from the backboard into the basket.",
+      "id" : "basketball-easy-32",
+      "points" : 100,
+      "prompt" : "What makes a shot a 'bank shot'?"
+    },
+    {
+      "answers" : [
+        "Trinidad and Tobago",
+        "Serbia",
+        "Venezuela",
+        "Paraguay"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Guaraní is an official language of Paraguay and is spoken by much of the population.",
+      "flag" : "flag-py",
+      "id" : "flags-medium-py",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Long direct clearances",
+        "Defending with a deep block",
+        "Short passing and movement",
+        "Aggressive man-marking"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "Changing the play at the line",
+        "A timeout call",
+        "A referee's announcement",
+        "A crowd noise penalty"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The quarterback reads the defense and calls a different play before the snap.",
+      "id" : "football-medium-22",
+      "points" : 150,
+      "prompt" : "What does the term 'audible' mean?"
+    },
+    {
+      "answers" : [
+        "Umberto Boccioni",
+        "Alexander Calder",
+        "Jean Arp",
+        "Constantin Brâncuși"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Brâncuși reduced the bird to an elongated polished form suggesting upward movement.",
+      "id" : "art-medium-17",
+      "points" : 150,
+      "prompt" : "Who created the streamlined sculpture Bird in Space?"
+    },
+    {
+      "answers" : [
+        "Removes every amino acid",
+        "Creates cross-links between them",
+        "Converts them into sugar",
+        "Prevents them from browning"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The enzyme can strengthen or bind protein gels by forming covalent links between amino-acid side chains.",
+      "id" : "food-hard-36",
+      "points" : 250,
+      "prompt" : "What does transglutaminase do to food proteins?"
+    },
+    {
+      "answers" : [
+        "Mimicking a mate",
+        "Remaining motionless to resemble an animal that has died",
+        "Warning coloration signaling that prey is dangerous",
+        "Blending an animal's outline into its surrounding habitat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Poison dart frogs and monarch butterflies both advertise their toxicity.",
+      "id" : "animals-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'aposematism'?"
+    },
+    {
+      "answers" : [
+        "Luxembourg, Liechtenstein, Andorra",
+        "Andorra, Monaco, Malta",
+        "Lesotho, San Marino, Vatican City",
+        "Nepal, Bhutan, Laos"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Lesotho is surrounded by South Africa; San Marino and Vatican City by Italy.",
+      "id" : "geography-hard-1",
+      "points" : 250,
+      "prompt" : "Which three countries are entirely enclosed by a single other country?"
+    }
+  ]
+}

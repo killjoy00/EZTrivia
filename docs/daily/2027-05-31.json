@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-31",
+  "day" : 515,
+  "fingerprint" : "10988755509493249194",
+  "number" : 516,
+  "questions" : [
+    {
+      "answers" : [
+        "Kurt Russell",
+        "Mel Gibson",
+        "Harrison Ford",
+        "Tom Selleck"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tom Selleck was originally considered but was committed to a television series.",
+      "id" : "movies-easy-15",
+      "points" : 100,
+      "prompt" : "Who plays the title role in the Indiana Jones films?"
+    },
+    {
+      "answers" : [
+        "A wardrobe",
+        "A mirror",
+        "A writing desk",
+        "A bookcase"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Lucy Pevensie enters Narnia through a wardrobe in the professor's country house.",
+      "id" : "literature-easy-14",
+      "points" : 100,
+      "prompt" : "What piece of furniture leads into Narnia in The Lion, the Witch and the Wardrobe?"
+    },
+    {
+      "answers" : [
+        "Eden",
+        "Babylon",
+        "Canaan",
+        "Sheba"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Garden of Eden is where Adam and Eve lived before their expulsion.",
+      "id" : "mythology-easy-40",
+      "points" : 100,
+      "prompt" : "Which garden did Adam and Eve inhabit in the Bible?"
+    },
+    {
+      "answers" : [
+        "Sri Lanka",
+        "Cameroon",
+        "Bahrain",
+        "Montenegro"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Cameroon is nicknamed Africa in Miniature for its varied climates and landscapes.",
+      "flag" : "flag-cm",
+      "id" : "flags-medium-cm",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Burnout",
+        "F-Zero",
+        "Ridge Racer",
+        "Wipeout"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "F-Zero is Nintendo's anti-gravity racing series known for extreme speed.",
+      "id" : "videoGames-medium-30",
+      "points" : 150,
+      "prompt" : "Which racing series is known for extreme speed and anti-gravity craft?"
+    },
+    {
+      "answers" : [
+        "Yellow ochre",
+        "Lead white",
+        "Ultramarine",
+        "Vermilion"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Ultramarine was ground from lapis lazuli shipped across the sea, costing more than gold by weight.",
+      "id" : "art-medium-44",
+      "points" : 150,
+      "prompt" : "Which pigment gave Renaissance painters their costliest deep blue?"
+    },
+    {
+      "answers" : [
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Richard Wagner",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Mozart completed it in 1791, the year he died.",
+      "id" : "music-medium-8",
+      "points" : 150,
+      "prompt" : "Who composed the opera The Magic Flute?"
+    },
+    {
+      "answers" : [
+        "It is distributed without local commercial breaks",
+        "It is a network rerun sold only to local stations",
+        "It is made for syndication before any network run",
+        "Every station broadcasts it live within its market"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "First-run syndicated shows are offered directly to stations or outlets without an earlier network run.",
+      "id" : "tv-hard-13",
+      "points" : 250,
+      "prompt" : "What distinguishes first-run syndication from off-network syndication?"
+    },
+    {
+      "answers" : [
+        "A shot-blocking scheme",
+        "Deliberately fouling a poor free-throw shooter",
+        "Trapping the ball handler immediately after every made basket",
+        "Disguising an inbounds play until the official gives the passer the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The strategy is named for Shaquille O'Neal, whose free-throw struggles invited it.",
+      "id" : "basketball-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'the Hack-a-Shaq' tactic?"
+    },
+    {
+      "answers" : [
+        "Light from the nearest galaxy",
+        "Residual radiation from the early universe",
+        "Radiation from black holes",
+        "A stream of charged particles flowing outward from the surface of the Sun"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It is the oldest light we can observe, released about 380,000 years after the Big Bang.",
+      "id" : "science-hard-25",
+      "points" : 250,
+      "prompt" : "What is the cosmic microwave background?"
+    }
+  ]
+}

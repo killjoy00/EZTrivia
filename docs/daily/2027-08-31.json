@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-31",
+  "day" : 607,
+  "fingerprint" : "12099828411993095664",
+  "number" : 608,
+  "questions" : [
+    {
+      "answers" : [
+        "A ghost",
+        "A robot",
+        "A dinosaur",
+        "An alien"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The stranded visitor befriends Elliott while trying to contact his home world.",
+      "id" : "movies-easy-31",
+      "points" : 100,
+      "prompt" : "What kind of being is E.T. in E.T. the Extra-Terrestrial?"
+    },
+    {
+      "answers" : [
+        "Square",
+        "Enix",
+        "Nintendo",
+        "Bandai"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Nintendo published The Legend of Zelda, beginning with the 1986 original.",
+      "id" : "videoGames-easy-34",
+      "points" : 100,
+      "prompt" : "Which company published the Legend of Zelda series?"
+    },
+    {
+      "answers" : [
+        "Brass",
+        "Woodwind",
+        "Strings",
+        "Percussion"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Brass instruments are sounded by buzzing the lips into a mouthpiece.",
+      "id" : "music-easy-8",
+      "points" : 100,
+      "prompt" : "Which instrument family does the trumpet belong to?"
+    },
+    {
+      "answers" : [
+        "A punt controlled by a player from the team that originally kicked it",
+        "A completed pass caught by a receiver positioned behind the quarterback",
+        "A dead ball awarded to the receiving team at a rules-designated spot",
+        "A defensive player recovering the ball and carrying it into the end zone"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Touchbacks commonly occur when a kick enters the receiving team's end zone and is not returned.",
+      "id" : "football-medium-36",
+      "points" : 150,
+      "prompt" : "What is a touchback?"
+    },
+    {
+      "answers" : [
+        "A novel adapted from a play",
+        "A novel written entirely in rhyme",
+        "A novel told through documents",
+        "A novel without named characters"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Epistolary fiction tells its story through letters, diary entries, emails, or other documents.",
+      "id" : "literature-medium-29",
+      "points" : 150,
+      "prompt" : "What is an epistolary novel?"
+    },
+    {
+      "answers" : [
+        "A river delta",
+        "A volcanic crater lake",
+        "A desert basin",
+        "A deep glacially carved coastal inlet"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Norway's coastline is famous for them.",
+      "id" : "geography-medium-28",
+      "points" : 150,
+      "prompt" : "What is a fjord?"
+    },
+    {
+      "answers" : [
+        "A coordinated defensive movement toward an open offensive player",
+        "A behind-the-back dribble",
+        "A long-distance field-goal attempt taken several feet beyond the arc",
+        "A lob pass finished at the rim before landing"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The passer throws to a spot rather than to a player's hands.",
+      "id" : "basketball-medium-26",
+      "points" : 150,
+      "prompt" : "What is an 'alley-oop'?"
+    },
+    {
+      "answers" : [
+        "Removing lactose through evaporation",
+        "Adding blue mold",
+        "Coagulating milk proteins into curds",
+        "Salting the rind"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Its enzymes destabilize casein micelles so the milk separates into curds and whey.",
+      "id" : "food-hard-39",
+      "points" : 250,
+      "prompt" : "What is rennet used for in cheesemaking?"
+    },
+    {
+      "answers" : [
+        "Combustion",
+        "Nuclear fission",
+        "Nuclear fusion",
+        "Radioactive decay"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Fusion in the core releases the energy that keeps a star from collapsing.",
+      "id" : "science-hard-12",
+      "points" : 250,
+      "prompt" : "Which process do stars use to convert hydrogen into helium?"
+    },
+    {
+      "answers" : [
+        "Sargon",
+        "Ashurbanipal",
+        "Gilgamesh",
+        "Hammurabi"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Gilgamesh, king of Uruk, is the subject of the oldest surviving long epic poem.",
+      "id" : "mythology-hard-28",
+      "points" : 250,
+      "prompt" : "Which Mesopotamian king is the subject of the oldest known epic?"
+    }
+  ]
+}

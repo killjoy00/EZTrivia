@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-02",
+  "day" : 639,
+  "fingerprint" : "17016951246941060104",
+  "number" : 640,
+  "questions" : [
+    {
+      "answers" : [
+        "René Magritte",
+        "Max Ernst",
+        "Joan Miró",
+        "Salvador Dalí"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Salvador Dalí's small Surrealist painting places soft watches in an uncanny landscape.",
+      "id" : "art-easy-3",
+      "points" : 100,
+      "prompt" : "Which artist painted melting clocks in The Persistence of Memory?"
+    },
+    {
+      "answers" : [
+        "White",
+        "Blue",
+        "Yellow",
+        "Green"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The ghosts turn blue after Pac-Man eats a power pellet, and can then be eaten.",
+      "id" : "videoGames-easy-31",
+      "points" : 100,
+      "prompt" : "What color are the ghosts chasing Pac-Man when he can eat them?"
+    },
+    {
+      "answers" : [
+        "Two",
+        "None",
+        "One",
+        "Three"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Bactrian camels have two humps.",
+      "id" : "animals-easy-7",
+      "points" : 100,
+      "prompt" : "How many humps does a dromedary camel have?"
+    },
+    {
+      "answers" : [
+        "Cinema Graphics Interface",
+        "Composite Group Imaging",
+        "Computer-Generated Imagery",
+        "Color Grading Instrument"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "CGI covers everything from creatures to invisible set extensions.",
+      "id" : "movies-medium-16",
+      "points" : 150,
+      "prompt" : "What does 'CGI' stand for?"
+    },
+    {
+      "answers" : [
+        "Michaela Coel",
+        "Sharon Horgan",
+        "Phoebe Waller-Bridge",
+        "Sally Wainwright"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Waller-Bridge adapted Fleabag from her one-woman stage play.",
+      "id" : "tv-medium-14",
+      "points" : 150,
+      "prompt" : "Who created and stars in Fleabag?"
+    },
+    {
+      "answers" : [
+        "The AFL",
+        "The USFL",
+        "The XFL",
+        "The CFL"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The American Football League's ten clubs joined, creating the AFC and NFC structure.",
+      "id" : "football-medium-30",
+      "points" : 150,
+      "prompt" : "Which league merged with the NFL in 1970?"
+    },
+    {
+      "answers" : [
+        "The Treaty of Ghent",
+        "The Treaty of Versailles",
+        "The Treaty of Utrecht",
+        "The Treaty of Tordesillas"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Signed in 1919, its terms are widely seen as contributing to later instability.",
+      "id" : "history-medium-2",
+      "points" : 150,
+      "prompt" : "Which treaty formally ended the First World War with Germany?"
+    },
+    {
+      "answers" : [
+        "Unbroken refrigeration from production to consumption",
+        "A transport contract",
+        "An insulated container designed for long-term storage of frozen food",
+        "Flash-freezing food quickly enough to form very small ice crystals"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Any break in it allows bacterial growth that later chilling cannot undo.",
+      "id" : "food-hard-23",
+      "points" : 250,
+      "prompt" : "What is 'the cold chain' in food safety?"
+    },
+    {
+      "answers" : [
+        "Perun",
+        "Veles",
+        "Dazhbog",
+        "Svarog"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Perun is the Slavic thunder god, armed with an axe and opposed to Veles.",
+      "id" : "mythology-hard-35",
+      "points" : 250,
+      "prompt" : "Which Slavic god wields thunder and an axe?"
+    },
+    {
+      "answers" : [
+        "A point containing every place",
+        "A book that rewrites itself",
+        "A map as large as its empire",
+        "A mirror that predicts death"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Aleph is a point in space from which every other point can be seen simultaneously.",
+      "id" : "literature-hard-5",
+      "points" : 250,
+      "prompt" : "What is the mysterious object in Jorge Luis Borges's story The Aleph?"
+    }
+  ]
+}

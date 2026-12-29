@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-06",
+  "day" : 674,
+  "fingerprint" : "16328019414483667094",
+  "number" : 675,
+  "questions" : [
+    {
+      "answers" : [
+        "The prime meridian",
+        "The equator",
+        "The Tropic of Cancer",
+        "The international date line"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The equator sits at zero degrees latitude.",
+      "id" : "geography-easy-22",
+      "points" : 100,
+      "prompt" : "Which imaginary line divides Earth into northern and southern halves?"
+    },
+    {
+      "answers" : [
+        "Loud",
+        "Soft",
+        "Fast",
+        "Slow"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Piano is the marking for soft, which is where the instrument's name comes from.",
+      "id" : "music-easy-24",
+      "points" : 100,
+      "prompt" : "What does 'forte' mean in music?"
+    },
+    {
+      "answers" : [
+        "Master and Commander",
+        "Life of Pi",
+        "The Perfect Storm",
+        "Titanic"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Jack Dawson shouts the line early in James Cameron's 1997 film.",
+      "id" : "movies-easy-11",
+      "points" : 100,
+      "prompt" : "In which film does a character say they are 'king of the world' on a ship's bow?"
+    },
+    {
+      "answers" : [
+        "Obi Okonkwo",
+        "Okonkwo",
+        "Ezeulu",
+        "Ikem Osodi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Okonkwo is an Igbo leader whose life is disrupted by colonialism and personal rigidity.",
+      "id" : "literature-medium-4",
+      "points" : 150,
+      "prompt" : "Who is the central character of Things Fall Apart?"
+    },
+    {
+      "answers" : [
+        "One that can be scored without another player touching the ball",
+        "A free kick from which another player must touch the ball before a goal",
+        "A set kick that the team's goalkeeper is specifically required to take",
+        "A restart taken from the corner arc after the ball crosses the goal line"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "An indirect free kick requires a second touch before a goal can count.",
+      "id" : "soccer-medium-14",
+      "points" : 150,
+      "prompt" : "What is a 'direct free kick'?"
+    },
+    {
+      "answers" : [
+        "An inbounds play only",
+        "Two defenders exchanging their assigned players during a screen",
+        "A screen followed by the screener cutting to the basket",
+        "A type of rebound"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It remains the most common action in professional basketball.",
+      "id" : "basketball-medium-9",
+      "points" : 150,
+      "prompt" : "What is a 'pick and roll'?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Three per half, and they do not carry over from the first half to the second.",
+      "id" : "football-medium-23",
+      "points" : 150,
+      "prompt" : "What is the maximum number of timeouts a team gets per half?"
+    },
+    {
+      "answers" : [
+        "Lucas Cranach the Elder",
+        "Matthias Grünewald",
+        "Albrecht Dürer",
+        "Hans Holbein the Younger"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Matthias Grünewald painted the altarpiece's intense scenes for a hospital monastery at Isenheim.",
+      "id" : "art-hard-5",
+      "points" : 250,
+      "prompt" : "Who painted the Isenheim Altarpiece?"
+    },
+    {
+      "answers" : [
+        "Spain and France",
+        "Portugal and Spain",
+        "England and France",
+        "The Netherlands and Portugal"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1494 treaty drew a meridian dividing claims, which is why Brazil speaks Portuguese.",
+      "id" : "history-hard-1",
+      "points" : 250,
+      "prompt" : "The Treaty of Tordesillas divided newly explored lands between which two powers?"
+    },
+    {
+      "answers" : [
+        "Réunion",
+        "Grenada",
+        "Lesotho",
+        "South Sudan"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Grenada is nicknamed the Spice Isle for crops such as nutmeg and mace.",
+      "flag" : "flag-gd",
+      "id" : "flags-hard-gd",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

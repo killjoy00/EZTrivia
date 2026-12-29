@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-04",
+  "day" : 458,
+  "fingerprint" : "12040427487579354165",
+  "number" : 459,
+  "questions" : [
+    {
+      "answers" : [
+        "1776",
+        "1789",
+        "1774",
+        "1781"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Continental Congress adopted it on 4 July 1776.",
+      "id" : "history-easy-11",
+      "points" : 100,
+      "prompt" : "The Declaration of Independence was adopted in which year?"
+    },
+    {
+      "answers" : [
+        "The team captain",
+        "The stadium announcer",
+        "The fourth official",
+        "The referee"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The referee enforces the Laws of the Game, keeps the official time, and makes the final on-field decisions.",
+      "id" : "soccer-easy-27",
+      "points" : 100,
+      "prompt" : "Which match official keeps time and has final authority over decisions on the field?"
+    },
+    {
+      "answers" : [
+        "Athena",
+        "Selene",
+        "Iris",
+        "Hera"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Athena was the goddess of wisdom and strategy, and the city of Athens honored her.",
+      "id" : "mythology-easy-10",
+      "points" : 100,
+      "prompt" : "Which Greek goddess is associated with wisdom?"
+    },
+    {
+      "answers" : [
+        "Pokemon Go",
+        "Harry Potter Wizards Unite",
+        "Ingress",
+        "Jurassic World Alive"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Pokemon Go put creatures on real streets, and crowds gathered in parks during summer 2016.",
+      "id" : "videoGames-medium-42",
+      "points" : 150,
+      "prompt" : "Which 2016 mobile game put Nintendo creatures on real city streets?"
+    },
+    {
+      "answers" : [
+        "Yellow ochre",
+        "Ultramarine",
+        "Vermilion",
+        "Lead white"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Ultramarine was ground from lapis lazuli shipped across the sea, costing more than gold by weight.",
+      "id" : "art-medium-44",
+      "points" : 150,
+      "prompt" : "Which pigment gave Renaissance painters their costliest deep blue?"
+    },
+    {
+      "answers" : [
+        "Mexico",
+        "Portugal",
+        "Italy",
+        "Spain"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It originated in the Valencia region.",
+      "id" : "food-medium-4",
+      "points" : 150,
+      "prompt" : "Which country does the dish paella come from?"
+    },
+    {
+      "answers" : [
+        "The sonata",
+        "The blues",
+        "The fugue",
+        "The rondo"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The twelve-bar structure underpins a huge amount of blues and early rock.",
+      "id" : "music-medium-14",
+      "points" : 150,
+      "prompt" : "Which musical form is associated with a repeated twelve-bar chord pattern?"
+    },
+    {
+      "answers" : [
+        "The Namib",
+        "The Sahara",
+        "The Atacama",
+        "The Gobi"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Some Atacama weather stations have never recorded measurable rainfall.",
+      "id" : "geography-hard-10",
+      "points" : 250,
+      "prompt" : "Which desert is the driest non-polar place on Earth?"
+    },
+    {
+      "answers" : [
+        "The Understudy Company",
+        "The Lakeshore Players",
+        "The Traveling Symphony",
+        "The Wheel of Fire"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The troupe circles the Great Lakes performing Shakespeare and music after the pandemic.",
+      "id" : "tv-hard-33",
+      "points" : 250,
+      "prompt" : "What is the name of the traveling theater and music troupe in Station Eleven?"
+    },
+    {
+      "answers" : [
+        "British Indian Ocean Territory",
+        "Faroe Islands",
+        "Bermuda",
+        "Tokelau"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Diego Garcia is the largest island in the Chagos Archipelago.",
+      "flag" : "flag-io",
+      "id" : "flags-hard-io",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

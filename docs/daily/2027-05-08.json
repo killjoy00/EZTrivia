@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-08",
+  "day" : 492,
+  "fingerprint" : "12185706057020351824",
+  "number" : 493,
+  "questions" : [
+    {
+      "answers" : [
+        "A giant serpent",
+        "A winged horse",
+        "A fire lizard",
+        "A stone lion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pegasus is a winged horse that sprang from Medusa's blood in Greek myth.",
+      "id" : "mythology-easy-6",
+      "points" : 100,
+      "prompt" : "What kind of creature is Pegasus?"
+    },
+    {
+      "answers" : [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The order from high to low is soprano, mezzo-soprano, and alto.",
+      "id" : "music-easy-26",
+      "points" : 100,
+      "prompt" : "What is the highest common female singing voice?"
+    },
+    {
+      "answers" : [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Earth"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Zimbabwe",
+        "Cambodia",
+        "Singapore",
+        "Cyprus"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Singapore has four official languages: Malay, Mandarin, Tamil, and English.",
+      "flag" : "flag-sg",
+      "id" : "flags-medium-sg",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Library of Congress",
+        "The Royal Society",
+        "The Académie Française",
+        "The Swedish Academy"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Swedish Academy selects the recipient of the Nobel Prize in Literature.",
+      "id" : "literature-medium-40",
+      "points" : 150,
+      "prompt" : "Which institution selects the Nobel Prize in Literature?"
+    },
+    {
+      "answers" : [
+        "Madagascar",
+        "Namibia",
+        "Mozambique",
+        "South Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It lies on the Cape Peninsula south of Cape Town, though Cape Agulhas is Africa's southernmost point.",
+      "id" : "geography-medium-40",
+      "points" : 150,
+      "prompt" : "The Cape of Good Hope is in which country?"
+    },
+    {
+      "answers" : [
+        "Early morning programming",
+        "Overnight repeat broadcasts",
+        "Peak evening viewing hours",
+        "Weekend afternoon slots"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Prime time is the peak evening viewing block when audiences are largest.",
+      "id" : "tv-medium-49",
+      "points" : 150,
+      "prompt" : "What does prime time refer to?"
+    },
+    {
+      "answers" : [
+        "The Brazilian national team and Santos during the 1950s",
+        "The Italian national team and leading Italian clubs during the 1930s",
+        "England in the 1960s",
+        "The Netherlands and Ajax in the 1970s"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Players interchanged positions fluidly, with Rinus Michels and Johan Cruyff its best-known figures.",
+      "id" : "soccer-hard-12",
+      "points" : 250,
+      "prompt" : "What was 'Total Football' associated with?"
+    },
+    {
+      "answers" : [
+        "The NBL",
+        "The NBA",
+        "The ABA",
+        "The NCAA"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The American Basketball Association used it from 1967; the NBA adopted it in 1979.",
+      "id" : "basketball-hard-8",
+      "points" : 250,
+      "prompt" : "Which league introduced the three-point line to American professional basketball first?"
+    },
+    {
+      "answers" : [
+        "Too few players on the line of scrimmage",
+        "An eligible receiver entering without first reporting an unusual jersey number",
+        "The offense failing to begin the snap before the play clock reaches zero",
+        "The offense leaving its huddle with twelve players still on the field"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The offense must have at least seven players on the line at the snap.",
+      "id" : "football-hard-5",
+      "points" : 250,
+      "prompt" : "What is an 'illegal formation' penalty usually caused by?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-26",
+  "day" : 480,
+  "fingerprint" : "14835487925845569308",
+  "number" : 481,
+  "questions" : [
+    {
+      "answers" : [
+        "A24",
+        "Marvel Studios",
+        "Warner Bros. Animation",
+        "Lionsgate"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The shared universe began with Iron Man in 2008.",
+      "id" : "movies-easy-29",
+      "points" : 100,
+      "prompt" : "Which studio is associated with the Marvel Cinematic Universe?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "Italy",
+        "England",
+        "France"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "It began in the Italian city-states, with Florence a particularly important center.",
+      "id" : "history-easy-18",
+      "points" : 100,
+      "prompt" : "The Renaissance began in which country?"
+    },
+    {
+      "answers" : [
+        "Migratory",
+        "Crepuscular",
+        "Nocturnal",
+        "Diurnal"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Crepuscular animals are most active at dawn and dusk.",
+      "id" : "animals-easy-27",
+      "points" : 100,
+      "prompt" : "What do we call an animal active mainly at night?"
+    },
+    {
+      "answers" : [
+        "Abzu",
+        "Journey",
+        "Flower",
+        "Rime"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Journey sends a robed traveler toward a distant mountain without spoken dialogue.",
+      "id" : "videoGames-medium-25",
+      "points" : 150,
+      "prompt" : "Which wordless game sends players toward a distant mountain?"
+    },
+    {
+      "answers" : [
+        "Jutland",
+        "Karelia",
+        "Sápmi",
+        "Silesia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sápmi is the traditional homeland of the Sámi people and crosses four modern national borders.",
+      "id" : "geography-medium-23",
+      "points" : 150,
+      "prompt" : "What is the Sámi cultural region across northern Norway, Sweden, Finland, and Russia called?"
+    },
+    {
+      "answers" : [
+        "Josef",
+        "Karl",
+        "Gregor",
+        "Franz"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Josef K. is arrested and prosecuted by an inaccessible authority without learning a clear charge.",
+      "id" : "literature-medium-20",
+      "points" : 150,
+      "prompt" : "What is the first name of the accused protagonist in Kafka's The Trial?"
+    },
+    {
+      "answers" : [
+        "The AFL",
+        "The XFL",
+        "The USFL",
+        "The CFL"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The American Football League's ten clubs joined, creating the AFC and NFC structure.",
+      "id" : "football-medium-30",
+      "points" : 150,
+      "prompt" : "Which league merged with the NFL in 1970?"
+    },
+    {
+      "answers" : [
+        "Tefnut",
+        "Seshat",
+        "Sekhmet",
+        "Wadjet"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Sekhmet, the lion-headed goddess, embodied the destructive heat of the sun.",
+      "id" : "mythology-hard-21",
+      "points" : 250,
+      "prompt" : "Which Egyptian goddess has the head of a lioness?"
+    },
+    {
+      "answers" : [
+        "A set-piece routine",
+        "Pressing immediately after losing the ball",
+        "Man-marking the goalkeeper",
+        "Defending deep in a low block"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The idea is that a team is most vulnerable in the seconds just after it wins possession.",
+      "id" : "soccer-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'gegenpressing'?"
+    },
+    {
+      "answers" : [
+        "A very fast semiconductor",
+        "A material that blocks magnetic fields while retaining ordinary resistance",
+        "An insulated cable designed to transmit an extremely high voltage safely",
+        "A material with zero electrical resistance below a critical temperature"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Superconductors also expel magnetic fields through the Meissner–Ochsenfeld effect, commonly shortened to the Meissner effect.",
+      "id" : "science-hard-4",
+      "points" : 250,
+      "prompt" : "What is a superconductor?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-23",
+  "day" : 418,
+  "fingerprint" : "1683783419909674786",
+  "number" : 419,
+  "questions" : [
+    {
+      "answers" : [
+        "A touchback",
+        "An interception",
+        "A reception",
+        "A completion"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "An interception is an immediate change of possession, and the defender may return it.",
+      "id" : "football-easy-16",
+      "points" : 100,
+      "prompt" : "What is it called when a defender catches a pass intended for the offense?"
+    },
+    {
+      "answers" : [
+        "Digital jammer",
+        "Dance juggler",
+        "Disc jockey",
+        "Drum joiner"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The name dates to radio presenters who played records on air.",
+      "id" : "music-easy-30",
+      "points" : 100,
+      "prompt" : "What does DJ stand for?"
+    },
+    {
+      "answers" : [
+        "The Orca",
+        "The S.S. Minnow",
+        "The Black Pearl",
+        "The Andrea Gail"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A three-hour sightseeing tour aboard the S.S. Minnow ends with seven castaways marooned.",
+      "id" : "tv-easy-34",
+      "points" : 100,
+      "prompt" : "What is the name of the boat that strands the castaways in Gilligan's Island?"
+    },
+    {
+      "answers" : [
+        "The Girl with the Dragon Tattoo",
+        "The Silence of the Lambs",
+        "Se7en",
+        "Zodiac"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is one of only three films to win all five major Academy Awards.",
+      "id" : "movies-medium-5",
+      "points" : 150,
+      "prompt" : "Which film features the character Hannibal Lecter opposite Clarice Starling?"
+    },
+    {
+      "answers" : [
+        "Hera",
+        "Rhea",
+        "Leto",
+        "Maia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hera was the wife of Zeus and the goddess of marriage in Greek myth.",
+      "id" : "mythology-medium-6",
+      "points" : 150,
+      "prompt" : "Who is the wife of Zeus in Greek mythology?"
+    },
+    {
+      "answers" : [
+        "Vietnam",
+        "Mongolia",
+        "Japan",
+        "China"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Farmers digging a well near Xi'an uncovered the figures in 1974.",
+      "id" : "history-medium-28",
+      "points" : 150,
+      "prompt" : "The Terracotta Army was discovered in which country?"
+    },
+    {
+      "answers" : [
+        "Georgia",
+        "Zimbabwe",
+        "Singapore",
+        "Uganda"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeological evidence in Georgia shows wine-making traditions about eight thousand years old.",
+      "flag" : "flag-ge",
+      "id" : "flags-medium-ge",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "China",
+        "France",
+        "United States"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "France's overseas departments and territories spread it across a dozen zones.",
+      "id" : "geography-hard-3",
+      "points" : 250,
+      "prompt" : "Which country has the most time zones including its territories?"
+    },
+    {
+      "answers" : [
+        "A player leaving the game after committing a sixth personal foul",
+        "Zone defense in the pre-2001 NBA",
+        "A substitute entering after the ball has already been put into play",
+        "A player wearing equipment that was not recorded in the scorebook"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Before 2001 the NBA required man-to-man principles and penalized zone alignments.",
+      "id" : "basketball-hard-18",
+      "points" : 250,
+      "prompt" : "What is an 'illegal defense' violation historically associated with?"
+    },
+    {
+      "answers" : [
+        "Replacing regular starters across several fixtures to preserve their fitness",
+        "Deliberately slowing restarts near the corner to protect a narrow lead",
+        "Defending with nearly the whole team behind the ball",
+        "Maintaining the defensive line near midfield to compress the available space"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The phrase entered English soccer vocabulary in the mid-2000s.",
+      "id" : "soccer-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'parking the bus'?"
+    }
+  ]
+}

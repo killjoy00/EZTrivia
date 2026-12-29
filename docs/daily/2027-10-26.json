@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-26",
+  "day" : 663,
+  "fingerprint" : "11272542203017008069",
+  "number" : 664,
+  "questions" : [
+    {
+      "answers" : [
+        "South Africa",
+        "Peru",
+        "Ireland",
+        "Poland"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Astronomer Nicolaus Copernicus was born in the Polish city of Toruń.",
+      "flag" : "flag-pl",
+      "id" : "flags-easy-pl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A sharp",
+        "A flat",
+        "A natural",
+        "A rest"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A sharp sign raises the written note by one semitone, and a flat lowers it.",
+      "id" : "music-easy-46",
+      "points" : 100,
+      "prompt" : "Which symbol raises a written note by one semitone?"
+    },
+    {
+      "answers" : [
+        "The Tennessee Titans",
+        "The Los Angeles Chargers",
+        "The Indianapolis Colts",
+        "The Los Angeles Rams"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Los Angeles Chargers use a lightning bolt as the central element of their helmet and team branding.",
+      "id" : "football-easy-45",
+      "points" : 100,
+      "prompt" : "Which NFL team has a lightning-bolt logo on its helmets?"
+    },
+    {
+      "answers" : [
+        "The Strait of Hormuz",
+        "The Bosphorus",
+        "The Strait of Malacca",
+        "The Bering Strait"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "At its narrowest the Bering Strait is about fifty-five miles wide.",
+      "id" : "geography-medium-3",
+      "points" : 150,
+      "prompt" : "Which strait separates Asia from North America?"
+    },
+    {
+      "answers" : [
+        "An unaired pilot episode",
+        "A silent closing shot",
+        "A season finale cliffhanger",
+        "A scene before the titles"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A cold open is a scene that runs before the title sequence begins.",
+      "id" : "tv-medium-42",
+      "points" : 150,
+      "prompt" : "What is a cold open?"
+    },
+    {
+      "answers" : [
+        "Free indirect discourse",
+        "Stream of consciousness",
+        "Omniscient narration",
+        "Dramatic monologue"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Stream of consciousness imitates the movement and association of thought.",
+      "id" : "literature-medium-32",
+      "points" : 150,
+      "prompt" : "Which technique attempts to reproduce a character's associative flow of thought?"
+    },
+    {
+      "answers" : [
+        "Ingress",
+        "Harry Potter Wizards Unite",
+        "Jurassic World Alive",
+        "Pokemon Go"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Pokemon Go put creatures on real streets, and crowds gathered in parks during summer 2016.",
+      "id" : "videoGames-medium-42",
+      "points" : 150,
+      "prompt" : "Which 2016 mobile game put Nintendo creatures on real city streets?"
+    },
+    {
+      "answers" : [
+        "Jan van Eyck",
+        "Hans Memling",
+        "Rogier van der Weyden",
+        "Robert Campin"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Jan van Eyck signed the richly detailed double portrait dated 1434.",
+      "id" : "art-hard-4",
+      "points" : 250,
+      "prompt" : "Who painted the Arnolfini Portrait?"
+    },
+    {
+      "answers" : [
+        "The dimensions of the penalty area",
+        "Substitutions available by position",
+        "Outfield players arranged from defense to attack",
+        "Expected goals in each half"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The goalkeeper is omitted, so 4-2-3-1 describes four defenders, two deeper midfielders, three attacking midfielders, and one forward.",
+      "id" : "soccer-hard-40",
+      "points" : 250,
+      "prompt" : "What do the numbers in a formation such as 4-2-3-1 represent?"
+    },
+    {
+      "answers" : [
+        "Whales, dolphins, and porpoises",
+        "Rabbits, hares, and pikas",
+        "Sloths, anteaters, and armadillos",
+        "Horses, tapirs, and rhinoceroses"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Xenarthrans share distinctive extra articulations in the lower spine.",
+      "id" : "animals-hard-39",
+      "points" : 250,
+      "prompt" : "Which animals belong to the mammalian group Xenarthra?"
+    }
+  ]
+}

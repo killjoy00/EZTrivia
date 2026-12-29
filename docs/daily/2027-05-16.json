@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-16",
+  "day" : 500,
+  "fingerprint" : "15992927564957657018",
+  "number" : 501,
+  "questions" : [
+    {
+      "answers" : [
+        "Palette",
+        "Easel",
+        "Drawing board",
+        "Sketchbook"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A palette gives the painter a flat surface for blending pigments before they reach the canvas.",
+      "id" : "art-easy-44",
+      "points" : 100,
+      "prompt" : "Which tool do painters use to hold and mix their colors?"
+    },
+    {
+      "answers" : [
+        "Yoda",
+        "Jabba",
+        "Wicket",
+        "Grogu"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Fans initially called him the Child or Baby Yoda before the series revealed his name.",
+      "id" : "tv-easy-30",
+      "points" : 100,
+      "prompt" : "What is the name of the small green child protected by the Mandalorian?"
+    },
+    {
+      "answers" : [
+        "Cover wide receivers",
+        "Call penalties",
+        "Return the kick",
+        "Protect the quarterback"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The linemen form a pocket and block defenders trying to reach the passer.",
+      "id" : "football-easy-33",
+      "points" : 100,
+      "prompt" : "What is the offensive line's main job on a passing play?"
+    },
+    {
+      "answers" : [
+        "Naegling",
+        "Joyeuse",
+        "Hrunting",
+        "The sword in the stone"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur proved his kingship by drawing the sword in the stone, which no one else could move.",
+      "id" : "mythology-medium-37",
+      "points" : 150,
+      "prompt" : "Which sword did Arthur draw from a stone?"
+    },
+    {
+      "answers" : [
+        "France",
+        "Germany",
+        "Brazil",
+        "Italy"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "France beat Brazil 3-0 in the final in Saint-Denis.",
+      "id" : "soccer-medium-27",
+      "points" : 150,
+      "prompt" : "Which country hosted and won the 1998 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "The pig",
+        "The horse",
+        "The rabbit",
+        "The dog"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A locking mechanism in the legs lets horses doze without collapsing.",
+      "id" : "animals-medium-20",
+      "points" : 150,
+      "prompt" : "Which animal sleeps standing up?"
+    },
+    {
+      "answers" : [
+        "Talos Principle",
+        "Antichamber",
+        "The Witness",
+        "Portal"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Portal features the Weighted Companion Cube, a puzzle object players carry.",
+      "id" : "videoGames-medium-32",
+      "points" : 150,
+      "prompt" : "Which puzzle game features a companion cube?"
+    },
+    {
+      "answers" : [
+        "A book whose pages must be read out of order",
+        "A novel disguising real people as fictional characters",
+        "A novel assembled from newspaper clippings",
+        "A romance written in linked sonnets"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A roman à clef fictionalizes recognizable people or events behind altered names.",
+      "id" : "literature-hard-29",
+      "points" : 250,
+      "prompt" : "What is a roman à clef?"
+    },
+    {
+      "answers" : [
+        "Solomon Islands",
+        "Martinique",
+        "Sierra Leone",
+        "Burkina Faso"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Burkina Faso's name means Land of Upright People.",
+      "flag" : "flag-bf",
+      "id" : "flags-hard-bf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Identical chords in unison",
+        "Successive notes of a melodic line",
+        "Only the bass rhythm",
+        "The beats of a drum pattern"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The changing tone colors become part of how the melody is perceived.",
+      "id" : "music-hard-32",
+      "points" : 250,
+      "prompt" : "What does Klangfarbenmelodie distribute among instruments?"
+    }
+  ]
+}

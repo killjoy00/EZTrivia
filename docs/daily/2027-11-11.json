@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-11",
+  "day" : 679,
+  "fingerprint" : "12166924416076955597",
+  "number" : 680,
+  "questions" : [
+    {
+      "answers" : [
+        "Jane Austen",
+        "William Shakespeare",
+        "Charles Dickens",
+        "Mark Twain"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "William Shakespeare wrote the tragedy Romeo and Juliet early in his career.",
+      "id" : "literature-easy-1",
+      "points" : 100,
+      "prompt" : "Who wrote Romeo and Juliet?"
+    },
+    {
+      "answers" : [
+        "Argon",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Nitrogen is about 78 percent of the air by volume; oxygen is about 21 percent.",
+      "id" : "science-easy-14",
+      "points" : 100,
+      "prompt" : "What gas makes up most of Earth's atmosphere?"
+    },
+    {
+      "answers" : [
+        "Gradually softer",
+        "Smooth and connected",
+        "Fast and lively",
+        "Very slow"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Exact tempo varies with style, but allegro indicates a brisk character.",
+      "id" : "music-easy-40",
+      "points" : 100,
+      "prompt" : "What does the tempo marking 'allegro' usually mean?"
+    },
+    {
+      "answers" : [
+        "Free safety",
+        "Fullback",
+        "Tight end",
+        "Slot corner"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The tight end is a hybrid: an extra blocker on running plays and a receiving target on passes.",
+      "id" : "football-medium-12",
+      "points" : 150,
+      "prompt" : "Which position lines up closest to the offensive tackle and can both block and catch?"
+    },
+    {
+      "answers" : [
+        "Rage",
+        "Fallout",
+        "Metro",
+        "Wasteland"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Fallout is set in a post-nuclear America styled after mid-century visions of the future.",
+      "id" : "videoGames-medium-2",
+      "points" : 150,
+      "prompt" : "Which game series is set in the post-nuclear American wasteland?"
+    },
+    {
+      "answers" : [
+        "The Community Shield",
+        "The Champions League Trophy",
+        "The Premier League Trophy",
+        "The FA Cup"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The FA Cup is a separate knockout competition run by the Football Association.",
+      "id" : "soccer-medium-4",
+      "points" : 150,
+      "prompt" : "Which trophy do the English top-flight league champions receive?"
+    },
+    {
+      "answers" : [
+        "Alfred Hitchcock",
+        "Akira Kurosawa",
+        "Stanley Kubrick",
+        "Federico Fellini"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Spotting the Hitchcock cameo became a game for audiences.",
+      "id" : "movies-medium-15",
+      "points" : 150,
+      "prompt" : "Which director is known for cameo appearances in his own films?"
+    },
+    {
+      "answers" : [
+        "John Hanning Speke",
+        "Henry Morton Stanley",
+        "Richard Francis Burton",
+        "David Livingstone"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "David Livingstone's journeys and abolitionist reports became widely known in Victorian Britain.",
+      "id" : "history-hard-23",
+      "points" : 250,
+      "prompt" : "Which missionary-explorer named Victoria Falls for the British monarch and searched for the Nile's source?"
+    },
+    {
+      "answers" : [
+        "Dark above and light below to reduce visibility",
+        "Iridescent patterning",
+        "Bright warning colors",
+        "Replacing a coat or plumage to match a different season"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It counteracts the shadow cast by overhead light, flattening an animal's outline.",
+      "id" : "animals-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'countershading'?"
+    },
+    {
+      "answers" : [
+        "A spear",
+        "A helm",
+        "A shield",
+        "A drinking horn"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Gungnir is Odin's spear, said never to miss the target it is thrown at.",
+      "id" : "mythology-hard-3",
+      "points" : 250,
+      "prompt" : "What is Gungnir in Norse mythology?"
+    }
+  ]
+}

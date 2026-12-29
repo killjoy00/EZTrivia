@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-03",
+  "day" : 610,
+  "fingerprint" : "18401908439437714882",
+  "number" : 611,
+  "questions" : [
+    {
+      "answers" : [
+        "Pakistan",
+        "Turkey",
+        "Vietnam",
+        "Greece"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Vietnam's Sơn Đoòng is the world's largest known cave passage by volume.",
+      "flag" : "flag-vn",
+      "id" : "flags-easy-vn",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Soprano",
+        "Bass",
+        "Tenor",
+        "Alto"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The order from high to low is soprano, mezzo-soprano, and alto.",
+      "id" : "music-easy-26",
+      "points" : 100,
+      "prompt" : "What is the highest common female singing voice?"
+    },
+    {
+      "answers" : [
+        "Zeus",
+        "Apollo",
+        "Hermes",
+        "Hades"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Zeus ruled from Mount Olympus and carried the thunderbolt as his weapon.",
+      "id" : "mythology-easy-1",
+      "points" : 100,
+      "prompt" : "Who is the king of the gods in Greek mythology?"
+    },
+    {
+      "answers" : [
+        "Homer",
+        "Virgil",
+        "Beatrice",
+        "St. Bernard"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Roman poet Virgil guides Dante until Beatrice becomes his guide near Paradise.",
+      "id" : "literature-medium-24",
+      "points" : 150,
+      "prompt" : "Who guides Dante through Hell and Purgatory in the Divine Comedy?"
+    },
+    {
+      "answers" : [
+        "Kingdom Come",
+        "The Witcher",
+        "Divinity",
+        "Dragon Age"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Witcher adapts Andrzej Sapkowski's novels, following Geralt through a war-torn continent full of monsters.",
+      "id" : "videoGames-medium-43",
+      "points" : 150,
+      "prompt" : "Which game series follows the monster hunter Geralt of Rivia?"
+    },
+    {
+      "answers" : [
+        "Park Chan-wook",
+        "Bong Joon-ho",
+        "Kim Ki-duk",
+        "Lee Chang-dong"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Parasite won four Academy Awards in 2020, including Best Director.",
+      "id" : "movies-medium-20",
+      "points" : 150,
+      "prompt" : "Who directed Parasite, the first non-English-language Best Picture winner?"
+    },
+    {
+      "answers" : [
+        "The ribosome",
+        "The mitochondrion",
+        "The chloroplast",
+        "The lysosome"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Chloroplasts contain chlorophyll and convert light energy into chemical energy.",
+      "id" : "science-medium-31",
+      "points" : 150,
+      "prompt" : "Which organelle carries out photosynthesis in plant cells?"
+    },
+    {
+      "answers" : [
+        "A mold used to ferment sake, miso, and soy sauce",
+        "A Japanese single-bevel knife designed for slicing raw seafood",
+        "A dried seaweed used to season broths and wrap portions of rice",
+        "A short-grain rice variety traditionally reserved for brewing sake"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Aspergillus oryzae breaks starches into fermentable sugars.",
+      "id" : "food-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'koji' and what is it used for?"
+    },
+    {
+      "answers" : [
+        "The Larry O'Brien Trophy",
+        "The Naismith Trophy",
+        "The Podoloff Cup",
+        "The Heisman Trophy"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It is named after the game's inventor, James Naismith.",
+      "id" : "basketball-hard-20",
+      "points" : 250,
+      "prompt" : "Which award is given to the top NCAA men's player each year?"
+    },
+    {
+      "answers" : [
+        "Running a season's episodes in reverse order",
+        "Removing advertisements from premium broadcasts",
+        "Scheduling one show in the same weekday slot",
+        "Alternating two programs within a single episode"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A weekday strip builds a predictable viewing habit and is common in daytime and syndication schedules.",
+      "id" : "tv-hard-19",
+      "points" : 250,
+      "prompt" : "What is strip programming in television scheduling?"
+    }
+  ]
+}

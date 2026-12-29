@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-22",
+  "day" : 659,
+  "fingerprint" : "13812719825774059972",
+  "number" : 660,
+  "questions" : [
+    {
+      "answers" : [
+        "The flying squirrel",
+        "The colugo",
+        "The bat",
+        "The sugar glider"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The others glide rather than achieve powered flight.",
+      "id" : "animals-easy-23",
+      "points" : 100,
+      "prompt" : "Which mammal can truly fly?"
+    },
+    {
+      "answers" : [
+        "Evaporation",
+        "Precipitation",
+        "Condensation",
+        "Sublimation"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Condensation is the reverse, when vapor cools back into liquid.",
+      "id" : "science-easy-18",
+      "points" : 100,
+      "prompt" : "What is the process by which water turns into vapor?"
+    },
+    {
+      "answers" : [
+        "Part horse, part fish",
+        "Part eagle, part lion",
+        "Part bull, part man",
+        "Part snake, part goat"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A griffin joins an eagle's head and wings to a lion's body, guarding gold in legend.",
+      "id" : "mythology-easy-48",
+      "points" : 100,
+      "prompt" : "What kind of creature is a griffin?"
+    },
+    {
+      "answers" : [
+        "A recurring organizing rhythm",
+        "A twelve-string guitar",
+        "A type of brass mute",
+        "A vocal range"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Two-bar patterns such as son clave guide the relationship among percussion, bass, and melody.",
+      "id" : "music-medium-38",
+      "points" : 150,
+      "prompt" : "What is clave in Afro-Cuban music?"
+    },
+    {
+      "answers" : [
+        "Harry Potter Wizards Unite",
+        "Ingress",
+        "Pokemon Go",
+        "Jurassic World Alive"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pokemon Go put creatures on real streets, and crowds gathered in parks during summer 2016.",
+      "id" : "videoGames-medium-42",
+      "points" : 150,
+      "prompt" : "Which 2016 mobile game put Nintendo creatures on real city streets?"
+    },
+    {
+      "answers" : [
+        "A defender jumping offside",
+        "An offensive player moving before the snap",
+        "A missed blocking assignment on special teams",
+        "A late substitution"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A false start is called when an offensive player moves before the snap.",
+      "id" : "football-medium-45",
+      "points" : 150,
+      "prompt" : "What does a false start penalize?"
+    },
+    {
+      "answers" : [
+        "A designated penalty specialist",
+        "A fixed defensive formation",
+        "A restart from a dead ball",
+        "A rehearsed substitution"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A set piece is a restart from a dead ball, such as a corner or free kick.",
+      "id" : "soccer-medium-50",
+      "points" : 150,
+      "prompt" : "What is a set piece in soccer?"
+    },
+    {
+      "answers" : [
+        "Mauritius",
+        "Jersey",
+        "Malawi",
+        "Solomon Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Jersey dairy breed originated on this Channel Island.",
+      "flag" : "flag-je",
+      "id" : "flags-hard-je",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A temperature rule",
+        "A difficult shot taken after several makes in a row",
+        "A replay review of whether a shot left the hand before time expired",
+        "A timeout for cooling down"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The term describes a player testing whether a hot streak is still running.",
+      "id" : "basketball-hard-24",
+      "points" : 250,
+      "prompt" : "What is a 'heat check'?"
+    },
+    {
+      "answers" : [
+        "Clyfford Still",
+        "Franz Kline",
+        "Willem de Kooning",
+        "Jackson Pollock"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Jackson Pollock layered poured and dripped paint across the large fiberboard surface.",
+      "id" : "art-hard-9",
+      "points" : 250,
+      "prompt" : "Which artist painted Number 5, 1948?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-15",
+  "day" : 469,
+  "fingerprint" : "5730616228405742356",
+  "number" : 470,
+  "questions" : [
+    {
+      "answers" : [
+        "Wax",
+        "Egg yolk",
+        "Water",
+        "Linseed oil"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Watercolor suspends pigment in a water-soluble binder and is diluted with water.",
+      "id" : "art-easy-36",
+      "points" : 100,
+      "prompt" : "What is watercolor paint thinned primarily with?"
+    },
+    {
+      "answers" : [
+        "Jabba",
+        "Wicket",
+        "Yoda",
+        "Grogu"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Fans initially called him the Child or Baby Yoda before the series revealed his name.",
+      "id" : "tv-easy-30",
+      "points" : 100,
+      "prompt" : "What is the name of the small green child protected by the Mandalorian?"
+    },
+    {
+      "answers" : [
+        "The end of a half",
+        "A substitution",
+        "A goal is disallowed",
+        "A formal caution"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Two yellow cards in one match add up to a red.",
+      "id" : "soccer-easy-17",
+      "points" : 100,
+      "prompt" : "What does a yellow card signify?"
+    },
+    {
+      "answers" : [
+        "The closing scene",
+        "The trailer's final shot",
+        "The premiere print",
+        "The contractual right to approve the finished edit"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Final cut is the finished version; final cut privilege is the authority to approve or control that version.",
+      "id" : "movies-medium-18",
+      "points" : 150,
+      "prompt" : "What is 'final cut privilege' in film production?"
+    },
+    {
+      "answers" : [
+        "19 feet",
+        "24 feet",
+        "12 feet",
+        "16 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The NBA lane is sixteen feet wide; college uses twelve.",
+      "id" : "basketball-medium-19",
+      "points" : 150,
+      "prompt" : "What is the width of the NBA lane, or key?"
+    },
+    {
+      "answers" : [
+        "53 players",
+        "46 players",
+        "47 players",
+        "48 players"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The game-day Active List may contain forty-eight players when eight offensive linemen are active; otherwise the limit is forty-seven.",
+      "id" : "football-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum NFL game-day Active List size when at least eight offensive linemen are active?"
+    },
+    {
+      "answers" : [
+        "Grim Dawn",
+        "Torchlight",
+        "Diablo",
+        "Path of Exile"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Diablo sends players through dungeons and hell itself hunting demonic bosses.",
+      "id" : "videoGames-medium-22",
+      "points" : 150,
+      "prompt" : "Which action role-playing series has players fight through hell?"
+    },
+    {
+      "answers" : [
+        "A membrane over the ear",
+        "A reflective layer behind the retina",
+        "A specialized skin gland that releases chemicals used in marking",
+        "A facial organ that detects infrared radiation from warm prey"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It reflects light back through the retina, improving dim-light vision and causing eyeshine.",
+      "id" : "animals-hard-40",
+      "points" : 250,
+      "prompt" : "What is the tapetum lucidum found in many nocturnal animals?"
+    },
+    {
+      "answers" : [
+        "The Calvin cycle",
+        "The citric acid cycle",
+        "The urea cycle",
+        "The nitrogen cycle"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The cycle is central to aerobic respiration; it occurs in mitochondria in eukaryotes and in the cytosol of prokaryotes.",
+      "id" : "science-hard-29",
+      "points" : 250,
+      "prompt" : "What is the Krebs cycle also known as?"
+    },
+    {
+      "answers" : [
+        "A polyphonic choral composition, often sacred",
+        "A traditional dance melody passed between members of a community",
+        "A solo vocal composition accompanied by a plucked lute",
+        "An orchestral overture"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The form was central to Renaissance sacred music.",
+      "id" : "music-hard-26",
+      "points" : 250,
+      "prompt" : "What is a 'motet'?"
+    }
+  ]
+}

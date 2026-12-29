@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-28",
+  "day" : 573,
+  "fingerprint" : "10167281540529991093",
+  "number" : 574,
+  "questions" : [
+    {
+      "answers" : [
+        "The Lion King",
+        "Tarzan",
+        "Madagascar",
+        "The Jungle Book"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Lion King follows Simba from cub to king after his father Mufasa dies.",
+      "id" : "movies-easy-49",
+      "points" : 100,
+      "prompt" : "Which film follows a young lion named Simba?"
+    },
+    {
+      "answers" : [
+        "Peru",
+        "Kenya",
+        "Japan",
+        "Czechia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Japan introduced the world's first high-speed bullet-train line in 1964.",
+      "flag" : "flag-jp",
+      "id" : "flags-easy-jp",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Seven",
+        "Two",
+        "Three"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Cerberus is the three-headed dog that guarded the entrance to the Greek underworld.",
+      "id" : "mythology-easy-7",
+      "points" : 100,
+      "prompt" : "How many heads does Cerberus traditionally have?"
+    },
+    {
+      "answers" : [
+        "The Inca",
+        "The Aztec",
+        "The Taíno",
+        "The Maya"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The K'iche' Maya Popol Vuh recounts creation, heroic twins, and dynastic origins.",
+      "id" : "literature-medium-22",
+      "points" : 150,
+      "prompt" : "The Popol Vuh preserves traditions of which people?"
+    },
+    {
+      "answers" : [
+        "Chicago Bears",
+        "Detroit Lions",
+        "Green Bay Packers",
+        "Minnesota Vikings"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Lambeau Field has been the Packers' home since 1957.",
+      "id" : "football-medium-16",
+      "points" : 150,
+      "prompt" : "Which team plays its home games at Lambeau Field?"
+    },
+    {
+      "answers" : [
+        "Early morning programming",
+        "Overnight repeat broadcasts",
+        "Peak evening viewing hours",
+        "Weekend afternoon slots"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Prime time is the peak evening viewing block when audiences are largest.",
+      "id" : "tv-medium-49",
+      "points" : 150,
+      "prompt" : "What does prime time refer to?"
+    },
+    {
+      "answers" : [
+        "Hydropolis",
+        "Rapture",
+        "Columbia",
+        "Atlantis"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Rapture is the ruined undersea city where the first BioShock takes place.",
+      "id" : "videoGames-medium-6",
+      "points" : 150,
+      "prompt" : "Which underwater city is the setting of BioShock?"
+    },
+    {
+      "answers" : [
+        "Creates cross-links between them",
+        "Converts them into sugar",
+        "Prevents them from browning",
+        "Removes every amino acid"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The enzyme can strengthen or bind protein gels by forming covalent links between amino-acid side chains.",
+      "id" : "food-hard-36",
+      "points" : 250,
+      "prompt" : "What does transglutaminase do to food proteins?"
+    },
+    {
+      "answers" : [
+        "Jan van Eyck",
+        "Hans Memling",
+        "Rogier van der Weyden",
+        "Robert Campin"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Jan van Eyck signed the richly detailed double portrait dated 1434.",
+      "id" : "art-hard-4",
+      "points" : 250,
+      "prompt" : "Who painted the Arnolfini Portrait?"
+    },
+    {
+      "answers" : [
+        "Water pressure",
+        "Ultraviolet light",
+        "Electrical fields",
+        "Chemical signals"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Many reptiles and mammals use it to analyze pheromones and other chemical cues.",
+      "id" : "animals-hard-32",
+      "points" : 250,
+      "prompt" : "What does the vomeronasal, or Jacobson's, organ primarily detect?"
+    }
+  ]
+}

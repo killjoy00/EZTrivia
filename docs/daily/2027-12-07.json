@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-07",
+  "day" : 705,
+  "fingerprint" : "2267978929403573830",
+  "number" : 706,
+  "questions" : [
+    {
+      "answers" : [
+        "One",
+        "Five",
+        "Three",
+        "Two"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Three officials share responsibility for different areas of the floor.",
+      "id" : "basketball-easy-23",
+      "points" : 100,
+      "prompt" : "How many referees officiate a typical NBA game?"
+    },
+    {
+      "answers" : [
+        "Best Production",
+        "Best Director",
+        "Best Feature",
+        "Best Picture"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Best Picture recognizes the film as a whole, and the named recipients are its eligible producers.",
+      "id" : "movies-easy-19",
+      "points" : 100,
+      "prompt" : "Which Academy Award honors a film as a whole and is presented to its producers?"
+    },
+    {
+      "answers" : [
+        "Size 3",
+        "Size 6",
+        "Size 5",
+        "Size 4"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Size 5 is the regulation ball for players aged twelve and up.",
+      "id" : "soccer-easy-28",
+      "points" : 100,
+      "prompt" : "What size ball is used in adult matches?"
+    },
+    {
+      "answers" : [
+        "The wren",
+        "The goldcrest",
+        "The bee hummingbird",
+        "The finch"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It weighs less than two grams and is found in Cuba.",
+      "id" : "animals-medium-21",
+      "points" : 150,
+      "prompt" : "What is the smallest bird in the world?"
+    },
+    {
+      "answers" : [
+        "Comala",
+        "Macondo",
+        "Santa María",
+        "Yoknapatawpha"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Buendía family founds Macondo, where generations repeat patterns of ambition and solitude.",
+      "id" : "literature-medium-3",
+      "points" : 150,
+      "prompt" : "What is the fictional town in One Hundred Years of Solitude?"
+    },
+    {
+      "answers" : [
+        "Arkane",
+        "Bethesda",
+        "Bungie",
+        "Valve"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Valve developed Portal, built around a gun that opens linked portals.",
+      "id" : "videoGames-medium-1",
+      "points" : 150,
+      "prompt" : "Which studio developed the Portal series?"
+    },
+    {
+      "answers" : [
+        "The Peace of Westphalia",
+        "The Treaty of Utrecht",
+        "The Treaty of Aix-la-Chapelle",
+        "The Congress of Vienna"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Peace of Westphalia ended the Thirty Years' War in 1648 and reshaped European sovereignty.",
+      "id" : "history-medium-48",
+      "points" : 150,
+      "prompt" : "Which 1648 settlement ended the Thirty Years' War?"
+    },
+    {
+      "answers" : [
+        "The equator",
+        "The Tropic of Capricorn",
+        "180 degrees longitude",
+        "The prime meridian"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It deviates around territories so that neighboring islands share a date.",
+      "id" : "geography-hard-5",
+      "points" : 250,
+      "prompt" : "Which line does the international date line roughly follow?"
+    },
+    {
+      "answers" : [
+        "The wireless remote control",
+        "The cathode-ray picture tube",
+        "The videotape recorder",
+        "The image orthicon camera tube"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Immy was a nickname for the image orthicon camera; it was changed to Emmy for the statuette.",
+      "id" : "tv-hard-1",
+      "points" : 250,
+      "prompt" : "The name Emmy developed from a nickname for which early television device?"
+    },
+    {
+      "answers" : [
+        "A vocal delivery between speaking and singing",
+        "A sustained roll played on the bass drum beneath an orchestral crescendo",
+        "A melodic line performed in the reverse of its written note order",
+        "A marked passage in which a choir remains silent for a prescribed number of bars"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The performer follows notated contours but leaves pitches in a speech-like manner.",
+      "id" : "music-hard-37",
+      "points" : 250,
+      "prompt" : "What is Sprechstimme?"
+    }
+  ]
+}

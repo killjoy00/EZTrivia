@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-20",
+  "day" : 384,
+  "fingerprint" : "10981826423543589194",
+  "number" : 385,
+  "questions" : [
+    {
+      "answers" : [
+        "Denmark",
+        "Finland",
+        "Sweden",
+        "Norway"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Norway's western coast is cut by deep glacial fjords such as the Sognefjord and Geirangerfjord.",
+      "id" : "geography-easy-49",
+      "points" : 100,
+      "prompt" : "Which country is famous for the fjords along its western coast?"
+    },
+    {
+      "answers" : [
+        "Donkey",
+        "Farquaad",
+        "Shrek",
+        "Fiona"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Shrek was the first film to win the Academy Award for Best Animated Feature.",
+      "id" : "movies-easy-13",
+      "points" : 100,
+      "prompt" : "What is the name of the ogre in the 2001 DreamWorks film?"
+    },
+    {
+      "answers" : [
+        "A safety",
+        "A field goal",
+        "A touchdown",
+        "A touchback"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The ball must break the plane of the goal line while legally possessed for a touchdown.",
+      "id" : "football-easy-35",
+      "points" : 100,
+      "prompt" : "What scores when a player possessing the ball reaches the opponent's end zone?"
+    },
+    {
+      "answers" : [
+        "An experimental underground passenger railway beneath an early American city",
+        "A protected corridor used to move military supplies during wartime",
+        "A system of narrow-gauge rails built to carry ore out of a mine",
+        "A network helping enslaved people escape to freedom"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It was a covert network of routes, safe houses, and guides, not an actual railway.",
+      "id" : "history-medium-22",
+      "points" : 150,
+      "prompt" : "What was the Underground Railroad?"
+    },
+    {
+      "answers" : [
+        "Gilbert and George",
+        "Claes Oldenburg and Coosje van Bruggen",
+        "Bernd and Hilla Becher",
+        "Christo and Jeanne-Claude"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Christo and Jeanne-Claude wrapped the Reichstag and Pont Neuf in fabric as monumental temporary public artworks.",
+      "id" : "art-medium-41",
+      "points" : 150,
+      "prompt" : "Which artist duo wrapped the Reichstag and the Pont Neuf in fabric?"
+    },
+    {
+      "answers" : [
+        "Aeolus",
+        "Asclepius",
+        "Dionysus",
+        "Hypnos"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Harvest Moon",
+        "Rune Factory",
+        "Stardew Valley",
+        "My Time at Portia"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Stardew Valley was built largely by a single developer, Eric Barone.",
+      "id" : "videoGames-medium-10",
+      "points" : 150,
+      "prompt" : "Which farming game was largely made by one developer?"
+    },
+    {
+      "answers" : [
+        "Boss Tweed",
+        "Enoch L. Johnson",
+        "Tom Pendergast",
+        "Frank Hague"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The fictional Nucky shares Johnson's nickname, political influence, and Prohibition-era setting.",
+      "id" : "tv-hard-30",
+      "points" : 250,
+      "prompt" : "Boardwalk Empire's Nucky Thompson was modeled partly on which Atlantic City political boss?"
+    },
+    {
+      "answers" : [
+        "Passes that directly create a made basket for a teammate",
+        "Free throws and three-pointers",
+        "Turnovers",
+        "The total number of rebounds a player secures during the game"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It weights the different point values so a three-heavy shooter is not undervalued.",
+      "id" : "basketball-hard-6",
+      "points" : 250,
+      "prompt" : "What does 'true shooting percentage' account for that field goal percentage does not?"
+    },
+    {
+      "answers" : [
+        "Outfield players arranged from defense to attack",
+        "Substitutions available by position",
+        "Expected goals in each half",
+        "The dimensions of the penalty area"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The goalkeeper is omitted, so 4-2-3-1 describes four defenders, two deeper midfielders, three attacking midfielders, and one forward.",
+      "id" : "soccer-hard-40",
+      "points" : 250,
+      "prompt" : "What do the numbers in a formation such as 4-2-3-1 represent?"
+    }
+  ]
+}

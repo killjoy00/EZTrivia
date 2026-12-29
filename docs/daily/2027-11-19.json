@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-19",
+  "day" : 687,
+  "fingerprint" : "291388685927263576",
+  "number" : 688,
+  "questions" : [
+    {
+      "answers" : [
+        "Riley's",
+        "Boo's",
+        "Moana's",
+        "Elsa's"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Joy, Sadness, Fear, Anger, and Disgust operate inside eleven-year-old Riley's mind.",
+      "id" : "movies-easy-39",
+      "points" : 100,
+      "prompt" : "Whose emotions are the central characters in Inside Out?"
+    },
+    {
+      "answers" : [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Sandro Botticelli"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo da Vinci painted the Mona Lisa during the Italian Renaissance.",
+      "id" : "art-easy-1",
+      "points" : 100,
+      "prompt" : "Which Renaissance artist painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "The ostrich",
+        "The cassowary",
+        "The stork",
+        "The emu"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Ostriches also lay the largest eggs of any living bird.",
+      "id" : "animals-easy-22",
+      "points" : 100,
+      "prompt" : "Which animal is the tallest bird?"
+    },
+    {
+      "answers" : [
+        "Kublai Khan",
+        "Qin Shi Huang",
+        "Sun Yat-sen",
+        "Wu Zetian"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "He unified the warring states in 221 BC and was buried with the Terracotta Army.",
+      "id" : "history-medium-3",
+      "points" : 150,
+      "prompt" : "Who was the first emperor of a unified China?"
+    },
+    {
+      "answers" : [
+        "The liver",
+        "The pituitary gland",
+        "The thyroid",
+        "The pancreas"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Beta cells in the pancreatic islets release insulin to regulate blood sugar.",
+      "id" : "science-medium-24",
+      "points" : 150,
+      "prompt" : "Which organ produces insulin?"
+    },
+    {
+      "answers" : [
+        "A French sauce",
+        "A named portion cut from a particular section of a beef carcass",
+        "Preparing and arranging ingredients before cooking",
+        "Arranging finished components decoratively on a serving plate"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The phrase means 'putting in place' and is fundamental to professional kitchens.",
+      "id" : "food-medium-5",
+      "points" : 150,
+      "prompt" : "What is 'mise en place'?"
+    },
+    {
+      "answers" : [
+        "A restart from the goal area after an attacker last touched the ball",
+        "A backwards pass",
+        "A pass split between defenders for a runner",
+        "A kick sent far away from the defense without an intended receiver"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Timing matters as much as weight of pass, because of the offside line.",
+      "id" : "soccer-medium-20",
+      "points" : 150,
+      "prompt" : "What is a 'through ball'?"
+    },
+    {
+      "answers" : [
+        "Bolivia and Peru",
+        "Chile and Argentina",
+        "Ecuador and Colombia",
+        "Brazil and Paraguay"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Altiplano lies between eastern and western ranges of the central Andes.",
+      "id" : "geography-hard-37",
+      "points" : 250,
+      "prompt" : "Which two countries contain most of the high plateau called the Altiplano?"
+    },
+    {
+      "answers" : [
+        "New player content",
+        "Non-player character",
+        "Network play client",
+        "Native processing core"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "NPC stands for non-player character, meaning any character the game itself controls.",
+      "id" : "videoGames-hard-35",
+      "points" : 250,
+      "prompt" : "What does the abbreviation NPC stand for?"
+    },
+    {
+      "answers" : [
+        "Åland Islands",
+        "Cayman Islands",
+        "Maldives",
+        "Puerto Rico"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Åland is an autonomous, demilitarized, Swedish-speaking region of Finland.",
+      "flag" : "flag-ax",
+      "id" : "flags-hard-ax",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-17",
+  "day" : 412,
+  "fingerprint" : "17858957368376870207",
+  "number" : 413,
+  "questions" : [
+    {
+      "answers" : [
+        "The winger",
+        "The libero",
+        "The sweeper",
+        "The goalkeeper"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The goalkeeper wears a different shirt color from every other player on the field.",
+      "id" : "soccer-easy-16",
+      "points" : 100,
+      "prompt" : "What is the name of the player who defends the goal?"
+    },
+    {
+      "answers" : [
+        "Center",
+        "Quarterback",
+        "Placekicker",
+        "Safety"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback takes the snap and is the primary passer on almost every offense.",
+      "id" : "football-easy-5",
+      "points" : 100,
+      "prompt" : "Which position usually throws the ball?"
+    },
+    {
+      "answers" : [
+        "A congregation",
+        "A flock",
+        "A pack",
+        "A herd"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A group of wolves is called a pack, usually led by a breeding pair.",
+      "id" : "animals-easy-49",
+      "points" : 100,
+      "prompt" : "What is a group of wolves called?"
+    },
+    {
+      "answers" : [
+        "Honduras",
+        "Andorra",
+        "Nepal",
+        "Singapore"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Singapore has four official languages: Malay, Mandarin, Tamil, and English.",
+      "flag" : "flag-sg",
+      "id" : "flags-medium-sg",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Slowing gradually",
+        "Emphasis on normally weak beats",
+        "Repeating a phrase",
+        "Playing very quietly"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is fundamental to jazz, funk, and much popular music.",
+      "id" : "music-medium-9",
+      "points" : 150,
+      "prompt" : "What is 'syncopation'?"
+    },
+    {
+      "answers" : [
+        "9.8 meters per second squared",
+        "98 meters per second squared",
+        "0.98 meters per second squared",
+        "980 meters per second squared"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The value varies slightly with latitude and elevation but is commonly rounded to 9.8 m/s².",
+      "id" : "science-medium-35",
+      "points" : 150,
+      "prompt" : "What is Earth's gravitational acceleration near sea level, approximately?"
+    },
+    {
+      "answers" : [
+        "Center",
+        "Power forward",
+        "Point guard",
+        "Shooting guard"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The shooting guard, sometimes called the two guard, works off screens for jump shots.",
+      "id" : "basketball-medium-6",
+      "points" : 150,
+      "prompt" : "Which position is traditionally the team's best outside shooter?"
+    },
+    {
+      "answers" : [
+        "Nidhogg",
+        "Jormungandr",
+        "Fafnir",
+        "Gorm"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Jormungandr, the Midgard Serpent, circles the world and is Thor's fated enemy.",
+      "id" : "mythology-hard-5",
+      "points" : 250,
+      "prompt" : "Which serpent encircles the world in Norse myth?"
+    },
+    {
+      "answers" : [
+        "A reduction sauce",
+        "A thick puree",
+        "A cold soup",
+        "A clarified stock"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A raft of egg white and mirepoix traps particles as it cooks.",
+      "id" : "food-hard-10",
+      "points" : 250,
+      "prompt" : "What is a 'consommé'?"
+    },
+    {
+      "answers" : [
+        "A roof supported by many columns",
+        "An open court surrounded by houses",
+        "A single nave without supports",
+        "A dome resting on four arches"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A hypostyle hall uses numerous closely spaced columns to carry its roof.",
+      "id" : "art-hard-35",
+      "points" : 250,
+      "prompt" : "What defines a hypostyle hall?"
+    }
+  ]
+}

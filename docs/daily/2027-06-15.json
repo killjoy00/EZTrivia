@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-15",
+  "day" : 530,
+  "fingerprint" : "1941130018428667474",
+  "number" : 531,
+  "questions" : [
+    {
+      "answers" : [
+        "Canada",
+        "Russia",
+        "Finland",
+        "United States"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Canada contains more total lake area than any other country and holds a large share of the world's fresh surface water.",
+      "id" : "geography-easy-28",
+      "points" : 100,
+      "prompt" : "Which country contains more lake area than any other?"
+    },
+    {
+      "answers" : [
+        "Grapefruit",
+        "Orange",
+        "Lime",
+        "Lemon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Lemon juice is mixed with water and usually sweetened.",
+      "id" : "food-easy-39",
+      "points" : 100,
+      "prompt" : "Which fruit gives lemonade its name and main flavor?"
+    },
+    {
+      "answers" : [
+        "10",
+        "9",
+        "12",
+        "11"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Each team lines up eleven players. Having twelve on the field draws a penalty.",
+      "id" : "football-easy-2",
+      "points" : 100,
+      "prompt" : "How many players from one team are on the field during a play?"
+    },
+    {
+      "answers" : [
+        "Aggressive man-marking",
+        "Long direct clearances",
+        "Defending with a deep block",
+        "Short passing and movement"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "Isis",
+        "Neith",
+        "Hathor",
+        "Nephthys"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Isis gathered the pieces of Osiris and restored him through her magic.",
+      "id" : "mythology-medium-23",
+      "points" : 150,
+      "prompt" : "Which Egyptian goddess gathered her husband's scattered body?"
+    },
+    {
+      "answers" : [
+        "St. Bernard",
+        "Homer",
+        "Beatrice",
+        "Virgil"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Roman poet Virgil guides Dante until Beatrice becomes his guide near Paradise.",
+      "id" : "literature-medium-24",
+      "points" : 150,
+      "prompt" : "Who guides Dante through Hell and Purgatory in the Divine Comedy?"
+    },
+    {
+      "answers" : [
+        "The 16th",
+        "The 17th",
+        "The 14th",
+        "The 12th"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The pandemic peaked between 1347 and 1351 and killed a large share of Europe's population.",
+      "id" : "history-medium-4",
+      "points" : 150,
+      "prompt" : "The Black Death swept Europe in which century?"
+    },
+    {
+      "answers" : [
+        "The backboard prevents a defender from blocking it from the side",
+        "It is worth four points",
+        "It is the shortest three-point shot",
+        "The game clock stops automatically whenever the shot is attempted"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The line is 22 feet in the corners rather than 23 feet 9 inches at the top.",
+      "id" : "basketball-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'the corner three' valued for?"
+    },
+    {
+      "answers" : [
+        "Only the nearest face is visible",
+        "The image becomes darker at the edges",
+        "Foreground and background remain sharply focused",
+        "Motion blur increases with distance"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Deep focus lets viewers choose among actions occurring at different depths within the same shot.",
+      "id" : "movies-hard-37",
+      "points" : 250,
+      "prompt" : "What does deep-focus cinematography achieve?"
+    },
+    {
+      "answers" : [
+        "Radiation from black holes",
+        "Light from the nearest galaxy",
+        "A stream of charged particles flowing outward from the surface of the Sun",
+        "Residual radiation from the early universe"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is the oldest light we can observe, released about 380,000 years after the Big Bang.",
+      "id" : "science-hard-25",
+      "points" : 250,
+      "prompt" : "What is the cosmic microwave background?"
+    }
+  ]
+}

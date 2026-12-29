@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-13",
+  "day" : 528,
+  "fingerprint" : "15245892635518753643",
+  "number" : 529,
+  "questions" : [
+    {
+      "answers" : [
+        "Japan",
+        "China",
+        "The Soviet Union",
+        "Germany"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "Baking cakes",
+        "Reading books",
+        "Playing football",
+        "Painting portraits"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Matilda loves reading, working through the library's books long before she is old enough for school.",
+      "id" : "literature-easy-46",
+      "points" : 100,
+      "prompt" : "What does the title character of Matilda love most?"
+    },
+    {
+      "answers" : [
+        "Texas",
+        "Alaska",
+        "California",
+        "Montana"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Alaska is more than twice the size of Texas.",
+      "id" : "geography-easy-15",
+      "points" : 100,
+      "prompt" : "Which US state is the largest by area?"
+    },
+    {
+      "answers" : [
+        "Economics",
+        "Linguistics",
+        "Political history",
+        "Moral philosophy"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Chidi's knowledge of ethics becomes central to the group's attempts to become better people.",
+      "id" : "tv-medium-24",
+      "points" : 150,
+      "prompt" : "What academic subject does Chidi teach in The Good Place?"
+    },
+    {
+      "answers" : [
+        "North Macedonia",
+        "Serbia",
+        "Ethiopia",
+        "Oman"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Receiving a standings penalty that removes previously earned points",
+        "Being eliminated after losing a match in a knockout cup competition",
+        "Being temporarily forbidden from registering newly transferred players",
+        "Dropping to a lower division"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The lowest-placed teams move down and are replaced by promoted clubs.",
+      "id" : "soccer-medium-9",
+      "points" : 150,
+      "prompt" : "What is 'relegation'?"
+    },
+    {
+      "answers" : [
+        "The Horn of Roland",
+        "The Holy Grail",
+        "The Spear of Lugh",
+        "The Stone of Scone"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The knights of the Round Table set out on a quest for the Holy Grail.",
+      "id" : "mythology-medium-39",
+      "points" : 150,
+      "prompt" : "Which object did Arthur's knights famously seek?"
+    },
+    {
+      "answers" : [
+        "NetHack",
+        "Angband",
+        "Moria",
+        "Rogue"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Rogue, released around 1980, gave the roguelike genre its name and its permadeath.",
+      "id" : "videoGames-hard-23",
+      "points" : 250,
+      "prompt" : "Which 1980 game is the ancestor of the roguelike genre?"
+    },
+    {
+      "answers" : [
+        "Kneeling to end a game",
+        "Throwing away a pass under pressure with no eligible receiver nearby",
+        "Throwing the ball directly into the ground after the snap to stop the clock",
+        "A blocked field goal"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It costs a loss of down and yardage, though a passer outside the pocket has more latitude.",
+      "id" : "football-hard-10",
+      "points" : 250,
+      "prompt" : "What is 'intentional grounding'?"
+    },
+    {
+      "answers" : [
+        "Only the pitches of plainchant",
+        "Electronic synthesizer settings",
+        "Rhythmic durations and meter in late medieval and Renaissance music",
+        "A diagram showing the string and finger positions needed for a guitar chord"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Its note shapes and signs allowed composers to specify complex rhythmic relationships.",
+      "id" : "music-hard-40",
+      "points" : 250,
+      "prompt" : "What was mensural notation designed to represent?"
+    }
+  ]
+}

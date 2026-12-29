@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-22",
+  "day" : 445,
+  "fingerprint" : "10069702680785857138",
+  "number" : 446,
+  "questions" : [
+    {
+      "answers" : [
+        "Positive and negative cells",
+        "Anode and cathode",
+        "East and west faces",
+        "North and south poles"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Opposite magnetic poles attract, while like poles repel.",
+      "id" : "science-easy-40",
+      "points" : 100,
+      "prompt" : "What are the two ends of a magnet called?"
+    },
+    {
+      "answers" : [
+        "A seated person",
+        "Natural scenery",
+        "Letterforms",
+        "Household objects"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Landscape art focuses on scenery such as land, water, sky, and vegetation.",
+      "id" : "art-easy-31",
+      "points" : 100,
+      "prompt" : "What does a landscape artwork primarily depict?"
+    },
+    {
+      "answers" : [
+        "Two",
+        "Seven",
+        "One",
+        "Three"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Cerberus is the three-headed dog that guarded the entrance to the Greek underworld.",
+      "id" : "mythology-easy-7",
+      "points" : 100,
+      "prompt" : "How many heads does Cerberus traditionally have?"
+    },
+    {
+      "answers" : [
+        "The center circle",
+        "The corner area",
+        "The goal area",
+        "The penalty area"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A goal kick may be taken from any point within the defending team's goal area, commonly called the six-yard box.",
+      "id" : "soccer-medium-13",
+      "points" : 150,
+      "prompt" : "From which marked area may a goal kick be taken?"
+    },
+    {
+      "answers" : [
+        "A father and son",
+        "Two brothers",
+        "A mother and daughter",
+        "Two former soldiers"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Cormac McCarthy's novel follows an unnamed father and son moving through a post-apocalyptic landscape.",
+      "id" : "literature-medium-17",
+      "points" : 150,
+      "prompt" : "Which pair travels through the devastated world of The Road?"
+    },
+    {
+      "answers" : [
+        "The periodic replacement of an insect's cuticle without other changes",
+        "The regular seasonal movement between feeding and breeding habitats",
+        "A transformation through distinct life stages",
+        "A reversible shift in body color caused by temperature or background"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Butterflies undergo complete metamorphosis: egg, larva, pupa, adult.",
+      "id" : "animals-medium-17",
+      "points" : 150,
+      "prompt" : "What is metamorphosis in insects?"
+    },
+    {
+      "answers" : [
+        "Larian Studios",
+        "CD Projekt Red",
+        "Warhorse Studios",
+        "Owlcat Games"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "CD Projekt Red adapted the Witcher novels in Poland and later made Cyberpunk 2077.",
+      "id" : "videoGames-medium-50",
+      "points" : 150,
+      "prompt" : "Which Polish studio developed The Witcher games?"
+    },
+    {
+      "answers" : [
+        "Converts them into sugar",
+        "Removes every amino acid",
+        "Creates cross-links between them",
+        "Prevents them from browning"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The enzyme can strengthen or bind protein gels by forming covalent links between amino-acid side chains.",
+      "id" : "food-hard-36",
+      "points" : 250,
+      "prompt" : "What does transglutaminase do to food proteins?"
+    },
+    {
+      "answers" : [
+        "24 seconds",
+        "20 seconds",
+        "35 seconds",
+        "30 seconds"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "FIBA matches the NBA at twenty-four seconds, with a fourteen-second reset on offensive rebounds.",
+      "id" : "basketball-hard-17",
+      "points" : 250,
+      "prompt" : "What is the FIBA shot clock length?"
+    },
+    {
+      "answers" : [
+        "A Ming naval expedition",
+        "A Tang trade mission",
+        "A Communist military retreat in 1934–35",
+        "A Qing tax reform"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Red Army's retreat preserved the Communist movement and helped establish Mao Zedong's leadership; traditional distance estimates are disputed.",
+      "id" : "history-hard-12",
+      "points" : 250,
+      "prompt" : "What was the Long March in Chinese history?"
+    }
+  ]
+}

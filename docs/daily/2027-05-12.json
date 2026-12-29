@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-12",
+  "day" : 496,
+  "fingerprint" : "16669484571529058508",
+  "number" : 497,
+  "questions" : [
+    {
+      "answers" : [
+        "Shah Jahan",
+        "Akbar",
+        "Jahangir the First",
+        "Babur"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Shah Jahan built the Taj Mahal at Agra as a tomb for his wife Mumtaz.",
+      "id" : "history-easy-49",
+      "points" : 100,
+      "prompt" : "Which Mughal emperor built the Taj Mahal?"
+    },
+    {
+      "answers" : [
+        "A boiled-then-baked bread roll",
+        "A biscuit",
+        "A pastry",
+        "A flatbread"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Boiling before baking gives the bagel its dense chew and glossy crust.",
+      "id" : "food-easy-21",
+      "points" : 100,
+      "prompt" : "Which food is a bagel?"
+    },
+    {
+      "answers" : [
+        "An epilogue",
+        "A prologue",
+        "A promotional insert",
+        "A trailer"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A trailer previews a film to build interest before its release.",
+      "id" : "movies-easy-44",
+      "points" : 100,
+      "prompt" : "What is a short preview shown before a film's release called?"
+    },
+    {
+      "answers" : [
+        "The Remains of the Day",
+        "A Passage to India",
+        "Atonement",
+        "The French Lieutenant's Woman"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Kazuo Ishiguro lets Stevens narrate The Remains of the Day while missing what he most regrets.",
+      "id" : "literature-medium-47",
+      "points" : 150,
+      "prompt" : "Which novel is narrated by the butler Stevens?"
+    },
+    {
+      "answers" : [
+        "Amphion",
+        "Orpheus",
+        "Thamyris",
+        "Linus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Orpheus charmed the underworld with music but looked back and lost Eurydice.",
+      "id" : "mythology-medium-9",
+      "points" : 150,
+      "prompt" : "Which musician tried to lead his wife out of the underworld?"
+    },
+    {
+      "answers" : [
+        "Hip hop",
+        "Grunge",
+        "Ska",
+        "Bluegrass"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "DJ Kool Herc's block parties are often cited as a starting point.",
+      "id" : "music-medium-19",
+      "points" : 150,
+      "prompt" : "Which genre emerged in the Bronx in the 1970s?"
+    },
+    {
+      "answers" : [
+        "Papua New Guinea",
+        "Barbados",
+        "Iran",
+        "Nepal"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Nepal contains eight of the world's fourteen mountains higher than 8,000 meters.",
+      "flag" : "flag-np",
+      "id" : "flags-medium-np",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Kingdom of Benin",
+        "The Mali Empire",
+        "The Kingdom of Kongo",
+        "The Ashanti Empire"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Royal guilds made brass plaques and sculptures for the palace in Benin City.",
+      "id" : "art-hard-16",
+      "points" : 250,
+      "prompt" : "The objects called the Benin Bronzes were primarily made for which kingdom?"
+    },
+    {
+      "answers" : [
+        "Rushing",
+        "Ghosting",
+        "Sequence play",
+        "Speedrunning"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Speedrunning is the practice of completing a game as quickly as possible, often using glitches.",
+      "id" : "videoGames-hard-29",
+      "points" : 250,
+      "prompt" : "Which term describes completing a game as fast as possible?"
+    },
+    {
+      "answers" : [
+        "A spit",
+        "A cay",
+        "An atoll",
+        "A shoal"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Atolls form as a volcanic island subsides and the surrounding reef keeps growing.",
+      "id" : "geography-hard-13",
+      "points" : 250,
+      "prompt" : "What is the name for a ring-shaped coral reef enclosing a lagoon?"
+    }
+  ]
+}

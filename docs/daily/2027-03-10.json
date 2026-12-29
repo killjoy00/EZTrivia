@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-10",
+  "day" : 433,
+  "fingerprint" : "3812817993176465901",
+  "number" : 434,
+  "questions" : [
+    {
+      "answers" : [
+        "The lens",
+        "The iris",
+        "The retina",
+        "The cornea"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The iris is the colored ring of muscle that widens or narrows the pupil.",
+      "id" : "science-easy-47",
+      "points" : 100,
+      "prompt" : "Which part of the eye controls how much light enters?"
+    },
+    {
+      "answers" : [
+        "Game Boy",
+        "Game Gear",
+        "Neo Geo Pocket",
+        "Lynx"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Game Boy was Nintendo's 1989 handheld and sold for years on its battery life.",
+      "id" : "videoGames-easy-18",
+      "points" : 100,
+      "prompt" : "Which handheld console did Nintendo release in 1989?"
+    },
+    {
+      "answers" : [
+        "Gray, from age",
+        "White, from their feathers",
+        "Red, from sunlight",
+        "Pink, from pigments in their food"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Carotenoids in algae and shrimp turn their feathers pink over time.",
+      "id" : "animals-easy-30",
+      "points" : 100,
+      "prompt" : "What color are most flamingos, and why?"
+    },
+    {
+      "answers" : [
+        "Moral philosophy",
+        "Political history",
+        "Linguistics",
+        "Economics"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Chidi's knowledge of ethics becomes central to the group's attempts to become better people.",
+      "id" : "tv-medium-24",
+      "points" : 150,
+      "prompt" : "What academic subject does Chidi teach in The Good Place?"
+    },
+    {
+      "answers" : [
+        "Sense and Sensibility",
+        "Middlemarch",
+        "Wuthering Heights",
+        "Pride and Prejudice"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Pride and Prejudice opens by declaring that a single man with fortune must want a wife.",
+      "id" : "literature-medium-42",
+      "points" : 150,
+      "prompt" : "Which novel opens with a truth universally acknowledged about single men?"
+    },
+    {
+      "answers" : [
+        "Thule",
+        "Lyonesse",
+        "Avalon",
+        "Hy-Brasil"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur was borne to the island of Avalon to be healed after the battle of Camlann.",
+      "id" : "mythology-medium-38",
+      "points" : 150,
+      "prompt" : "Which legendary island is Arthur carried to after his last battle?"
+    },
+    {
+      "answers" : [
+        "Long direct clearances",
+        "Aggressive man-marking",
+        "Short passing and movement",
+        "Defending with a deep block"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Tiki-taka describes short passing and constant movement to keep possession.",
+      "id" : "soccer-medium-42",
+      "points" : 150,
+      "prompt" : "What does tiki-taka describe?"
+    },
+    {
+      "answers" : [
+        "Motion blur increases with distance",
+        "Foreground and background remain sharply focused",
+        "Only the nearest face is visible",
+        "The image becomes darker at the edges"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Deep focus lets viewers choose among actions occurring at different depths within the same shot.",
+      "id" : "movies-hard-37",
+      "points" : 250,
+      "prompt" : "What does deep-focus cinematography achieve?"
+    },
+    {
+      "answers" : [
+        "Bermuda",
+        "Bhutan",
+        "Saint Lucia",
+        "Cook Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Cook Islands' fifteen islands are scattered across nearly two million square kilometers of ocean.",
+      "flag" : "flag-ck",
+      "id" : "flags-hard-ck",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The equator",
+        "The prime meridian",
+        "180 degrees longitude",
+        "The Tropic of Capricorn"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It deviates around territories so that neighboring islands share a date.",
+      "id" : "geography-hard-5",
+      "points" : 250,
+      "prompt" : "Which line does the international date line roughly follow?"
+    }
+  ]
+}

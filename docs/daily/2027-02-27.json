@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-27",
+  "day" : 422,
+  "fingerprint" : "17021063720543906481",
+  "number" : 423,
+  "questions" : [
+    {
+      "answers" : [
+        "Ubisoft",
+        "Valve",
+        "Mojang",
+        "Rockstar"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Mojang, founded in Sweden by Markus Persson, built Minecraft before Microsoft bought the studio.",
+      "id" : "videoGames-easy-42",
+      "points" : 100,
+      "prompt" : "Which studio created Minecraft?"
+    },
+    {
+      "answers" : [
+        "Ares",
+        "Poseidon",
+        "Apollo",
+        "Hermes"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Percy learns that he is a demigod son of Poseidon, god of the sea.",
+      "id" : "literature-easy-18",
+      "points" : 100,
+      "prompt" : "Which Greek god is Percy Jackson's father?"
+    },
+    {
+      "answers" : [
+        "Burt Reynolds",
+        "Arnold Schwarzenegger",
+        "Bruce Willis",
+        "Sylvester Stallone"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Stallone wrote the screenplay in a few days and insisted on playing the lead.",
+      "id" : "movies-easy-6",
+      "points" : 100,
+      "prompt" : "Which actor wrote and starred in the 1976 film Rocky?"
+    },
+    {
+      "answers" : [
+        "Players deliberately delaying restarts in order to consume playing time",
+        "Teams making more substitutions than the competition rules permit",
+        "Defenders using careless or dangerous force when challenging an opponent",
+        "Goal hanging near the opponent's goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "At the relevant moment, an attacker in the opponents' half is in an offside position only if nearer the goal line than both the ball and the second-last opponent; an offense also requires involvement in play.",
+      "id" : "soccer-medium-1",
+      "points" : 150,
+      "prompt" : "What is the offside rule primarily designed to prevent?"
+    },
+    {
+      "answers" : [
+        "A burning forge",
+        "A frozen sea",
+        "A golden hall",
+        "A world tree"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Yggdrasil is the immense world tree whose branches connect the Norse realms.",
+      "id" : "mythology-medium-19",
+      "points" : 150,
+      "prompt" : "What is Yggdrasil in Norse mythology?"
+    },
+    {
+      "answers" : [
+        "The frog",
+        "The salmon",
+        "The snake",
+        "The horseshoe crab"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its blood uses copper-based hemocyanin rather than iron-based haemoglobin.",
+      "id" : "animals-medium-26",
+      "points" : 150,
+      "prompt" : "Which animal has blue blood?"
+    },
+    {
+      "answers" : [
+        "Kazakhstan",
+        "Papua New Guinea",
+        "Nicaragua",
+        "Oman"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Kazakhstan is the world's largest landlocked country.",
+      "flag" : "flag-kz",
+      "id" : "flags-medium-kz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Constantine I and Licinius",
+        "Diocletian and Maximian",
+        "Augustus and Tiberius",
+        "Nero and Galba"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Constantine and Licinius proclaimed religious toleration and restored confiscated Christian property.",
+      "id" : "history-hard-17",
+      "points" : 250,
+      "prompt" : "Which co-emperors agreed on the policy known as the Edict of Milan in 313?"
+    },
+    {
+      "answers" : [
+        "Kara Walker",
+        "Carrie Mae Weems",
+        "Lorna Simpson",
+        "Kerry James Marshall"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    },
+    {
+      "answers" : [
+        "The decay of radioactive isotopes",
+        "Short blue wavelengths scattering preferentially through the atmosphere",
+        "A change in observed frequency due to relative motion",
+        "The path of light curving as it travels close to a massive object"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It explains a passing siren's pitch shift and helps measure stellar radial motion; cosmological redshift additionally reflects expanding spacetime.",
+      "id" : "science-hard-6",
+      "points" : 250,
+      "prompt" : "What is the Doppler effect?"
+    }
+  ]
+}

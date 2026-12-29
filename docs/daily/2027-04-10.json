@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-10",
+  "day" : 464,
+  "fingerprint" : "15936479358774836659",
+  "number" : 465,
+  "questions" : [
+    {
+      "answers" : [
+        "The Golden Globe",
+        "The Tony",
+        "The Emmy",
+        "The Oscar"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Emmy honors excellence in American television programming.",
+      "id" : "tv-easy-45",
+      "points" : 100,
+      "prompt" : "Which award honors excellence in American television?"
+    },
+    {
+      "answers" : [
+        "Turnover",
+        "Screen",
+        "Carry",
+        "Assist"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The passer is credited with an assist when the teammate scores without creating the shot alone.",
+      "id" : "basketball-easy-9",
+      "points" : 100,
+      "prompt" : "What is a pass that leads directly to a basket called?"
+    },
+    {
+      "answers" : [
+        "A percussionist",
+        "A pianist",
+        "A violinist",
+        "A flautist"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pianists may perform solo, accompany singers, or play within ensembles.",
+      "id" : "music-easy-33",
+      "points" : 100,
+      "prompt" : "What do you call a person who plays the piano?"
+    },
+    {
+      "answers" : [
+        "980 meters per second squared",
+        "98 meters per second squared",
+        "0.98 meters per second squared",
+        "9.8 meters per second squared"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The value varies slightly with latitude and elevation but is commonly rounded to 9.8 m/s².",
+      "id" : "science-medium-35",
+      "points" : 150,
+      "prompt" : "What is Earth's gravitational acceleration near sea level, approximately?"
+    },
+    {
+      "answers" : [
+        "Echolocation",
+        "Scent trails",
+        "Magnetic sense only",
+        "Infrared vision"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "They emit calls and interpret the returning echoes.",
+      "id" : "animals-medium-30",
+      "points" : 150,
+      "prompt" : "How do bats navigate in the dark?"
+    },
+    {
+      "answers" : [
+        "Holding",
+        "Offside",
+        "Tripping",
+        "Clipping"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "Marcel Duchamp",
+        "Man Ray",
+        "Alberto Giacometti",
+        "Constantin Brancusi"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Marcel Duchamp submitted a signed porcelain urinal in 1917, forcing a debate about what counts as art.",
+      "id" : "art-medium-43",
+      "points" : 150,
+      "prompt" : "Who created the readymade sculpture Fountain?"
+    },
+    {
+      "answers" : [
+        "A mirror that predicts death",
+        "A point containing every place",
+        "A book that rewrites itself",
+        "A map as large as its empire"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Aleph is a point in space from which every other point can be seen simultaneously.",
+      "id" : "literature-hard-5",
+      "points" : 250,
+      "prompt" : "What is the mysterious object in Jorge Luis Borges's story The Aleph?"
+    },
+    {
+      "answers" : [
+        "Lighting with colored lasers",
+        "Shooting only at sunrise",
+        "Completely even illumination",
+        "Strong contrast between light and shadow"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The technique models forms through dramatic light-dark contrast and is prominent in film noir.",
+      "id" : "movies-hard-33",
+      "points" : 250,
+      "prompt" : "What is chiaroscuro lighting?"
+    },
+    {
+      "answers" : [
+        "A set-piece routine",
+        "Pressing immediately after losing the ball",
+        "Man-marking the goalkeeper",
+        "Defending deep in a low block"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The idea is that a team is most vulnerable in the seconds just after it wins possession.",
+      "id" : "soccer-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'gegenpressing'?"
+    }
+  ]
+}

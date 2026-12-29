@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-26",
+  "day" : 510,
+  "fingerprint" : "5187706540496107279",
+  "number" : 511,
+  "questions" : [
+    {
+      "answers" : [
+        "When an attacker last touches the ball before it crosses the defending goal line without a goal",
+        "When a defender last touches the ball over the touchline",
+        "After an offside offense at midfield",
+        "After every saved shot"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "If a defender is the last to touch the ball over that goal line, the restart is normally a corner kick instead.",
+      "id" : "soccer-easy-34",
+      "points" : 100,
+      "prompt" : "When is a goal kick awarded?"
+    },
+    {
+      "answers" : [
+        "The moth",
+        "The beetle",
+        "The cricket",
+        "The spider"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A spider spins silk into a web and waits for insects to become trapped in it.",
+      "id" : "animals-easy-48",
+      "points" : 100,
+      "prompt" : "Which creature spins a silk web to catch its prey?"
+    },
+    {
+      "answers" : [
+        "New Orleans",
+        "Atlanta",
+        "Miami",
+        "Los Angeles"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Dorothy, Rose, Blanche, and Sophia share a home in Miami, Florida.",
+      "id" : "tv-easy-14",
+      "points" : 100,
+      "prompt" : "In which city do The Golden Girls live?"
+    },
+    {
+      "answers" : [
+        "Estonia",
+        "Senegal",
+        "Nepal",
+        "Albania"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Thousands of concrete bunkers remain from Albania's decades of communist isolation.",
+      "flag" : "flag-al",
+      "id" : "flags-medium-al",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Soaking it in water",
+        "Grinding it very finely",
+        "Heating it in fat",
+        "Storing it in the dark"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Heating whole or ground spices in oil or butter releases their fat-soluble aromas before other ingredients arrive.",
+      "id" : "food-medium-48",
+      "points" : 150,
+      "prompt" : "What does blooming a spice involve?"
+    },
+    {
+      "answers" : [
+        "Attila",
+        "Genghis Khan",
+        "Timur, also known as Tamerlane",
+        "Batu Khan"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "He unified the Mongol tribes in 1206 and began a vast campaign of conquest.",
+      "id" : "history-medium-19",
+      "points" : 150,
+      "prompt" : "Who founded the Mongol Empire?"
+    },
+    {
+      "answers" : [
+        "Algeria",
+        "Chad",
+        "Democratic Republic of the Congo",
+        "Sudan"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Algeria became Africa's largest country by area after South Sudan's independence divided Sudan in 2011.",
+      "id" : "geography-medium-45",
+      "points" : 150,
+      "prompt" : "Which is the largest African country by area?"
+    },
+    {
+      "answers" : [
+        "A blitz on special teams",
+        "Two safeties blitzing",
+        "Man coverage and a blitz",
+        "Zone coverage with unexpected rushers"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A lineman drops into coverage while a linebacker or defensive back rushes instead.",
+      "id" : "football-hard-25",
+      "points" : 250,
+      "prompt" : "What does a 'zone blitz' combine?"
+    },
+    {
+      "answers" : [
+        "Izanagi and Izanami",
+        "Hachiman and Tenjin",
+        "Fujin and Raijin",
+        "Ebisu and Daikoku"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Izanagi and Izanami stirred the sea with a spear and formed the islands of Japan.",
+      "id" : "mythology-hard-32",
+      "points" : 250,
+      "prompt" : "Which pair created the Japanese islands in Shinto myth?"
+    },
+    {
+      "answers" : [
+        "Restoring oral epics to Latin",
+        "Replacing novels with theater",
+        "Writing in African languages",
+        "Ending all literary translation"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ngũgĩ connects language choice to culture and colonial power and champions African-language writing.",
+      "id" : "literature-hard-8",
+      "points" : 250,
+      "prompt" : "Ngũgĩ wa Thiong'o's Decolonising the Mind argues especially for what?"
+    }
+  ]
+}

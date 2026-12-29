@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-22",
+  "day" : 537,
+  "fingerprint" : "3377757085175409638",
+  "number" : 538,
+  "questions" : [
+    {
+      "answers" : [
+        "A reel",
+        "An episode",
+        "A broadcast segment",
+        "A chapter"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "An episode is one installment of a television series.",
+      "id" : "tv-easy-41",
+      "points" : 100,
+      "prompt" : "What is a single installment of a television series called?"
+    },
+    {
+      "answers" : [
+        "Nine",
+        "Six",
+        "Eight",
+        "Seven"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A touchdown is six points and the extra-point kick adds one, making seven.",
+      "id" : "football-easy-48",
+      "points" : 100,
+      "prompt" : "How many points come from a touchdown plus a successful extra point?"
+    },
+    {
+      "answers" : [
+        "Shin guards",
+        "Ankle plates",
+        "Padded compression sleeves",
+        "Knee braces"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Shin guards are required equipment, protecting the lower leg during tackles.",
+      "id" : "soccer-easy-42",
+      "points" : 100,
+      "prompt" : "What protective equipment do players wear on their lower legs?"
+    },
+    {
+      "answers" : [
+        "Izumi Shikibu",
+        "Sei Shōnagon",
+        "Murasaki Shikibu",
+        "Ono no Komachi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Murasaki Shikibu composed The Tale of Genji at Japan's Heian court.",
+      "id" : "literature-medium-21",
+      "points" : 150,
+      "prompt" : "Who is traditionally credited with writing The Tale of Genji?"
+    },
+    {
+      "answers" : [
+        "Senegal",
+        "Ethiopia",
+        "Ghana",
+        "Kenya"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Ethiopia's victory at Adwa preserved its independence during most of the Scramble for Africa, although Italy occupied it from 1936 to 1941.",
+      "id" : "geography-medium-5",
+      "points" : 150,
+      "prompt" : "Which African state defeated an Italian invasion at the Battle of Adwa in 1896?"
+    },
+    {
+      "answers" : [
+        "Monaco",
+        "Côte d’Ivoire",
+        "Bahamas",
+        "Trinidad and Tobago"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A colony of swimming pigs has made the Exuma islands famous.",
+      "flag" : "flag-bs",
+      "id" : "flags-medium-bs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Setting inbound positions",
+        "Measuring three-point distance",
+        "Marking the jump circle",
+        "Limiting charge calls"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The restricted area limits where a defender can legally draw a charge near the rim.",
+      "id" : "basketball-medium-42",
+      "points" : 150,
+      "prompt" : "What is the restricted area under the basket for?"
+    },
+    {
+      "answers" : [
+        "A species whose removal drastically changes its ecosystem",
+        "An endangered species",
+        "The largest predator",
+        "The species with the greatest population in a biological community"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Sea otters are a classic example because they control sea urchin populations.",
+      "id" : "animals-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'keystone species'?"
+    },
+    {
+      "answers" : [
+        "Oxygen",
+        "Fluorine",
+        "Nitrogen",
+        "Chlorine"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Fluorine sits at the top of the Pauling electronegativity scale.",
+      "id" : "science-hard-5",
+      "points" : 250,
+      "prompt" : "Which element is the most electronegative?"
+    },
+    {
+      "answers" : [
+        "A political and economic union binding together the states of postwar Europe",
+        "A global organization for collective diplomacy and international peacekeeping",
+        "The postwar international monetary system",
+        "A military alliance linking North America with the nations of western Europe"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It created the IMF and the institution that became the World Bank.",
+      "id" : "history-hard-24",
+      "points" : 250,
+      "prompt" : "What did the Bretton Woods conference establish in 1944?"
+    }
+  ]
+}

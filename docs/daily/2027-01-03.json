@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-03",
+  "day" : 367,
+  "fingerprint" : "11500668898063750745",
+  "number" : 368,
+  "questions" : [
+    {
+      "answers" : [
+        "Kuniyoshi",
+        "Utamaro",
+        "Hokusai",
+        "Hiroshige"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Hokusai designed The Great Wave as a woodblock print in his Thirty-six Views of Mount Fuji series.",
+      "id" : "art-easy-12",
+      "points" : 100,
+      "prompt" : "Which Japanese artist created The Great Wave off Kanagawa?"
+    },
+    {
+      "answers" : [
+        "Chervil",
+        "Dill",
+        "Basil",
+        "Tarragon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pesto alla genovese combines basil with pine nuts, garlic, cheese, and olive oil.",
+      "id" : "food-easy-23",
+      "points" : 100,
+      "prompt" : "Which herb is a defining ingredient in pesto alla genovese?"
+    },
+    {
+      "answers" : [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "All four giant planets have rings, but Saturn's are by far the brightest.",
+      "id" : "science-easy-22",
+      "points" : 100,
+      "prompt" : "Which planet has the most prominent ring system?"
+    },
+    {
+      "answers" : [
+        "To attract prey",
+        "For camouflage and insulation",
+        "To mark breeding status",
+        "To reflect moonlight"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Its dense seasonal coat blends with snow and reduces heat loss; the summer coat is usually darker.",
+      "id" : "animals-medium-39",
+      "points" : 150,
+      "prompt" : "Why does an arctic fox grow a white winter coat in snowy regions?"
+    },
+    {
+      "answers" : [
+        "McGill",
+        "Hamlin",
+        "Ehrmantraut",
+        "Wexler"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Jimmy McGill gradually remakes himself as the lawyer Saul Goodman.",
+      "id" : "tv-medium-1",
+      "points" : 150,
+      "prompt" : "What is Jimmy's surname before he adopts the professional name Saul Goodman in Better Call Saul?"
+    },
+    {
+      "answers" : [
+        "Overwatch",
+        "Apex Legends",
+        "Paladins",
+        "Valorant"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Overwatch is the hero shooter whose roster includes Tracer and Reinhardt.",
+      "id" : "videoGames-medium-17",
+      "points" : 150,
+      "prompt" : "Which team shooter features heroes such as Tracer and Reinhardt?"
+    },
+    {
+      "answers" : [
+        "Serbia",
+        "Turkmenistan",
+        "Tanzania",
+        "Yemen"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Socotra is famous for dragon's-blood trees and wildlife found nowhere else.",
+      "flag" : "flag-ye",
+      "id" : "flags-medium-ye",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Advanced digital rendering",
+        "Ambient degree recording",
+        "Audio dynamic range",
+        "Automated dialogue replacement"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Actors re-record lines in a studio to replace unusable production sound.",
+      "id" : "movies-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'ADR' in post-production?"
+    },
+    {
+      "answers" : [
+        "Freedom for enslaved people in French colonies",
+        "Limited rights to French Protestants",
+        "Independence to the Dutch Republic",
+        "Voting rights to French women"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Henry IV used the edict to reduce France's religious conflict; Louis XIV revoked it in 1685.",
+      "id" : "history-hard-35",
+      "points" : 250,
+      "prompt" : "What protection did the Edict of Nantes grant in 1598?"
+    },
+    {
+      "answers" : [
+        "A goalkeeper kicking the ball after legally catching it with the hands",
+        "A goalkeeper handling a ball deliberately kicked by a teammate",
+        "A teammate deliberately heading the ball back for the goalkeeper to handle",
+        "Any pass toward a team's own goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The offense is the goalkeeper's handling of a deliberate kick from a teammate, not the backward pass itself; defined exceptions apply.",
+      "id" : "soccer-hard-24",
+      "points" : 250,
+      "prompt" : "What did the 1992 back-pass law prohibit?"
+    }
+  ]
+}

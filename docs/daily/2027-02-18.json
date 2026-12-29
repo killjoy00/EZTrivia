@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-18",
+  "day" : 413,
+  "fingerprint" : "12290648746211958182",
+  "number" : 414,
+  "questions" : [
+    {
+      "answers" : [
+        "Germany",
+        "Belgium",
+        "Switzerland",
+        "France"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Its laminated butter dough was developed in France from an Austrian predecessor.",
+      "id" : "food-easy-26",
+      "points" : 100,
+      "prompt" : "Which country is the origin of the croissant's modern form?"
+    },
+    {
+      "answers" : [
+        "A shared victory",
+        "A double forfeit",
+        "A tie",
+        "A void"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A tie is recorded when regulation and overtime both end with the score level.",
+      "id" : "football-easy-50",
+      "points" : 100,
+      "prompt" : "What is the result when an NFL game ends with the score level?"
+    },
+    {
+      "answers" : [
+        "Situation comedy",
+        "Simulated comedy",
+        "Situational commentary",
+        "Single-take comedy"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A sitcom builds recurring comedy around a regular cast and situation.",
+      "id" : "tv-easy-38",
+      "points" : 100,
+      "prompt" : "What does the word sitcom shorten?"
+    },
+    {
+      "answers" : [
+        "Western settlement",
+        "Women's rights",
+        "The abolition of tariffs",
+        "Religious toleration"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Its Declaration of Sentiments called for greater civil, social, and political equality.",
+      "id" : "history-medium-40",
+      "points" : 150,
+      "prompt" : "The 1848 Seneca Falls Convention focused on which cause?"
+    },
+    {
+      "answers" : [
+        "Dionysus",
+        "Hypnos",
+        "Asclepius",
+        "Aeolus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Trumpet",
+        "Double bass",
+        "Classical piano",
+        "Jazz drums"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Andrew is a conservatory drummer pushed by the abusive bandleader Terence Fletcher.",
+      "id" : "movies-medium-40",
+      "points" : 150,
+      "prompt" : "What instrument does Andrew study in Whiplash?"
+    },
+    {
+      "answers" : [
+        "Mexico City",
+        "La Paz",
+        "Kathmandu",
+        "Quito"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "La Paz, Bolivia's seat of government, sits above 3,600 meters; Sucre is Bolivia's constitutional capital.",
+      "id" : "geography-medium-46",
+      "points" : 150,
+      "prompt" : "Which city is the world's highest seat of national government?"
+    },
+    {
+      "answers" : [
+        "True Crime",
+        "The Getaway",
+        "Driver",
+        "Grand Theft Auto III"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Grand Theft Auto III moved the series into three dimensions and set the open-world crime template.",
+      "id" : "videoGames-hard-38",
+      "points" : 250,
+      "prompt" : "Which Rockstar game popularized the modern open-world crime template?"
+    },
+    {
+      "answers" : [
+        "The energy possessed by an individual fermion can never change",
+        "Every identical fermion must possess exactly zero rest mass",
+        "Identical fermions always exert an attractive force on one another",
+        "No two can occupy the same quantum state simultaneously"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The principle shapes electron configurations and the structure of the periodic table.",
+      "id" : "science-hard-35",
+      "points" : 250,
+      "prompt" : "What does the Pauli exclusion principle state for identical fermions?"
+    },
+    {
+      "answers" : [
+        "A stridulating wing",
+        "A resonating beak",
+        "A syrinx",
+        "A tymbal"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Muscles rapidly buckle ribbed membranes called tymbals on the abdomen.",
+      "id" : "animals-hard-36",
+      "points" : 250,
+      "prompt" : "Which organ produces the loud calling sound of most cicadas?"
+    }
+  ]
+}

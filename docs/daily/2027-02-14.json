@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-14",
+  "day" : 409,
+  "fingerprint" : "17213839981022594051",
+  "number" : 410,
+  "questions" : [
+    {
+      "answers" : [
+        "Sandro Botticelli",
+        "Raphael",
+        "Michelangelo",
+        "Leonardo da Vinci"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo da Vinci painted the Mona Lisa during the Italian Renaissance.",
+      "id" : "art-easy-1",
+      "points" : 100,
+      "prompt" : "Which Renaissance artist painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "Kermit",
+        "Fozzie",
+        "Animal",
+        "Gonzo"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Kermit the Frog often serves as the Muppets' host and level-headed leader.",
+      "id" : "tv-easy-13",
+      "points" : 100,
+      "prompt" : "Which Muppet is a green frog?"
+    },
+    {
+      "answers" : [
+        "Substitutes",
+        "Officials",
+        "Screeners",
+        "Captains"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Substitutes sit on the bench until they legally check into the game.",
+      "id" : "basketball-easy-37",
+      "points" : 100,
+      "prompt" : "What are players waiting off the court to enter the game commonly called?"
+    },
+    {
+      "answers" : [
+        "Zambia",
+        "Malta",
+        "Bahamas",
+        "Romania"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Malta's megalithic temples are older than the Egyptian pyramids.",
+      "flag" : "flag-mt",
+      "id" : "flags-medium-mt",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Two former soldiers",
+        "A mother and daughter",
+        "Two brothers",
+        "A father and son"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Cormac McCarthy's novel follows an unnamed father and son moving through a post-apocalyptic landscape.",
+      "id" : "literature-medium-17",
+      "points" : 150,
+      "prompt" : "Which pair travels through the devastated world of The Road?"
+    },
+    {
+      "answers" : [
+        "The clam",
+        "The sea horse",
+        "The jellyfish",
+        "The starfish"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Some species can regrow an entire body from a single arm and part of the central disc.",
+      "id" : "animals-medium-14",
+      "points" : 150,
+      "prompt" : "Which sea creature can regenerate lost limbs?"
+    },
+    {
+      "answers" : [
+        "Breath of the Wild",
+        "Splatoon 2",
+        "Xenoblade Chronicles 2",
+        "Super Mario Odyssey"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Breath of the Wild starts Link on the Great Plateau before opening all of Hyrule.",
+      "id" : "videoGames-medium-47",
+      "points" : 150,
+      "prompt" : "Which 2017 Nintendo game opens on the Great Plateau?"
+    },
+    {
+      "answers" : [
+        "Zambia",
+        "Angola",
+        "Namibia",
+        "Botswana"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Instead of reaching the sea, its water spreads into wetlands in the Kalahari Basin.",
+      "id" : "geography-hard-36",
+      "points" : 250,
+      "prompt" : "The Okavango forms a vast inland delta in which country?"
+    },
+    {
+      "answers" : [
+        "Waterloo",
+        "Trafalgar",
+        "Austerlitz",
+        "Borodino"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The defeat in present-day Belgium led to his exile on Saint Helena.",
+      "id" : "history-hard-13",
+      "points" : 250,
+      "prompt" : "Which battle in 1815 ended Napoleon's rule?"
+    },
+    {
+      "answers" : [
+        "Tenderising meat",
+        "Leavening bread",
+        "Clarifying stock",
+        "Setting jams and jellies"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It occurs naturally in fruit, with apples and citrus peel especially rich in it.",
+      "id" : "food-hard-24",
+      "points" : 250,
+      "prompt" : "What is 'pectin' used for?"
+    }
+  ]
+}

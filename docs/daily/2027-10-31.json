@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-31",
+  "day" : 668,
+  "fingerprint" : "5568685949928630391",
+  "number" : 669,
+  "questions" : [
+    {
+      "answers" : [
+        "Crossy Road",
+        "Toad Treasure",
+        "Frogger",
+        "Leap Day"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Frogger has players guide a frog across traffic and a river to reach safety.",
+      "id" : "videoGames-easy-33",
+      "points" : 100,
+      "prompt" : "Which game has players guide a frog across a busy road?"
+    },
+    {
+      "answers" : [
+        "Biologist",
+        "Architect",
+        "Astronomer",
+        "Archaeologist"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Between adventures, Indiana Jones teaches archaeology at a university.",
+      "id" : "movies-easy-40",
+      "points" : 100,
+      "prompt" : "What is Indiana Jones's academic profession?"
+    },
+    {
+      "answers" : [
+        "Half bird",
+        "Half fish",
+        "Half horse",
+        "Half snake"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A mermaid is described as half woman and half fish, living beneath the sea.",
+      "id" : "mythology-easy-20",
+      "points" : 100,
+      "prompt" : "What is a mermaid usually described as?"
+    },
+    {
+      "answers" : [
+        "A spontaneous instrumental passage performed before the main composed theme begins",
+        "A recurring musical idea associated with a character, place, or concept",
+        "The concluding harmony that resolves each movement of an entire symphony to the tonic",
+        "A short percussion figure repeated after every phrase to mark its rhythmic ending"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Richard Wagner used interconnected leitmotifs extensively in his operas.",
+      "id" : "music-medium-31",
+      "points" : 150,
+      "prompt" : "What is a leitmotif?"
+    },
+    {
+      "answers" : [
+        "Documentary prose",
+        "Magical realism",
+        "Naturalism",
+        "Social realism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "WKRP",
+        "KACL",
+        "WJM-TV",
+        "WNYX"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mary Richards produces the evening news at Minneapolis station WJM-TV.",
+      "id" : "tv-medium-36",
+      "points" : 150,
+      "prompt" : "At which fictional station does Mary work in The Mary Tyler Moore Show?"
+    },
+    {
+      "answers" : [
+        "Ethiopia",
+        "Botswana",
+        "Taiwan",
+        "Albania"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A Japanese single-bevel knife designed for slicing raw seafood",
+        "A short-grain rice variety traditionally reserved for brewing sake",
+        "A dried seaweed used to season broths and wrap portions of rice",
+        "A mold used to ferment sake, miso, and soy sauce"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Aspergillus oryzae breaks starches into fermentable sugars.",
+      "id" : "food-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'koji' and what is it used for?"
+    },
+    {
+      "answers" : [
+        "A punt returned for a touchdown",
+        "A low, bouncing kickoff deliberately driven along the surface of the field",
+        "A deliberately short, high punt intended to limit a return",
+        "A punt kicked after crossing the line"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It sacrifices distance for placement and hang time, often when a full punt might reach the end zone.",
+      "id" : "football-hard-39",
+      "points" : 250,
+      "prompt" : "What is a pooch punt?"
+    },
+    {
+      "answers" : [
+        "A cold-blooded mammal",
+        "A flightless bird",
+        "A marsupial",
+        "An egg-laying mammal"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Only the platypus and the echidnas remain.",
+      "id" : "animals-hard-2",
+      "points" : 250,
+      "prompt" : "What is a 'monotreme'?"
+    }
+  ]
+}

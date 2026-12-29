@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-09",
+  "day" : 463,
+  "fingerprint" : "10595514559009059414",
+  "number" : 464,
+  "questions" : [
+    {
+      "answers" : [
+        "Roald Dahl",
+        "J. M. Barrie",
+        "Kenneth Grahame",
+        "C. S. Lewis"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Roald Dahl's novel follows Charlie Bucket through Willy Wonka's extraordinary factory.",
+      "id" : "literature-easy-32",
+      "points" : 100,
+      "prompt" : "Who wrote Charlie and the Chocolate Factory?"
+    },
+    {
+      "answers" : [
+        "Charmander",
+        "Pikachu",
+        "Eevee",
+        "Squirtle"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pikachu accompanies Ash throughout his long run as the animated series' lead trainer.",
+      "id" : "tv-easy-10",
+      "points" : 100,
+      "prompt" : "Which Pokemon is Ash Ketchum's best-known partner?"
+    },
+    {
+      "answers" : [
+        "Repairs damaged paintings",
+        "Sets ticket prices",
+        "Designs museum buildings",
+        "Organizes exhibitions"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A curator organizes exhibitions, choosing which works appear together and writing the labels that explain them.",
+      "id" : "art-easy-48",
+      "points" : 100,
+      "prompt" : "What is a museum curator's main job?"
+    },
+    {
+      "answers" : [
+        "Pharaoh",
+        "Utopia",
+        "Caesar",
+        "SimCity"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "SimCity, designed by Will Wright in 1989, made city planning itself the game.",
+      "id" : "videoGames-medium-23",
+      "points" : 150,
+      "prompt" : "Which city-building game did Will Wright design in 1989?"
+    },
+    {
+      "answers" : [
+        "19 feet",
+        "24 feet",
+        "16 feet",
+        "12 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The NBA lane is sixteen feet wide; college uses twelve.",
+      "id" : "basketball-medium-19",
+      "points" : 150,
+      "prompt" : "What is the width of the NBA lane, or key?"
+    },
+    {
+      "answers" : [
+        "Using time strategically late in a half",
+        "Setting the halftime length",
+        "Timing the play clock",
+        "Scheduling practices"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Spiking the ball, running out of bounds, and calling timeouts all bend the game clock.",
+      "id" : "football-medium-25",
+      "points" : 150,
+      "prompt" : "What is 'clock management' primarily about?"
+    },
+    {
+      "answers" : [
+        "Absorbing water through their feet",
+        "Stopping all breathing",
+        "Tolerating substantial water loss",
+        "Storing water inside their humps"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Camels tolerate substantial dehydration and can rehydrate rapidly; their humps store fat rather than water.",
+      "id" : "animals-medium-9",
+      "points" : 150,
+      "prompt" : "Which adaptation helps camels survive for days in very dry conditions?"
+    },
+    {
+      "answers" : [
+        "Orchestral score",
+        "Sound with a source within the story world",
+        "Sound added in post-production",
+        "Narration"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A car radio is diegetic; the film's score usually is not.",
+      "id" : "movies-hard-2",
+      "points" : 250,
+      "prompt" : "What does 'diegetic sound' mean?"
+    },
+    {
+      "answers" : [
+        "4.5 billion years",
+        "100 billion years",
+        "500 million years",
+        "13.8 billion years"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "4.5 billion years is roughly the age of Earth, not the universe.",
+      "id" : "science-hard-17",
+      "points" : 250,
+      "prompt" : "What is the approximate age of the universe?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "France",
+        "China",
+        "United States"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "France's overseas departments and territories spread it across a dozen zones.",
+      "id" : "geography-hard-3",
+      "points" : 250,
+      "prompt" : "Which country has the most time zones including its territories?"
+    }
+  ]
+}

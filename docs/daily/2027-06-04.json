@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-04",
+  "day" : 519,
+  "fingerprint" : "13124656648590821426",
+  "number" : 520,
+  "questions" : [
+    {
+      "answers" : [
+        "The Meg",
+        "Open Water",
+        "Jaws",
+        "Deep Blue Sea"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Quint's monologue about the USS Indianapolis is one of the film's best-known scenes.",
+      "id" : "movies-easy-14",
+      "points" : 100,
+      "prompt" : "Which film features a shark hunter named Quint?"
+    },
+    {
+      "answers" : [
+        "The side judge",
+        "The referee",
+        "The field marshal",
+        "The umpire"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The referee holds final authority and announces penalties to the stadium.",
+      "id" : "football-easy-44",
+      "points" : 100,
+      "prompt" : "Which official leads the on-field crew in an NFL game?"
+    },
+    {
+      "answers" : [
+        "The Ancient Egyptians",
+        "The Hittites",
+        "The Sumerians",
+        "The Nubians"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Great Pyramid was built for the pharaoh Khufu around 2560 BC.",
+      "id" : "history-easy-21",
+      "points" : 100,
+      "prompt" : "Which civilization is credited with building the pyramids at Giza?"
+    },
+    {
+      "answers" : [
+        "The beaver",
+        "The capybara",
+        "The porcupine",
+        "The muskrat"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Capybaras are native to South America and are semi-aquatic.",
+      "id" : "animals-medium-29",
+      "points" : 150,
+      "prompt" : "What is the largest rodent in the world?"
+    },
+    {
+      "answers" : [
+        "Two defenders exchanging their assigned players during a screen",
+        "A type of rebound",
+        "A screen followed by the screener cutting to the basket",
+        "An inbounds play only"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It remains the most common action in professional basketball.",
+      "id" : "basketball-medium-9",
+      "points" : 150,
+      "prompt" : "What is a 'pick and roll'?"
+    },
+    {
+      "answers" : [
+        "Luthadel",
+        "Oceania",
+        "Gilead",
+        "Panem"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Gilead is the authoritarian theocracy that replaces much of the United States.",
+      "id" : "tv-medium-8",
+      "points" : 150,
+      "prompt" : "What is the name of the regime in The Handmaid's Tale?"
+    },
+    {
+      "answers" : [
+        "Fatal Frame",
+        "Silent Hill",
+        "Deadly Premonition",
+        "Alan Wake"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Silent Hill is set in a fog-covered town where the environment shifts around the player.",
+      "id" : "videoGames-medium-31",
+      "points" : 150,
+      "prompt" : "Which horror series is set in a fog-covered American town?"
+    },
+    {
+      "answers" : [
+        "The Sargasso Sea",
+        "The Barents Sea",
+        "The Timor Sea",
+        "The Coral Sea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is bounded by ocean currents rather than land.",
+      "id" : "geography-hard-2",
+      "points" : 250,
+      "prompt" : "What is the only sea without a coastline?"
+    },
+    {
+      "answers" : [
+        "The arrangement of durations and accents within the flow of musical time",
+        "The amplitude heard as the relative strength or softness of a sound",
+        "The tonal color that distinguishes instruments",
+        "The frequency heard as the relative highness or lowness of a note"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is why a violin and a trumpet playing the same note sound different.",
+      "id" : "music-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'timbre'?"
+    },
+    {
+      "answers" : [
+        "A rest after mixing flour and water before further kneading",
+        "The period in which a freshly baked loaf cools before it can be sliced",
+        "The addition of steam to an oven to help form a thin, crisp crust",
+        "The final fermentation undergone by shaped dough before it enters the oven"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The rest hydrates flour and allows enzymes to begin modifying starch and proteins.",
+      "id" : "food-hard-35",
+      "points" : 250,
+      "prompt" : "What is an autolyse in bread making?"
+    }
+  ]
+}

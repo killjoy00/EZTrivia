@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-07",
+  "day" : 461,
+  "fingerprint" : "13427552269732483382",
+  "number" : 462,
+  "questions" : [
+    {
+      "answers" : [
+        "The beetle",
+        "The honeybee",
+        "The dragonfly",
+        "The silkworm moth"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The silk is spun by the caterpillar to build its cocoon.",
+      "id" : "animals-easy-26",
+      "points" : 100,
+      "prompt" : "Which insect produces silk used in textiles?"
+    },
+    {
+      "answers" : [
+        "Shrek",
+        "Donkey",
+        "Farquaad",
+        "Fiona"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Shrek was the first film to win the Academy Award for Best Animated Feature.",
+      "id" : "movies-easy-13",
+      "points" : 100,
+      "prompt" : "What is the name of the ogre in the 2001 DreamWorks film?"
+    },
+    {
+      "answers" : [
+        "Restart the game clock",
+        "Switch ends of the field",
+        "Take an extended intermission",
+        "Hold another coin toss"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Teams switch ends of the field after the first and third quarters.",
+      "id" : "football-easy-46",
+      "points" : 100,
+      "prompt" : "What do the teams do at the end of the first quarter?"
+    },
+    {
+      "answers" : [
+        "Germany",
+        "The Netherlands",
+        "Switzerland",
+        "Austria"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Walter Gropius founded the Bauhaus school in Weimar, Germany, in 1919.",
+      "id" : "art-medium-8",
+      "points" : 150,
+      "prompt" : "In which country was the Bauhaus founded?"
+    },
+    {
+      "answers" : [
+        "Time",
+        "Brightness",
+        "Mass",
+        "Distance"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It is the distance light travels in one year, about 9.5 trillion kilometers.",
+      "id" : "science-medium-16",
+      "points" : 150,
+      "prompt" : "What is a light year a measure of?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Greece",
+        "Turkey",
+        "Georgia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Bosphorus strait runs through Istanbul, separating the two continents.",
+      "id" : "geography-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is both in Europe and Asia and has Istanbul on the divide?"
+    },
+    {
+      "answers" : [
+        "The viola",
+        "The harp",
+        "The double bass",
+        "The guitar"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The viola is tuned a fifth below the violin.",
+      "id" : "music-medium-16",
+      "points" : 150,
+      "prompt" : "Which instrument sits at the center of a classical string quartet alongside two violins and a cello?"
+    },
+    {
+      "answers" : [
+        "Dilution until heat was no longer detectable by tasters",
+        "The intensity of red color measured against a standard reference chart",
+        "A spectrometer measurement of how strongly a chilli absorbs light",
+        "The mass of capsaicin isolated from a fixed weight of fresh pepper"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Modern measurement uses chromatography and converts the result to Scoville units.",
+      "id" : "food-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'the Scoville scale' originally based on?"
+    },
+    {
+      "answers" : [
+        "ABCABCAB",
+        "ABABABCC",
+        "AABCCBDD",
+        "ABBAACCA"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ottava rima uses eight hendecasyllabic or iambic lines rhyming ABABABCC.",
+      "id" : "literature-hard-19",
+      "points" : 250,
+      "prompt" : "Which rhyme scheme is characteristic of ottava rima?"
+    },
+    {
+      "answers" : [
+        "A powerful strike into the roof of the net",
+        "A two-touch penalty",
+        "A left-footed penalty",
+        "A softly chipped kick down the middle"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Antonín Panenka scored one in the 1976 European Championship final shoot-out.",
+      "id" : "soccer-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'panenka' penalty?"
+    }
+  ]
+}

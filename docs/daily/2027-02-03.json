@@ -1,0 +1,158 @@
+{
+  "date" : "2027-02-03",
+  "day" : 398,
+  "fingerprint" : "11316398925518475622",
+  "number" : 399,
+  "questions" : [
+    {
+      "answers" : [
+        "90 minutes",
+        "60 minutes",
+        "80 minutes",
+        "100 minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Two halves of forty-five minutes, plus whatever time the referee adds on.",
+      "id" : "soccer-easy-3",
+      "points" : 100,
+      "prompt" : "How long is a standard match before stoppage time?"
+    },
+    {
+      "answers" : [
+        "Asia",
+        "Europe",
+        "South America",
+        "Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Africa has fifty-four internationally recognized sovereign states.",
+      "id" : "geography-easy-29",
+      "points" : 100,
+      "prompt" : "Which continent has the most countries?"
+    },
+    {
+      "answers" : [
+        "France",
+        "Belgium",
+        "Switzerland",
+        "Germany"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Its laminated butter dough was developed in France from an Austrian predecessor.",
+      "id" : "food-easy-26",
+      "points" : 100,
+      "prompt" : "Which country is the origin of the croissant's modern form?"
+    },
+    {
+      "answers" : [
+        "Glastonbury",
+        "Monterey Pop",
+        "Woodstock",
+        "Coachella"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It drew several hundred thousand people to a dairy farm in New York State.",
+      "id" : "music-medium-27",
+      "points" : 150,
+      "prompt" : "Which festival held in 1969 became a landmark of the counterculture era?"
+    },
+    {
+      "answers" : [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Three per half, and they do not carry over from the first half to the second.",
+      "id" : "football-medium-23",
+      "points" : 150,
+      "prompt" : "What is the maximum number of timeouts a team gets per half?"
+    },
+    {
+      "answers" : [
+        "The Silence of the Lambs",
+        "Se7en",
+        "Zodiac",
+        "The Girl with the Dragon Tattoo"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is one of only three films to win all five major Academy Awards.",
+      "id" : "movies-medium-5",
+      "points" : 150,
+      "prompt" : "Which film features the character Hannibal Lecter opposite Clarice Starling?"
+    },
+    {
+      "answers" : [
+        "Hollow Knight",
+        "Celeste",
+        "Undertale",
+        "Ori"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Undertale follows a child who falls underground and may spare every monster met.",
+      "id" : "videoGames-medium-11",
+      "points" : 150,
+      "prompt" : "Which indie game features a child fallen into a monster-filled underground?"
+    },
+    {
+      "answers" : [
+        "The Naismith Trophy",
+        "The Larry O'Brien Trophy",
+        "The Podoloff Cup",
+        "The Heisman Trophy"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is named after the game's inventor, James Naismith.",
+      "id" : "basketball-hard-20",
+      "points" : 250,
+      "prompt" : "Which award is given to the top NCAA men's player each year?"
+    },
+    {
+      "answers" : [
+        "An open court surrounded by houses",
+        "A roof supported by many columns",
+        "A dome resting on four arches",
+        "A single nave without supports"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A hypostyle hall uses numerous closely spaced columns to carry its roof.",
+      "id" : "art-hard-35",
+      "points" : 250,
+      "prompt" : "What defines a hypostyle hall?"
+    },
+    {
+      "answers" : [
+        "Three",
+        "Twelve",
+        "Nine",
+        "Seven"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Nine Muses presided over the arts and sciences in classical Greek tradition.",
+      "id" : "mythology-hard-14",
+      "points" : 250,
+      "prompt" : "How many Muses were there in classical Greek tradition?"
+    }
+  ]
+}

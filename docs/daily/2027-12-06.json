@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-06",
+  "day" : 704,
+  "fingerprint" : "15933888936090143978",
+  "number" : 705,
+  "questions" : [
+    {
+      "answers" : [
+        "Odysseus",
+        "Hector",
+        "Achilles",
+        "Theseus"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Odysseus spends ten years trying to return home to Ithaca after the Trojan War.",
+      "id" : "literature-easy-9",
+      "points" : 100,
+      "prompt" : "Who is the hero of Homer's Odyssey?"
+    },
+    {
+      "answers" : [
+        "Neptune",
+        "Saturn",
+        "Jupiter",
+        "Uranus"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "All four giant planets have rings, but Saturn's are by far the brightest.",
+      "id" : "science-easy-22",
+      "points" : 100,
+      "prompt" : "Which planet has the most prominent ring system?"
+    },
+    {
+      "answers" : [
+        "A one-hour album",
+        "A song released on its own",
+        "A solo artist",
+        "A live concert"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Singles are usually chosen to promote a larger album.",
+      "id" : "music-easy-28",
+      "points" : 100,
+      "prompt" : "What is a 'single' in the music industry?"
+    },
+    {
+      "answers" : [
+        "Two consecutive substitutions",
+        "Two players setting one screen",
+        "A team playing two centers",
+        "Two defenders guarding one opponent"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A double-team increases pressure on the ball but leaves another offensive player less closely guarded.",
+      "id" : "basketball-medium-35",
+      "points" : 150,
+      "prompt" : "What is a double-team?"
+    },
+    {
+      "answers" : [
+        "Reaching a genetically fixed adult size and then ceasing all growth",
+        "Becoming progressively smaller as stored energy is used during aging",
+        "Continuing to grow slowly throughout adult life",
+        "Growing rapidly during warm months and stopping completely each winter"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mammals and birds, by contrast, stop growing once they reach adult size.",
+      "id" : "animals-medium-10",
+      "points" : 150,
+      "prompt" : "What is 'indeterminate growth', seen in many reptiles and fish?"
+    },
+    {
+      "answers" : [
+        "United Arab Emirates",
+        "Bosnia and Herzegovina",
+        "Sri Lanka",
+        "Zambia"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bosnia and Herzegovina contains Perućica, one of Europe's surviving primeval forests.",
+      "flag" : "flag-ba",
+      "id" : "flags-medium-ba",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Rice flour",
+        "Semolina",
+        "Buckwheat",
+        "Chickpea flour"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Soba noodles are made from buckwheat, which gives them a nutty flavor and grayish color.",
+      "id" : "food-medium-45",
+      "points" : 150,
+      "prompt" : "Which flour gives soba noodles their character?"
+    },
+    {
+      "answers" : [
+        "Nike",
+        "Eris",
+        "Hebe",
+        "Ate"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Eris, goddess of discord, threw a golden apple that set the divine quarrel in motion.",
+      "id" : "mythology-hard-10",
+      "points" : 250,
+      "prompt" : "Which goddess threw the apple that started the Trojan War?"
+    },
+    {
+      "answers" : [
+        "The Intercontinental Cup",
+        "The UEFA Cup",
+        "The Cup Winners' Cup",
+        "The European Cup"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Real Madrid won the first five European Cups from 1956 to 1960.",
+      "id" : "soccer-hard-16",
+      "points" : 250,
+      "prompt" : "Which club competition did Real Madrid win in each of the first five seasons?"
+    },
+    {
+      "answers" : [
+        "The docks and stevedores' union",
+        "The public school system",
+        "City Hall",
+        "The newspaper newsroom"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Season two examines smuggling and economic decline through workers at the port.",
+      "id" : "tv-hard-26",
+      "points" : 250,
+      "prompt" : "Which part of Baltimore becomes the main institutional focus of The Wire's second season?"
+    }
+  ]
+}

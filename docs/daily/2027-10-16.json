@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-16",
+  "day" : 653,
+  "fingerprint" : "5932740303629078787",
+  "number" : 654,
+  "questions" : [
+    {
+      "answers" : [
+        "The clam",
+        "The crab",
+        "The lobster",
+        "The shrimp"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A crab's legs bend sideways, so moving across the sand that way is simply more efficient.",
+      "id" : "animals-easy-47",
+      "points" : 100,
+      "prompt" : "Which shelled ocean animal is known for walking sideways?"
+    },
+    {
+      "answers" : [
+        "Riyadh",
+        "Dubai",
+        "Doha",
+        "Abu Dhabi"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Burj Khalifa rises above Dubai in the United Arab Emirates.",
+      "id" : "art-easy-23",
+      "points" : 100,
+      "prompt" : "In which city is the Burj Khalifa?"
+    },
+    {
+      "answers" : [
+        "2",
+        "3",
+        "1",
+        "6"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Kicking the ball through the uprights from scrimmage scores three points.",
+      "id" : "football-easy-6",
+      "points" : 100,
+      "prompt" : "How many points is a field goal worth?"
+    },
+    {
+      "answers" : [
+        "Pakistan",
+        "Sri Lanka",
+        "Nepal",
+        "Bangladesh"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Pakistan was created in two separated regions; its eastern wing became Bangladesh in 1971.",
+      "id" : "history-medium-36",
+      "points" : 150,
+      "prompt" : "The 1947 partition of British India created India and which other new state?"
+    },
+    {
+      "answers" : [
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Johannes Kepler",
+        "Galileo Galilei"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "Sky One",
+        "ITV",
+        "BBC Two",
+        "Channel 4"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Black Mirror premiered on Channel 4 in 2011 before later seasons moved to Netflix.",
+      "id" : "tv-medium-21",
+      "points" : 150,
+      "prompt" : "Which British broadcaster originally aired Black Mirror?"
+    },
+    {
+      "answers" : [
+        "Bloodborne",
+        "Sekiro",
+        "Nioh",
+        "Dark Souls"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dark Souls is known for punishing combat and bonfires that serve as checkpoints.",
+      "id" : "videoGames-medium-5",
+      "points" : 150,
+      "prompt" : "Which series is known for punishing difficulty and bonfires?"
+    },
+    {
+      "answers" : [
+        "Greig Fraser",
+        "Robert Richardson",
+        "Roger Deakins",
+        "Emmanuel Lubezki"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Greig Fraser won the Academy Award for Dune; Roger Deakins shot Blade Runner 2049.",
+      "id" : "movies-hard-10",
+      "points" : 250,
+      "prompt" : "Which cinematographer shot Dune (2021)?"
+    },
+    {
+      "answers" : [
+        "Martinique",
+        "Maldives",
+        "Anguilla",
+        "American Samoa"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Anguilla was named for its long, eel-like shape.",
+      "flag" : "flag-ai",
+      "id" : "flags-hard-ai",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Bundrens",
+        "The Compsons",
+        "The Sutpens",
+        "The Sartorises"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Four sections trace the decline of the Compson family through sharply different perspectives.",
+      "id" : "literature-hard-3",
+      "points" : 250,
+      "prompt" : "Which family is at the center of The Sound and the Fury?"
+    }
+  ]
+}

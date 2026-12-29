@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-15",
+  "day" : 591,
+  "fingerprint" : "6898936420143138193",
+  "number" : 592,
+  "questions" : [
+    {
+      "answers" : [
+        "Vasco da Gama",
+        "Bartolomeu Dias",
+        "Francisco Pizarro Gonzalez",
+        "Christopher Columbus"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Christopher Columbus crossed the Atlantic in 1492 under Spanish sponsorship and landed in the Caribbean.",
+      "id" : "history-easy-48",
+      "points" : 100,
+      "prompt" : "Which explorer crossed the Atlantic for Spain in 1492?"
+    },
+    {
+      "answers" : [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Plants absorb carbon dioxide and release oxygen as a by-product.",
+      "id" : "science-easy-4",
+      "points" : 100,
+      "prompt" : "Which gas do plants take in during photosynthesis?"
+    },
+    {
+      "answers" : [
+        "Sweet potato",
+        "Yam",
+        "Potato",
+        "Parsnip"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "They are cut, usually soaked, and fried, often twice for crispness.",
+      "id" : "food-easy-20",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in french fries?"
+    },
+    {
+      "answers" : [
+        "Cambodia",
+        "Venezuela",
+        "Malta",
+        "Iran"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Venezuela's Angel Falls is the world's highest uninterrupted waterfall.",
+      "flag" : "flag-ve",
+      "id" : "flags-medium-ve",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Laura Palmer",
+        "Audrey Horne",
+        "Shelly Johnson",
+        "Maddy Ferguson"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "FBI agent Dale Cooper comes to Twin Peaks to investigate Laura Palmer's murder.",
+      "id" : "tv-medium-6",
+      "points" : 150,
+      "prompt" : "Whose death drives the central mystery at the beginning of Twin Peaks?"
+    },
+    {
+      "answers" : [
+        "Victoria Falls",
+        "Niagara Falls",
+        "Angel Falls",
+        "Iguazu Falls"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Angel Falls in Venezuela drops nearly a kilometer.",
+      "id" : "geography-medium-20",
+      "points" : 150,
+      "prompt" : "What is the highest waterfall in the world?"
+    },
+    {
+      "answers" : [
+        "Dune",
+        "Star Wars",
+        "Interstellar",
+        "Star Trek"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The crawl has opened every numbered Star Wars film since 1977.",
+      "id" : "movies-medium-19",
+      "points" : 150,
+      "prompt" : "Which film opens with a scrolling text crawl in space?"
+    },
+    {
+      "answers" : [
+        "The dominant",
+        "The mediant",
+        "The subdominant",
+        "The tonic directly"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Italian, French, and German are the three standard varieties.",
+      "id" : "music-hard-17",
+      "points" : 250,
+      "prompt" : "What is an 'augmented sixth chord' typically used to approach?"
+    },
+    {
+      "answers" : [
+        "Kōbō Abe",
+        "Natsume Sōseki",
+        "Osamu Dazai",
+        "Ryūnosuke Akutagawa"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Natsume Sōseki's Kokoro explores isolation and generational change near the end of the Meiji era.",
+      "id" : "literature-hard-11",
+      "points" : 250,
+      "prompt" : "Which Japanese author wrote Kokoro?"
+    },
+    {
+      "answers" : [
+        "Egg yolk",
+        "Heated wax",
+        "Linseed oil",
+        "Wet lime plaster"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Encaustic painting suspends pigment in heated wax that hardens as it cools.",
+      "id" : "art-hard-23",
+      "points" : 250,
+      "prompt" : "Which binder is used in encaustic painting?"
+    }
+  ]
+}

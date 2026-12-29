@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-01",
+  "day" : 516,
+  "fingerprint" : "6463500045248570330",
+  "number" : 517,
+  "questions" : [
+    {
+      "answers" : [
+        "Four or more",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A shooter fouled on a missed three-pointer receives three free throws; a made shot instead produces one additional free throw.",
+      "id" : "basketball-easy-45",
+      "points" : 100,
+      "prompt" : "How many free throws follow a foul on a missed three-point shot attempt?"
+    },
+    {
+      "answers" : [
+        "A foal",
+        "A puppy",
+        "A cub",
+        "A kit"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A foal is a young horse and a kit is a young fox or rabbit.",
+      "id" : "animals-easy-21",
+      "points" : 100,
+      "prompt" : "What is a young dog called?"
+    },
+    {
+      "answers" : [
+        "Mombasa",
+        "Nairobi",
+        "Nakuru",
+        "Kisumu"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Nairobi grew from a railway depot into Kenya's capital and largest city.",
+      "id" : "geography-easy-48",
+      "points" : 100,
+      "prompt" : "What is the capital of Kenya?"
+    },
+    {
+      "answers" : [
+        "A friendly match",
+        "A relegation playoff",
+        "A cup final",
+        "A match between local rivals"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Derbies are often the most heated fixtures on a club's calendar.",
+      "id" : "soccer-medium-7",
+      "points" : 150,
+      "prompt" : "What is a 'derby' in soccer?"
+    },
+    {
+      "answers" : [
+        "The coulomb",
+        "The ampere",
+        "The ohm",
+        "The volt"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The ampere measures how much electric charge flows past a point each second.",
+      "id" : "science-medium-45",
+      "points" : 150,
+      "prompt" : "What is the SI unit of electric current?"
+    },
+    {
+      "answers" : [
+        "Hannibal",
+        "Scipio",
+        "Hasdrubal",
+        "Pyrrhus"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hannibal's crossing in 218 BC opened the Second Punic War in Italy.",
+      "id" : "history-medium-14",
+      "points" : 150,
+      "prompt" : "Who was the Carthaginian general who crossed the Alps with elephants?"
+    },
+    {
+      "answers" : [
+        "ITV",
+        "Sky One",
+        "BBC Two",
+        "Channel 4"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Black Mirror premiered on Channel 4 in 2011 before later seasons moved to Netflix.",
+      "id" : "tv-medium-21",
+      "points" : 150,
+      "prompt" : "Which British broadcaster originally aired Black Mirror?"
+    },
+    {
+      "answers" : [
+        "Nike",
+        "Hebe",
+        "Eris",
+        "Ate"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Eris, goddess of discord, threw a golden apple that set the divine quarrel in motion.",
+      "id" : "mythology-hard-10",
+      "points" : 250,
+      "prompt" : "Which goddess threw the apple that started the Trojan War?"
+    },
+    {
+      "answers" : [
+        "A sugar substitute",
+        "Unrefined cane sugar that retains some of its natural molasses",
+        "Sucrose split into glucose and fructose",
+        "Powdered sugar"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It resists crystallisation, which is useful in confectionery and syrups.",
+      "id" : "food-hard-18",
+      "points" : 250,
+      "prompt" : "What is 'invert sugar'?"
+    },
+    {
+      "answers" : [
+        "Chicago, Illinois",
+        "Cooperstown, New York",
+        "Springfield, Massachusetts",
+        "Canton, Ohio"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Canton hosted the 1920 meeting where the league that became the NFL was organized.",
+      "id" : "football-hard-14",
+      "points" : 250,
+      "prompt" : "Where is the Pro Football Hall of Fame located?"
+    }
+  ]
+}

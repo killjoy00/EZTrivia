@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-11",
+  "day" : 434,
+  "fingerprint" : "9704979221469346161",
+  "number" : 435,
+  "questions" : [
+    {
+      "answers" : [
+        "The substitution zone",
+        "A corner of the field",
+        "The edge of the penalty area",
+        "The halfway line"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The corner arc is drawn around the flagpost and is used when taking a corner kick.",
+      "id" : "soccer-easy-31",
+      "points" : 100,
+      "prompt" : "What does each corner flag mark?"
+    },
+    {
+      "answers" : [
+        "California",
+        "Montana",
+        "Texas",
+        "Alaska"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Alaska is more than twice the size of Texas.",
+      "id" : "geography-easy-15",
+      "points" : 100,
+      "prompt" : "Which US state is the largest by area?"
+    },
+    {
+      "answers" : [
+        "Organizes exhibitions",
+        "Sets ticket prices",
+        "Repairs damaged paintings",
+        "Designs museum buildings"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A curator organizes exhibitions, choosing which works appear together and writing the labels that explain them.",
+      "id" : "art-easy-48",
+      "points" : 100,
+      "prompt" : "What is a museum curator's main job?"
+    },
+    {
+      "answers" : [
+        "A fresh acid-set cheese",
+        "A blue-veined aged cheese",
+        "A stretched-curd cheese",
+        "A washed-rind cheese"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Acid curdles hot milk, and the curds are drained and pressed without using rennet.",
+      "id" : "food-medium-34",
+      "points" : 150,
+      "prompt" : "What kind of cheese is paneer?"
+    },
+    {
+      "answers" : [
+        "Dragon Age",
+        "The Witcher",
+        "Kingdom Come",
+        "Divinity"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Witcher adapts Andrzej Sapkowski's novels, following Geralt through a war-torn continent full of monsters.",
+      "id" : "videoGames-medium-43",
+      "points" : 150,
+      "prompt" : "Which game series follows the monster hunter Geralt of Rivia?"
+    },
+    {
+      "answers" : [
+        "Michaela Coel",
+        "Phoebe Waller-Bridge",
+        "Sally Wainwright",
+        "Sharon Horgan"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Waller-Bridge adapted Fleabag from her one-woman stage play.",
+      "id" : "tv-medium-14",
+      "points" : 150,
+      "prompt" : "Who created and stars in Fleabag?"
+    },
+    {
+      "answers" : [
+        "The composer's signature",
+        "An instruction giving the approximate speed in beats per minute",
+        "Sharps or flats at the start of a staff indicating the key",
+        "Numbers identifying the beat unit and number of beats in each measure"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It saves writing an accidental on every affected note.",
+      "id" : "music-medium-4",
+      "points" : 150,
+      "prompt" : "What is a 'key signature'?"
+    },
+    {
+      "answers" : [
+        "Only during a timeout",
+        "Before the next snap",
+        "Any time in the same half",
+        "Before the end of the quarter"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A coach must challenge before the next snap. In the final two minutes and overtime, reviews are initiated by the replay official instead.",
+      "id" : "football-hard-26",
+      "points" : 250,
+      "prompt" : "During the normal coach-challenge window, when must the challenge flag be thrown?"
+    },
+    {
+      "answers" : [
+        "Being nocturnal",
+        "Relying on external heat",
+        "Generating body heat internally",
+        "Living underground"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Mammals and birds are endotherms; most reptiles are ectotherms.",
+      "id" : "animals-hard-12",
+      "points" : 250,
+      "prompt" : "What does 'endothermic' mean?"
+    },
+    {
+      "answers" : [
+        "A sixth personal foul",
+        "Unnecessary or excessive contact",
+        "A foul on the inbound",
+        "A foul away from the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Flagrant fouls are graded one or two, and a flagrant two brings immediate ejection.",
+      "id" : "basketball-hard-15",
+      "points" : 250,
+      "prompt" : "What is a 'flagrant foul'?"
+    }
+  ]
+}

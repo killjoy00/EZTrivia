@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-08",
+  "day" : 584,
+  "fingerprint" : "13797780111814741053",
+  "number" : 585,
+  "questions" : [
+    {
+      "answers" : [
+        "The game is a draw",
+        "Overtime is played",
+        "The higher seed advances",
+        "A free-throw contest decides"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Overtime is played, and further periods follow until one team leads at the buzzer.",
+      "id" : "basketball-easy-46",
+      "points" : 100,
+      "prompt" : "What happens if an NBA game is tied when regulation ends?"
+    },
+    {
+      "answers" : [
+        "Ottawa",
+        "Montreal",
+        "Vancouver",
+        "Toronto"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Ottawa was chosen in 1857 as a compromise between competing cities.",
+      "id" : "geography-easy-14",
+      "points" : 100,
+      "prompt" : "What is the capital of Canada?"
+    },
+    {
+      "answers" : [
+        "The UEFA Champions League",
+        "The UEFA Conference League",
+        "The UEFA Europa League",
+        "The UEFA Youth League"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The UEFA Champions League brings together leading clubs from Europe's domestic leagues.",
+      "id" : "soccer-easy-25",
+      "points" : 100,
+      "prompt" : "Which is UEFA's top men's club competition?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Korea",
+        "Vietnam",
+        "Japan"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It refers to a family of fermented vegetable dishes, not one recipe.",
+      "id" : "food-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is the origin of kimchi?"
+    },
+    {
+      "answers" : [
+        "Federico Fellini",
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Akira Kurosawa"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Spotting the Hitchcock cameo became a game for audiences.",
+      "id" : "movies-medium-15",
+      "points" : 150,
+      "prompt" : "Which director is known for cameo appearances in his own films?"
+    },
+    {
+      "answers" : [
+        "Super Smash Bros.",
+        "Mario Sports",
+        "Nintendo World",
+        "Mario Party"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Super Smash Bros. is the crossover fighting series that gathers Nintendo characters.",
+      "id" : "videoGames-medium-14",
+      "points" : 150,
+      "prompt" : "Which crossover fighting series pits Nintendo characters together?"
+    },
+    {
+      "answers" : [
+        "Peleus",
+        "Meleager",
+        "Bellerophon",
+        "Theseus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Theseus killed the Minotaur and used a thread to find his way out of the Labyrinth.",
+      "id" : "mythology-medium-10",
+      "points" : 150,
+      "prompt" : "Which hero killed the Minotaur?"
+    },
+    {
+      "answers" : [
+        "Yinka Shonibare",
+        "El Anatsui",
+        "Ibrahim Mahama",
+        "William Kentridge"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "El Anatsui assembles discarded metal closures into vast, flexible works resembling textiles.",
+      "id" : "art-hard-13",
+      "points" : 250,
+      "prompt" : "Which artist is known for hanging sculptures made from bottle caps and copper wire?"
+    },
+    {
+      "answers" : [
+        "Ending all literary translation",
+        "Restoring oral epics to Latin",
+        "Replacing novels with theater",
+        "Writing in African languages"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ngũgĩ connects language choice to culture and colonial power and champions African-language writing.",
+      "id" : "literature-hard-8",
+      "points" : 250,
+      "prompt" : "Ngũgĩ wa Thiong'o's Decolonising the Mind argues especially for what?"
+    },
+    {
+      "answers" : [
+        "Play Action Throw",
+        "Punt And Tackle",
+        "Pass Attempt Total",
+        "Point After Touchdown"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The point after touchdown can be attempted as a kick or as a two-point play.",
+      "id" : "football-hard-6",
+      "points" : 250,
+      "prompt" : "What does the acronym 'PAT' stand for?"
+    }
+  ]
+}

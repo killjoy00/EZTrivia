@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-19",
+  "day" : 656,
+  "fingerprint" : "13873057960626081880",
+  "number" : 657,
+  "questions" : [
+    {
+      "answers" : [
+        "Henry Moore",
+        "Auguste Rodin",
+        "Constantin Brâncuși",
+        "Alberto Giacometti"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Auguste Rodin first conceived The Thinker as part of his larger Gates of Hell project.",
+      "id" : "art-easy-6",
+      "points" : 100,
+      "prompt" : "Who created the sculpture The Thinker?"
+    },
+    {
+      "answers" : [
+        "Robert Louis Stevenson",
+        "Edgar Allan Poe",
+        "Agatha Christie",
+        "Arthur Conan Doyle"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Arthur Conan Doyle introduced the detective in 1887 and wrote sixty Holmes stories in total.",
+      "id" : "literature-easy-45",
+      "points" : 100,
+      "prompt" : "Which author wrote the Sherlock Holmes stories?"
+    },
+    {
+      "answers" : [
+        "Vulcan",
+        "Klingon",
+        "Romulan",
+        "Andorian"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Spock is half-Vulcan and half-human.",
+      "id" : "tv-easy-6",
+      "points" : 100,
+      "prompt" : "What species is Spock in Star Trek on his father's side?"
+    },
+    {
+      "answers" : [
+        "The armadillo",
+        "The platypus",
+        "The sloth",
+        "The anteater"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Platypuses and echidnas are the only egg-laying mammals, called monotremes.",
+      "id" : "animals-medium-3",
+      "points" : 150,
+      "prompt" : "Which mammal lays eggs?"
+    },
+    {
+      "answers" : [
+        "Two",
+        "Three",
+        "Four",
+        "One"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Most soccer leagues give three points for a win, one for a draw, and none for a loss; two points for a win was common in the past.",
+      "id" : "soccer-medium-12",
+      "points" : 150,
+      "prompt" : "In soccer, how many points does a win earn in most league tables?"
+    },
+    {
+      "answers" : [
+        "The vena cava",
+        "The carotid",
+        "The femoral artery",
+        "The aorta"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The aorta carries oxygenated blood out of the left ventricle to the rest of the body.",
+      "id" : "science-medium-48",
+      "points" : 150,
+      "prompt" : "What is the largest artery in the human body?"
+    },
+    {
+      "answers" : [
+        "Hodr",
+        "Heimdall",
+        "Modi",
+        "Magni"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Heimdall watched the Bifrost bridge and would sound his horn at the coming of Ragnarok.",
+      "id" : "mythology-medium-17",
+      "points" : 150,
+      "prompt" : "Which Norse god guards the Bifrost bridge?"
+    },
+    {
+      "answers" : [
+        "Until someone scores",
+        "10 minutes",
+        "5 minutes",
+        "15 minutes"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Regular-season overtime runs ten minutes and can end in a tie; playoff overtime continues until a winner emerges.",
+      "id" : "football-hard-11",
+      "points" : 250,
+      "prompt" : "What is the maximum length of an NFL overtime period in the regular season?"
+    },
+    {
+      "answers" : [
+        "A chiffonade",
+        "A rough chop",
+        "A julienne cut",
+        "A very fine dice"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is typically about two millimeters on each side.",
+      "id" : "food-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'brunoise'?"
+    },
+    {
+      "answers" : [
+        "A British system for encoding confidential orders sent to its naval fleet",
+        "The Russian government's terms for ending its participation in World War I",
+        "A German proposal of alliance with Mexico in 1917",
+        "An Austro-Hungarian ultimatum delivered to Serbia after an assassination"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Its interception helped push the United States into the First World War.",
+      "id" : "history-hard-9",
+      "points" : 250,
+      "prompt" : "What was the Zimmermann Telegram?"
+    }
+  ]
+}

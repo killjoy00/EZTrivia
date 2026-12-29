@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-17",
+  "day" : 562,
+  "fingerprint" : "5236170052087143497",
+  "number" : 563,
+  "questions" : [
+    {
+      "answers" : [
+        "Rings",
+        "Stars",
+        "Gems",
+        "Coins"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Sonic collects golden rings that scatter and protect him from losing a life when hit.",
+      "id" : "videoGames-easy-41",
+      "points" : 100,
+      "prompt" : "What does Sonic the Hedgehog collect as he runs?"
+    },
+    {
+      "answers" : [
+        "Soccer",
+        "Cricket",
+        "Rugby",
+        "Basketball"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The American football coach is hired to manage the fictional soccer club AFC Richmond.",
+      "id" : "tv-easy-28",
+      "points" : 100,
+      "prompt" : "Which sport does Ted Lasso coach in England?"
+    },
+    {
+      "answers" : [
+        "The Alps",
+        "The Pyrenees",
+        "The Apennines",
+        "The Carpathians"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Andorra sits high in the Pyrenees between the two countries.",
+      "id" : "geography-easy-16",
+      "points" : 100,
+      "prompt" : "Which mountain range separates France and Spain?"
+    },
+    {
+      "answers" : [
+        "A shot off the backboard",
+        "A sweeping one-handed shot",
+        "A two-handed set shot",
+        "A running bank from the corner"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A hook shot is a sweeping one-handed release taken with the body turned sideways.",
+      "id" : "basketball-medium-47",
+      "points" : 150,
+      "prompt" : "What is a hook shot?"
+    },
+    {
+      "answers" : [
+        "Papua New Guinea",
+        "Andorra",
+        "Honduras",
+        "Bangladesh"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Bangladesh sits on the vast delta formed by the Ganges, Brahmaputra, and Meghna rivers.",
+      "flag" : "flag-bd",
+      "id" : "flags-medium-bd",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Softening muscle fibers without materially extending storage life",
+        "Increase fat content",
+        "Preserve it by drawing out moisture",
+        "Sweetening the meat's surface by applying a sugar-based glaze"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Lower water activity makes it much harder for spoilage bacteria to grow.",
+      "id" : "food-medium-29",
+      "points" : 150,
+      "prompt" : "What is 'curing' meat with salt intended to do?"
+    },
+    {
+      "answers" : [
+        "Heka",
+        "Sokar",
+        "Thoth",
+        "Min"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Thoth was the ibis-headed god of writing, knowledge, and the measuring of time.",
+      "id" : "mythology-medium-25",
+      "points" : 150,
+      "prompt" : "Which Egyptian god is credited with writing?"
+    },
+    {
+      "answers" : [
+        "A nineteenth-century Russian rural rebellion against serfdom and taxes",
+        "A nineteenth-century Ottoman modernization program",
+        "A Mughal administrative system for assessing and collecting land revenue",
+        "A Japanese isolation policy"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The reforms reorganized administration, law, taxation, education, and military service.",
+      "id" : "history-hard-37",
+      "points" : 250,
+      "prompt" : "What were the Tanzimat reforms?"
+    },
+    {
+      "answers" : [
+        "A sweeper who plays behind the defensive line",
+        "A winger who begins near the touchline and cuts inward toward goal",
+        "A reserve goalkeeper selected as a substitute in the match squad",
+        "A holding midfielder"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The role was central to Italian catenaccio and to some German sides of the 1970s.",
+      "id" : "soccer-hard-7",
+      "points" : 250,
+      "prompt" : "What is a 'libero'?"
+    },
+    {
+      "answers" : [
+        "Nickelback",
+        "Mike linebacker",
+        "Edge rusher",
+        "Strong safety"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The nickelback enters as the fifth defensive back to match an extra receiver.",
+      "id" : "football-hard-28",
+      "points" : 250,
+      "prompt" : "What is the term for a defensive back who covers the slot receiver?"
+    }
+  ]
+}

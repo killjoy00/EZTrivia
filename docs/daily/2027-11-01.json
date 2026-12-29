@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-01",
+  "day" : 669,
+  "fingerprint" : "9525614506213682659",
+  "number" : 670,
+  "questions" : [
+    {
+      "answers" : [
+        "The African bush elephant",
+        "The giraffe",
+        "The white rhinoceros",
+        "The hippopotamus"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Large male African bush elephants can weigh more than six tonnes.",
+      "id" : "animals-easy-32",
+      "points" : 100,
+      "prompt" : "Which animal is the largest living land animal?"
+    },
+    {
+      "answers" : [
+        "Forrest Gump",
+        "Big Fish",
+        "Cast Away",
+        "The Green Mile"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Tom Hanks won the Academy Award for Best Actor for the role.",
+      "id" : "movies-easy-20",
+      "points" : 100,
+      "prompt" : "Which film features the character Forrest Gump?"
+    },
+    {
+      "answers" : [
+        "The intro",
+        "The chorus",
+        "The bridge",
+        "The verse"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The bridge is the contrasting section that usually appears once.",
+      "id" : "music-easy-17",
+      "points" : 100,
+      "prompt" : "What is a song's repeated main section usually called?"
+    },
+    {
+      "answers" : [
+        "Fifteen players",
+        "Thirteen players",
+        "Ten players",
+        "Eighteen players"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The regular-season Active List generally contains twelve to fifteen players, with separate rules for inactive and two-way players.",
+      "id" : "basketball-medium-14",
+      "points" : 150,
+      "prompt" : "What is the regular-season maximum for an NBA team's Active List under current roster rules?"
+    },
+    {
+      "answers" : [
+        "Stock emphasizes bones; broth emphasizes meat",
+        "Broth is never seasoned during cooking, while stock is heavily salted",
+        "Broth is always thickened with starch, while stock is left unthickened",
+        "Stock is made exclusively from vegetables, while broth always uses meat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Bones give classical stock gelatin and body, although commercial and regional uses of the terms often overlap.",
+      "id" : "food-medium-7",
+      "points" : 150,
+      "prompt" : "In classical culinary usage, how do stock and broth usually differ?"
+    },
+    {
+      "answers" : [
+        "Mongolia",
+        "Côte d’Ivoire",
+        "Algeria",
+        "Estonia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Algeria is Africa's largest country by land area.",
+      "flag" : "flag-dz",
+      "id" : "flags-medium-dz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Nanna",
+        "Idun",
+        "Sif",
+        "Freya"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Freya was the Norse goddess of love and war, and Brisingamen was her famous necklace.",
+      "id" : "mythology-medium-16",
+      "points" : 150,
+      "prompt" : "Which Norse goddess is linked to love and the necklace Brisingamen?"
+    },
+    {
+      "answers" : [
+        "Until someone scores",
+        "15 minutes",
+        "10 minutes",
+        "5 minutes"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Regular-season overtime runs ten minutes and can end in a tie; playoff overtime continues until a winner emerges.",
+      "id" : "football-hard-11",
+      "points" : 250,
+      "prompt" : "What is the maximum length of an NFL overtime period in the regular season?"
+    },
+    {
+      "answers" : [
+        "Carrie Mae Weems",
+        "Kara Walker",
+        "Kerry James Marshall",
+        "Lorna Simpson"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    },
+    {
+      "answers" : [
+        "The renewal of discipline and doctrine inside European monasteries",
+        "Feudal land tenure",
+        "Reason, science, and individual rights",
+        "The legal regulation of crafts and commerce by powerful urban guilds"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Eighteenth-century thinkers challenged inherited authority in politics and religion.",
+      "id" : "history-hard-29",
+      "points" : 250,
+      "prompt" : "What was the Enlightenment principally concerned with?"
+    }
+  ]
+}

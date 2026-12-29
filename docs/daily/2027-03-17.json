@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-17",
+  "day" : 440,
+  "fingerprint" : "9185779391327562778",
+  "number" : 441,
+  "questions" : [
+    {
+      "answers" : [
+        "The rack tom",
+        "The bass drum",
+        "The floor tom",
+        "The snare drum"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The kick pedal drives a beater into the bass-drum head; a separate foot pedal commonly operates the hi-hat.",
+      "id" : "music-easy-12",
+      "points" : 100,
+      "prompt" : "Which drum is struck by the beater attached to a kick pedal?"
+    },
+    {
+      "answers" : [
+        "Runes",
+        "Cuneiform",
+        "Latin",
+        "Hieroglyphs"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Egyptians also used the cursive hieratic and demotic scripts for everyday documents.",
+      "id" : "history-easy-6",
+      "points" : 100,
+      "prompt" : "Ancient Egyptian monumental writing used which script?"
+    },
+    {
+      "answers" : [
+        "A tie",
+        "A void",
+        "A double forfeit",
+        "A shared victory"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A tie is recorded when regulation and overtime both end with the score level.",
+      "id" : "football-easy-50",
+      "points" : 100,
+      "prompt" : "What is the result when an NFL game ends with the score level?"
+    },
+    {
+      "answers" : [
+        "Ursula K. Le Guin",
+        "Margaret Atwood",
+        "Octavia E. Butler",
+        "Doris Lessing"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Margaret Atwood published the dystopian novel The Handmaid's Tale in 1985.",
+      "id" : "literature-medium-5",
+      "points" : 150,
+      "prompt" : "Who wrote The Handmaid's Tale?"
+    },
+    {
+      "answers" : [
+        "Only plants",
+        "Only animals",
+        "Living organisms and their physical environment",
+        "Only the climate"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The interactions between the living and non-living parts define the system.",
+      "id" : "science-medium-30",
+      "points" : 150,
+      "prompt" : "What does an ecosystem consist of?"
+    },
+    {
+      "answers" : [
+        "Center",
+        "Shooting guard",
+        "Point guard",
+        "Power forward"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The shooting guard, sometimes called the two guard, works off screens for jump shots.",
+      "id" : "basketball-medium-6",
+      "points" : 150,
+      "prompt" : "Which position is traditionally the team's best outside shooter?"
+    },
+    {
+      "answers" : [
+        "Maya Lin",
+        "Louise Nevelson",
+        "Anne Truitt",
+        "Beverly Pepper"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Maya Lin's design uses two polished black-granite walls inscribed with the names of the dead.",
+      "id" : "art-medium-22",
+      "points" : 150,
+      "prompt" : "Who designed the Vietnam Veterans Memorial in Washington, D.C.?"
+    },
+    {
+      "answers" : [
+        "Crushing hard-shelled prey before it is swallowed",
+        "Storing extra oxygen for dives beneath the ocean surface",
+        "Producing low-frequency calls heard across long distances",
+        "Filtering small prey from seawater"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Baleen plates are made of keratin, the same protein as hair and nails.",
+      "id" : "animals-hard-18",
+      "points" : 250,
+      "prompt" : "What is the purpose of a whale's baleen?"
+    },
+    {
+      "answers" : [
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Victoria",
+        "Lake Turkana"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is Africa's largest lake by surface area.",
+      "id" : "geography-hard-28",
+      "points" : 250,
+      "prompt" : "Which African lake is shared by Kenya, Uganda, and Tanzania?"
+    },
+    {
+      "answers" : [
+        "Lactose and galactose",
+        "Cellulose and pectin",
+        "Amylose and amylopectin",
+        "Glucose and fructose"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Their different branching structures influence gelatinization, firmness, and staling.",
+      "id" : "food-hard-34",
+      "points" : 250,
+      "prompt" : "Which two polysaccharides make up most culinary starch?"
+    }
+  ]
+}
