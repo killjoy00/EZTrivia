@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-14",
+  "day" : 590,
+  "fingerprint" : "7613143754851225010",
+  "number" : 591,
+  "questions" : [
+    {
+      "answers" : [
+        "Ending the game",
+        "Storing progress",
+        "Changing difficulty",
+        "Buying new items"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A save point stores progress so the player can quit and resume from the same spot.",
+      "id" : "videoGames-easy-49",
+      "points" : 100,
+      "prompt" : "What is a save point used for?"
+    },
+    {
+      "answers" : [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Two halves separated by a halftime interval of about fifteen minutes.",
+      "id" : "soccer-easy-15",
+      "points" : 100,
+      "prompt" : "How many halves are in a regulation match?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "Portugal",
+        "Mexico",
+        "Peru"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tacos come from Mexico, where a folded corn tortilla has carried fillings for centuries.",
+      "id" : "food-easy-47",
+      "points" : 100,
+      "prompt" : "Which country is the taco originally from?"
+    },
+    {
+      "answers" : [
+        "A twelve-string guitar",
+        "A type of brass mute",
+        "A vocal range",
+        "A recurring organizing rhythm"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Two-bar patterns such as son clave guide the relationship among percussion, bass, and melody.",
+      "id" : "music-medium-38",
+      "points" : 150,
+      "prompt" : "What is clave in Afro-Cuban music?"
+    },
+    {
+      "answers" : [
+        "Lake Tanganyika",
+        "Lake Victoria",
+        "Lake Turkana",
+        "Lake Chad"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The White Nile leaves Lake Victoria at Jinja in Uganda; its most distant headwaters lie farther south.",
+      "id" : "geography-medium-13",
+      "points" : 150,
+      "prompt" : "Which lake is the main reservoir feeding the White Nile?"
+    },
+    {
+      "answers" : [
+        "Timur, also known as Tamerlane",
+        "Batu Khan",
+        "Attila",
+        "Genghis Khan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "He unified the Mongol tribes in 1206 and began a vast campaign of conquest.",
+      "id" : "history-medium-19",
+      "points" : 150,
+      "prompt" : "Who founded the Mongol Empire?"
+    },
+    {
+      "answers" : [
+        "Modi",
+        "Hodr",
+        "Magni",
+        "Heimdall"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Heimdall watched the Bifrost bridge and would sound his horn at the coming of Ragnarok.",
+      "id" : "mythology-medium-17",
+      "points" : 150,
+      "prompt" : "Which Norse god guards the Bifrost bridge?"
+    },
+    {
+      "answers" : [
+        "Between the center and a guard",
+        "Between two wide receivers",
+        "Outside the tight end",
+        "Between a guard and tackle"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "There is an A-gap on each side of the center; the next gaps outward are B and C.",
+      "id" : "football-hard-36",
+      "points" : 250,
+      "prompt" : "Where is the A-gap on the offensive line?"
+    },
+    {
+      "answers" : [
+        "Rwanda",
+        "Belize",
+        "Togo",
+        "Hong Kong"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Togo is a long, narrow country stretching from the Gulf of Guinea toward the Sahel.",
+      "flag" : "flag-tg",
+      "id" : "flags-hard-tg",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Verse with scholarly footnotes",
+        "Dialogue with stage directions",
+        "Two first-person narrators in alternating chapters",
+        "Third-person narration with a character's idiom"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Free indirect discourse presents a character's thoughts through third-person narration without a reporting clause.",
+      "id" : "literature-hard-22",
+      "points" : 250,
+      "prompt" : "What does free indirect discourse blend?"
+    }
+  ]
+}

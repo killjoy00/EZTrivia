@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-06",
+  "day" : 370,
+  "fingerprint" : "4956471411583067849",
+  "number" : 371,
+  "questions" : [
+    {
+      "answers" : [
+        "Odin",
+        "Hodr",
+        "Ullr",
+        "Vidar"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Odin, called the Allfather, gave an eye in exchange for wisdom.",
+      "id" : "mythology-easy-12",
+      "points" : 100,
+      "prompt" : "Who leads the Norse gods as the Allfather?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "France",
+        "Canada",
+        "Nigeria"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Canada has the longest coastline of any country.",
+      "flag" : "flag-ca",
+      "id" : "flags-easy-ca",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Aztec",
+        "The Olmec",
+        "The Maya",
+        "The Inca"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Inca built the Andean estate in the fifteenth century, probably for the ruler Pachacuti.",
+      "id" : "history-easy-3",
+      "points" : 100,
+      "prompt" : "Which civilization built Machu Picchu?"
+    },
+    {
+      "answers" : [
+        "Insects",
+        "Eucalyptus leaves",
+        "Fruit",
+        "Bamboo"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Eucalyptus is toxic to most animals and very low in nutrition.",
+      "id" : "animals-medium-13",
+      "points" : 150,
+      "prompt" : "What is the primary diet of a koala?"
+    },
+    {
+      "answers" : [
+        "A print made from limestone",
+        "Pigment mixed with wet plaster",
+        "A drawing made with silver wire",
+        "Thickly applied paint"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Impasto leaves paint thick enough for brush or palette-knife marks to remain visible.",
+      "id" : "art-medium-37",
+      "points" : 150,
+      "prompt" : "What is impasto?"
+    },
+    {
+      "answers" : [
+        "Path of Exile",
+        "Grim Dawn",
+        "Diablo",
+        "Torchlight"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Diablo sends players through dungeons and hell itself hunting demonic bosses.",
+      "id" : "videoGames-medium-22",
+      "points" : 150,
+      "prompt" : "Which action role-playing series has players fight through hell?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Six",
+        "Five",
+        "Seven"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Six personal fouls sends an NBA player to the bench; college basketball uses five.",
+      "id" : "basketball-medium-4",
+      "points" : 150,
+      "prompt" : "How many fouls before an NBA player is disqualified?"
+    },
+    {
+      "answers" : [
+        "The weak-side linebacker",
+        "The edge cornerback",
+        "The middle linebacker",
+        "The strong-side linebacker"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Traditional terminology labels the middle, strong-side, and weak-side linebackers Mike, Sam, and Will.",
+      "id" : "football-hard-33",
+      "points" : 250,
+      "prompt" : "Which linebacker is traditionally called the 'Mike'?"
+    },
+    {
+      "answers" : [
+        "The perfect gate",
+        "The devil in music",
+        "The golden interval",
+        "The lost fifth"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Its unstable sound made it a defining feature of later blues and jazz harmony.",
+      "id" : "music-hard-1",
+      "points" : 250,
+      "prompt" : "What is a 'tritone' historically nicknamed?"
+    },
+    {
+      "answers" : [
+        "Stadium capacity only",
+        "The maximum amount clubs may charge for general-admission tickets",
+        "Club solvency, financial stability, and squad costs",
+        "National-team selection"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The current framework evolved from Financial Fair Play and includes solvency, stability, and squad-cost controls.",
+      "id" : "soccer-hard-15",
+      "points" : 250,
+      "prompt" : "What do UEFA's financial sustainability regulations govern?"
+    }
+  ]
+}

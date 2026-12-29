@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-09",
+  "day" : 707,
+  "fingerprint" : "8169591560463400022",
+  "number" : 708,
+  "questions" : [
+    {
+      "answers" : [
+        "Freddie Mercury",
+        "Robert Plant",
+        "Elton John",
+        "David Bowie"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mercury also wrote Queen songs including 'Bohemian Rhapsody' and 'Somebody to Love.'",
+      "id" : "music-easy-32",
+      "points" : 100,
+      "prompt" : "Who was the lead singer of Queen?"
+    },
+    {
+      "answers" : [
+        "A ghost",
+        "A dinosaur",
+        "An alien",
+        "A robot"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The stranded visitor befriends Elliott while trying to contact his home world.",
+      "id" : "movies-easy-31",
+      "points" : 100,
+      "prompt" : "What kind of being is E.T. in E.T. the Extra-Terrestrial?"
+    },
+    {
+      "answers" : [
+        "Flour",
+        "Butter",
+        "Sugar",
+        "Eggs"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Flour, water, salt, and a leavening agent make the basic loaf.",
+      "id" : "food-easy-10",
+      "points" : 100,
+      "prompt" : "What is the primary ingredient in bread?"
+    },
+    {
+      "answers" : [
+        "A river delta",
+        "A volcanic crater lake",
+        "A deep glacially carved coastal inlet",
+        "A desert basin"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Norway's coastline is famous for them.",
+      "id" : "geography-medium-28",
+      "points" : 150,
+      "prompt" : "What is a fjord?"
+    },
+    {
+      "answers" : [
+        "Passing backward to restart the play",
+        "Returning the ball to the guard",
+        "Resetting the offense after a full timeout",
+        "Scoring straight off an offensive rebound"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A putback scores immediately off an offensive rebound without bringing the ball out.",
+      "id" : "basketball-medium-49",
+      "points" : 150,
+      "prompt" : "What is a putback in basketball?"
+    },
+    {
+      "answers" : [
+        "The Primeira Liga",
+        "The Eredivisie",
+        "The Bundesliga",
+        "The Championship"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Bundesliga is Germany's top division, contested by clubs including Bayern Munich.",
+      "id" : "soccer-medium-43",
+      "points" : 150,
+      "prompt" : "Which league is Germany's top division?"
+    },
+    {
+      "answers" : [
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin A",
+        "Vitamin B12"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Scurvy follows a lack of vitamin C, which the body needs to build collagen.",
+      "id" : "science-medium-47",
+      "points" : 150,
+      "prompt" : "Which vitamin deficiency causes scurvy?"
+    },
+    {
+      "answers" : [
+        "Satoru Iwata",
+        "Shuntaro Furukawa",
+        "Tatsumi Kimishima",
+        "Hiroshi Yamauchi"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Satoru Iwata led Nintendo from 2002 until his death in 2015, having begun as a programmer.",
+      "id" : "videoGames-hard-20",
+      "points" : 250,
+      "prompt" : "Which Nintendo president led the company from 2002 to 2015?"
+    },
+    {
+      "answers" : [
+        "Kazimir Malevich",
+        "El Lissitzky",
+        "Alexander Rodchenko",
+        "Wassily Kandinsky"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Kazimir Malevich made Black Square an emblem of his Suprematist movement.",
+      "id" : "art-hard-6",
+      "points" : 250,
+      "prompt" : "Which artist created Black Square?"
+    },
+    {
+      "answers" : [
+        "Gefjon",
+        "Hel",
+        "Skadi",
+        "Ran"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Hel, a daughter of Loki, rules the realm of the dead that carries her name.",
+      "id" : "mythology-hard-6",
+      "points" : 250,
+      "prompt" : "Who rules the Norse realm of the dishonored dead?"
+    }
+  ]
+}

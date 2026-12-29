@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-28",
+  "day" : 604,
+  "fingerprint" : "2088119653220049667",
+  "number" : 605,
+  "questions" : [
+    {
+      "answers" : [
+        "Captain America",
+        "Thor",
+        "Hawkeye",
+        "Iron Man"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Captain America's shield serves as both protection and a thrown weapon.",
+      "id" : "movies-easy-36",
+      "points" : 100,
+      "prompt" : "Which superhero carries a circular shield marked with a star?"
+    },
+    {
+      "answers" : [
+        "Luigi's Mansion",
+        "Wario Land",
+        "Yoshi's Island",
+        "Donkey Kong Country"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Luigi's Mansion has the timid brother vacuuming ghosts through haunted halls with the Poltergust.",
+      "id" : "videoGames-easy-45",
+      "points" : 100,
+      "prompt" : "Which Nintendo series has Luigi vacuuming ghosts in a haunted house?"
+    },
+    {
+      "answers" : [
+        "The NBA Cup Final",
+        "The NBA Finals",
+        "The Conference Finals",
+        "The Play-In Tournament"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The NBA Finals decide the league champion each season in a best-of-seven series.",
+      "id" : "basketball-easy-43",
+      "points" : 100,
+      "prompt" : "What is the NBA championship series called?"
+    },
+    {
+      "answers" : [
+        "The hummingbird",
+        "The sparrow",
+        "The swift",
+        "The kingfisher"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Its figure-eight wing motion generates lift on both strokes.",
+      "id" : "animals-medium-7",
+      "points" : 150,
+      "prompt" : "Which bird can fly backwards?"
+    },
+    {
+      "answers" : [
+        "Teams making more substitutions than the competition rules permit",
+        "Players deliberately delaying restarts in order to consume playing time",
+        "Goal hanging near the opponent's goal",
+        "Defenders using careless or dangerous force when challenging an opponent"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "At the relevant moment, an attacker in the opponents' half is in an offside position only if nearer the goal line than both the ball and the second-last opponent; an offense also requires involvement in play.",
+      "id" : "soccer-medium-1",
+      "points" : 150,
+      "prompt" : "What is the offside rule primarily designed to prevent?"
+    },
+    {
+      "answers" : [
+        "The upback",
+        "The long snapper",
+        "The holder",
+        "The gunner"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The long snapper makes a much longer and more difficult snap than the center does.",
+      "id" : "football-medium-24",
+      "points" : 150,
+      "prompt" : "Which position is responsible for delivering the ball on punts and field goals?"
+    },
+    {
+      "answers" : [
+        "The great migration south",
+        "A wedding feast",
+        "The first sunrise of all",
+        "The end of the world"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Ragnarok is the foretold battle that destroys the Norse gods and the world.",
+      "id" : "mythology-medium-20",
+      "points" : 150,
+      "prompt" : "What does Ragnarok describe in Norse myth?"
+    },
+    {
+      "answers" : [
+        "A chord in which the expected third is temporarily replaced by a fourth",
+        "A dominant harmony with its chord tones rearranged above a new bass",
+        "A four-note dissonant chord constructed from stacked minor thirds",
+        "A major chord built on the flattened second degree"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It typically appears in first inversion, moving toward the dominant.",
+      "id" : "music-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'Neapolitan sixth' chord?"
+    },
+    {
+      "answers" : [
+        "A cay",
+        "A shoal",
+        "A spit",
+        "An atoll"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Atolls form as a volcanic island subsides and the surrounding reef keeps growing.",
+      "id" : "geography-hard-13",
+      "points" : 250,
+      "prompt" : "What is the name for a ring-shaped coral reef enclosing a lagoon?"
+    },
+    {
+      "answers" : [
+        "Don Whitaker",
+        "Dick Whitman",
+        "Adam Draper",
+        "Roger Dickson"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "He assumes the identity of Lieutenant Don Draper during the Korean War.",
+      "id" : "tv-hard-25",
+      "points" : 250,
+      "prompt" : "What is Don Draper's birth name in Mad Men?"
+    }
+  ]
+}

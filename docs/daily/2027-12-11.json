@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-11",
+  "day" : 709,
+  "fingerprint" : "10762403765322895477",
+  "number" : 710,
+  "questions" : [
+    {
+      "answers" : [
+        "Game Gear",
+        "Lynx",
+        "Game Boy",
+        "Neo Geo Pocket"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Game Boy was Nintendo's 1989 handheld and sold for years on its battery life.",
+      "id" : "videoGames-easy-18",
+      "points" : 100,
+      "prompt" : "Which handheld console did Nintendo release in 1989?"
+    },
+    {
+      "answers" : [
+        "The Indian Ocean",
+        "The Arctic Ocean",
+        "The Atlantic Ocean",
+        "The Pacific Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Indian Ocean is bounded by Africa to the west and Australia to the east.",
+      "id" : "geography-easy-36",
+      "points" : 100,
+      "prompt" : "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    {
+      "answers" : [
+        "A cub",
+        "A calf",
+        "A foal",
+        "A kid"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A foal is a horse under one year old, and can usually stand within hours.",
+      "id" : "animals-easy-46",
+      "points" : 100,
+      "prompt" : "What is a baby horse called?"
+    },
+    {
+      "answers" : [
+        "A fresh acid-set cheese",
+        "A stretched-curd cheese",
+        "A blue-veined aged cheese",
+        "A washed-rind cheese"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Acid curdles hot milk, and the curds are drained and pressed without using rennet.",
+      "id" : "food-medium-34",
+      "points" : 150,
+      "prompt" : "What kind of cheese is paneer?"
+    },
+    {
+      "answers" : [
+        "The Persian Empire",
+        "The Byzantine Empire",
+        "The Carthaginian Empire",
+        "The Holy Roman Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It survived until the Ottoman conquest of Constantinople in 1453.",
+      "id" : "history-medium-7",
+      "points" : 150,
+      "prompt" : "Which empire was centered on Constantinople after Rome's western collapse?"
+    },
+    {
+      "answers" : [
+        "The Netherlands",
+        "Germany",
+        "Switzerland",
+        "Austria"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Walter Gropius founded the Bauhaus school in Weimar, Germany, in 1919.",
+      "id" : "art-medium-8",
+      "points" : 150,
+      "prompt" : "In which country was the Bauhaus founded?"
+    },
+    {
+      "answers" : [
+        "An offense using five shooters",
+        "A shot from beyond half court",
+        "Pressure defense applied across the whole floor",
+        "A formal media interview conducted with players immediately after a game"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The defense contests ball movement immediately after the inbound instead of retreating to half court.",
+      "id" : "basketball-medium-33",
+      "points" : 150,
+      "prompt" : "What is a full-court press?"
+    },
+    {
+      "answers" : [
+        "Beginning after the final event",
+        "Opening with a list of characters",
+        "Opening in the middle of the action",
+        "Starting with the narrator's birth"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "In medias res opens after important events have already begun, supplying earlier context later.",
+      "id" : "literature-hard-30",
+      "points" : 250,
+      "prompt" : "What does beginning a story in medias res mean?"
+    },
+    {
+      "answers" : [
+        "A safety scored on the final play to decide a championship game",
+        "A special-teams play that blocked a potential game-winning field goal",
+        "A famous deflected catch by Franco Harris",
+        "A record punt return"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The 1972 playoff play remains one of the most debated in league history.",
+      "id" : "football-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'the Immaculate Reception' remembered as?"
+    },
+    {
+      "answers" : [
+        "Svarog",
+        "Dazhbog",
+        "Perun",
+        "Veles"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Perun is the Slavic thunder god, armed with an axe and opposed to Veles.",
+      "id" : "mythology-hard-35",
+      "points" : 250,
+      "prompt" : "Which Slavic god wields thunder and an axe?"
+    }
+  ]
+}

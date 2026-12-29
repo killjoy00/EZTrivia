@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-13",
+  "day" : 711,
+  "fingerprint" : "12559103325453559708",
+  "number" : 712,
+  "questions" : [
+    {
+      "answers" : [
+        "Bass",
+        "Soprano",
+        "Alto",
+        "Tenor"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The order from high to low is soprano, mezzo-soprano, and alto.",
+      "id" : "music-easy-26",
+      "points" : 100,
+      "prompt" : "What is the highest common female singing voice?"
+    },
+    {
+      "answers" : [
+        "Kermit",
+        "Fozzie",
+        "Animal",
+        "Gonzo"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Kermit the Frog often serves as the Muppets' host and level-headed leader.",
+      "id" : "tv-easy-13",
+      "points" : 100,
+      "prompt" : "Which Muppet is a green frog?"
+    },
+    {
+      "answers" : [
+        "The diamond",
+        "The pitch",
+        "The court",
+        "The rink"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Pitch is the standard term in most of the soccer-playing world.",
+      "id" : "soccer-easy-18",
+      "points" : 100,
+      "prompt" : "What is the field of play usually called?"
+    },
+    {
+      "answers" : [
+        "Julian Schnabel",
+        "Keith Haring",
+        "David Salle",
+        "Jean-Michel Basquiat"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Jean-Michel Basquiat layered words, diagrams, anatomy, and crown motifs in his paintings.",
+      "id" : "art-medium-13",
+      "points" : 150,
+      "prompt" : "Which artist combined text, crowns, and expressive figures in 1980s New York?"
+    },
+    {
+      "answers" : [
+        "The platypus",
+        "The sloth",
+        "The armadillo",
+        "The anteater"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Platypuses and echidnas are the only egg-laying mammals, called monotremes.",
+      "id" : "animals-medium-3",
+      "points" : 150,
+      "prompt" : "Which mammal lays eggs?"
+    },
+    {
+      "answers" : [
+        "About 8 days",
+        "About 8 seconds",
+        "About 8 minutes",
+        "About 8 hours"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Roughly eight minutes and twenty seconds at Earth's average distance.",
+      "id" : "science-medium-2",
+      "points" : 150,
+      "prompt" : "How long does light from the Sun take to reach Earth?"
+    },
+    {
+      "answers" : [
+        "Fouling in the backcourt",
+        "Returning the ball behind midcourt after crossing it",
+        "Defending an opponent too closely without allowing room to turn",
+        "An illegal inbound"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Also called over-and-back, it hands possession to the other team.",
+      "id" : "basketball-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'backcourt violation'?"
+    },
+    {
+      "answers" : [
+        "Puerto Rico",
+        "Palau",
+        "Christmas Island",
+        "Curaçao"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Millions of red crabs cross Christmas Island during their annual migration to the sea.",
+      "flag" : "flag-cx",
+      "id" : "flags-hard-cx",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A thick puree",
+        "A reduction sauce",
+        "A cold soup",
+        "A clarified stock"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A raft of egg white and mirepoix traps particles as it cooks.",
+      "id" : "food-hard-10",
+      "points" : 250,
+      "prompt" : "What is a 'consommé'?"
+    },
+    {
+      "answers" : [
+        "A German proposal of alliance with Mexico in 1917",
+        "The Russian government's terms for ending its participation in World War I",
+        "A British system for encoding confidential orders sent to its naval fleet",
+        "An Austro-Hungarian ultimatum delivered to Serbia after an assassination"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Its interception helped push the United States into the First World War.",
+      "id" : "history-hard-9",
+      "points" : 250,
+      "prompt" : "What was the Zimmermann Telegram?"
+    }
+  ]
+}

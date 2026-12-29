@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-13",
+  "day" : 681,
+  "fingerprint" : "5226582648931102934",
+  "number" : 682,
+  "questions" : [
+    {
+      "answers" : [
+        "The white rhinoceros",
+        "The hippopotamus",
+        "The giraffe",
+        "The African bush elephant"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Large male African bush elephants can weigh more than six tonnes.",
+      "id" : "animals-easy-32",
+      "points" : 100,
+      "prompt" : "Which animal is the largest living land animal?"
+    },
+    {
+      "answers" : [
+        "Green",
+        "Yellow",
+        "Red",
+        "Blue"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A red card means the player leaves and the team plays a man short.",
+      "id" : "soccer-easy-2",
+      "points" : 100,
+      "prompt" : "What color card sends a player off the field?"
+    },
+    {
+      "answers" : [
+        "A writing desk",
+        "A wardrobe",
+        "A mirror",
+        "A bookcase"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Lucy Pevensie enters Narnia through a wardrobe in the professor's country house.",
+      "id" : "literature-easy-14",
+      "points" : 100,
+      "prompt" : "What piece of furniture leads into Narnia in The Lion, the Witch and the Wardrobe?"
+    },
+    {
+      "answers" : [
+        "Iraq",
+        "Belarus",
+        "Syria",
+        "Qatar"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The ancient caravan city of Palmyra linked Mediterranean and Asian trade routes.",
+      "flag" : "flag-sy",
+      "id" : "flags-medium-sy",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Holy Roman army",
+        "The Spanish Armada",
+        "The Dutch East India Company",
+        "The Norman fleet"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "English attacks, poor weather, and logistical problems forced the Armada to retreat around Britain and Ireland.",
+      "id" : "history-medium-35",
+      "points" : 150,
+      "prompt" : "Which attempted invasion did England defeat in 1588?"
+    },
+    {
+      "answers" : [
+        "Alfred Hitchcock",
+        "Gene Roddenberry",
+        "Norman Lear",
+        "Rod Serling"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Serling wrote many episodes and delivered the show's famous on-screen introductions.",
+      "id" : "tv-medium-33",
+      "points" : 150,
+      "prompt" : "Who created and hosted the original The Twilight Zone?"
+    },
+    {
+      "answers" : [
+        "Robert Boyle",
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Dmitri Mendeleev"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "Frequent onside kicks",
+        "Short, timing-based passes",
+        "Running the ball almost exclusively",
+        "Deep vertical throws"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Short high-percentage throws function as an extension of the running game.",
+      "id" : "football-hard-16",
+      "points" : 250,
+      "prompt" : "What does the 'West Coast offense' emphasize?"
+    },
+    {
+      "answers" : [
+        "It is worth four points",
+        "The game clock stops automatically whenever the shot is attempted",
+        "The backboard prevents a defender from blocking it from the side",
+        "It is the shortest three-point shot"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The line is 22 feet in the corners rather than 23 feet 9 inches at the top.",
+      "id" : "basketball-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'the corner three' valued for?"
+    },
+    {
+      "answers" : [
+        "The browned residue used to build a sauce",
+        "Overheated oil that has developed burnt flavors and must be discarded",
+        "A concentrated liquid prepared by simmering bones and aromatics",
+        "The rendered fat released from food and collected in the bottom of a pan"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Deglazing dissolves it into liquid, capturing its concentrated flavor.",
+      "id" : "food-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'fond' in a pan after searing?"
+    }
+  ]
+}

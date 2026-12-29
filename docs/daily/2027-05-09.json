@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-09",
+  "day" : 493,
+  "fingerprint" : "2352597983934127869",
+  "number" : 494,
+  "questions" : [
+    {
+      "answers" : [
+        "The Aztec",
+        "The Olmec",
+        "The Inca",
+        "The Maya"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Inca built the Andean estate in the fifteenth century, probably for the ruler Pachacuti.",
+      "id" : "history-easy-3",
+      "points" : 100,
+      "prompt" : "Which civilization built Machu Picchu?"
+    },
+    {
+      "answers" : [
+        "It turned to gold",
+        "It turned to stone",
+        "It caught fire",
+        "It vanished"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "King Midas turned everything he touched to gold, including his own food.",
+      "id" : "mythology-easy-22",
+      "points" : 100,
+      "prompt" : "What happened to everything King Midas touched?"
+    },
+    {
+      "answers" : [
+        "A marlin",
+        "A tuna",
+        "A swordfish",
+        "A tarpon"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Santiago battles an enormous marlin far out in the Gulf Stream.",
+      "id" : "literature-easy-22",
+      "points" : 100,
+      "prompt" : "What kind of fish does Santiago catch in The Old Man and the Sea?"
+    },
+    {
+      "answers" : [
+        "Create chances for others",
+        "Mark the opposing striker",
+        "Organize the defensive line",
+        "Defend set pieces"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A playmaker creates chances for others, dictating tempo from midfield or just behind.",
+      "id" : "soccer-medium-48",
+      "points" : 150,
+      "prompt" : "What is a playmaker expected to do?"
+    },
+    {
+      "answers" : [
+        "Valorant",
+        "Rainbow Six Siege",
+        "The Finals",
+        "Apex Legends"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Valorant blends tactical gunplay with hero abilities, and Riot released it worldwide in June 2020.",
+      "id" : "videoGames-medium-45",
+      "points" : 150,
+      "prompt" : "Which tactical shooter did Riot Games release in 2020?"
+    },
+    {
+      "answers" : [
+        "A twelve-string guitar",
+        "A vocal range",
+        "A type of brass mute",
+        "A recurring organizing rhythm"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Two-bar patterns such as son clave guide the relationship among percussion, bass, and melody.",
+      "id" : "music-medium-38",
+      "points" : 150,
+      "prompt" : "What is clave in Afro-Cuban music?"
+    },
+    {
+      "answers" : [
+        "Riesling",
+        "Pinot Noir",
+        "Sauvignon Blanc",
+        "Cabernet Sauvignon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Champagne blends Chardonnay with Pinot Noir and Pinot Meunier, the region's three main permitted grapes.",
+      "id" : "food-medium-47",
+      "points" : 150,
+      "prompt" : "Which red grape is a principal variety in Champagne?"
+    },
+    {
+      "answers" : [
+        "A quantity containing Avogadro's number of particles",
+        "A measure of concentration only",
+        "An attraction that holds atoms together through shared or transferred electrons",
+        "A unit of mass used when weighing extremely small laboratory samples"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "One mole is about 6.022 times ten to the twenty-third particles.",
+      "id" : "science-hard-21",
+      "points" : 250,
+      "prompt" : "What is a mole in chemistry?"
+    },
+    {
+      "answers" : [
+        "The live-switched edit made during recording",
+        "A script shortened to accommodate commercial breaks",
+        "A rehearsal recorded using only one camera",
+        "A list of dialogue removed by censors"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A director calls camera changes in real time, creating an immediate edit that can guide post-production.",
+      "id" : "tv-hard-14",
+      "points" : 250,
+      "prompt" : "What is a line cut in multi-camera television production?"
+    },
+    {
+      "answers" : [
+        "Lake Malawi",
+        "Lake Turkana",
+        "Lake Tanganyika",
+        "Lake Victoria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is Africa's largest lake by surface area.",
+      "id" : "geography-hard-28",
+      "points" : 250,
+      "prompt" : "Which African lake is shared by Kenya, Uganda, and Tanzania?"
+    }
+  ]
+}

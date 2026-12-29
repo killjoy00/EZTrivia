@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-18",
+  "day" : 441,
+  "fingerprint" : "18033096070069540259",
+  "number" : 442,
+  "questions" : [
+    {
+      "answers" : [
+        "A tip-in",
+        "A floater",
+        "A layup",
+        "A dunk"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A dunk is still worth two points, the same as any other shot inside the arc.",
+      "id" : "basketball-easy-13",
+      "points" : 100,
+      "prompt" : "What is it called when a player scores by putting the ball straight down through the hoop?"
+    },
+    {
+      "answers" : [
+        "Hogwarts",
+        "Durmstrang",
+        "Ilvermorny",
+        "Beauxbatons"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Hogwarts School of Witchcraft and Wizardry is the main setting of the Harry Potter series.",
+      "id" : "literature-easy-2",
+      "points" : 100,
+      "prompt" : "Which school does Harry Potter attend?"
+    },
+    {
+      "answers" : [
+        "Best Production",
+        "Best Director",
+        "Best Picture",
+        "Best Feature"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Best Picture recognizes the film as a whole, and the named recipients are its eligible producers.",
+      "id" : "movies-easy-19",
+      "points" : 100,
+      "prompt" : "Which Academy Award honors a film as a whole and is presented to its producers?"
+    },
+    {
+      "answers" : [
+        "California University",
+        "Barden College",
+        "Greendale Community College",
+        "Hearst College"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A Spanish study group becomes an unlikely family at Greendale Community College.",
+      "id" : "tv-medium-11",
+      "points" : 150,
+      "prompt" : "What is the name of the college in Community?"
+    },
+    {
+      "answers" : [
+        "Twenty-five minutes",
+        "Thirty minutes",
+        "Fifteen minutes",
+        "Ten minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Extra time runs two halves of fifteen minutes each before a penalty shootout decides matters.",
+      "id" : "soccer-medium-41",
+      "points" : 150,
+      "prompt" : "How long is each period of extra time in a knockout match?"
+    },
+    {
+      "answers" : [
+        "The bald eagle",
+        "The sociable weaver",
+        "The stork",
+        "The osprey"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A bald eagle pair adds to the same nest yearly until it weighs over a ton.",
+      "id" : "animals-medium-48",
+      "points" : 150,
+      "prompt" : "Which bird builds the heaviest nest of any species?"
+    },
+    {
+      "answers" : [
+        "The Puerto Rico Trench",
+        "Challenger Deep",
+        "Horizon Deep",
+        "The Mariana Trench"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Challenger Deep lies within the Mariana Trench, nearly eleven kilometers below sea level.",
+      "id" : "geography-medium-4",
+      "points" : 150,
+      "prompt" : "What is the deepest known point in the ocean called?"
+    },
+    {
+      "answers" : [
+        "Halo: Combat Evolved",
+        "System Shock 2",
+        "Deus Ex",
+        "Metroid Prime"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Halo: Combat Evolved launched with the Xbox in 2001 and introduced Cortana.",
+      "id" : "videoGames-hard-37",
+      "points" : 250,
+      "prompt" : "Which 2001 game introduced the character Cortana?"
+    },
+    {
+      "answers" : [
+        "Striking an opponent from behind above the level of the waist",
+        "A block on special teams",
+        "A block by a back or tight end before releasing into a route",
+        "A block below the waist"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The brief contact slows an edge rusher without committing the blocker to full protection.",
+      "id" : "football-hard-18",
+      "points" : 250,
+      "prompt" : "What is a 'chip block'?"
+    },
+    {
+      "answers" : [
+        "Cocos (Keeling) Islands",
+        "Eritrea",
+        "Bermuda",
+        "Samoa"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Bermuda shorts paired with knee socks are accepted business attire on the islands.",
+      "flag" : "flag-bm",
+      "id" : "flags-hard-bm",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

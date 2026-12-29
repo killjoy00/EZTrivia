@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-03",
+  "day" : 518,
+  "fingerprint" : "5957872246528271554",
+  "number" : 519,
+  "questions" : [
+    {
+      "answers" : [
+        "William Shakespeare",
+        "Mark Twain",
+        "Jane Austen",
+        "Charles Dickens"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "William Shakespeare wrote the tragedy Romeo and Juliet early in his career.",
+      "id" : "literature-easy-1",
+      "points" : 100,
+      "prompt" : "Who wrote Romeo and Juliet?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Germany",
+        "Japan",
+        "The Soviet Union"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "A timeout",
+        "A coach's challenge",
+        "A substitution",
+        "A jump ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A timeout stops play so a coach can instruct the team, make substitutions, and give players a brief rest.",
+      "id" : "basketball-easy-49",
+      "points" : 100,
+      "prompt" : "What does a coach request to stop play and instruct the team?"
+    },
+    {
+      "answers" : [
+        "Lake Victoria",
+        "Lake Chad",
+        "Lake Tanganyika",
+        "Lake Turkana"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The White Nile leaves Lake Victoria at Jinja in Uganda; its most distant headwaters lie farther south.",
+      "id" : "geography-medium-13",
+      "points" : 150,
+      "prompt" : "Which lake is the main reservoir feeding the White Nile?"
+    },
+    {
+      "answers" : [
+        "Operating the studio cameras",
+        "Scheduling the entire network lineup",
+        "Leading the writing and production",
+        "Selling advertising slots"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A showrunner leads the writing and production, holding creative authority over a series.",
+      "id" : "tv-medium-41",
+      "points" : 150,
+      "prompt" : "What is a showrunner responsible for?"
+    },
+    {
+      "answers" : [
+        "Pierce Brosnan",
+        "Roger Moore",
+        "Sean Connery",
+        "Daniel Craig"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Moore appeared in seven official Eon Productions films.",
+      "id" : "movies-medium-8",
+      "points" : 150,
+      "prompt" : "Which actor has played James Bond in the most official films?"
+    },
+    {
+      "answers" : [
+        "Selene",
+        "Iris",
+        "Eos",
+        "Hebe"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Iris carried messages along the rainbow between Olympus and the mortal world below.",
+      "id" : "mythology-medium-48",
+      "points" : 150,
+      "prompt" : "Which Greek goddess carried messages along the rainbow?"
+    },
+    {
+      "answers" : [
+        "Storing genetic material",
+        "Converting energy from nutrients into ATP that a cell can use",
+        "Breaking down damaged macromolecules inside cellular compartments",
+        "Assembling proteins from amino acids"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "They read messenger RNA and link amino acids in the specified order.",
+      "id" : "science-hard-13",
+      "points" : 250,
+      "prompt" : "What is the function of ribosomes?"
+    },
+    {
+      "answers" : [
+        "Flash-freezing food quickly enough to form very small ice crystals",
+        "Unbroken refrigeration from production to consumption",
+        "A transport contract",
+        "An insulated container designed for long-term storage of frozen food"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Any break in it allows bacterial growth that later chilling cannot undo.",
+      "id" : "food-hard-23",
+      "points" : 250,
+      "prompt" : "What is 'the cold chain' in food safety?"
+    },
+    {
+      "answers" : [
+        "Northern Mariana Islands",
+        "Gambia",
+        "Sierra Leone",
+        "Burkina Faso"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Northern Mariana Islands lie beside the Mariana Trench, Earth's deepest ocean trench.",
+      "flag" : "flag-mp",
+      "id" : "flags-hard-mp",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

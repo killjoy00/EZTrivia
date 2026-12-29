@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-20",
+  "day" : 657,
+  "fingerprint" : "8352956184769630277",
+  "number" : 658,
+  "questions" : [
+    {
+      "answers" : [
+        "United States",
+        "France",
+        "United Kingdom",
+        "Canada"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "James Naismith, a Canadian, invented the game in Springfield, Massachusetts in 1891.",
+      "id" : "basketball-easy-22",
+      "points" : 100,
+      "prompt" : "Which country invented basketball?"
+    },
+    {
+      "answers" : [
+        "Half horse",
+        "Half bird",
+        "Half fish",
+        "Half snake"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A mermaid is described as half woman and half fish, living beneath the sea.",
+      "id" : "mythology-easy-20",
+      "points" : 100,
+      "prompt" : "What is a mermaid usually described as?"
+    },
+    {
+      "answers" : [
+        "The giraffe",
+        "The camel",
+        "The ostrich",
+        "The elephant"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "An adult male giraffe can stand over five meters tall.",
+      "id" : "animals-easy-3",
+      "points" : 100,
+      "prompt" : "What is the tallest living animal?"
+    },
+    {
+      "answers" : [
+        "A rehearsed substitution",
+        "A fixed defensive formation",
+        "A restart from a dead ball",
+        "A designated penalty specialist"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A set piece is a restart from a dead ball, such as a corner or free kick.",
+      "id" : "soccer-medium-50",
+      "points" : 150,
+      "prompt" : "What is a set piece in soccer?"
+    },
+    {
+      "answers" : [
+        "Cashews only",
+        "Peanuts only",
+        "Macadamias only",
+        "Pistachios or walnuts"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Regional versions favor pistachios, walnuts, or sometimes other nuts layered between filo and syrup.",
+      "id" : "food-medium-28",
+      "points" : 150,
+      "prompt" : "Which nuts are commonly used in traditional regional versions of baklava?"
+    },
+    {
+      "answers" : [
+        "A hat trick",
+        "A pick six",
+        "A grand slam",
+        "A double play"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The name comes from the six points the return is worth.",
+      "id" : "football-medium-11",
+      "points" : 150,
+      "prompt" : "What is it called when the defense scores by returning an interception to the end zone?"
+    },
+    {
+      "answers" : [
+        "A decorative sequence of notes sung across one extended syllable",
+        "A shift from an established tonal center into a different key",
+        "The notes of a chord played in sequence",
+        "A rapid series of repeated strokes played on a snare drum"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The word comes from the Italian for harp-like.",
+      "id" : "music-medium-13",
+      "points" : 150,
+      "prompt" : "What is an 'arpeggio'?"
+    },
+    {
+      "answers" : [
+        "Atari 2600",
+        "Magnavox Odyssey",
+        "Fairchild Channel F",
+        "Intellivision"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Magnavox Odyssey reached homes in 1972 and is considered the first home console.",
+      "id" : "videoGames-hard-4",
+      "points" : 250,
+      "prompt" : "Which 1972 device is considered the first home game console?"
+    },
+    {
+      "answers" : [
+        "The Parthian Empire",
+        "The Sassanid Empire",
+        "The Achaemenid Persian Empire",
+        "The Seleucid Empire"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Cyrus's conquests in the sixth century BC created the largest empire of its day.",
+      "id" : "history-hard-8",
+      "points" : 250,
+      "prompt" : "Which empire did Cyrus the Great found?"
+    },
+    {
+      "answers" : [
+        "A shipyard for a human invasion fleet",
+        "Neutral ground for diplomacy and trade",
+        "A laboratory for time travel",
+        "A prison for interstellar criminals"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The station brings multiple species together after a devastating interstellar war.",
+      "id" : "tv-hard-37",
+      "points" : 250,
+      "prompt" : "What was the space station Babylon 5 built primarily to provide?"
+    }
+  ]
+}

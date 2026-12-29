@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-14",
+  "day" : 682,
+  "fingerprint" : "1800866328831329662",
+  "number" : 683,
+  "questions" : [
+    {
+      "answers" : [
+        "Iceland",
+        "Poland",
+        "Indonesia",
+        "Ireland"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Geothermal energy heats most homes in Iceland.",
+      "flag" : "flag-is",
+      "id" : "flags-easy-is",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Position themselves to secure a rebound",
+        "Call a timeout",
+        "Guard the inbounds pass",
+        "Set an illegal screen"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Boxing out uses body position to keep an opponent away from the ball.",
+      "id" : "basketball-easy-30",
+      "points" : 100,
+      "prompt" : "What does a player do when they 'box out'?"
+    },
+    {
+      "answers" : [
+        "A bear",
+        "A dog",
+        "A cat",
+        "A fox"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Tails is a two-tailed fox who can fly by spinning his tails like a propeller.",
+      "id" : "videoGames-easy-43",
+      "points" : 100,
+      "prompt" : "What kind of animal is Sonic's friend Tails?"
+    },
+    {
+      "answers" : [
+        "Rice flour",
+        "Buckwheat",
+        "Potato",
+        "Cornmeal"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The northern Italian dish is cooked by simmering cornmeal in liquid.",
+      "id" : "food-medium-36",
+      "points" : 150,
+      "prompt" : "What is the main ingredient in polenta?"
+    },
+    {
+      "answers" : [
+        "Egypt",
+        "South Africa",
+        "Nigeria",
+        "Ethiopia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "United Nations population estimates place Nigeria as Africa's most populous country, with well over 200 million people.",
+      "id" : "geography-medium-42",
+      "points" : 150,
+      "prompt" : "Which African country has the largest population?"
+    },
+    {
+      "answers" : [
+        "A murmuration",
+        "A parliament",
+        "A gaggle",
+        "A murder"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A parliament is owls and a murmuration is starlings.",
+      "id" : "animals-medium-2",
+      "points" : 150,
+      "prompt" : "What is a group of crows called?"
+    },
+    {
+      "answers" : [
+        "Alliteration",
+        "Refrain",
+        "Enjambment",
+        "Caesura"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Enjambment carries syntax past the end of a poetic line without a terminal pause.",
+      "id" : "literature-medium-35",
+      "points" : 150,
+      "prompt" : "What is it called when a sentence continues past the end of a poetic line?"
+    },
+    {
+      "answers" : [
+        "Francis Picabia",
+        "Jean Arp",
+        "Man Ray",
+        "Marcel Duchamp"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Marcel Duchamp submitted the readymade Fountain under the name R. Mutt.",
+      "id" : "art-hard-7",
+      "points" : 250,
+      "prompt" : "Which artist exhibited a urinal titled Fountain in 1917?"
+    },
+    {
+      "answers" : [
+        "Throwing the ball directly into the ground after the snap to stop the clock",
+        "Kneeling to end a game",
+        "A blocked field goal",
+        "Throwing away a pass under pressure with no eligible receiver nearby"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It costs a loss of down and yardage, though a passer outside the pocket has more latitude.",
+      "id" : "football-hard-10",
+      "points" : 250,
+      "prompt" : "What is 'intentional grounding'?"
+    },
+    {
+      "answers" : [
+        "One half of the center circle",
+        "The zone between the penalty mark and goal line",
+        "The area behind each goal",
+        "The vertical channel between the center and a wing"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Occupying a half-space can provide central passing angles without the congestion of the middle.",
+      "id" : "soccer-hard-31",
+      "points" : 250,
+      "prompt" : "What is a half-space in soccer tactics?"
+    }
+  ]
+}

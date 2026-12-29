@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-06",
+  "day" : 613,
+  "fingerprint" : "9596659215516936175",
+  "number" : 614,
+  "questions" : [
+    {
+      "answers" : [
+        "Toon Blast",
+        "Gardenscapes",
+        "Bubble Witch",
+        "Candy Crush Saga"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Candy Crush Saga is the match-three puzzle game built around swapping colored candies.",
+      "id" : "videoGames-easy-38",
+      "points" : 100,
+      "prompt" : "Which match-three mobile game features colored candies?"
+    },
+    {
+      "answers" : [
+        "The Rising Stars game",
+        "The Summer League championship",
+        "The NBA Cup Final",
+        "The All-Star Game"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The All-Star Game brings together top players selected from the league during the regular season.",
+      "id" : "basketball-easy-48",
+      "points" : 100,
+      "prompt" : "What is the NBA's midseason exhibition of its best players called?"
+    },
+    {
+      "answers" : [
+        "Ukraine",
+        "Iceland",
+        "Egypt",
+        "France"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Geothermal energy heats most homes in Iceland.",
+      "flag" : "flag-is",
+      "id" : "flags-easy-is",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The condor",
+        "The eagle",
+        "The wandering albatross",
+        "The pelican"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Its wingspan can exceed three meters.",
+      "id" : "animals-medium-16",
+      "points" : 150,
+      "prompt" : "Which bird has the largest wingspan?"
+    },
+    {
+      "answers" : [
+        "Gothic Revival",
+        "Fauvism",
+        "Brutalism",
+        "Rococo"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Rococo developed from the Baroque with lighter colors, asymmetry, and intimate decorative themes.",
+      "id" : "art-medium-6",
+      "points" : 150,
+      "prompt" : "Which eighteenth-century style favored playful ornament and pastel elegance?"
+    },
+    {
+      "answers" : [
+        "The Empire of Brazil",
+        "Venezuela",
+        "Mexico",
+        "Cuba"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bolívar led independence movements across several South American nations.",
+      "id" : "history-medium-23",
+      "points" : 150,
+      "prompt" : "Which country did Simón Bolívar help liberate from Spanish rule?"
+    },
+    {
+      "answers" : [
+        "20 yards",
+        "5 yards",
+        "15 yards",
+        "10 yards"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Offensive holding normally carries a ten-yard penalty, although enforcement depends on where the foul and play occur.",
+      "id" : "football-medium-1",
+      "points" : 150,
+      "prompt" : "What is the standard NFL yardage penalty for offensive holding?"
+    },
+    {
+      "answers" : [
+        "Corrections added after printing",
+        "Definitions of uncommon words",
+        "Details of a book's production",
+        "A list of cited passages"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A colophon records production information such as printer, place, date, typeface, or edition.",
+      "id" : "literature-hard-34",
+      "points" : 250,
+      "prompt" : "What information does a traditional colophon provide?"
+    },
+    {
+      "answers" : [
+        "A winger who begins near the touchline and cuts inward toward goal",
+        "A holding midfielder",
+        "A sweeper who plays behind the defensive line",
+        "A reserve goalkeeper selected as a substitute in the match squad"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The role was central to Italian catenaccio and to some German sides of the 1970s.",
+      "id" : "soccer-hard-7",
+      "points" : 250,
+      "prompt" : "What is a 'libero'?"
+    },
+    {
+      "answers" : [
+        "Black holes emit visible light",
+        "More distant galaxies generally recede faster",
+        "Planetary periods increase with mass",
+        "Hotter stars are always larger"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A galaxy's recession speed is approximately proportional to its distance on sufficiently large scales.",
+      "id" : "science-hard-39",
+      "points" : 250,
+      "prompt" : "What relationship does the Hubble-Lemaître law describe?"
+    }
+  ]
+}

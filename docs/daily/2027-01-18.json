@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-18",
+  "day" : 382,
+  "fingerprint" : "9666935085287452390",
+  "number" : 383,
+  "questions" : [
+    {
+      "answers" : [
+        "Pacific",
+        "Arctic",
+        "Atlantic",
+        "Indian"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Pacific covers about a third of Earth's surface.",
+      "id" : "geography-easy-2",
+      "points" : 100,
+      "prompt" : "Which is the largest ocean on Earth?"
+    },
+    {
+      "answers" : [
+        "Detective",
+        "Physician",
+        "Attorney",
+        "Professor"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "House is a brilliant hospital diagnostician known for solving unusual medical cases.",
+      "id" : "tv-easy-24",
+      "points" : 100,
+      "prompt" : "What is Dr. Gregory House's profession in House?"
+    },
+    {
+      "answers" : [
+        "Stars",
+        "Gems",
+        "Coins",
+        "Rings"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Sonic collects golden rings that scatter and protect him from losing a life when hit.",
+      "id" : "videoGames-easy-41",
+      "points" : 100,
+      "prompt" : "What does Sonic the Hedgehog collect as he runs?"
+    },
+    {
+      "answers" : [
+        "Power forward",
+        "Shooting guard",
+        "Center",
+        "Point guard"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The shooting guard, sometimes called the two guard, works off screens for jump shots.",
+      "id" : "basketball-medium-6",
+      "points" : 150,
+      "prompt" : "Which position is traditionally the team's best outside shooter?"
+    },
+    {
+      "answers" : [
+        "His portrait",
+        "His shadow",
+        "His handwriting",
+        "His reflection"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dorian remains outwardly young while his portrait records his age and moral corruption.",
+      "id" : "literature-medium-11",
+      "points" : 150,
+      "prompt" : "What changes instead of Dorian Gray's appearance in The Picture of Dorian Gray?"
+    },
+    {
+      "answers" : [
+        "An electronic effect",
+        "Multiple independent melodic lines sounding together",
+        "One unaccompanied melody performed without any harmonic counterline",
+        "A recurring rhythmic figure played by one or more percussion instruments"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Renaissance choral music and Bach's fugues are classic examples.",
+      "id" : "music-medium-30",
+      "points" : 150,
+      "prompt" : "What is 'polyphony'?"
+    },
+    {
+      "answers" : [
+        "Jordan",
+        "Oman",
+        "Lebanon",
+        "Egypt"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Nabataeans carved monumental façades into sandstone cliffs at Petra in Jordan.",
+      "id" : "art-medium-29",
+      "points" : 150,
+      "prompt" : "Petra is famous for buildings carved into rock in which country?"
+    },
+    {
+      "answers" : [
+        "The closest point in any elliptical orbit to the Sun regardless of the body being orbited",
+        "The point where a planet's atmosphere ends",
+        "The center of a galaxy",
+        "A location where a small object can orbit in a constant pattern with two larger bodies"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The five Lagrange points arise where gravity and orbital motion balance in a rotating two-body system.",
+      "id" : "science-hard-32",
+      "points" : 250,
+      "prompt" : "What is a Lagrange point in orbital mechanics?"
+    },
+    {
+      "answers" : [
+        "Ananke",
+        "Enyo",
+        "Adrasteia",
+        "Hecate"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Hecate presided over witchcraft, ghosts, and crossroads in Greek religion.",
+      "id" : "mythology-hard-8",
+      "points" : 250,
+      "prompt" : "Which Greek goddess is associated with witchcraft and crossroads?"
+    },
+    {
+      "answers" : [
+        "A rear projection",
+        "A crane shot",
+        "An extreme close-up",
+        "A deliberately tilted camera"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is used to suggest unease or disorientation.",
+      "id" : "movies-hard-7",
+      "points" : 250,
+      "prompt" : "What is a 'Dutch angle'?"
+    }
+  ]
+}

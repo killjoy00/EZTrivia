@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-25",
+  "day" : 479,
+  "fingerprint" : "10332714672790127827",
+  "number" : 480,
+  "questions" : [
+    {
+      "answers" : [
+        "A kitten",
+        "A puppy",
+        "A calf",
+        "A cub"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A baby dog is a puppy and a baby lion is a cub.",
+      "id" : "animals-easy-5",
+      "points" : 100,
+      "prompt" : "What do you call a baby cat?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Two",
+        "Five",
+        "Three"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A duet may be written for two singers, two instrumentalists, or one of each.",
+      "id" : "music-easy-36",
+      "points" : 100,
+      "prompt" : "How many performers take part in a duet?"
+    },
+    {
+      "answers" : [
+        "After every saved shot",
+        "After an offside offense at midfield",
+        "When an attacker last touches the ball before it crosses the defending goal line without a goal",
+        "When a defender last touches the ball over the touchline"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "If a defender is the last to touch the ball over that goal line, the restart is normally a corner kick instead.",
+      "id" : "soccer-easy-34",
+      "points" : 100,
+      "prompt" : "When is a goal kick awarded?"
+    },
+    {
+      "answers" : [
+        "Facts from emotions",
+        "Childhood memories from adult memories",
+        "Dreams from waking memories",
+        "Work memories from personal memories"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The procedure creates separate consciousnesses for an employee's work and outside lives.",
+      "id" : "tv-medium-25",
+      "points" : 150,
+      "prompt" : "What does the procedure in Severance separate?"
+    },
+    {
+      "answers" : [
+        "Kinetic energy",
+        "Chemical energy",
+        "Thermal energy",
+        "Potential energy"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Kinetic energy scales with the square of speed, so doubling speed quadruples it.",
+      "id" : "science-medium-14",
+      "points" : 150,
+      "prompt" : "What kind of energy does a moving object have?"
+    },
+    {
+      "answers" : [
+        "Running a play after a timeout",
+        "Substituting all five players",
+        "Attacking before the defense is fully set",
+        "Changing from man defense to zone"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Transition offense begins when possession changes and rewards quick advancement of the ball.",
+      "id" : "basketball-medium-38",
+      "points" : 150,
+      "prompt" : "What is transition offense?"
+    },
+    {
+      "answers" : [
+        "Butter aerated by beating until it becomes soft and light",
+        "Butter with milk solids and water removed",
+        "Butter inoculated with lactic bacteria before it is churned",
+        "Salted butter"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It has a higher smoke point, and ghee is a closely related product.",
+      "id" : "food-medium-13",
+      "points" : 150,
+      "prompt" : "What is 'clarified butter'?"
+    },
+    {
+      "answers" : [
+        "Emperor Taizong",
+        "Emperor Wu of Han",
+        "Kublai Khan",
+        "Qin Shi Huang"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Thousands of terracotta figures were buried near the mausoleum of China's first emperor, Qin Shi Huang.",
+      "id" : "art-hard-18",
+      "points" : 250,
+      "prompt" : "Which ruler's tomb was guarded by the Terracotta Army?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "China",
+        "Mongolia",
+        "Kazakhstan"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Eurasian pole of inaccessibility lies in northwestern China.",
+      "id" : "geography-hard-8",
+      "points" : 250,
+      "prompt" : "Which country contains the geographic point farthest from any ocean?"
+    },
+    {
+      "answers" : [
+        "A book that rewrites itself",
+        "A point containing every place",
+        "A map as large as its empire",
+        "A mirror that predicts death"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Aleph is a point in space from which every other point can be seen simultaneously.",
+      "id" : "literature-hard-5",
+      "points" : 250,
+      "prompt" : "What is the mysterious object in Jorge Luis Borges's story The Aleph?"
+    }
+  ]
+}

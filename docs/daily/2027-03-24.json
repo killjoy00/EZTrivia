@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-24",
+  "day" : 447,
+  "fingerprint" : "14161925710360004185",
+  "number" : 448,
+  "questions" : [
+    {
+      "answers" : [
+        "Japan",
+        "Indonesia",
+        "Mexico",
+        "Switzerland"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Komodo dragons live naturally on only a handful of Indonesian islands.",
+      "flag" : "flag-id",
+      "id" : "flags-easy-id",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Moana",
+        "Brave",
+        "Tangled",
+        "Frozen"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Arendelle is the home of sisters Anna and Elsa.",
+      "id" : "movies-easy-2",
+      "points" : 100,
+      "prompt" : "Which animated film features the kingdom of Arendelle?"
+    },
+    {
+      "answers" : [
+        "Akhenaten",
+        "Tutankhamun",
+        "Khufu",
+        "Ramesses II"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The largest pyramid at Giza was built as the tomb of Pharaoh Khufu.",
+      "id" : "art-easy-20",
+      "points" : 100,
+      "prompt" : "For which pharaoh was the Great Pyramid of Giza built?"
+    },
+    {
+      "answers" : [
+        "A goal canceled after the referee identifies an earlier offense",
+        "A goal accidentally scored against one's own team",
+        "A penalty kick converted by the goalkeeper who takes the attempt",
+        "A legal goal scored directly from the match's opening kick-off"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It counts for the opposition and is credited as an own goal in the records.",
+      "id" : "soccer-medium-26",
+      "points" : 150,
+      "prompt" : "What is an 'own goal'?"
+    },
+    {
+      "answers" : [
+        "A protected corridor used to move military supplies during wartime",
+        "A system of narrow-gauge rails built to carry ore out of a mine",
+        "An experimental underground passenger railway beneath an early American city",
+        "A network helping enslaved people escape to freedom"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It was a covert network of routes, safe houses, and guides, not an actual railway.",
+      "id" : "history-medium-22",
+      "points" : 150,
+      "prompt" : "What was the Underground Railroad?"
+    },
+    {
+      "answers" : [
+        "Nemesis",
+        "Hebe",
+        "Iris",
+        "Hestia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hestia tended the hearth fire at the center of every Greek home and city.",
+      "id" : "mythology-medium-41",
+      "points" : 150,
+      "prompt" : "Which Greek goddess tended the sacred hearth fire?"
+    },
+    {
+      "answers" : [
+        "The audience knows more than a character",
+        "A plot ends without resolution",
+        "A speaker exaggerates for comic effect",
+        "Two words contradict each other"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dramatic irony arises when readers or viewers understand something a character does not.",
+      "id" : "literature-medium-33",
+      "points" : 150,
+      "prompt" : "What is dramatic irony?"
+    },
+    {
+      "answers" : [
+        "Unnecessary or excessive contact",
+        "A foul on the inbound",
+        "A sixth personal foul",
+        "A foul away from the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Flagrant fouls are graded one or two, and a flagrant two brings immediate ejection.",
+      "id" : "basketball-hard-15",
+      "points" : 250,
+      "prompt" : "What is a 'flagrant foul'?"
+    },
+    {
+      "answers" : [
+        "Nitrous oxide",
+        "Fluorinated gases",
+        "Methane",
+        "Carbon dioxide"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Carbon dioxide accounts for the largest share of global human-caused greenhouse-gas emissions when gases are compared by carbon-dioxide equivalent.",
+      "id" : "science-hard-23",
+      "points" : 250,
+      "prompt" : "Which gas makes up the largest share of human-caused greenhouse-gas emissions by carbon-dioxide equivalent?"
+    },
+    {
+      "answers" : [
+        "Bamako",
+        "Ouagadougou",
+        "Lomé",
+        "Niamey"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ouagadougou became the capital of French Upper Volta and remained the capital after independence.",
+      "id" : "geography-hard-31",
+      "points" : 250,
+      "prompt" : "What is the capital of Burkina Faso?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-25",
+  "day" : 601,
+  "fingerprint" : "15584618808191807900",
+  "number" : 602,
+  "questions" : [
+    {
+      "answers" : [
+        "Nigeria",
+        "Ghana",
+        "Kenya",
+        "South Africa"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nollywood is Nigeria's film industry, one of the largest in the world by output.",
+      "id" : "movies-easy-50",
+      "points" : 100,
+      "prompt" : "Nollywood is the film industry of which country?"
+    },
+    {
+      "answers" : [
+        "The crab",
+        "The shrimp",
+        "The lobster",
+        "The clam"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A crab's legs bend sideways, so moving across the sand that way is simply more efficient.",
+      "id" : "animals-easy-47",
+      "points" : 100,
+      "prompt" : "Which shelled ocean animal is known for walking sideways?"
+    },
+    {
+      "answers" : [
+        "Its transmission window",
+        "Its call sign",
+        "Its bandwidth",
+        "Its time slot"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A time slot is the regular position a program occupies in the schedule.",
+      "id" : "tv-easy-50",
+      "points" : 100,
+      "prompt" : "What is a program's regular broadcast time called?"
+    },
+    {
+      "answers" : [
+        "A wage restriction",
+        "The maximum transfer fee that a club is permitted to pay",
+        "An appearance for the national team",
+        "The maximum number of players a team may register in its squad"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The term comes from the caps once presented to players for each appearance.",
+      "id" : "soccer-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'cap' in international soccer?"
+    },
+    {
+      "answers" : [
+        "A legal block to free a teammate",
+        "A defensive scheme",
+        "The electronic device that counts down the time allowed for a possession",
+        "A defender knocking an opponent's shot away before it reaches the rim"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The screener must be stationary or the referee will call an illegal screen.",
+      "id" : "basketball-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'screen'?"
+    },
+    {
+      "answers" : [
+        "Portunus",
+        "Faunus",
+        "Silvanus",
+        "Janus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Janus faced both forward and back, presiding over doorways and beginnings.",
+      "id" : "mythology-medium-15",
+      "points" : 150,
+      "prompt" : "Which Roman god has two faces looking opposite ways?"
+    },
+    {
+      "answers" : [
+        "Egypt",
+        "South Africa",
+        "Ethiopia",
+        "Nigeria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "United Nations population estimates place Nigeria as Africa's most populous country, with well over 200 million people.",
+      "id" : "geography-medium-42",
+      "points" : 150,
+      "prompt" : "Which African country has the largest population?"
+    },
+    {
+      "answers" : [
+        "Deconstructivism",
+        "Arts and Crafts",
+        "Beaux-Arts",
+        "Palladianism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Deconstructivist architecture uses apparent instability, collision, distortion, and fragmented geometry.",
+      "id" : "art-hard-37",
+      "points" : 250,
+      "prompt" : "Which movement favors fragmented, non-rectilinear architectural forms?"
+    },
+    {
+      "answers" : [
+        "Takashi Tezuka",
+        "Satoru Iwata",
+        "Shigeru Miyamoto",
+        "Gunpei Yokoi"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Shigeru Miyamoto designed Super Mario Bros. and The Legend of Zelda for Nintendo.",
+      "id" : "videoGames-hard-1",
+      "points" : 250,
+      "prompt" : "Who designed Super Mario Bros. and The Legend of Zelda?"
+    },
+    {
+      "answers" : [
+        "Saint Lucia",
+        "Cabo Verde",
+        "Mali",
+        "Micronesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Saint Lucia was named for Saint Lucy of Syracuse, whose feast day is celebrated as the island's National Day.",
+      "flag" : "flag-lc",
+      "id" : "flags-hard-lc",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

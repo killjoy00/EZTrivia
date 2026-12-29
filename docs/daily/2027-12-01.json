@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-01",
+  "day" : 699,
+  "fingerprint" : "4743730729141286773",
+  "number" : 700,
+  "questions" : [
+    {
+      "answers" : [
+        "Brazil",
+        "Finland",
+        "Pakistan",
+        "Chile"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Finland is famous for its thousands of lakes and deeply rooted sauna culture.",
+      "flag" : "flag-fi",
+      "id" : "flags-easy-fi",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A jump ball",
+        "A timeout",
+        "A substitution",
+        "A coach's challenge"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A timeout stops play so a coach can instruct the team, make substitutions, and give players a brief rest.",
+      "id" : "basketball-easy-49",
+      "points" : 100,
+      "prompt" : "What does a coach request to stop play and instruct the team?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Finland",
+        "Canada",
+        "United States"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Canada contains more total lake area than any other country and holds a large share of the world's fresh surface water.",
+      "id" : "geography-easy-28",
+      "points" : 100,
+      "prompt" : "Which country contains more lake area than any other?"
+    },
+    {
+      "answers" : [
+        "Bong Joon-ho",
+        "Lee Chang-dong",
+        "Park Chan-wook",
+        "Kim Ki-duk"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Parasite won four Academy Awards in 2020, including Best Director.",
+      "id" : "movies-medium-20",
+      "points" : 150,
+      "prompt" : "Who directed Parasite, the first non-English-language Best Picture winner?"
+    },
+    {
+      "answers" : [
+        "The USFL",
+        "The CFL",
+        "The XFL",
+        "The AFL"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The American Football League's ten clubs joined, creating the AFC and NFC structure.",
+      "id" : "football-medium-30",
+      "points" : 150,
+      "prompt" : "Which league merged with the NFL in 1970?"
+    },
+    {
+      "answers" : [
+        "The quark",
+        "The electron neutrino",
+        "The positron",
+        "The Higgs boson"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its discovery confirmed the mechanism that gives elementary particles mass.",
+      "id" : "science-medium-21",
+      "points" : 150,
+      "prompt" : "Which particle was discovered at CERN in 2012?"
+    },
+    {
+      "answers" : [
+        "Stardew Valley",
+        "Harvest Moon",
+        "Rune Factory",
+        "My Time at Portia"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Stardew Valley was built largely by a single developer, Eric Barone.",
+      "id" : "videoGames-medium-10",
+      "points" : 150,
+      "prompt" : "Which farming game was largely made by one developer?"
+    },
+    {
+      "answers" : [
+        "A woven textile pattern",
+        "A hollow or solid metal form",
+        "A limestone print",
+        "A stained-glass panel"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The process replaces a modeled wax form with molten metal inside a heat-resistant mold.",
+      "id" : "art-hard-24",
+      "points" : 250,
+      "prompt" : "What is lost-wax casting used to make?"
+    },
+    {
+      "answers" : [
+        "11 November 1918",
+        "4 July 1910",
+        "1 January 1900",
+        "16 June 1904"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ulysses follows Leopold Bloom through Dublin on 16 June 1904, now celebrated as Bloomsday.",
+      "id" : "literature-hard-4",
+      "points" : 250,
+      "prompt" : "On what date does most of James Joyce's Ulysses take place?"
+    },
+    {
+      "answers" : [
+        "The Investiture Controversy",
+        "The Albigensian Crusade",
+        "The Hundred Years' War",
+        "The Western Schism"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The 1122 agreement divided roles in appointing bishops between emperor and pope.",
+      "id" : "history-hard-32",
+      "points" : 250,
+      "prompt" : "The Concordat of Worms settled which medieval struggle?"
+    }
+  ]
+}

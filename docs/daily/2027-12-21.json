@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-21",
+  "day" : 719,
+  "fingerprint" : "13436027187672988335",
+  "number" : 720,
+  "questions" : [
+    {
+      "answers" : [
+        "The owl",
+        "The raven",
+        "The eagle",
+        "The peacock"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The owl accompanies Athena as a sign of watchfulness and wisdom, and appeared on Athenian coins.",
+      "id" : "mythology-easy-44",
+      "points" : 100,
+      "prompt" : "Which bird is the symbol of the Greek goddess Athena?"
+    },
+    {
+      "answers" : [
+        "The mouthguard",
+        "The shoulder pad",
+        "The thigh pad",
+        "The helmet"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A helmet includes a hard shell, padding, chinstrap, and usually a face mask.",
+      "id" : "football-easy-36",
+      "points" : 100,
+      "prompt" : "Which piece of equipment primarily protects a football player's head?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Three",
+        "Two",
+        "Seven"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Three bears return to find their porridge tasted, their chairs used, and Goldilocks asleep upstairs.",
+      "id" : "literature-easy-43",
+      "points" : 100,
+      "prompt" : "How many bears live in the house Goldilocks enters?"
+    },
+    {
+      "answers" : [
+        "Time lost to injuries, substitutions and delays",
+        "The sequence of penalty kicks used to decide a match that remains tied",
+        "The scheduled interval separating the first and second halves",
+        "The two additional fifteen-minute periods used in a tied knockout match"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The fourth official displays the minimum number of added minutes.",
+      "id" : "soccer-medium-22",
+      "points" : 150,
+      "prompt" : "What is 'stoppage time' meant to account for?"
+    },
+    {
+      "answers" : [
+        "Take-Two Digital",
+        "Rockstar Games",
+        "Ubisoft Montreal",
+        "Bethesda Softworks"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Rockstar Games has developed Grand Theft Auto since the late 1990s, alongside the Red Dead series.",
+      "id" : "videoGames-medium-44",
+      "points" : 150,
+      "prompt" : "Which studio develops the Grand Theft Auto series?"
+    },
+    {
+      "answers" : [
+        "The swift",
+        "The hummingbird",
+        "The sparrow",
+        "The kingfisher"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Its figure-eight wing motion generates lift on both strokes.",
+      "id" : "animals-medium-7",
+      "points" : 150,
+      "prompt" : "Which bird can fly backwards?"
+    },
+    {
+      "answers" : [
+        "Combines it with a rival network",
+        "Moves production to another country",
+        "Recasts every regular role",
+        "Licenses episodes to other stations or outlets"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Syndication licenses a series to outlets beyond its original network or distributor, often for rerun packages.",
+      "id" : "tv-medium-43",
+      "points" : 150,
+      "prompt" : "What does syndication usually do with an existing television series?"
+    },
+    {
+      "answers" : [
+        "A studio's collective commercial decisions are what primarily shape a film",
+        "The editor's construction of the sequence determines the film's authorship",
+        "The director is the primary creative author of a film",
+        "The screenwriter owns the work"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It emerged from French criticism in the 1950s, notably in Cahiers du Cinéma.",
+      "id" : "movies-hard-13",
+      "points" : 250,
+      "prompt" : "What does the term 'auteur theory' propose?"
+    },
+    {
+      "answers" : [
+        "Réunion",
+        "Saint Kitts and Nevis",
+        "Saint Pierre and Miquelon",
+        "French Polynesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "French Polynesia includes 118 islands spread across a vast area of the South Pacific.",
+      "flag" : "flag-pf",
+      "id" : "flags-hard-pf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The end of the Thirty Years' War",
+        "Europe after the Napoleonic Wars",
+        "German unification",
+        "The partition of Africa"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1814-15 congress redrew borders and aimed to restore a balance of power.",
+      "id" : "history-hard-5",
+      "points" : 250,
+      "prompt" : "What was the Congress of Vienna convened to settle?"
+    }
+  ]
+}

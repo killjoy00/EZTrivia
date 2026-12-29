@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-12",
+  "day" : 527,
+  "fingerprint" : "327281382958293284",
+  "number" : 528,
+  "questions" : [
+    {
+      "answers" : [
+        "Knee braces",
+        "Padded compression sleeves",
+        "Shin guards",
+        "Ankle plates"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Shin guards are required equipment, protecting the lower leg during tackles.",
+      "id" : "soccer-easy-42",
+      "points" : 100,
+      "prompt" : "What protective equipment do players wear on their lower legs?"
+    },
+    {
+      "answers" : [
+        "Birdo",
+        "Bowser",
+        "Kamek",
+        "Boom Boom"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Bowser is the spiked turtle king who repeatedly kidnaps Princess Peach.",
+      "id" : "videoGames-easy-21",
+      "points" : 100,
+      "prompt" : "Who is Mario's spiky-shelled arch-enemy?"
+    },
+    {
+      "answers" : [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The three-point line rewards longer attempts and has reshaped modern offenses.",
+      "id" : "basketball-easy-4",
+      "points" : 100,
+      "prompt" : "How many points is a shot from beyond the arc worth?"
+    },
+    {
+      "answers" : [
+        "Gospel",
+        "Bluegrass",
+        "Jazz",
+        "Ragtime"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "Free indirect discourse",
+        "Dramatic monologue",
+        "Omniscient narration",
+        "Stream of consciousness"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Stream of consciousness imitates the movement and association of thought.",
+      "id" : "literature-medium-32",
+      "points" : 150,
+      "prompt" : "Which technique attempts to reproduce a character's associative flow of thought?"
+    },
+    {
+      "answers" : [
+        "An offense beginning each play without gathering in a huddle",
+        "A long touchdown pass",
+        "Sending extra rushers at the quarterback",
+        "A surprise punt attempted before the defense expects the kick"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Blitzing trades coverage defenders for pressure, so it is a calculated risk.",
+      "id" : "football-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'blitz'?"
+    },
+    {
+      "answers" : [
+        "Istanbul",
+        "Alexandria",
+        "Athens",
+        "Jerusalem"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hagia Sophia was built in Constantinople, now Istanbul, under Emperor Justinian I.",
+      "id" : "art-medium-27",
+      "points" : 150,
+      "prompt" : "In which present-day city is Hagia Sophia?"
+    },
+    {
+      "answers" : [
+        "Togo",
+        "São Tomé and Príncipe",
+        "Martinique",
+        "Saint Barthélemy"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The equator passes just south of São Tomé through the tiny islet of Rolas.",
+      "flag" : "flag-st",
+      "id" : "flags-hard-st",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "United States",
+        "China",
+        "France"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "France's overseas departments and territories spread it across a dozen zones.",
+      "id" : "geography-hard-3",
+      "points" : 250,
+      "prompt" : "Which country has the most time zones including its territories?"
+    },
+    {
+      "answers" : [
+        "Perun",
+        "Svarog",
+        "Dazhbog",
+        "Veles"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Perun is the Slavic thunder god, armed with an axe and opposed to Veles.",
+      "id" : "mythology-hard-35",
+      "points" : 250,
+      "prompt" : "Which Slavic god wields thunder and an axe?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-16",
+  "day" : 592,
+  "fingerprint" : "13538105332063457366",
+  "number" : 593,
+  "questions" : [
+    {
+      "answers" : [
+        "South America",
+        "Europe",
+        "Antarctica",
+        "Australia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Australia is sometimes grouped with nearby islands as Oceania.",
+      "id" : "geography-easy-18",
+      "points" : 100,
+      "prompt" : "Which is the smallest continent?"
+    },
+    {
+      "answers" : [
+        "Jamaica",
+        "Austria",
+        "United Kingdom",
+        "Iceland"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The historic Greenwich meridian is marked at the Royal Observatory in London.",
+      "flag" : "flag-gb",
+      "id" : "flags-easy-gb",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Aubergine",
+        "Cucumber",
+        "Tomato",
+        "Carrot"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Grated cucumber is folded into strained yogurt with garlic, herbs, and olive oil.",
+      "id" : "food-easy-1",
+      "points" : 100,
+      "prompt" : "Which vegetable is a key ingredient in tzatziki?"
+    },
+    {
+      "answers" : [
+        "The Ottoman Empire",
+        "The Russian Empire",
+        "The Mughal Empire",
+        "The Qing Empire"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The wars forced Qing China to accept unequal treaties and expanded foreign access to Chinese ports.",
+      "id" : "history-medium-38",
+      "points" : 150,
+      "prompt" : "The nineteenth-century Opium Wars were fought primarily between Britain and which empire?"
+    },
+    {
+      "answers" : [
+        "Taking too long to inbound",
+        "A free-throw shooter delaying too long before attempting the shot",
+        "Holding the ball too long",
+        "An offensive player standing in the lane too long"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The rule keeps big men from camping directly under the basket.",
+      "id" : "basketball-medium-5",
+      "points" : 150,
+      "prompt" : "What is the three-second violation?"
+    },
+    {
+      "answers" : [
+        "Tight end",
+        "Fullback",
+        "Slot corner",
+        "Free safety"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The tight end is a hybrid: an extra blocker on running plays and a receiving target on passes.",
+      "id" : "football-medium-12",
+      "points" : 150,
+      "prompt" : "Which position lines up closest to the offensive tackle and can both block and catch?"
+    },
+    {
+      "answers" : [
+        "A rhythmic pattern",
+        "Several notes sounded together",
+        "A single sustained pitch",
+        "A change of musical key signature"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A chord is several notes sounded together, usually three or more.",
+      "id" : "music-medium-46",
+      "points" : 150,
+      "prompt" : "What is a chord?"
+    },
+    {
+      "answers" : [
+        "The Forsyte family",
+        "The Buendía family",
+        "The Rougon-Macquart family",
+        "The Abd al-Jawad family"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Three generations of the Abd al-Jawad family reflect social and political change in Cairo.",
+      "id" : "literature-hard-9",
+      "points" : 250,
+      "prompt" : "Which family anchors Naguib Mahfouz's Cairo Trilogy?"
+    },
+    {
+      "answers" : [
+        "Twelve",
+        "Nine",
+        "Three",
+        "Seven"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Nine Muses presided over the arts and sciences in classical Greek tradition.",
+      "id" : "mythology-hard-14",
+      "points" : 250,
+      "prompt" : "How many Muses were there in classical Greek tradition?"
+    },
+    {
+      "answers" : [
+        "The path of light curving as it travels close to a massive object",
+        "Short blue wavelengths scattering preferentially through the atmosphere",
+        "A change in observed frequency due to relative motion",
+        "The decay of radioactive isotopes"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It explains a passing siren's pitch shift and helps measure stellar radial motion; cosmological redshift additionally reflects expanding spacetime.",
+      "id" : "science-hard-6",
+      "points" : 250,
+      "prompt" : "What is the Doppler effect?"
+    }
+  ]
+}

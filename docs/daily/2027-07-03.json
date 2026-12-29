@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-03",
+  "day" : 548,
+  "fingerprint" : "12503135239625698065",
+  "number" : 549,
+  "questions" : [
+    {
+      "answers" : [
+        "Australia",
+        "New Zealand",
+        "South Africa",
+        "Canada"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Sydney Opera House stands on Bennelong Point in Sydney Harbour, Australia.",
+      "id" : "art-easy-21",
+      "points" : 100,
+      "prompt" : "In which country is the Sydney Opera House?"
+    },
+    {
+      "answers" : [
+        "1774",
+        "1789",
+        "1776",
+        "1781"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Continental Congress adopted it on 4 July 1776.",
+      "id" : "history-easy-11",
+      "points" : 100,
+      "prompt" : "The Declaration of Independence was adopted in which year?"
+    },
+    {
+      "answers" : [
+        "Eight",
+        "Twelve",
+        "Six",
+        "Ten"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Spiders are arachnids, not insects, and insects are the ones with six.",
+      "id" : "science-easy-13",
+      "points" : 100,
+      "prompt" : "How many legs does a spider have?"
+    },
+    {
+      "answers" : [
+        "Play very quickly",
+        "Play very loudly",
+        "Play very softly",
+        "Play very slowly"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "A reversed closing credit roll",
+        "A silent opening title",
+        "A sequence of brief shots",
+        "A single unbroken take"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A montage compresses time using a sequence of brief shots.",
+      "id" : "movies-medium-45",
+      "points" : 150,
+      "prompt" : "What is a montage in film?"
+    },
+    {
+      "answers" : [
+        "The tackler touches the ball first",
+        "It comes only from the front",
+        "The challenge is performed as a slide with one leg extended",
+        "It is made without careless, reckless, or excessive force"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Touching the ball first does not excuse a challenge made carelessly, recklessly, or with excessive force.",
+      "id" : "soccer-medium-17",
+      "points" : 150,
+      "prompt" : "What makes a tackle legal under the Laws of the Game?"
+    },
+    {
+      "answers" : [
+        "Venezuela",
+        "Luxembourg",
+        "Oman",
+        "Vatican City"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Venezuela's Angel Falls is the world's highest uninterrupted waterfall.",
+      "flag" : "flag-ve",
+      "id" : "flags-medium-ve",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Remaining motionless to resemble an animal that has died",
+        "Warning coloration signaling that prey is dangerous",
+        "Blending an animal's outline into its surrounding habitat",
+        "Mimicking a mate"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Poison dart frogs and monarch butterflies both advertise their toxicity.",
+      "id" : "animals-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'aposematism'?"
+    },
+    {
+      "answers" : [
+        "A block by a back or tight end before releasing into a route",
+        "Striking an opponent from behind above the level of the waist",
+        "A block on special teams",
+        "A block below the waist"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The brief contact slows an edge rusher without committing the blocker to full protection.",
+      "id" : "football-hard-18",
+      "points" : 250,
+      "prompt" : "What is a 'chip block'?"
+    },
+    {
+      "answers" : [
+        "The Sargasso Sea",
+        "The Coral Sea",
+        "The Timor Sea",
+        "The Barents Sea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is bounded by ocean currents rather than land.",
+      "id" : "geography-hard-2",
+      "points" : 250,
+      "prompt" : "What is the only sea without a coastline?"
+    }
+  ]
+}

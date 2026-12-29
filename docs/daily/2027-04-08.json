@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-08",
+  "day" : 462,
+  "fingerprint" : "651132109886081634",
+  "number" : 463,
+  "questions" : [
+    {
+      "answers" : [
+        "12",
+        "10",
+        "9",
+        "11"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Eleven per side, including the goalkeeper.",
+      "id" : "soccer-easy-1",
+      "points" : 100,
+      "prompt" : "How many players does each team start with on the field?"
+    },
+    {
+      "answers" : [
+        "Buffalo",
+        "Sheep",
+        "Cows",
+        "Camels"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Traditional Greek feta is made from sheep milk, with goat milk allowed only as a smaller part of the blend.",
+      "id" : "food-easy-42",
+      "points" : 100,
+      "prompt" : "Which animal's milk must make up most or all traditional Greek feta?"
+    },
+    {
+      "answers" : [
+        "Beauxbatons",
+        "Hogwarts",
+        "Durmstrang",
+        "Ilvermorny"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Hogwarts School of Witchcraft and Wizardry is the main setting of the Harry Potter series.",
+      "id" : "literature-easy-2",
+      "points" : 100,
+      "prompt" : "Which school does Harry Potter attend?"
+    },
+    {
+      "answers" : [
+        "Ulaanbaatar",
+        "Bishkek",
+        "Astana",
+        "Tashkent"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Ulaanbaatar lies in the Tuul River valley and is Mongolia's dominant urban center.",
+      "id" : "geography-medium-31",
+      "points" : 150,
+      "prompt" : "What is the capital of Mongolia?"
+    },
+    {
+      "answers" : [
+        "A continent stops moving",
+        "One tectonic plate sinks beneath another",
+        "Earth's magnetic poles reverse",
+        "Two plates move apart and form a rift"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Subduction recycles lithosphere into the mantle and is associated with trenches, earthquakes, and volcanic arcs.",
+      "id" : "science-medium-39",
+      "points" : 150,
+      "prompt" : "What happens at a subduction zone?"
+    },
+    {
+      "answers" : [
+        "Calling timeout just before a kick",
+        "Blocking a field goal attempt cleanly",
+        "Replacing the placeholder",
+        "Kicking into a strong wind"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Icing the kicker means calling a timeout just before the kick to unsettle him.",
+      "id" : "football-medium-50",
+      "points" : 150,
+      "prompt" : "What is icing the kicker?"
+    },
+    {
+      "answers" : [
+        "Handheld documentary framing",
+        "Deep shadows and low light",
+        "Bright saturated color",
+        "Wide pastel landscape vistas"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Film noir is known for deep shadows and low light, matching its bleak stories.",
+      "id" : "movies-medium-48",
+      "points" : 150,
+      "prompt" : "What is a film noir known for visually?"
+    },
+    {
+      "answers" : [
+        "Maurice Ravel",
+        "Claude Debussy",
+        "Béla Bartók",
+        "Igor Stravinsky"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Accounts differ over the disturbance's scale and whether the music, choreography, or social rivalries caused it.",
+      "id" : "music-hard-11",
+      "points" : 250,
+      "prompt" : "Which composer wrote The Rite of Spring, whose 1913 premiere provoked a famous audience disturbance?"
+    },
+    {
+      "answers" : [
+        "Diaz Family Mortuary",
+        "Rosewood Memorial Chapel",
+        "Westwood Eternal Care",
+        "Fisher & Sons Funeral Home"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Fishers live above and operate their Los Angeles funeral home.",
+      "id" : "tv-hard-28",
+      "points" : 250,
+      "prompt" : "What is the name of the Fisher family's business in Six Feet Under?"
+    },
+    {
+      "answers" : [
+        "Sparta",
+        "Athens",
+        "Corinth",
+        "Thebes"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Spartan society organized itself around military training from early childhood.",
+      "id" : "history-hard-30",
+      "points" : 250,
+      "prompt" : "Which ancient Greek city-state was known for its military discipline?"
+    }
+  ]
+}

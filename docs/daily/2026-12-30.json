@@ -1,0 +1,159 @@
+{
+  "date" : "2026-12-30",
+  "day" : 363,
+  "fingerprint" : "15624722686221836067",
+  "number" : 364,
+  "questions" : [
+    {
+      "answers" : [
+        "Raphael",
+        "Michelangelo",
+        "Titian",
+        "Caravaggio"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512.",
+      "id" : "art-easy-13",
+      "points" : 100,
+      "prompt" : "Who painted the ceiling of the Sistine Chapel?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Five",
+        "Three",
+        "Six"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Notes sit on the lines and in the spaces between them.",
+      "id" : "music-easy-9",
+      "points" : 100,
+      "prompt" : "How many lines are in a standard musical staff?"
+    },
+    {
+      "answers" : [
+        "Rings",
+        "Gems",
+        "Stars",
+        "Coins"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mario collects coins, and gathering one hundred traditionally earns an extra life.",
+      "id" : "videoGames-easy-23",
+      "points" : 100,
+      "prompt" : "What does Mario collect throughout his games?"
+    },
+    {
+      "answers" : [
+        "Liechtenstein",
+        "Mongolia",
+        "Nicaragua",
+        "Libya"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Bull sharks can travel from the Caribbean Sea into freshwater Lake Nicaragua.",
+      "flag" : "flag-ni",
+      "id" : "flags-medium-ni",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Benzaiten",
+        "Amaterasu",
+        "Inari",
+        "Konohana"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Amaterasu is the sun goddess of Shinto belief and an ancestor of Japan's imperial line.",
+      "id" : "mythology-medium-27",
+      "points" : 150,
+      "prompt" : "Which Japanese deity is the goddess of the sun?"
+    },
+    {
+      "answers" : [
+        "Migration",
+        "Hibernation",
+        "Molting",
+        "Estivation"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hibernation is a dormant winter state, not a journey.",
+      "id" : "animals-medium-27",
+      "points" : 150,
+      "prompt" : "What do we call the seasonal movement of animals to another region?"
+    },
+    {
+      "answers" : [
+        "A cup final",
+        "A match between local rivals",
+        "A friendly match",
+        "A relegation playoff"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Derbies are often the most heated fixtures on a club's calendar.",
+      "id" : "soccer-medium-7",
+      "points" : 150,
+      "prompt" : "What is a 'derby' in soccer?"
+    },
+    {
+      "answers" : [
+        "A defender cannot stay in the lane without guarding someone",
+        "A rule about closing out",
+        "The offense must attempt a shot within three seconds of crossing midcourt",
+        "A defender must switch every three seconds"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Introduced in 2001, it discourages parking a shot blocker under the rim.",
+      "id" : "basketball-hard-3",
+      "points" : 250,
+      "prompt" : "What is the 'defensive three seconds' rule?"
+    },
+    {
+      "answers" : [
+        "Converting energy from nutrients into ATP that a cell can use",
+        "Breaking down damaged macromolecules inside cellular compartments",
+        "Storing genetic material",
+        "Assembling proteins from amino acids"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "They read messenger RNA and link amino acids in the specified order.",
+      "id" : "science-hard-13",
+      "points" : 250,
+      "prompt" : "What is the function of ribosomes?"
+    },
+    {
+      "answers" : [
+        "First-person plural",
+        "Epistolary narration",
+        "Third-person objective",
+        "Second person"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Italo Calvino repeatedly addresses 'you,' the Reader, as interrupted novels accumulate.",
+      "id" : "literature-hard-6",
+      "points" : 250,
+      "prompt" : "Which narrative address is central to If on a winter's night a traveler?"
+    }
+  ]
+}

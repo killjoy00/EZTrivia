@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-02",
+  "day" : 670,
+  "fingerprint" : "11526267701863299697",
+  "number" : 671,
+  "questions" : [
+    {
+      "answers" : [
+        "A defensive midfielder",
+        "A forward whose main job is scoring",
+        "A backup goalkeeper",
+        "A referee's assistant"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Strikers play highest up the field and take most of a team's shots.",
+      "id" : "soccer-easy-19",
+      "points" : 100,
+      "prompt" : "What is a 'striker'?"
+    },
+    {
+      "answers" : [
+        "Tank",
+        "Combat",
+        "Pong",
+        "Breakout"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pong is the early arcade game that simulates table tennis with two paddles and a dot.",
+      "id" : "videoGames-easy-25",
+      "points" : 100,
+      "prompt" : "Which early arcade game simulates table tennis?"
+    },
+    {
+      "answers" : [
+        "Tablature",
+        "Bass clef",
+        "Treble clef",
+        "Percussion clef"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "Symbolism",
+        "Neoclassicism",
+        "Futurism",
+        "Dada"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dada answered the war's senselessness with nonsense, chance, and readymades that mocked the idea of masterpieces.",
+      "id" : "art-medium-42",
+      "points" : 150,
+      "prompt" : "Which movement answered World War I with deliberately absurd, anti-art works?"
+    },
+    {
+      "answers" : [
+        "Guatemala",
+        "Uzbekistan",
+        "Bosnia and Herzegovina",
+        "Taiwan"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Uzbekistan is one of only two doubly landlocked countries.",
+      "flag" : "flag-uz",
+      "id" : "flags-medium-uz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "An unscripted travel documentary",
+        "A daily continuing drama",
+        "A weekly variety program",
+        "A story told in few episodes"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A miniseries tells a complete story across a small, fixed number of episodes.",
+      "id" : "tv-medium-50",
+      "points" : 150,
+      "prompt" : "What is a miniseries?"
+    },
+    {
+      "answers" : [
+        "A hidden-ball trick on a kickoff",
+        "A short run directly behind the center",
+        "A deep pass after a fake punt",
+        "A reverse by a wide receiver"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The quarterback takes the snap and immediately drives forward, usually in short-yardage situations.",
+      "id" : "football-medium-31",
+      "points" : 150,
+      "prompt" : "What is a quarterback sneak?"
+    },
+    {
+      "answers" : [
+        "Enlil",
+        "Nergal",
+        "Nabu",
+        "Marduk"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Marduk defeats Tiamat and becomes chief god of the Babylonian pantheon.",
+      "id" : "mythology-hard-31",
+      "points" : 250,
+      "prompt" : "Which god defeats Tiamat in Babylonian myth?"
+    },
+    {
+      "answers" : [
+        "The Meiji period",
+        "The Edo period",
+        "The Nara period",
+        "The Heian period"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The sakoku policy restricted foreign contact from the 1630s until the 1850s.",
+      "id" : "history-hard-19",
+      "points" : 250,
+      "prompt" : "Which Japanese period was marked by isolation from most foreign contact?"
+    },
+    {
+      "answers" : [
+        "Dry curing",
+        "Smoking",
+        "Fermenting",
+        "Brining"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Brining is a form of wet curing; dry curing applies salt and other curing ingredients without a liquid bath.",
+      "id" : "food-hard-5",
+      "points" : 250,
+      "prompt" : "What is wet-curing food in a salt solution called?"
+    }
+  ]
+}

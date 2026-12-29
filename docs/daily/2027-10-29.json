@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-29",
+  "day" : 666,
+  "fingerprint" : "7413359741756672960",
+  "number" : 667,
+  "questions" : [
+    {
+      "answers" : [
+        "The Lusitania",
+        "The Titanic",
+        "The Britannic",
+        "The Mauretania"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Titanic struck an iceberg in the North Atlantic on 14 April 1912.",
+      "id" : "history-easy-14",
+      "points" : 100,
+      "prompt" : "Which ship sank on its maiden voyage in 1912?"
+    },
+    {
+      "answers" : [
+        "Role-playing game",
+        "Random puzzle grid",
+        "Racing power gauge",
+        "Rapid pixel graphics"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A role-playing game lets the player take a character's part, gaining skills and choosing actions.",
+      "id" : "videoGames-easy-47",
+      "points" : 100,
+      "prompt" : "What does RPG stand for in video games?"
+    },
+    {
+      "answers" : [
+        "Cinnamon",
+        "Saffron",
+        "Vanilla",
+        "Cardamom"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Each saffron thread is a stigma hand-picked from a crocus flower.",
+      "id" : "food-easy-5",
+      "points" : 100,
+      "prompt" : "Which spice is the most expensive by weight?"
+    },
+    {
+      "answers" : [
+        "The trailer's final shot",
+        "The premiere print",
+        "The closing scene",
+        "The contractual right to approve the finished edit"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Final cut is the finished version; final cut privilege is the authority to approve or control that version.",
+      "id" : "movies-medium-18",
+      "points" : 150,
+      "prompt" : "What is 'final cut privilege' in film production?"
+    },
+    {
+      "answers" : [
+        "Keratin",
+        "Ivory",
+        "Cartilage",
+        "Bone"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Keratin is also the main structural protein in human hair and fingernails.",
+      "id" : "animals-medium-34",
+      "points" : 150,
+      "prompt" : "What material makes up most of a rhinoceros horn?"
+    },
+    {
+      "answers" : [
+        "Syria",
+        "United Arab Emirates",
+        "Ecuador",
+        "Zambia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Ecuador takes its name from the Spanish word for equator.",
+      "flag" : "flag-ec",
+      "id" : "flags-medium-ec",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Yayoi Kusama",
+        "Chiharu Shiota",
+        "Yoko Ono",
+        "Mariko Mori"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Yayoi Kusama uses repeated dots, mirrors, and lights to create immersive environments.",
+      "id" : "art-medium-14",
+      "points" : 150,
+      "prompt" : "Which contemporary artist is known for immersive rooms covered in polka dots?"
+    },
+    {
+      "answers" : [
+        "The offense leaving its huddle with twelve players still on the field",
+        "The offense failing to begin the snap before the play clock reaches zero",
+        "Too few players on the line of scrimmage",
+        "An eligible receiver entering without first reporting an unusual jersey number"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The offense must have at least seven players on the line at the snap.",
+      "id" : "football-hard-5",
+      "points" : 250,
+      "prompt" : "What is an 'illegal formation' penalty usually caused by?"
+    },
+    {
+      "answers" : [
+        "One throne",
+        "One cloak",
+        "One eye",
+        "One name"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Graeae shared a single eye and a single tooth, which Perseus seized from them.",
+      "id" : "mythology-hard-15",
+      "points" : 250,
+      "prompt" : "What did the three Graeae share among them?"
+    },
+    {
+      "answers" : [
+        "Entropy spontaneously declines as an isolated system grows older",
+        "A system's entropy is numerically equal to its absolute temperature",
+        "It never decreases in an isolated system",
+        "The entropy of every isolated system remains exactly equal to zero"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The law explains why heat flows from hot to cold and why perpetual motion is impossible.",
+      "id" : "science-hard-3",
+      "points" : 250,
+      "prompt" : "What does the second law of thermodynamics state about entropy?"
+    }
+  ]
+}

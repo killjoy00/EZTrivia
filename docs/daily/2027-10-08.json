@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-08",
+  "day" : 645,
+  "fingerprint" : "9027933143518543566",
+  "number" : 646,
+  "questions" : [
+    {
+      "answers" : [
+        "Elton John",
+        "Freddie Mercury",
+        "David Bowie",
+        "Robert Plant"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mercury also wrote Queen songs including 'Bohemian Rhapsody' and 'Somebody to Love.'",
+      "id" : "music-easy-32",
+      "points" : 100,
+      "prompt" : "Who was the lead singer of Queen?"
+    },
+    {
+      "answers" : [
+        "The pocket",
+        "The box",
+        "The flat",
+        "The gap"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Offensive linemen form the pocket to give the passer time to throw.",
+      "id" : "football-easy-29",
+      "points" : 100,
+      "prompt" : "What is the protected area a quarterback drops back into called?"
+    },
+    {
+      "answers" : [
+        "Indiana Jones",
+        "Rick Dangerous",
+        "Lara Croft",
+        "Nathan Drake"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Lara Croft is the archaeologist at the center of the Tomb Raider series.",
+      "id" : "videoGames-easy-14",
+      "points" : 100,
+      "prompt" : "Which game character is a treasure-hunting archaeologist?"
+    },
+    {
+      "answers" : [
+        "Wide pastel landscape vistas",
+        "Deep shadows and low light",
+        "Handheld documentary framing",
+        "Bright saturated color"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Film noir is known for deep shadows and low light, matching its bleak stories.",
+      "id" : "movies-medium-48",
+      "points" : 150,
+      "prompt" : "What is a film noir known for visually?"
+    },
+    {
+      "answers" : [
+        "Fiji",
+        "New Zealand",
+        "Australia",
+        "Papua New Guinea"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Auckland is larger, but Wellington has been the capital since 1865.",
+      "id" : "geography-medium-30",
+      "points" : 150,
+      "prompt" : "Which country's capital is Wellington?"
+    },
+    {
+      "answers" : [
+        "Sudan",
+        "Guatemala",
+        "Uzbekistan",
+        "Côte d’Ivoire"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Sudan contains more ancient pyramids than Egypt, mostly from the Kingdom of Kush.",
+      "flag" : "flag-sd",
+      "id" : "flags-medium-sd",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Momus",
+        "Helios",
+        "Hephaestus",
+        "Proteus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Hephaestus forged the weapons and armor of the gods at his divine smithy.",
+      "id" : "mythology-medium-2",
+      "points" : 150,
+      "prompt" : "Which Greek god was the blacksmith of Olympus?"
+    },
+    {
+      "answers" : [
+        "The remote video room where assistant referees review possible errors",
+        "The marked zone where coaching staff may stand",
+        "The enclosed passage connecting the dressing rooms with the playing field",
+        "The private room where match officials prepare and complete their report"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Only one person at a time may give tactical instructions from within it.",
+      "id" : "soccer-hard-29",
+      "points" : 250,
+      "prompt" : "What is the 'technical area'?"
+    },
+    {
+      "answers" : [
+        "A marsupial",
+        "An egg-laying mammal",
+        "A flightless bird",
+        "A cold-blooded mammal"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Only the platypus and the echidnas remain.",
+      "id" : "animals-hard-2",
+      "points" : 250,
+      "prompt" : "What is a 'monotreme'?"
+    },
+    {
+      "answers" : [
+        "Hatshepsut",
+        "Nefertari",
+        "Nefertiti",
+        "Cleopatra VII"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Hatshepsut ruled for roughly two decades and was often depicted in male regalia.",
+      "id" : "history-hard-6",
+      "points" : 250,
+      "prompt" : "Who was the Egyptian queen who ruled as pharaoh in the fifteenth century BC?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-24",
+  "day" : 661,
+  "fingerprint" : "2924487625389817403",
+  "number" : 662,
+  "questions" : [
+    {
+      "answers" : [
+        "Prevent only the opposing placekicker from reaching a loose football",
+        "Deliver the snap accurately to the holder during a field-goal attempt",
+        "Advance a kickoff or punt after receiving it",
+        "Catch the long snap and hold the football steady for the team's punter"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The returner's field position determines where the offense begins its possession.",
+      "id" : "football-easy-37",
+      "points" : 100,
+      "prompt" : "What does a kick returner try to do?"
+    },
+    {
+      "answers" : [
+        "Sheik",
+        "Link",
+        "Impa",
+        "Ganon"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Link is the green-clad hero of The Legend of Zelda, despite the series title.",
+      "id" : "videoGames-easy-3",
+      "points" : 100,
+      "prompt" : "Who is the hero of The Legend of Zelda series?"
+    },
+    {
+      "answers" : [
+        "Baltimore",
+        "Detroit",
+        "Philadelphia",
+        "New York City"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Will leaves West Philadelphia to live with relatives in Bel-Air, Los Angeles.",
+      "id" : "tv-easy-32",
+      "points" : 100,
+      "prompt" : "From which city does Will move in The Fresh Prince of Bel-Air?"
+    },
+    {
+      "answers" : [
+        "A single unbroken take",
+        "A reversed closing credit roll",
+        "A sequence of brief shots",
+        "A silent opening title"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A montage compresses time using a sequence of brief shots.",
+      "id" : "movies-medium-45",
+      "points" : 150,
+      "prompt" : "What is a montage in film?"
+    },
+    {
+      "answers" : [
+        "Lake Michigan",
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Superior"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Lake Baikal holds more water but Lake Superior covers more surface.",
+      "id" : "geography-medium-14",
+      "points" : 150,
+      "prompt" : "What is the largest freshwater lake by surface area?"
+    },
+    {
+      "answers" : [
+        "Play very softly",
+        "Play very quickly",
+        "Play very loudly",
+        "Play very slowly"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "Roasted almonds",
+        "Crushed olives",
+        "Ground chickpeas",
+        "Ground sesame seeds"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Tahini adds a rich sesame flavor to hummus, sauces, and sweets.",
+      "id" : "food-medium-35",
+      "points" : 150,
+      "prompt" : "What is tahini made from?"
+    },
+    {
+      "answers" : [
+        "Tamil",
+        "Persian",
+        "Sanskrit",
+        "Pali"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Sanskrit Panchatantra uses linked animal fables to teach practical wisdom and statecraft.",
+      "id" : "literature-hard-38",
+      "points" : 250,
+      "prompt" : "In which language was the Panchatantra originally composed?"
+    },
+    {
+      "answers" : [
+        "Austerlitz",
+        "Borodino",
+        "Waterloo",
+        "Trafalgar"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The defeat in present-day Belgium led to his exile on Saint Helena.",
+      "id" : "history-hard-13",
+      "points" : 250,
+      "prompt" : "Which battle in 1815 ended Napoleon's rule?"
+    },
+    {
+      "answers" : [
+        "Sight",
+        "Hearing",
+        "Taste",
+        "Touch"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Its twenty-two fleshy appendages are among the most sensitive touch organs known.",
+      "id" : "animals-hard-29",
+      "points" : 250,
+      "prompt" : "Which sense is most developed in a star-nosed mole?"
+    }
+  ]
+}

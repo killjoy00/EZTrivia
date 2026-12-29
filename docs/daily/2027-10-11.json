@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-11",
+  "day" : 648,
+  "fingerprint" : "9133036518292324681",
+  "number" : 649,
+  "questions" : [
+    {
+      "answers" : [
+        "Wave Race",
+        "Excitebike",
+        "F-Zero",
+        "Mario Kart"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mario Kart is the racing series where drivers grab item boxes and fire shells.",
+      "id" : "videoGames-easy-24",
+      "points" : 100,
+      "prompt" : "Which Nintendo racing game features item boxes and shells?"
+    },
+    {
+      "answers" : [
+        "Vibranium",
+        "Kryptonite",
+        "Unobtainium",
+        "Adamantium"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Wakanda's entire technological advantage is built on vibranium.",
+      "id" : "movies-easy-9",
+      "points" : 100,
+      "prompt" : "Which fictional metal powers Black Panther's suit?"
+    },
+    {
+      "answers" : [
+        "The Assyrians",
+        "The Phoenicians",
+        "The Hittites",
+        "The Nabataeans"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Nabataeans carved Petra's tombs and temples into rose-colored sandstone cliffs in what is now Jordan.",
+      "id" : "history-easy-42",
+      "points" : 100,
+      "prompt" : "Which ancient people carved the city of Petra?"
+    },
+    {
+      "answers" : [
+        "Hypnos",
+        "Aeolus",
+        "Dionysus",
+        "Asclepius"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "Liesel",
+        "Death",
+        "Hans Hubermann",
+        "Max Vandenburg"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Death narrates Markus Zusak's novel and observes Liesel Meminger in Nazi Germany.",
+      "id" : "literature-medium-18",
+      "points" : 150,
+      "prompt" : "Who narrates The Book Thief?"
+    },
+    {
+      "answers" : [
+        "Bahamas",
+        "Slovakia",
+        "Luxembourg",
+        "Angola"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The giant sable antelope is found naturally only in Angola.",
+      "flag" : "flag-ao",
+      "id" : "flags-medium-ao",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "20 minutes",
+        "15 minutes",
+        "5 minutes",
+        "10 minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The halftime interval must not exceed fifteen minutes; competition rules set its precise duration.",
+      "id" : "soccer-medium-21",
+      "points" : 150,
+      "prompt" : "What is the maximum halftime interval permitted by the Laws of the Game?"
+    },
+    {
+      "answers" : [
+        "Joins two views at a central seam",
+        "Makes distant colors more saturated",
+        "Compresses forms projecting into depth",
+        "Repeats a motif at equal intervals"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Foreshortening alters proportions so a form extending toward or away from the viewer appears convincing.",
+      "id" : "art-hard-22",
+      "points" : 250,
+      "prompt" : "What does foreshortening do?"
+    },
+    {
+      "answers" : [
+        "Maintaining stable internal conditions",
+        "The process by which one parent cell separates into daughter cells",
+        "Chemical reactions that release energy in a form the cell can use",
+        "A permanent alteration in the nucleotide sequence of genetic material"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Body temperature and blood glucose regulation are classic examples.",
+      "id" : "science-hard-26",
+      "points" : 250,
+      "prompt" : "What is homeostasis?"
+    },
+    {
+      "answers" : [
+        "A sustained roll played on the bass drum beneath an orchestral crescendo",
+        "A marked passage in which a choir remains silent for a prescribed number of bars",
+        "A vocal delivery between speaking and singing",
+        "A melodic line performed in the reverse of its written note order"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The performer follows notated contours but leaves pitches in a speech-like manner.",
+      "id" : "music-hard-37",
+      "points" : 250,
+      "prompt" : "What is Sprechstimme?"
+    }
+  ]
+}

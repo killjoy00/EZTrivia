@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-22",
+  "day" : 417,
+  "fingerprint" : "12659198474612893734",
+  "number" : 418,
+  "questions" : [
+    {
+      "answers" : [
+        "Poland",
+        "Japan",
+        "Nigeria",
+        "Italy"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Japan introduced the world's first high-speed bullet-train line in 1964.",
+      "flag" : "flag-jp",
+      "id" : "flags-easy-jp",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "An abridgment",
+        "A sequel",
+        "An appendix",
+        "A preface"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A sequel continues characters or events from an earlier work.",
+      "id" : "literature-easy-36",
+      "points" : 100,
+      "prompt" : "What is a book that continues an earlier story called?"
+    },
+    {
+      "answers" : [
+        "The pitch",
+        "The court",
+        "The diamond",
+        "The rink"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Pitch is the standard term in most of the soccer-playing world.",
+      "id" : "soccer-easy-18",
+      "points" : 100,
+      "prompt" : "What is the field of play usually called?"
+    },
+    {
+      "answers" : [
+        "CNBC",
+        "CNN",
+        "C-SPAN",
+        "MSNBC"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "CNN began broadcasting in June 1980 with a schedule devoted to news around the clock.",
+      "id" : "tv-medium-34",
+      "points" : 150,
+      "prompt" : "Which cable news channel launched in 1980 with a 24-hour news format?"
+    },
+    {
+      "answers" : [
+        "Xenoblade Chronicles 2",
+        "Super Mario Odyssey",
+        "Splatoon 2",
+        "Breath of the Wild"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Breath of the Wild starts Link on the Great Plateau before opening all of Hyrule.",
+      "id" : "videoGames-medium-47",
+      "points" : 150,
+      "prompt" : "Which 2017 Nintendo game opens on the Great Plateau?"
+    },
+    {
+      "answers" : [
+        "Cinderella Man",
+        "Rocky",
+        "Raging Bull",
+        "The Fighter"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Martin Scorsese directed and Robert De Niro won an Academy Award for the role.",
+      "id" : "movies-medium-30",
+      "points" : 150,
+      "prompt" : "Which film's protagonist is a boxer named Jake LaMotta?"
+    },
+    {
+      "answers" : [
+        "The AFL",
+        "The CFL",
+        "The USFL",
+        "The XFL"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The American Football League's ten clubs joined, creating the AFC and NFC structure.",
+      "id" : "football-medium-30",
+      "points" : 150,
+      "prompt" : "Which league merged with the NFL in 1970?"
+    },
+    {
+      "answers" : [
+        "Ibrahim Mahama",
+        "El Anatsui",
+        "William Kentridge",
+        "Yinka Shonibare"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "El Anatsui assembles discarded metal closures into vast, flexible works resembling textiles.",
+      "id" : "art-hard-13",
+      "points" : 250,
+      "prompt" : "Which artist is known for hanging sculptures made from bottle caps and copper wire?"
+    },
+    {
+      "answers" : [
+        "Peitho",
+        "Iris",
+        "Nyx",
+        "Aura"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Nyx is the primordial goddess of night, old enough that even Zeus was wary of her.",
+      "id" : "mythology-hard-7",
+      "points" : 250,
+      "prompt" : "Which Greek goddess personifies the night?"
+    },
+    {
+      "answers" : [
+        "Spain and France",
+        "Portugal and Spain",
+        "England and France",
+        "The Netherlands and Portugal"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1494 treaty drew a meridian dividing claims, which is why Brazil speaks Portuguese.",
+      "id" : "history-hard-1",
+      "points" : 250,
+      "prompt" : "The Treaty of Tordesillas divided newly explored lands between which two powers?"
+    }
+  ]
+}

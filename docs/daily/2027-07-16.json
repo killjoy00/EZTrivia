@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-16",
+  "day" : 561,
+  "fingerprint" : "9890877354547891049",
+  "number" : 562,
+  "questions" : [
+    {
+      "answers" : [
+        "Morocco",
+        "Iceland",
+        "Czechia",
+        "Poland"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Geothermal energy heats most homes in Iceland.",
+      "flag" : "flag-is",
+      "id" : "flags-easy-is",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Its transmission window",
+        "Its call sign",
+        "Its bandwidth",
+        "Its time slot"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A time slot is the regular position a program occupies in the schedule.",
+      "id" : "tv-easy-50",
+      "points" : 100,
+      "prompt" : "What is a program's regular broadcast time called?"
+    },
+    {
+      "answers" : [
+        "Mount Kilimanjaro",
+        "Mount Kenya",
+        "Mount Elgon",
+        "The Rwenzori Mountains"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mount Kilimanjaro rises about 5,895 meters in Tanzania, the highest free-standing mountain in Africa.",
+      "id" : "geography-easy-47",
+      "points" : 100,
+      "prompt" : "Which mountain is the highest in Africa?"
+    },
+    {
+      "answers" : [
+        "The beaver",
+        "The porcupine",
+        "The capybara",
+        "The muskrat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Capybaras are native to South America and are semi-aquatic.",
+      "id" : "animals-medium-29",
+      "points" : 150,
+      "prompt" : "What is the largest rodent in the world?"
+    },
+    {
+      "answers" : [
+        "Ragtime",
+        "Gospel",
+        "Jazz",
+        "Bluegrass"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "BioWare",
+        "Obsidian",
+        "CD Projekt Red",
+        "Larian Studios"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "BioWare made Mass Effect and Dragon Age, building branching dialogue into its role-playing design.",
+      "id" : "videoGames-medium-49",
+      "points" : 150,
+      "prompt" : "Which studio developed the Mass Effect series?"
+    },
+    {
+      "answers" : [
+        "The mitochondrion",
+        "The vacuole",
+        "The nucleus",
+        "The ribosome"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mitochondria generate most of the cell's chemical energy in the form of ATP.",
+      "id" : "science-medium-3",
+      "points" : 150,
+      "prompt" : "What is the powerhouse of the cell?"
+    },
+    {
+      "answers" : [
+        "82",
+        "72",
+        "62",
+        "52"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Washington scored 72 against the New York Giants in 1966.",
+      "id" : "football-hard-17",
+      "points" : 250,
+      "prompt" : "How many points did the highest-scoring team in a single NFL game record?"
+    },
+    {
+      "answers" : [
+        "Sun Yat-sen",
+        "Zeng Guofan",
+        "Yuan Shikai",
+        "Hong Xiuquan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Hong claimed a divine mission and founded the Taiping Heavenly Kingdom in 1851.",
+      "id" : "history-hard-34",
+      "points" : 250,
+      "prompt" : "Who led the Taiping Rebellion against China's Qing dynasty?"
+    },
+    {
+      "answers" : [
+        "Cooking in batches",
+        "Continued cooking from residual heat after removal",
+        "Reheating leftovers",
+        "Maintaining completed dishes at a stable temperature before service"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Large roasts can rise several degrees after leaving the oven.",
+      "id" : "food-hard-16",
+      "points" : 250,
+      "prompt" : "What does 'carryover cooking' describe?"
+    }
+  ]
+}

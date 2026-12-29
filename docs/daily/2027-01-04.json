@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-04",
+  "day" : 368,
+  "fingerprint" : "13473374252521255976",
+  "number" : 369,
+  "questions" : [
+    {
+      "answers" : [
+        "Calligraphy",
+        "Illustration",
+        "Typography",
+        "Printmaking"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Calligraphy treats letterforms as art, using controlled brush or pen strokes to shape each character.",
+      "id" : "art-easy-47",
+      "points" : 100,
+      "prompt" : "What is the art of beautiful handwriting called?"
+    },
+    {
+      "answers" : [
+        "It caught fire",
+        "It turned to gold",
+        "It turned to stone",
+        "It vanished"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "King Midas turned everything he touched to gold, including his own food.",
+      "id" : "mythology-easy-22",
+      "points" : 100,
+      "prompt" : "What happened to everything King Midas touched?"
+    },
+    {
+      "answers" : [
+        "A pride",
+        "A pack",
+        "A herd",
+        "A flock"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Wolves travel in packs and birds gather in flocks.",
+      "id" : "animals-easy-11",
+      "points" : 100,
+      "prompt" : "What is a group of lions called?"
+    },
+    {
+      "answers" : [
+        "The long snapper",
+        "The upback",
+        "The holder",
+        "The gunner"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The long snapper makes a much longer and more difficult snap than the center does.",
+      "id" : "football-medium-24",
+      "points" : 150,
+      "prompt" : "Which position is responsible for delivering the ball on punts and field goals?"
+    },
+    {
+      "answers" : [
+        "Four beats in three bars",
+        "A tempo of 34",
+        "Three bars per phrase",
+        "Three quarter-note beats per bar"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "3/4 is the waltz meter.",
+      "id" : "music-medium-6",
+      "points" : 150,
+      "prompt" : "What does a time signature of 3/4 indicate?"
+    },
+    {
+      "answers" : [
+        "Murasaki Shikibu",
+        "Izumi Shikibu",
+        "Sei Shōnagon",
+        "Ono no Komachi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Murasaki Shikibu composed The Tale of Genji at Japan's Heian court.",
+      "id" : "literature-medium-21",
+      "points" : 150,
+      "prompt" : "Who is traditionally credited with writing The Tale of Genji?"
+    },
+    {
+      "answers" : [
+        "Scotland",
+        "Spain",
+        "France",
+        "The Netherlands"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It ran, with interruptions, from 1337 to 1453.",
+      "id" : "history-medium-20",
+      "points" : 150,
+      "prompt" : "The Hundred Years' War was fought between England and which country?"
+    },
+    {
+      "answers" : [
+        "Three defenders in a zone",
+        "Two referees",
+        "Two offensive players, usually bigs",
+        "Both guards in the corners"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The ball handler starts above the arc with potential screens available on either side.",
+      "id" : "basketball-hard-38",
+      "points" : 250,
+      "prompt" : "What does a 'horns' alignment place near the two elbows?"
+    },
+    {
+      "answers" : [
+        "Burundi",
+        "British Indian Ocean Territory",
+        "São Tomé and Príncipe",
+        "Hong Kong"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Diego Garcia is the largest island in the Chagos Archipelago.",
+      "flag" : "flag-io",
+      "id" : "flags-hard-io",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Only the opening-title design",
+        "The maintenance of studio cameras",
+        "The series' overall creative and production work",
+        "The network's advertising sales and affiliate scheduling"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A showrunner is commonly a senior writer-producer with both creative and managerial authority.",
+      "id" : "tv-hard-8",
+      "points" : 250,
+      "prompt" : "In U.S. scripted television, what does a showrunner usually oversee?"
+    }
+  ]
+}

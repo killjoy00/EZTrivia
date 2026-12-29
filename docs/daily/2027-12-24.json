@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-24",
+  "day" : 722,
+  "fingerprint" : "17377699115661961881",
+  "number" : 723,
+  "questions" : [
+    {
+      "answers" : [
+        "Turnip",
+        "Cabbage",
+        "Kale",
+        "Cauliflower"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Shredded cabbage is salted and left to ferment in its own brine.",
+      "id" : "food-easy-15",
+      "points" : 100,
+      "prompt" : "Which vegetable is used to make sauerkraut?"
+    },
+    {
+      "answers" : [
+        "The rock",
+        "The pigskin",
+        "The apple",
+        "The oval"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The nickname survives from an era of animal-bladder balls, though modern footballs are cowhide.",
+      "id" : "football-easy-17",
+      "points" : 100,
+      "prompt" : "What is the long-standing nickname for the football itself?"
+    },
+    {
+      "answers" : [
+        "South Korea",
+        "Japan",
+        "Indonesia",
+        "China"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The symmetrical volcano rises west of Tokyo and is Japan's highest mountain.",
+      "id" : "geography-easy-40",
+      "points" : 100,
+      "prompt" : "Mount Fuji is located in which country?"
+    },
+    {
+      "answers" : [
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin A",
+        "Vitamin C"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Scurvy follows a lack of vitamin C, which the body needs to build collagen.",
+      "id" : "science-medium-47",
+      "points" : 150,
+      "prompt" : "Which vitamin deficiency causes scurvy?"
+    },
+    {
+      "answers" : [
+        "Early morning programming",
+        "Overnight repeat broadcasts",
+        "Weekend afternoon slots",
+        "Peak evening viewing hours"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Prime time is the peak evening viewing block when audiences are largest.",
+      "id" : "tv-medium-49",
+      "points" : 150,
+      "prompt" : "What does prime time refer to?"
+    },
+    {
+      "answers" : [
+        "Religious toleration",
+        "Western settlement",
+        "Women's rights",
+        "The abolition of tariffs"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Its Declaration of Sentiments called for greater civil, social, and political equality.",
+      "id" : "history-medium-40",
+      "points" : 150,
+      "prompt" : "The 1848 Seneca Falls Convention focused on which cause?"
+    },
+    {
+      "answers" : [
+        "Hera",
+        "Maia",
+        "Rhea",
+        "Leto"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hera was the wife of Zeus and the goddess of marriage in Greek myth.",
+      "id" : "mythology-medium-6",
+      "points" : 150,
+      "prompt" : "Who is the wife of Zeus in Greek mythology?"
+    },
+    {
+      "answers" : [
+        "French Polynesia",
+        "Niue",
+        "Guyana",
+        "Micronesia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "French Polynesia includes 118 islands spread across a vast area of the South Pacific.",
+      "flag" : "flag-pf",
+      "id" : "flags-hard-pf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A vertical sonority constructed from exactly six different notes sounding at the same time",
+        "A melodic line repeated one octave above its original pitch without any rhythmic alteration",
+        "A rhythmic regrouping that sets two groups of three against three groups of two",
+        "A closing progression that pauses on dominant harmony rather than returning to the tonic"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hemiola temporarily changes the perceived pulse without necessarily changing the written meter.",
+      "id" : "music-hard-31",
+      "points" : 250,
+      "prompt" : "What is a hemiola?"
+    },
+    {
+      "answers" : [
+        "Images made without outlines",
+        "Pictures of the floating world",
+        "Paintings of the imperial court",
+        "Records of ancient battles"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ukiyo-e prints depicted the 'floating world' of entertainment, beauty, travel, and urban life.",
+      "id" : "art-hard-19",
+      "points" : 250,
+      "prompt" : "What does the Japanese term ukiyo-e mean?"
+    }
+  ]
+}

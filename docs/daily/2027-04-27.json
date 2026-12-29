@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-27",
+  "day" : 481,
+  "fingerprint" : "11272350189841932628",
+  "number" : 482,
+  "questions" : [
+    {
+      "answers" : [
+        "Leonardo da Vinci",
+        "Titian",
+        "Michelangelo",
+        "Raphael"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo began the portrait during the Italian Renaissance and continued refining it for years.",
+      "id" : "history-easy-38",
+      "points" : 100,
+      "prompt" : "Who painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "South Korea",
+        "China",
+        "Indonesia",
+        "Japan"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The symmetrical volcano rises west of Tokyo and is Japan's highest mountain.",
+      "id" : "geography-easy-40",
+      "points" : 100,
+      "prompt" : "Mount Fuji is located in which country?"
+    },
+    {
+      "answers" : [
+        "Nigeria",
+        "India",
+        "Brazil",
+        "Egypt"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nigeria's Nollywood is one of the world's most prolific film industries.",
+      "flag" : "flag-ng",
+      "id" : "flags-easy-ng",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "France",
+        "Italy",
+        "Germany",
+        "Brazil"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "France beat Brazil 3-0 in the final in Saint-Denis.",
+      "id" : "soccer-medium-27",
+      "points" : 150,
+      "prompt" : "Which country hosted and won the 1998 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Imagery",
+        "Meter",
+        "Rhyme",
+        "Diction"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Meter creates recurring rhythmic patterns from stressed and unstressed syllables.",
+      "id" : "literature-medium-36",
+      "points" : 150,
+      "prompt" : "What organizes recurring patterns of stressed and unstressed syllables in verse?"
+    },
+    {
+      "answers" : [
+        "Poison is produced only by plants",
+        "Venom is harmless when injected",
+        "Venom is swallowed, while poison must enter through a bite or sting",
+        "Venom is delivered into tissue by a bite or sting"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Egon Schiele",
+        "Franz Marc",
+        "Oskar Kokoschka",
+        "Gustav Klimt"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Gustav Klimt's The Kiss belongs to the artist's celebrated Golden Phase.",
+      "id" : "art-medium-19",
+      "points" : 150,
+      "prompt" : "Who painted The Kiss with a gold-patterned surface?"
+    },
+    {
+      "answers" : [
+        "Gefjon",
+        "Skadi",
+        "Hel",
+        "Ran"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hel, a daughter of Loki, rules the realm of the dead that carries her name.",
+      "id" : "mythology-hard-6",
+      "points" : 250,
+      "prompt" : "Who rules the Norse realm of the dishonored dead?"
+    },
+    {
+      "answers" : [
+        "The process by which one parent cell separates into daughter cells",
+        "Maintaining stable internal conditions",
+        "A permanent alteration in the nucleotide sequence of genetic material",
+        "Chemical reactions that release energy in a form the cell can use"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Body temperature and blood glucose regulation are classic examples.",
+      "id" : "science-hard-26",
+      "points" : 250,
+      "prompt" : "What is homeostasis?"
+    },
+    {
+      "answers" : [
+        "The mediant",
+        "The tonic directly",
+        "The subdominant",
+        "The dominant"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Italian, French, and German are the three standard varieties.",
+      "id" : "music-hard-17",
+      "points" : 250,
+      "prompt" : "What is an 'augmented sixth chord' typically used to approach?"
+    }
+  ]
+}

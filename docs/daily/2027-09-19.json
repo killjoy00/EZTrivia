@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-19",
+  "day" : 626,
+  "fingerprint" : "17396987311512685742",
+  "number" : 627,
+  "questions" : [
+    {
+      "answers" : [
+        "The pitch",
+        "The rink",
+        "The diamond",
+        "The court"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Pitch is the standard term in most of the soccer-playing world.",
+      "id" : "soccer-easy-18",
+      "points" : 100,
+      "prompt" : "What is the field of play usually called?"
+    },
+    {
+      "answers" : [
+        "Maple syrup",
+        "Corn syrup",
+        "Honey",
+        "Molasses"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Bees concentrate flower nectar into honey and store it in wax combs inside the hive.",
+      "id" : "food-easy-49",
+      "points" : 100,
+      "prompt" : "Which sweetener is produced by bees?"
+    },
+    {
+      "answers" : [
+        "The Russian Empire",
+        "The Austrian Empire",
+        "The Persian Empire",
+        "The Ottoman Empire"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Tsars ruled the Russian Empire until the revolution of 1917 removed Nicholas the Second.",
+      "id" : "history-easy-43",
+      "points" : 100,
+      "prompt" : "Which empire did the tsars rule?"
+    },
+    {
+      "answers" : [
+        "Venezuela",
+        "Albania",
+        "Croatia",
+        "Malta"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The modern necktie traces its name and style to seventeenth-century Croatian soldiers.",
+      "flag" : "flag-hr",
+      "id" : "flags-medium-hr",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The kappa",
+        "The tanuki",
+        "The oni warrior",
+        "The kitsune"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A kitsune is a fox spirit said to gain tails and wisdom as it ages.",
+      "id" : "mythology-medium-42",
+      "points" : 150,
+      "prompt" : "Which Japanese creature is a shape-shifting fox spirit?"
+    },
+    {
+      "answers" : [
+        "24 inches",
+        "18 inches",
+        "20 inches",
+        "16 inches"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Eighteen inches, which is a little under twice the diameter of the ball.",
+      "id" : "basketball-medium-30",
+      "points" : 150,
+      "prompt" : "What is the diameter of a regulation basketball hoop?"
+    },
+    {
+      "answers" : [
+        "Moderato",
+        "Largo",
+        "Andante",
+        "Presto"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Largo sits at the slow end of the tempo range, broader and heavier than andante.",
+      "id" : "music-medium-41",
+      "points" : 150,
+      "prompt" : "Which Italian term marks a broad, slow tempo?"
+    },
+    {
+      "answers" : [
+        "A semi-arid belt south of the Sahara",
+        "A low-lying fertile plain bordering the Atlantic coast of Africa",
+        "A connected chain of high mountains crossing northern Africa",
+        "A network of rivers and drainage basins in central Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It forms a transition zone between the desert and the savanna.",
+      "id" : "geography-hard-17",
+      "points" : 250,
+      "prompt" : "What is the Sahel?"
+    },
+    {
+      "answers" : [
+        "Breaking down damaged macromolecules inside cellular compartments",
+        "Converting energy from nutrients into ATP that a cell can use",
+        "Storing genetic material",
+        "Assembling proteins from amino acids"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "They read messenger RNA and link amino acids in the specified order.",
+      "id" : "science-hard-13",
+      "points" : 250,
+      "prompt" : "What is the function of ribosomes?"
+    },
+    {
+      "answers" : [
+        "1623",
+        "1603",
+        "1642",
+        "1616"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "John Heminges and Henry Condell published the First Folio in 1623, seven years after Shakespeare's death.",
+      "id" : "literature-hard-35",
+      "points" : 250,
+      "prompt" : "In what year was Shakespeare's First Folio published?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-03",
+  "day" : 426,
+  "fingerprint" : "23976471896216146",
+  "number" : 427,
+  "questions" : [
+    {
+      "answers" : [
+        "The key",
+        "The arc",
+        "The wing",
+        "The corner"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "It is also called the lane or the paint, and offensive players cannot linger there.",
+      "id" : "basketball-easy-21",
+      "points" : 100,
+      "prompt" : "What is the painted area near the basket commonly called?"
+    },
+    {
+      "answers" : [
+        "Malt",
+        "Wheat germ",
+        "Semolina",
+        "Bran"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Moistened durum-wheat semolina is rolled into tiny granules and steamed.",
+      "id" : "food-easy-40",
+      "points" : 100,
+      "prompt" : "Traditional couscous is made from granules of which wheat product?"
+    },
+    {
+      "answers" : [
+        "Metropolis",
+        "Central City",
+        "New York City",
+        "Gotham City"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Peter Parker's New York setting has always distinguished him from Gotham and Metropolis.",
+      "id" : "movies-easy-27",
+      "points" : 100,
+      "prompt" : "Which city does Spider-Man protect?"
+    },
+    {
+      "answers" : [
+        "Libya",
+        "Uzbekistan",
+        "Liechtenstein",
+        "Madagascar"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Most of Madagascar's native plants and animals are found nowhere else on Earth.",
+      "flag" : "flag-mg",
+      "id" : "flags-medium-mg",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Gothic",
+        "Baroque",
+        "Neoclassical",
+        "Byzantine"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Chartres Cathedral is renowned for Gothic structure, sculpture, and stained glass.",
+      "id" : "art-medium-33",
+      "points" : 150,
+      "prompt" : "Which architectural style best describes Chartres Cathedral?"
+    },
+    {
+      "answers" : [
+        "A canceled pilot script",
+        "An unused film screenplay",
+        "A rival network's competing format",
+        "Characters from another show"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A spin-off takes characters from another show and gives them their own series.",
+      "id" : "tv-medium-48",
+      "points" : 150,
+      "prompt" : "What is a spin-off series built from?"
+    },
+    {
+      "answers" : [
+        "The Epic of Gilgamesh",
+        "The Iliad",
+        "The Enuma Elish",
+        "The Descent of Inanna"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Gilgamesh mourns Enkidu and travels far seeking eternal life, then returns having accepted his mortality.",
+      "id" : "mythology-medium-46",
+      "points" : 150,
+      "prompt" : "Which Mesopotamian epic follows a king's search for immortality?"
+    },
+    {
+      "answers" : [
+        "Osamu Dazai",
+        "Ryūnosuke Akutagawa",
+        "Kōbō Abe",
+        "Natsume Sōseki"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Natsume Sōseki's Kokoro explores isolation and generational change near the end of the Meiji era.",
+      "id" : "literature-hard-11",
+      "points" : 250,
+      "prompt" : "Which Japanese author wrote Kokoro?"
+    },
+    {
+      "answers" : [
+        "The zone between the penalty mark and goal line",
+        "The area behind each goal",
+        "The vertical channel between the center and a wing",
+        "One half of the center circle"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Occupying a half-space can provide central passing angles without the congestion of the middle.",
+      "id" : "soccer-hard-31",
+      "points" : 250,
+      "prompt" : "What is a half-space in soccer tactics?"
+    },
+    {
+      "answers" : [
+        "Peter Molyneux",
+        "Will Wright",
+        "Sid Meier",
+        "Chris Sawyer"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Will Wright created SimCity and later The Sims at Maxis.",
+      "id" : "videoGames-hard-14",
+      "points" : 250,
+      "prompt" : "Who created the Sims and SimCity?"
+    }
+  ]
+}

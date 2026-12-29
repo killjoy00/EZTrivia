@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-27",
+  "day" : 634,
+  "fingerprint" : "14562166954619872152",
+  "number" : 635,
+  "questions" : [
+    {
+      "answers" : [
+        "Block",
+        "Rebound",
+        "Steal",
+        "Assist"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Rebounds are tracked as offensive or defensive depending on which team grabs them.",
+      "id" : "basketball-easy-8",
+      "points" : 100,
+      "prompt" : "What is it called when a player grabs the ball after a missed shot?"
+    },
+    {
+      "answers" : [
+        "Arctic",
+        "Atlantic",
+        "Pacific",
+        "Indian"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Pacific lies to the west.",
+      "id" : "geography-easy-26",
+      "points" : 100,
+      "prompt" : "Which ocean lies east of the United States?"
+    },
+    {
+      "answers" : [
+        "Ubisoft",
+        "Rockstar",
+        "Valve",
+        "Mojang"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mojang, founded in Sweden by Markus Persson, built Minecraft before Microsoft bought the studio.",
+      "id" : "videoGames-easy-42",
+      "points" : 100,
+      "prompt" : "Which studio created Minecraft?"
+    },
+    {
+      "answers" : [
+        "0",
+        "7",
+        "14",
+        "10"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Below 7 is acidic and above 7 is basic.",
+      "id" : "science-medium-5",
+      "points" : 150,
+      "prompt" : "What is the pH of a neutral solution at room temperature?"
+    },
+    {
+      "answers" : [
+        "Basmati",
+        "Jasmine",
+        "Arborio",
+        "Bomba"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Arborio grains hold enough starch to make risotto creamy while keeping a firm center.",
+      "id" : "food-medium-50",
+      "points" : 150,
+      "prompt" : "Which rice variety is most often used for risotto?"
+    },
+    {
+      "answers" : [
+        "The sword in the stone",
+        "Naegling",
+        "Hrunting",
+        "Joyeuse"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur proved his kingship by drawing the sword in the stone, which no one else could move.",
+      "id" : "mythology-medium-37",
+      "points" : 150,
+      "prompt" : "Which sword did Arthur draw from a stone?"
+    },
+    {
+      "answers" : [
+        "Moldova",
+        "Serbia",
+        "Tajikistan",
+        "Armenia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Armenia traditionally dates its adoption of Christianity as a state religion to 301.",
+      "flag" : "flag-am",
+      "id" : "flags-medium-am",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A nineteenth-century Russian rural rebellion against serfdom and taxes",
+        "A nineteenth-century Ottoman modernization program",
+        "A Japanese isolation policy",
+        "A Mughal administrative system for assessing and collecting land revenue"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The reforms reorganized administration, law, taxation, education, and military service.",
+      "id" : "history-hard-37",
+      "points" : 250,
+      "prompt" : "What were the Tanzimat reforms?"
+    },
+    {
+      "answers" : [
+        "An animal that ferments food in a multi-chambered stomach",
+        "A mammal that reproduces by laying eggs instead of bearing live young",
+        "A herbivore adapted to dig extensive tunnels below the ground",
+        "An animal that feeds mainly at night on grasses and other plants"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Cattle, sheep, goats, and deer are ruminants.",
+      "id" : "animals-hard-24",
+      "points" : 250,
+      "prompt" : "What is a 'ruminant'?"
+    },
+    {
+      "answers" : [
+        "Movies released before the Academy held its first annual awards ceremony",
+        "Films made before sound was invented",
+        "American films made before strict Production Code enforcement in 1934",
+        "Independent films made outside California"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Films of the early sound era could address sex, crime, and social issues more openly than later Code-era productions.",
+      "id" : "movies-hard-40",
+      "points" : 250,
+      "prompt" : "What does 'pre-Code Hollywood' refer to?"
+    }
+  ]
+}

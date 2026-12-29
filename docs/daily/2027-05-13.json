@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-13",
+  "day" : 497,
+  "fingerprint" : "5313431842306529491",
+  "number" : 498,
+  "questions" : [
+    {
+      "answers" : [
+        "Feathered wings",
+        "Glowing eyes",
+        "A lion's tail",
+        "One horn"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A unicorn is a horse-like creature with one horn rising from its forehead.",
+      "id" : "mythology-easy-19",
+      "points" : 100,
+      "prompt" : "What single feature defines a unicorn?"
+    },
+    {
+      "answers" : [
+        "The Great North Road",
+        "The King's Highway",
+        "The Yellow Brick Road",
+        "The Emerald Path"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Dorothy follows the Yellow Brick Road toward the Emerald City and the Wizard of Oz.",
+      "id" : "literature-easy-19",
+      "points" : 100,
+      "prompt" : "Which road does Dorothy follow in The Wonderful Wizard of Oz?"
+    },
+    {
+      "answers" : [
+        "Pears",
+        "Peaches",
+        "Cherries",
+        "Apples"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Sliced apples tossed with sugar and cinnamon fill the crust before the pie goes into the oven.",
+      "id" : "food-easy-43",
+      "points" : 100,
+      "prompt" : "Which fruit fills a traditional apple pie?"
+    },
+    {
+      "answers" : [
+        "EuroLeague",
+        "NBA",
+        "FIBA",
+        "NCAA"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The NCAA Division I tournament is played each March in the United States.",
+      "id" : "basketball-medium-10",
+      "points" : 150,
+      "prompt" : "Which league does the March Madness tournament belong to?"
+    },
+    {
+      "answers" : [
+        "Luxor",
+        "Giza",
+        "Cairo",
+        "Alexandria"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Cairo is the largest city in the Arab world.",
+      "id" : "geography-medium-16",
+      "points" : 150,
+      "prompt" : "What is the capital of Egypt?"
+    },
+    {
+      "answers" : [
+        "Antonio Canova",
+        "Gian Lorenzo Bernini",
+        "Lorenzo Ghiberti",
+        "Benvenuto Cellini"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bernini integrated sculpture, architecture, and hidden light in the Cornaro Chapel.",
+      "id" : "art-medium-18",
+      "points" : 150,
+      "prompt" : "Who sculpted The Ecstasy of Saint Teresa?"
+    },
+    {
+      "answers" : [
+        "Rod Serling",
+        "Norman Lear",
+        "Alfred Hitchcock",
+        "Gene Roddenberry"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Serling wrote many episodes and delivered the show's famous on-screen introductions.",
+      "id" : "tv-medium-33",
+      "points" : 150,
+      "prompt" : "Who created and hosted the original The Twilight Zone?"
+    },
+    {
+      "answers" : [
+        "David Livingstone",
+        "Henry Morton Stanley",
+        "Richard Francis Burton",
+        "John Hanning Speke"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "David Livingstone's journeys and abolitionist reports became widely known in Victorian Britain.",
+      "id" : "history-hard-23",
+      "points" : 250,
+      "prompt" : "Which missionary-explorer named Victoria Falls for the British monarch and searched for the Nile's source?"
+    },
+    {
+      "answers" : [
+        "Minimalist piano writing",
+        "A vocal composition organized according to a serially ordered pitch row",
+        "Composition built from recorded natural sounds",
+        "Concrete-hall acoustics"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Pierre Schaeffer pioneered it in Paris in the late 1940s.",
+      "id" : "music-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'musique concrète'?"
+    },
+    {
+      "answers" : [
+        "A run by a player other than the passer and initial receiver",
+        "A run made after a third substitution",
+        "A defender leaving open play to join the required wall at a free kick",
+        "A goalkeeper entering the opponent's half"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The initial pass draws attention before the receiver releases the ball into the runner's path.",
+      "id" : "soccer-hard-34",
+      "points" : 250,
+      "prompt" : "What is a third-man run?"
+    }
+  ]
+}

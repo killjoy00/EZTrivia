@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-09",
+  "day" : 432,
+  "fingerprint" : "12698693261527832591",
+  "number" : 433,
+  "questions" : [
+    {
+      "answers" : [
+        "A raised banner",
+        "A hand bell",
+        "A whistle",
+        "An electronic buzzer"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The referee blows a whistle to stop play and signal fouls or restarts.",
+      "id" : "soccer-easy-48",
+      "points" : 100,
+      "prompt" : "What does a referee use to signal a stoppage in play?"
+    },
+    {
+      "answers" : [
+        "Palette",
+        "Drawing board",
+        "Sketchbook",
+        "Easel"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A palette gives the painter a flat surface for blending pigments before they reach the canvas.",
+      "id" : "art-easy-44",
+      "points" : 100,
+      "prompt" : "Which tool do painters use to hold and mix their colors?"
+    },
+    {
+      "answers" : [
+        "Titian",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Michelangelo"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo began the portrait during the Italian Renaissance and continued refining it for years.",
+      "id" : "history-easy-38",
+      "points" : 100,
+      "prompt" : "Who painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "Abzu",
+        "Flower",
+        "Journey",
+        "Rime"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Journey sends a robed traveler toward a distant mountain without spoken dialogue.",
+      "id" : "videoGames-medium-25",
+      "points" : 150,
+      "prompt" : "Which wordless game sends players toward a distant mountain?"
+    },
+    {
+      "answers" : [
+        "Durban",
+        "Cape Town",
+        "Johannesburg",
+        "Pretoria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein.",
+      "id" : "geography-medium-25",
+      "points" : 150,
+      "prompt" : "What is the capital of South Africa where the executive branch sits?"
+    },
+    {
+      "answers" : [
+        "Moderato",
+        "Presto",
+        "Largo",
+        "Andante"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Largo sits at the slow end of the tempo range, broader and heavier than andante.",
+      "id" : "music-medium-41",
+      "points" : 150,
+      "prompt" : "Which Italian term marks a broad, slow tempo?"
+    },
+    {
+      "answers" : [
+        "A coming-of-age novel",
+        "A detective story",
+        "A verse drama",
+        "A historical romance"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A bildungsroman follows a protagonist's formative years and psychological or moral development.",
+      "id" : "literature-medium-30",
+      "points" : 150,
+      "prompt" : "What does the term bildungsroman describe?"
+    },
+    {
+      "answers" : [
+        "Shading",
+        "Stunting",
+        "Chipping",
+        "Pulling"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A pulling guard leaves his gap and leads the play around the edge.",
+      "id" : "football-hard-13",
+      "points" : 250,
+      "prompt" : "What is the term for an offensive lineman pulling across the formation to block?"
+    },
+    {
+      "answers" : [
+        "Eternal sleep",
+        "Ammit the devourer",
+        "A second trial",
+        "Rebirth as animals"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ammit the devourer consumed hearts that weighed heavier than the feather of Ma'at.",
+      "id" : "mythology-hard-23",
+      "points" : 250,
+      "prompt" : "What awaited hearts that failed the Egyptian weighing ceremony?"
+    },
+    {
+      "answers" : [
+        "The Lights of New York",
+        "Sunrise",
+        "Don Juan",
+        "The Jazz Singer"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The 1927 film's spoken sequences helped end the silent era.",
+      "id" : "movies-hard-8",
+      "points" : 250,
+      "prompt" : "Which film is credited as the first feature-length film with synchronized dialogue?"
+    }
+  ]
+}

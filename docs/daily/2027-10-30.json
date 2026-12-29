@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-30",
+  "day" : 667,
+  "fingerprint" : "3426420315716290596",
+  "number" : 668,
+  "questions" : [
+    {
+      "answers" : [
+        "March",
+        "Dashwood",
+        "Bennet",
+        "Earnshaw"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Meg, Jo, Beth, and Amy are the March sisters in Louisa May Alcott's novel.",
+      "id" : "literature-easy-12",
+      "points" : 100,
+      "prompt" : "What is the surname of the four sisters in Little Women?"
+    },
+    {
+      "answers" : [
+        "Five",
+        "Three",
+        "Six",
+        "Four"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Notes sit on the lines and in the spaces between them.",
+      "id" : "music-easy-9",
+      "points" : 100,
+      "prompt" : "How many lines are in a standard musical staff?"
+    },
+    {
+      "answers" : [
+        "Condensation",
+        "Precipitation",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Condensation is the reverse, when vapor cools back into liquid.",
+      "id" : "science-easy-18",
+      "points" : 100,
+      "prompt" : "What is the process by which water turns into vapor?"
+    },
+    {
+      "answers" : [
+        "Le Corbusier",
+        "Walter Gropius",
+        "Alvar Aalto",
+        "Marcel Breuer"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Villa Savoye demonstrates Le Corbusier's five points of modern architecture.",
+      "id" : "art-medium-25",
+      "points" : 150,
+      "prompt" : "Which architect designed Villa Savoye near Paris?"
+    },
+    {
+      "answers" : [
+        "The albatross",
+        "The frigatebird",
+        "The common swift",
+        "The peregrine falcon"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The common swift holds the record for level flight, distinct from the peregrine's diving speed.",
+      "id" : "animals-medium-50",
+      "points" : 150,
+      "prompt" : "Which bird is fastest in level flight?"
+    },
+    {
+      "answers" : [
+        "Namibia",
+        "South Africa",
+        "Mozambique",
+        "Madagascar"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It lies on the Cape Peninsula south of Cape Town, though Cape Agulhas is Africa's southernmost point.",
+      "id" : "geography-medium-40",
+      "points" : 150,
+      "prompt" : "The Cape of Good Hope is in which country?"
+    },
+    {
+      "answers" : [
+        "Absolute monarchy",
+        "Roman rule",
+        "Parliamentary limits on royal power",
+        "Independence from Britain"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The settlement placed William and Mary on the throne and led to the 1689 Bill of Rights.",
+      "id" : "history-medium-34",
+      "points" : 150,
+      "prompt" : "What did England's Glorious Revolution of 1688 establish more firmly?"
+    },
+    {
+      "answers" : [
+        "Negative pickup deals",
+        "Day-and-date releasing",
+        "Four-walling",
+        "Long-term option contracts"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Under the contract system, studios could repeatedly exercise options that kept performers under exclusive control.",
+      "id" : "movies-hard-20",
+      "points" : 250,
+      "prompt" : "Which studio-era practice tied actors to one company through long exclusive deals?"
+    },
+    {
+      "answers" : [
+        "Yu Suzuki",
+        "Hideki Sato",
+        "Yuji Naka",
+        "Toshihiro Nagoshi"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Yu Suzuki directed Virtua Fighter and Shenmue during Sega's arcade dominance.",
+      "id" : "videoGames-hard-28",
+      "points" : 250,
+      "prompt" : "Which Sega arcade designer made Virtua Fighter and Shenmue?"
+    },
+    {
+      "answers" : [
+        "Indra",
+        "Varuna",
+        "Ganesha",
+        "Kartikeya"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ganesha, the elephant-headed deity, is invoked as the remover of obstacles.",
+      "id" : "mythology-hard-25",
+      "points" : 250,
+      "prompt" : "Which Hindu deity is depicted with an elephant head?"
+    }
+  ]
+}

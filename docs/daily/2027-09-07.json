@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-07",
+  "day" : 614,
+  "fingerprint" : "16349316555121832333",
+  "number" : 615,
+  "questions" : [
+    {
+      "answers" : [
+        "Titanic",
+        "The Perfect Storm",
+        "Life of Pi",
+        "Master and Commander"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Jack Dawson shouts the line early in James Cameron's 1997 film.",
+      "id" : "movies-easy-11",
+      "points" : 100,
+      "prompt" : "In which film does a character say they are 'king of the world' on a ship's bow?"
+    },
+    {
+      "answers" : [
+        "The marked box where the goalkeeper may handle the ball and penalty offenses can lead to a penalty kick",
+        "The arc used for corner kicks",
+        "The space between the technical areas",
+        "The circle around the center mark"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The penalty area extends eighteen yards from the goal line in the standard field markings.",
+      "id" : "soccer-easy-39",
+      "points" : 100,
+      "prompt" : "What is the penalty area?"
+    },
+    {
+      "answers" : [
+        "The third",
+        "The fourth",
+        "The first",
+        "The second"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The game breaks at the midpoint, after two quarters.",
+      "id" : "football-easy-21",
+      "points" : 100,
+      "prompt" : "Halftime comes after which quarter?"
+    },
+    {
+      "answers" : [
+        "The Kiel Canal",
+        "The Suez Canal",
+        "The Corinth Canal",
+        "The Grand Canal"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Suez Canal opened in 1869, cutting the sea route from Europe to Asia dramatically.",
+      "id" : "geography-medium-47",
+      "points" : 150,
+      "prompt" : "Which canal links the Mediterranean to the Red Sea?"
+    },
+    {
+      "answers" : [
+        "Origin",
+        "Steam",
+        "GOG",
+        "Epic Games Store"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Valve launched Steam in 2003, and it became the largest PC game storefront.",
+      "id" : "videoGames-medium-40",
+      "points" : 150,
+      "prompt" : "Which digital store did Valve launch in 2003?"
+    },
+    {
+      "answers" : [
+        "The mantle",
+        "The outer core",
+        "The crust",
+        "The inner core"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The mantle makes up roughly 84 percent of Earth's volume.",
+      "id" : "science-medium-15",
+      "points" : 150,
+      "prompt" : "Which layer of Earth is the thickest?"
+    },
+    {
+      "answers" : [
+        "The crane",
+        "The cat",
+        "The hare",
+        "The ram"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Bastet was depicted as a cat, protecting the home and warding off evil.",
+      "id" : "mythology-medium-26",
+      "points" : 150,
+      "prompt" : "Which animal represents the Egyptian goddess Bastet?"
+    },
+    {
+      "answers" : [
+        "A julienne cut",
+        "A rough chop",
+        "A chiffonade",
+        "A very fine dice"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is typically about two millimeters on each side.",
+      "id" : "food-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'brunoise'?"
+    },
+    {
+      "answers" : [
+        "Barbarian invasions",
+        "Disputes over Christian doctrine",
+        "Roman tax policy",
+        "The division of the empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the Nicene Creed and addressed the Arian controversy.",
+      "id" : "history-hard-14",
+      "points" : 250,
+      "prompt" : "The Council of Nicaea in AD 325 was convened to address what?"
+    },
+    {
+      "answers" : [
+        "The wireless remote control",
+        "The videotape recorder",
+        "The image orthicon camera tube",
+        "The cathode-ray picture tube"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Immy was a nickname for the image orthicon camera; it was changed to Emmy for the statuette.",
+      "id" : "tv-hard-1",
+      "points" : 250,
+      "prompt" : "The name Emmy developed from a nickname for which early television device?"
+    }
+  ]
+}

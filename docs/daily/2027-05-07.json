@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-07",
+  "day" : 491,
+  "fingerprint" : "15196311479903339334",
+  "number" : 492,
+  "questions" : [
+    {
+      "answers" : [
+        "The Simpsons",
+        "The Griffins",
+        "The Flintstones",
+        "The Belchers"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Simpsons live in Springfield and became the longest-running American sitcom.",
+      "id" : "tv-easy-48",
+      "points" : 100,
+      "prompt" : "What is the yellow-skinned animated family from Springfield called?"
+    },
+    {
+      "answers" : [
+        "Florida",
+        "Rhode Island",
+        "Hawaii",
+        "Alaska"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Hawaii is the only US state made up entirely of islands, formed by volcanic hotspot activity.",
+      "id" : "geography-easy-50",
+      "points" : 100,
+      "prompt" : "Which US state is made up entirely of islands?"
+    },
+    {
+      "answers" : [
+        "Chicago",
+        "New York",
+        "Philadelphia",
+        "Boston"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The statue stands on Liberty Island in New York Harbor, greeting ships entering the city.",
+      "id" : "art-easy-50",
+      "points" : 100,
+      "prompt" : "Which city is home to the Statue of Liberty?"
+    },
+    {
+      "answers" : [
+        "Bamboo",
+        "Acacia leaves",
+        "Eucalyptus",
+        "Berries"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Giant pandas eat bamboo almost exclusively, spending much of the day chewing to get enough calories.",
+      "id" : "animals-medium-44",
+      "points" : 150,
+      "prompt" : "What makes up almost the entire diet of a giant panda?"
+    },
+    {
+      "answers" : [
+        "An orange marker at each end-zone corner",
+        "A sideline camera mount",
+        "A padded base wrapped around each goalpost",
+        "A yard-line indicator"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pylon is the orange marker standing at each corner of the end zone.",
+      "id" : "football-medium-46",
+      "points" : 150,
+      "prompt" : "What is a pylon on a football field?"
+    },
+    {
+      "answers" : [
+        "The Netherlands",
+        "Scotland",
+        "France",
+        "Spain"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It ran, with interruptions, from 1337 to 1453.",
+      "id" : "history-medium-20",
+      "points" : 150,
+      "prompt" : "The Hundred Years' War was fought between England and which country?"
+    },
+    {
+      "answers" : [
+        "Real Madrid and Barcelona",
+        "Milan and Inter",
+        "Celtic and Rangers",
+        "Boca Juniors and River Plate"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "El Clasico is the meeting of Real Madrid and Barcelona, Spanish soccer's biggest fixture.",
+      "id" : "soccer-medium-47",
+      "points" : 150,
+      "prompt" : "Which clubs contest El Clasico?"
+    },
+    {
+      "answers" : [
+        "Dividing each octave into equal steps on a logarithmic frequency scale",
+        "Tuning every instrument to a reference pitch fixed at exactly A440",
+        "Changing the tuning of each pitch unpredictably at every performance",
+        "Tuning based on simple whole-number frequency ratios"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Fixed just-intonation tuning produces pure intervals in selected keys but problematic intervals after distant modulation; adaptive performers can retune.",
+      "id" : "music-hard-19",
+      "points" : 250,
+      "prompt" : "What is just intonation?"
+    },
+    {
+      "answers" : [
+        "Markus Persson",
+        "Daniel Rosenfeld",
+        "Jens Bergensten",
+        "Carl Manneh"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Markus Persson created Minecraft before Mojang was sold to Microsoft.",
+      "id" : "videoGames-hard-21",
+      "points" : 250,
+      "prompt" : "Who originally created Minecraft?"
+    },
+    {
+      "answers" : [
+        "Liberia",
+        "South Sudan",
+        "Saint Kitts and Nevis",
+        "Bermuda"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Bermuda shorts paired with knee socks are accepted business attire on the islands.",
+      "flag" : "flag-bm",
+      "id" : "flags-hard-bm",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

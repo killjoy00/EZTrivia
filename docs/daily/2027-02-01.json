@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-01",
+  "day" : 396,
+  "fingerprint" : "9207311065303735223",
+  "number" : 397,
+  "questions" : [
+    {
+      "answers" : [
+        "The Boston Celtics",
+        "The Brooklyn Nets",
+        "The New York Knicks",
+        "The Philadelphia 76ers"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The New York Knicks have played at Madison Square Garden since the arena opened.",
+      "id" : "basketball-easy-41",
+      "points" : 100,
+      "prompt" : "Which NBA team plays its home games at Madison Square Garden?"
+    },
+    {
+      "answers" : [
+        "England",
+        "Belgium",
+        "France",
+        "Croatia"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "France beat Croatia in the 2018 final to win their second men's World Cup.",
+      "id" : "soccer-easy-46",
+      "points" : 100,
+      "prompt" : "Which country won the 2018 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Sydney",
+        "Canberra",
+        "Perth",
+        "Melbourne"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Canberra was purpose-built as a compromise between Sydney and Melbourne.",
+      "id" : "geography-easy-17",
+      "points" : 100,
+      "prompt" : "What is the capital of Australia?"
+    },
+    {
+      "answers" : [
+        "The production of an electric charge",
+        "The complete absorption of a wave",
+        "The splitting of an atomic nucleus",
+        "A change in a wave's direction as its speed changes between media"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Light bends at an interface because it travels at different speeds in the two materials.",
+      "id" : "science-medium-38",
+      "points" : 150,
+      "prompt" : "What is refraction?"
+    },
+    {
+      "answers" : [
+        "A rhythmic pattern",
+        "Several notes sounded together",
+        "A single sustained pitch",
+        "A change of musical key signature"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A chord is several notes sounded together, usually three or more.",
+      "id" : "music-medium-46",
+      "points" : 150,
+      "prompt" : "What is a chord?"
+    },
+    {
+      "answers" : [
+        "Trinidad and Tobago",
+        "Albania",
+        "Haiti",
+        "Serbia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The word vampire entered several Western European languages through Serbian folklore.",
+      "flag" : "flag-rs",
+      "id" : "flags-medium-rs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Ultraviolet light",
+        "Pressurized cold air",
+        "Controlled high heat",
+        "Continuous flowing water"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A kiln fires clay and glazes at controlled temperatures to create durable ceramic material.",
+      "id" : "art-medium-40",
+      "points" : 150,
+      "prompt" : "What does a kiln provide for ceramics?"
+    },
+    {
+      "answers" : [
+        "Animated sequences created entirely without recorded dialogue or footage of real people and events",
+        "Physical comedy staged on artificial sets with silent performers and carefully planned camera positions",
+        "Direct engagement with real people and events using lightweight documentary methods",
+        "Carefully constructed studio spectacle relying on controlled lighting, sets, and rehearsed performers"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The approach emerged alongside portable synchronized-sound equipment and often acknowledges the camera's presence.",
+      "id" : "movies-hard-39",
+      "points" : 250,
+      "prompt" : "What does cinéma vérité seek to emphasize?"
+    },
+    {
+      "answers" : [
+        "The end of the Thirty Years' War",
+        "Europe after the Napoleonic Wars",
+        "The partition of Africa",
+        "German unification"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1814-15 congress redrew borders and aimed to restore a balance of power.",
+      "id" : "history-hard-5",
+      "points" : 250,
+      "prompt" : "What was the Congress of Vienna convened to settle?"
+    },
+    {
+      "answers" : [
+        "A travel agency",
+        "An accounting firm",
+        "A dental practice",
+        "A hardware store"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Soviet spies pose as a suburban married couple who run Dupont Circle Travel.",
+      "id" : "tv-hard-31",
+      "points" : 250,
+      "prompt" : "What business provides the Jennings family's cover in The Americans?"
+    }
+  ]
+}

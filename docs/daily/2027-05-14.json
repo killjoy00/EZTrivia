@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-14",
+  "day" : 498,
+  "fingerprint" : "4558075480269952652",
+  "number" : 499,
+  "questions" : [
+    {
+      "answers" : [
+        "Lungs",
+        "Spiracles",
+        "Gills",
+        "Air sacs"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Water passing over the gills exchanges oxygen and carbon dioxide with the blood.",
+      "id" : "animals-easy-33",
+      "points" : 100,
+      "prompt" : "Which organs allow most fish to extract oxygen from water?"
+    },
+    {
+      "answers" : [
+        "Treble clef",
+        "Bass clef",
+        "Percussion clef",
+        "Tablature"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "Corn",
+        "Rice",
+        "Barley",
+        "Wheat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Steam builds inside the hard hull until the kernel ruptures and its starch expands.",
+      "id" : "food-easy-37",
+      "points" : 100,
+      "prompt" : "What kind of kernels expand to make popcorn?"
+    },
+    {
+      "answers" : [
+        "A substitution at the scorer's table",
+        "A shot motion without releasing",
+        "A pass behind the back",
+        "A deliberate missed free throw"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A pump fake is a shooting motion without releasing, meant to lift the defender.",
+      "id" : "basketball-medium-43",
+      "points" : 150,
+      "prompt" : "What is a pump fake?"
+    },
+    {
+      "answers" : [
+        "Morrowind",
+        "Oblivion",
+        "Daggerfall",
+        "The Elder Scrolls V"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Elder Scrolls V is subtitled Skyrim and is set in that northern province.",
+      "id" : "videoGames-medium-3",
+      "points" : 150,
+      "prompt" : "Which Bethesda game is set in the province of Skyrim?"
+    },
+    {
+      "answers" : [
+        "The Horn of Roland",
+        "The Stone of Scone",
+        "The Spear of Lugh",
+        "The Holy Grail"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The knights of the Round Table set out on a quest for the Holy Grail.",
+      "id" : "mythology-medium-39",
+      "points" : 150,
+      "prompt" : "Which object did Arthur's knights famously seek?"
+    },
+    {
+      "answers" : [
+        "Blocking below the waist",
+        "Holding a receiver well beyond the line",
+        "Crossing the line early",
+        "Hitting the quarterback after he throws"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Roughing the passer penalizes hitting the quarterback after he has released the ball.",
+      "id" : "football-medium-44",
+      "points" : 150,
+      "prompt" : "What does roughing the passer penalize?"
+    },
+    {
+      "answers" : [
+        "Macau",
+        "Burkina Faso",
+        "French Polynesia",
+        "Mauritius"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Burkina Faso's name means Land of Upright People.",
+      "flag" : "flag-bf",
+      "id" : "flags-hard-bf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A gradual transition in which the existing image darkens completely",
+        "A frame divided into panels that display simultaneous actions",
+        "A cut linking two shots by visual or aural similarity",
+        "An abrupt edit that skips forward within one continuous action"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The bone-to-spacecraft cut in 2001: A Space Odyssey is a famous example.",
+      "id" : "movies-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'match cut'?"
+    },
+    {
+      "answers" : [
+        "Anthony Trollope",
+        "Elizabeth Gaskell",
+        "George Eliot",
+        "Thomas Hardy"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "George Eliot published Middlemarch in installments in 1871 and 1872.",
+      "id" : "literature-hard-1",
+      "points" : 250,
+      "prompt" : "Who wrote Middlemarch?"
+    }
+  ]
+}

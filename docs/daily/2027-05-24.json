@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-24",
+  "day" : 508,
+  "fingerprint" : "11236058438696623329",
+  "number" : 509,
+  "questions" : [
+    {
+      "answers" : [
+        "The NBA Cup Final",
+        "The All-Star Game",
+        "The Rising Stars game",
+        "The Summer League championship"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The All-Star Game brings together top players selected from the league during the regular season.",
+      "id" : "basketball-easy-48",
+      "points" : 100,
+      "prompt" : "What is the NBA's midseason exhibition of its best players called?"
+    },
+    {
+      "answers" : [
+        "Winston Churchill",
+        "Clement Attlee",
+        "Neville Chamberlain",
+        "Anthony Eden"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Churchill became prime minister in May 1940 and served until July 1945.",
+      "id" : "history-easy-10",
+      "points" : 100,
+      "prompt" : "Who was the British prime minister for most of the Second World War?"
+    },
+    {
+      "answers" : [
+        "The Arctic Ocean",
+        "The Indian Ocean",
+        "The Atlantic Ocean",
+        "The Pacific Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Indian Ocean is bounded by Africa to the west and Australia to the east.",
+      "id" : "geography-easy-36",
+      "points" : 100,
+      "prompt" : "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    {
+      "answers" : [
+        "A close-up on hands",
+        "An overhead crane freeze",
+        "A still wide angle",
+        "A moving camera shot"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A tracking shot moves the camera alongside or behind the subject.",
+      "id" : "movies-medium-42",
+      "points" : 150,
+      "prompt" : "What is a tracking shot?"
+    },
+    {
+      "answers" : [
+        "Metro",
+        "Rage",
+        "Wasteland",
+        "Fallout"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Fallout is set in a post-nuclear America styled after mid-century visions of the future.",
+      "id" : "videoGames-medium-2",
+      "points" : 150,
+      "prompt" : "Which game series is set in the post-nuclear American wasteland?"
+    },
+    {
+      "answers" : [
+        "Venezuela",
+        "Yemen",
+        "Honduras",
+        "Iraq"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Venezuela's Angel Falls is the world's highest uninterrupted waterfall.",
+      "flag" : "flag-ve",
+      "id" : "flags-medium-ve",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Play very slowly",
+        "Play very loudly",
+        "Play very softly",
+        "Play very quickly"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "An assortment of breads, rolls, and crackers presented together",
+        "Prepared and preserved meat products",
+        "An arranged selection of cheeses served with small accompaniments",
+        "A vegetable terrine"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The French term originally referred to a pork butcher's shop.",
+      "id" : "food-hard-26",
+      "points" : 250,
+      "prompt" : "What is 'charcuterie' traditionally?"
+    },
+    {
+      "answers" : [
+        "Judy Chicago",
+        "Miriam Schapiro",
+        "Barbara Kruger",
+        "Jenny Holzer"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Judy Chicago's triangular ceremonial table commemorates women from history and mythology.",
+      "id" : "art-hard-12",
+      "points" : 250,
+      "prompt" : "Who created the installation The Dinner Party?"
+    },
+    {
+      "answers" : [
+        "The slow loris",
+        "The male platypus",
+        "The vampire bat",
+        "The shrew"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The venom is painful to humans but not usually life-threatening.",
+      "id" : "animals-hard-27",
+      "points" : 250,
+      "prompt" : "Which venomous mammal uses spurs on its hind legs?"
+    }
+  ]
+}

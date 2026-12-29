@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-05",
+  "day" : 642,
+  "fingerprint" : "8691166441489640803",
+  "number" : 643,
+  "questions" : [
+    {
+      "answers" : [
+        "A halftime extension",
+        "Stoppage time",
+        "Two additional periods in a knockout tie",
+        "A substitution window"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Two fifteen-minute periods, used when a knockout match is level after ninety minutes.",
+      "id" : "soccer-easy-22",
+      "points" : 100,
+      "prompt" : "What is 'extra time'?"
+    },
+    {
+      "answers" : [
+        "Troy",
+        "Carthage",
+        "Athens",
+        "Pompeii"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Volcanic ash preserved streets, houses, and the shapes of victims for centuries.",
+      "id" : "history-easy-7",
+      "points" : 100,
+      "prompt" : "Which ancient city was buried by the eruption of Mount Vesuvius in AD 79?"
+    },
+    {
+      "answers" : [
+        "Colored glass",
+        "Painted wood",
+        "Woven fabric",
+        "Polished marble"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Stained glass windows are built from pieces of colored glass held together by strips of lead.",
+      "id" : "art-easy-46",
+      "points" : 100,
+      "prompt" : "Which material is traditionally used to make stained glass windows?"
+    },
+    {
+      "answers" : [
+        "Eugene O'Neill",
+        "Arthur Miller",
+        "Tennessee Williams",
+        "Edward Albee"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur Miller's 1949 play follows Willy Loman as his belief in easy success collapses.",
+      "id" : "literature-medium-43",
+      "points" : 150,
+      "prompt" : "Who wrote the play Death of a Salesman?"
+    },
+    {
+      "answers" : [
+        "Extracting most of the cocoa butter from the chocolate mixture",
+        "Producing a glossy finish and clean snap",
+        "Increasing the sugar content by blending in syrup or sweetener",
+        "Melting it faster"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Controlled heating and cooling forms the right cocoa butter crystal structure.",
+      "id" : "food-medium-17",
+      "points" : 150,
+      "prompt" : "What is 'tempering' chocolate for?"
+    },
+    {
+      "answers" : [
+        "Unsportsmanlike conduct or procedural violations",
+        "Contact while shooting",
+        "Moving one or both feet illegally while controlling a live basketball",
+        "Failing to release a field-goal attempt before the shot clock expires"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Technicals award a free throw to the other team without a change of possession.",
+      "id" : "basketball-medium-17",
+      "points" : 150,
+      "prompt" : "What does a 'technical foul' penalize?"
+    },
+    {
+      "answers" : [
+        "Rapture",
+        "Atlantis",
+        "Hydropolis",
+        "Columbia"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Rapture is the ruined undersea city where the first BioShock takes place.",
+      "id" : "videoGames-medium-6",
+      "points" : 150,
+      "prompt" : "Which underwater city is the setting of BioShock?"
+    },
+    {
+      "answers" : [
+        "French Polynesia",
+        "Macau",
+        "Malawi",
+        "Belize"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Macau blends centuries of Chinese and Portuguese architecture and cuisine.",
+      "flag" : "flag-mo",
+      "id" : "flags-hard-mo",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Stops the reaction",
+        "Speeds it up without being consumed",
+        "Is consumed to release energy",
+        "Raises the activation energy"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Catalysts lower the activation energy and emerge unchanged.",
+      "id" : "science-hard-18",
+      "points" : 250,
+      "prompt" : "What does a catalyst do in a chemical reaction?"
+    },
+    {
+      "answers" : [
+        "Academy ratio",
+        "Scope widescreen",
+        "Full frame",
+        "Vertical format"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A 2.39:1 image is commonly called scope; it may be created with anamorphic lenses or other capture and cropping methods.",
+      "id" : "movies-hard-4",
+      "points" : 250,
+      "prompt" : "What is a 2.39:1 theatrical image commonly called?"
+    }
+  ]
+}

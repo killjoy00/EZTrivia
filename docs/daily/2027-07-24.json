@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-24",
+  "day" : 569,
+  "fingerprint" : "336046650657607991",
+  "number" : 570,
+  "questions" : [
+    {
+      "answers" : [
+        "Size 6",
+        "Size 4",
+        "Size 5",
+        "Size 3"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Size 5 is the regulation ball for players aged twelve and up.",
+      "id" : "soccer-easy-28",
+      "points" : 100,
+      "prompt" : "What size ball is used in adult matches?"
+    },
+    {
+      "answers" : [
+        "The outer core",
+        "The crust",
+        "The mantle",
+        "The inner core"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The crust is Earth's thin rocky shell, floating on the far thicker mantle beneath.",
+      "id" : "science-easy-44",
+      "points" : 100,
+      "prompt" : "What is the outermost layer of Earth called?"
+    },
+    {
+      "answers" : [
+        "Hermes",
+        "Ares",
+        "Apollo",
+        "Poseidon"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Percy learns that he is a demigod son of Poseidon, god of the sea.",
+      "id" : "literature-easy-18",
+      "points" : 100,
+      "prompt" : "Which Greek god is Percy Jackson's father?"
+    },
+    {
+      "answers" : [
+        "15 yards",
+        "10 yards",
+        "20 yards",
+        "5 yards"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Offensive holding normally carries a ten-yard penalty, although enforcement depends on where the foul and play occur.",
+      "id" : "football-medium-1",
+      "points" : 150,
+      "prompt" : "What is the standard NFL yardage penalty for offensive holding?"
+    },
+    {
+      "answers" : [
+        "Guatemala",
+        "Georgia",
+        "Ethiopia",
+        "Bangladesh"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A repeated bass line",
+        "A full orchestral restatement",
+        "An unaccompanied solo passage",
+        "A slow closing section"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A cadenza hands the soloist an unaccompanied passage to display technique before the orchestra returns.",
+      "id" : "music-medium-43",
+      "points" : 150,
+      "prompt" : "What is a cadenza in a concerto?"
+    },
+    {
+      "answers" : [
+        "The cinematographer",
+        "The gaffer",
+        "The editor",
+        "The producer"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Also called the director of photography, or DP.",
+      "id" : "movies-medium-4",
+      "points" : 150,
+      "prompt" : "What is the term for the person who oversees a film's visual look and camera work?"
+    },
+    {
+      "answers" : [
+        "Hans Holbein the Younger",
+        "Lucas Cranach the Elder",
+        "Albrecht Dürer",
+        "Matthias Grünewald"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Matthias Grünewald painted the altarpiece's intense scenes for a hospital monastery at Isenheim.",
+      "id" : "art-hard-5",
+      "points" : 250,
+      "prompt" : "Who painted the Isenheim Altarpiece?"
+    },
+    {
+      "answers" : [
+        "Alfred the Great",
+        "Edward I",
+        "Henry II",
+        "William the Conqueror"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The 1086 survey recorded landholdings and taxable resources across England.",
+      "id" : "history-hard-11",
+      "points" : 250,
+      "prompt" : "The Domesday Book was compiled under which English king?"
+    },
+    {
+      "answers" : [
+        "Dr. Noonien Soong",
+        "Dr. Zefram Cochrane",
+        "Dr. Richard Daystrom",
+        "Dr. Lewis Zimmerman"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Soong also created related androids including Lore and B-4.",
+      "id" : "tv-hard-39",
+      "points" : 250,
+      "prompt" : "Who created the android Data in Star Trek: The Next Generation?"
+    }
+  ]
+}

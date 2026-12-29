@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-03",
+  "day" : 640,
+  "fingerprint" : "11087773036032953585",
+  "number" : 641,
+  "questions" : [
+    {
+      "answers" : [
+        "Turin",
+        "Naples",
+        "Rome",
+        "Milan"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Vatican City is an independent state entirely within Rome.",
+      "id" : "geography-easy-21",
+      "points" : 100,
+      "prompt" : "What is the capital of Italy?"
+    },
+    {
+      "answers" : [
+        "The kidneys",
+        "The pancreas",
+        "The lungs",
+        "The stomach"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Gas exchange occurs across the thin walls of tiny air sacs called alveoli.",
+      "id" : "science-easy-35",
+      "points" : 100,
+      "prompt" : "Which organs exchange oxygen and carbon dioxide during human breathing?"
+    },
+    {
+      "answers" : [
+        "Thomas Jefferson",
+        "George Washington",
+        "Abraham Lincoln",
+        "John Adams"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Washington served two terms, from 1789 to 1797, and declined a third.",
+      "id" : "history-easy-1",
+      "points" : 100,
+      "prompt" : "Who was the first president of the United States?"
+    },
+    {
+      "answers" : [
+        "Deep shadows and low light",
+        "Bright saturated color",
+        "Handheld documentary framing",
+        "Wide pastel landscape vistas"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Film noir is known for deep shadows and low light, matching its bleak stories.",
+      "id" : "movies-medium-48",
+      "points" : 150,
+      "prompt" : "What is a film noir known for visually?"
+    },
+    {
+      "answers" : [
+        "Tripping",
+        "Offside",
+        "Holding",
+        "Clipping"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "Wipeout",
+        "Burnout",
+        "Ridge Racer",
+        "F-Zero"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "F-Zero is Nintendo's anti-gravity racing series known for extreme speed.",
+      "id" : "videoGames-medium-30",
+      "points" : 150,
+      "prompt" : "Which racing series is known for extreme speed and anti-gravity craft?"
+    },
+    {
+      "answers" : [
+        "Oman",
+        "Egypt",
+        "Jordan",
+        "Lebanon"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Nabataeans carved monumental façades into sandstone cliffs at Petra in Jordan.",
+      "id" : "art-medium-29",
+      "points" : 150,
+      "prompt" : "Petra is famous for buildings carved into rock in which country?"
+    },
+    {
+      "answers" : [
+        "Martinique",
+        "Guam",
+        "Niger",
+        "American Samoa"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Guam is often called Where America's Day Begins because of its western Pacific time zone.",
+      "flag" : "flag-gu",
+      "id" : "flags-hard-gu",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Fast movement appeared in slow motion",
+        "The outer edges of the transmitted picture were hidden",
+        "Stereo audio collapsed into silence",
+        "Black-and-white programs gained false color"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Because CRT displays varied, important action and titles were kept inside safe areas away from the edges.",
+      "id" : "tv-hard-16",
+      "points" : 250,
+      "prompt" : "What did overscan cause on many analog television sets?"
+    },
+    {
+      "answers" : [
+        "Twenty-four",
+        "Thirteen",
+        "Nine",
+        "Eighteen"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Naismith's thirteen rules were posted in the gymnasium in December 1891.",
+      "id" : "basketball-hard-2",
+      "points" : 250,
+      "prompt" : "How many original rules did James Naismith write for the game?"
+    }
+  ]
+}

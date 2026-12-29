@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-22",
+  "day" : 598,
+  "fingerprint" : "16962513812606335311",
+  "number" : 599,
+  "questions" : [
+    {
+      "answers" : [
+        "Valhalla",
+        "Avalon",
+        "Asphodel",
+        "Duat"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Valhalla is Odin's hall, where warriors killed in battle feast until Ragnarok.",
+      "id" : "mythology-easy-26",
+      "points" : 100,
+      "prompt" : "Where do slain Norse warriors feast in the afterlife?"
+    },
+    {
+      "answers" : [
+        "Bayside High",
+        "Hogwarts",
+        "Riverdale High",
+        "Nevermore Academy"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Nevermore is the boarding school for outcasts where Wednesday is enrolled by her parents.",
+      "id" : "tv-easy-22",
+      "points" : 100,
+      "prompt" : "In Wednesday, what is the name of the school Wednesday attends?"
+    },
+    {
+      "answers" : [
+        "The flying squirrel",
+        "The bat",
+        "The colugo",
+        "The sugar glider"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The others glide rather than achieve powered flight.",
+      "id" : "animals-easy-23",
+      "points" : 100,
+      "prompt" : "Which mammal can truly fly?"
+    },
+    {
+      "answers" : [
+        "80",
+        "76",
+        "88",
+        "96"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Fifty-two white keys and thirty-six black ones.",
+      "id" : "music-medium-1",
+      "points" : 150,
+      "prompt" : "How many keys does a standard full-size piano have?"
+    },
+    {
+      "answers" : [
+        "Raging Bull",
+        "Rocky",
+        "The Fighter",
+        "Cinderella Man"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Martin Scorsese directed and Robert De Niro won an Academy Award for the role.",
+      "id" : "movies-medium-30",
+      "points" : 150,
+      "prompt" : "Which film's protagonist is a boxer named Jake LaMotta?"
+    },
+    {
+      "answers" : [
+        "The Holy Roman army",
+        "The Dutch East India Company",
+        "The Norman fleet",
+        "The Spanish Armada"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "English attacks, poor weather, and logistical problems forced the Armada to retreat around Britain and Ireland.",
+      "id" : "history-medium-35",
+      "points" : 150,
+      "prompt" : "Which attempted invasion did England defeat in 1588?"
+    },
+    {
+      "answers" : [
+        "Clipping",
+        "Tripping",
+        "Holding",
+        "Offside"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "The American Basketball Association",
+        "The Basketball Association of America",
+        "The Continental Basketball League",
+        "The American Basketball League"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The BAA and NBL combined in 1949, and the merged organization adopted the National Basketball Association name.",
+      "id" : "basketball-hard-7",
+      "points" : 250,
+      "prompt" : "Which league merged with the National Basketball League in 1949 to form the NBA?"
+    },
+    {
+      "answers" : [
+        "Haiti and the Dominican Republic",
+        "Saint Kitts and Nevis",
+        "Jamaica and the Republic of Trinidad and Tobago",
+        "The Republic of Cuba and the Commonwealth of The Bahamas"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is the second-largest island in the Caribbean.",
+      "id" : "geography-hard-16",
+      "points" : 250,
+      "prompt" : "Which two countries share the island of Hispaniola?"
+    },
+    {
+      "answers" : [
+        "Gel firmness",
+        "Acidity",
+        "Melting color",
+        "Sweetness"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A higher Bloom value indicates a stronger gel under standardized test conditions.",
+      "id" : "food-hard-38",
+      "points" : 250,
+      "prompt" : "What does the Bloom strength of gelatin measure?"
+    }
+  ]
+}

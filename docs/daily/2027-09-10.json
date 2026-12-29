@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-10",
+  "day" : 617,
+  "fingerprint" : "17379919097022368220",
+  "number" : 618,
+  "questions" : [
+    {
+      "answers" : [
+        "1781",
+        "1776",
+        "1789",
+        "1774"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Continental Congress adopted it on 4 July 1776.",
+      "id" : "history-easy-11",
+      "points" : 100,
+      "prompt" : "The Declaration of Independence was adopted in which year?"
+    },
+    {
+      "answers" : [
+        "The NBA Finals",
+        "The Conference Finals",
+        "The NBA Cup Final",
+        "The Play-In Tournament"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The NBA Finals decide the league champion each season in a best-of-seven series.",
+      "id" : "basketball-easy-43",
+      "points" : 100,
+      "prompt" : "What is the NBA championship series called?"
+    },
+    {
+      "answers" : [
+        "Tablature",
+        "Treble clef",
+        "Percussion clef",
+        "Bass clef"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "Prose divided into chapters",
+        "Poetry without any rhythm",
+        "Rhymed four-line stanzas",
+        "Unrhymed iambic pentameter"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "English blank verse normally uses unrhymed iambic pentameter, as in many Shakespeare plays.",
+      "id" : "literature-medium-27",
+      "points" : 150,
+      "prompt" : "What is blank verse?"
+    },
+    {
+      "answers" : [
+        "Hollow Knight",
+        "Ori",
+        "Blasphemous",
+        "Axiom Verge"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Hollow Knight explores Hallownest, a fallen underground kingdom of insects.",
+      "id" : "videoGames-medium-27",
+      "points" : 150,
+      "prompt" : "Which insect-filled game explores the ruined kingdom of Hallownest?"
+    },
+    {
+      "answers" : [
+        "Momus",
+        "Helios",
+        "Proteus",
+        "Hephaestus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hephaestus forged the weapons and armor of the gods at his divine smithy.",
+      "id" : "mythology-medium-2",
+      "points" : 150,
+      "prompt" : "Which Greek god was the blacksmith of Olympus?"
+    },
+    {
+      "answers" : [
+        "By pointing to the penalty mark",
+        "By holding one arm above the head",
+        "By raising both flags",
+        "By showing a yellow card"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The arm remains raised until another player touches the ball, the ball leaves play, or a direct goal is no longer possible.",
+      "id" : "soccer-medium-32",
+      "points" : 150,
+      "prompt" : "How does a referee normally signal an indirect free kick?"
+    },
+    {
+      "answers" : [
+        "The Gobi",
+        "The Atacama",
+        "The Sahara",
+        "The Namib"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Some Atacama weather stations have never recorded measurable rainfall.",
+      "id" : "geography-hard-10",
+      "points" : 250,
+      "prompt" : "Which desert is the driest non-polar place on Earth?"
+    },
+    {
+      "answers" : [
+        "A cut linking two shots by visual or aural similarity",
+        "An abrupt edit that skips forward within one continuous action",
+        "A frame divided into panels that display simultaneous actions",
+        "A gradual transition in which the existing image darkens completely"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The bone-to-spacecraft cut in 2001: A Space Odyssey is a famous example.",
+      "id" : "movies-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'match cut'?"
+    },
+    {
+      "answers" : [
+        "False start",
+        "Offensive holding",
+        "Roughing the passer",
+        "Delay of game"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Roughing the passer normally costs fifteen yards and awards the offense an automatic first down.",
+      "id" : "football-hard-20",
+      "points" : 250,
+      "prompt" : "Which NFL foul normally carries both a 15-yard penalty and an automatic first down?"
+    }
+  ]
+}

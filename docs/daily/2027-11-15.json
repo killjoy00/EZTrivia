@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-15",
+  "day" : 683,
+  "fingerprint" : "6608782451581511177",
+  "number" : 684,
+  "questions" : [
+    {
+      "answers" : [
+        "Paul Cézanne",
+        "Vincent van Gogh",
+        "Edgar Degas",
+        "Claude Monet"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Vincent van Gogh painted The Starry Night in 1889 while staying at Saint-Rémy.",
+      "id" : "art-easy-2",
+      "points" : 100,
+      "prompt" : "Who painted The Starry Night?"
+    },
+    {
+      "answers" : [
+        "Fortnite",
+        "Terraria",
+        "Minecraft",
+        "Roblox"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Minecraft is the block-building game where players mine materials and construct worlds.",
+      "id" : "videoGames-easy-6",
+      "points" : 100,
+      "prompt" : "Which game is built around mining and placing blocks?"
+    },
+    {
+      "answers" : [
+        "Fast and lively",
+        "Very slow",
+        "Smooth and connected",
+        "Gradually softer"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Exact tempo varies with style, but allegro indicates a brisk character.",
+      "id" : "music-easy-40",
+      "points" : 100,
+      "prompt" : "What does the tempo marking 'allegro' usually mean?"
+    },
+    {
+      "answers" : [
+        "Script supervision",
+        "Recording everyday sound effects in sync with picture",
+        "Set construction",
+        "Color timing"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Footsteps, cloth rustle, and door handles are typically foley work.",
+      "id" : "movies-medium-23",
+      "points" : 150,
+      "prompt" : "What is 'foley' in filmmaking?"
+    },
+    {
+      "answers" : [
+        "A transition attack launched before the opposing defense can get set",
+        "A defensive three seconds",
+        "An offensive foul for running into a set defender",
+        "An illegal screen set while the screener is still moving into contact"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The defender must have established legal position before contact.",
+      "id" : "basketball-medium-13",
+      "points" : 150,
+      "prompt" : "What is a 'charge'?"
+    },
+    {
+      "answers" : [
+        "Peru",
+        "Chile",
+        "Bolivia",
+        "Argentina"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The salt crust covers part of a high plateau left by prehistoric lakes.",
+      "id" : "geography-medium-33",
+      "points" : 150,
+      "prompt" : "Salar de Uyuni, the world's largest salt flat, is in which country?"
+    },
+    {
+      "answers" : [
+        "Venom is swallowed, while poison must enter through a bite or sting",
+        "Poison is produced only by plants",
+        "Venom is harmless when injected",
+        "Venom is delivered into tissue by a bite or sting"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Roman tax policy",
+        "Barbarian invasions",
+        "Disputes over Christian doctrine",
+        "The division of the empire"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the Nicene Creed and addressed the Arian controversy.",
+      "id" : "history-hard-14",
+      "points" : 250,
+      "prompt" : "The Council of Nicaea in AD 325 was convened to address what?"
+    },
+    {
+      "answers" : [
+        "Accuracy is closeness to the true value; precision is repeatability",
+        "Accuracy and precision are two names for the same measurement property",
+        "Precision is closeness to the true value",
+        "Accuracy can describe only an average and never a single measurement"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A measurement can be precise and consistently wrong.",
+      "id" : "science-hard-19",
+      "points" : 250,
+      "prompt" : "What is the difference between accuracy and precision?"
+    },
+    {
+      "answers" : [
+        "How severe a foul was and which disciplinary sanction it warrants",
+        "Whether the whole ball crossed the line",
+        "Offside positions",
+        "Handball decisions"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It gives the referee an instant automated signal rather than a video review.",
+      "id" : "soccer-hard-13",
+      "points" : 250,
+      "prompt" : "What is goal-line technology used to determine?"
+    }
+  ]
+}

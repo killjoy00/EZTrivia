@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-30",
+  "day" : 484,
+  "fingerprint" : "3637307790008691434",
+  "number" : 485,
+  "questions" : [
+    {
+      "answers" : [
+        "Silk",
+        "Amber",
+        "Wax paper",
+        "Honey"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "They also produce beeswax, which they use to build the comb.",
+      "id" : "animals-easy-9",
+      "points" : 100,
+      "prompt" : "What do bees make?"
+    },
+    {
+      "answers" : [
+        "NBA",
+        "FIBA",
+        "WNBA",
+        "NCAA"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Larry O'Brien Championship Trophy goes to the NBA champion each June.",
+      "id" : "basketball-easy-10",
+      "points" : 100,
+      "prompt" : "Which league awards the Larry O'Brien Trophy?"
+    },
+    {
+      "answers" : [
+        "Elmo",
+        "Grover",
+        "Oscar the Grouch",
+        "The Count"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Count von Count turns counting into dramatic, thunder-filled fun.",
+      "id" : "tv-easy-8",
+      "points" : 100,
+      "prompt" : "Which Sesame Street character is famous for counting?"
+    },
+    {
+      "answers" : [
+        "Three consecutive titles",
+        "Scoring three goals",
+        "A team completing three matches without conceding a single goal",
+        "Winning three major trophies in one season"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The classic treble is the domestic league, the domestic cup, and the European title.",
+      "id" : "soccer-medium-15",
+      "points" : 150,
+      "prompt" : "What does the term 'the treble' mean for a club?"
+    },
+    {
+      "answers" : [
+        "Liesel",
+        "Hans Hubermann",
+        "Death",
+        "Max Vandenburg"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Death narrates Markus Zusak's novel and observes Liesel Meminger in Nazi Germany.",
+      "id" : "literature-medium-18",
+      "points" : 150,
+      "prompt" : "Who narrates The Book Thief?"
+    },
+    {
+      "answers" : [
+        "Bangladesh",
+        "El Salvador",
+        "San Marino",
+        "Croatia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The modern necktie traces its name and style to seventeenth-century Croatian soldiers.",
+      "flag" : "flag-hr",
+      "id" : "flags-medium-hr",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Ska",
+        "Hip hop",
+        "Grunge",
+        "Bluegrass"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "DJ Kool Herc's block parties are often cited as a starting point.",
+      "id" : "music-medium-19",
+      "points" : 150,
+      "prompt" : "Which genre emerged in the Bronx in the 1970s?"
+    },
+    {
+      "answers" : [
+        "Agnes Cleve",
+        "Sigrid Hjertén",
+        "Hilma af Klint",
+        "Hanna Pauli"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hilma af Klint created large abstract cycles years before abstraction became internationally prominent.",
+      "id" : "art-hard-15",
+      "points" : 250,
+      "prompt" : "Which Swedish artist made early abstract series intended for a future temple?"
+    },
+    {
+      "answers" : [
+        "A bacterium depends completely on a host cell in order to reproduce",
+        "A virus is not a cell and needs a host to replicate",
+        "A virus is larger",
+        "They are the same"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "This is why antibiotics work on bacteria but not on viruses.",
+      "id" : "science-hard-27",
+      "points" : 250,
+      "prompt" : "What is the difference between a virus and a bacterium?"
+    },
+    {
+      "answers" : [
+        "A network of Italian banking families financing monarchs and popes",
+        "A Byzantine military order",
+        "A coalition of Crusader states coordinating campaigns in the eastern Mediterranean",
+        "A medieval northern European trading confederation"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Merchant guilds and market towns dominated Baltic and North Sea trade for centuries.",
+      "id" : "history-hard-16",
+      "points" : 250,
+      "prompt" : "What was the Hanseatic League?"
+    }
+  ]
+}

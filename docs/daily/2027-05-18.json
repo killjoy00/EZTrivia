@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-18",
+  "day" : 502,
+  "fingerprint" : "17654415106314332601",
+  "number" : 503,
+  "questions" : [
+    {
+      "answers" : [
+        "A sack",
+        "An incompletion",
+        "A safety",
+        "A fumble"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A fumble is a live ball, so either team can recover it.",
+      "id" : "football-easy-20",
+      "points" : 100,
+      "prompt" : "What is it called when a ball carrier loses the ball before being downed?"
+    },
+    {
+      "answers" : [
+        "Cinnamon",
+        "Saffron",
+        "Cardamom",
+        "Vanilla"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Each saffron thread is a stigma hand-picked from a crocus flower.",
+      "id" : "food-easy-5",
+      "points" : 100,
+      "prompt" : "Which spice is the most expensive by weight?"
+    },
+    {
+      "answers" : [
+        "A scored basket",
+        "A timeout",
+        "A substitution",
+        "Losing possession to the other team"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Turnovers come from steals, bad passes, and violations.",
+      "id" : "basketball-easy-28",
+      "points" : 100,
+      "prompt" : "What is a 'turnover'?"
+    },
+    {
+      "answers" : [
+        "The video assistant referee",
+        "The team captain",
+        "The senior assistant referee",
+        "The fourth official"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The fourth official also manages the technical areas and assists with administrative duties.",
+      "id" : "soccer-medium-38",
+      "points" : 150,
+      "prompt" : "Which official usually displays the electronic board for substitutions and added time?"
+    },
+    {
+      "answers" : [
+        "The FBI",
+        "The NSA",
+        "The CIA",
+        "The U.S. Marshals Service"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The two FBI agents investigate unusual cases filed under X.",
+      "id" : "tv-medium-18",
+      "points" : 150,
+      "prompt" : "Which federal agency employs Mulder and Scully in The X-Files?"
+    },
+    {
+      "answers" : [
+        "Côte d’Ivoire",
+        "Panama",
+        "Fiji",
+        "Bolivia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Bolivia recognizes Sucre as its constitutional capital while the government sits in La Paz.",
+      "flag" : "flag-bo",
+      "id" : "flags-medium-bo",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Lorenzo Ghiberti",
+        "Benvenuto Cellini",
+        "Antonio Canova",
+        "Gian Lorenzo Bernini"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Bernini integrated sculpture, architecture, and hidden light in the Cornaro Chapel.",
+      "id" : "art-medium-18",
+      "points" : 150,
+      "prompt" : "Who sculpted The Ecstasy of Saint Teresa?"
+    },
+    {
+      "answers" : [
+        "A virus is not a cell and needs a host to replicate",
+        "A virus is larger",
+        "A bacterium depends completely on a host cell in order to reproduce",
+        "They are the same"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "This is why antibiotics work on bacteria but not on viruses.",
+      "id" : "science-hard-27",
+      "points" : 250,
+      "prompt" : "What is the difference between a virus and a bacterium?"
+    },
+    {
+      "answers" : [
+        "The tonic directly",
+        "The mediant",
+        "The subdominant",
+        "The dominant"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Italian, French, and German are the three standard varieties.",
+      "id" : "music-hard-17",
+      "points" : 250,
+      "prompt" : "What is an 'augmented sixth chord' typically used to approach?"
+    },
+    {
+      "answers" : [
+        "The incisors",
+        "The premolars",
+        "All teeth",
+        "The canines"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Continuous gnawing wears rodent incisors down as they grow.",
+      "id" : "animals-hard-14",
+      "points" : 250,
+      "prompt" : "Which teeth grow continuously in rodents?"
+    }
+  ]
+}

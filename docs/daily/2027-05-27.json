@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-27",
+  "day" : 511,
+  "fingerprint" : "9837989907230977833",
+  "number" : 512,
+  "questions" : [
+    {
+      "answers" : [
+        "A lintel",
+        "A buttress",
+        "A dome",
+        "A spire"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A dome covers a space with a rounded vault, often over a circular or polygonal plan.",
+      "id" : "art-easy-27",
+      "points" : 100,
+      "prompt" : "What is a rounded roof structure called?"
+    },
+    {
+      "answers" : [
+        "The station identification",
+        "The cold open",
+        "The end card",
+        "The title sequence"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The title sequence opens an episode with the show's theme music and credits.",
+      "id" : "tv-easy-46",
+      "points" : 100,
+      "prompt" : "What is the opening sequence with a show's theme music called?"
+    },
+    {
+      "answers" : [
+        "Killer Instinct",
+        "Def Jam",
+        "Bloody Roar",
+        "Mortal Kombat"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mortal Kombat is known for the Finish Him prompt before a finishing move.",
+      "id" : "videoGames-easy-36",
+      "points" : 100,
+      "prompt" : "Which fighting series is known for the phrase Finish Him?"
+    },
+    {
+      "answers" : [
+        "A ban on immigration",
+        "A wartime rationing scheme",
+        "A ban on alcohol production and sale",
+        "A tariff policy"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It ran from 1920 to 1933 under the Eighteenth Amendment.",
+      "id" : "history-medium-27",
+      "points" : 150,
+      "prompt" : "What was Prohibition in the United States?"
+    },
+    {
+      "answers" : [
+        "Diffusion",
+        "Meiosis",
+        "Mitosis",
+        "Osmosis"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Meiosis is the different process that produces sex cells.",
+      "id" : "science-medium-20",
+      "points" : 150,
+      "prompt" : "What process do cells use to divide for growth and repair?"
+    },
+    {
+      "answers" : [
+        "The Aztec",
+        "The Maya",
+        "The Taíno",
+        "The Inca"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The K'iche' Maya Popol Vuh recounts creation, heroic twins, and dynastic origins.",
+      "id" : "literature-medium-22",
+      "points" : 150,
+      "prompt" : "The Popol Vuh preserves traditions of which people?"
+    },
+    {
+      "answers" : [
+        "A field-goal attempt taken from an unusually great distance",
+        "Third down with many yards still needed",
+        "A kickoff carried a long distance before the returner is tackled",
+        "The final possession played before the third quarter comes to an end"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is a passing situation, so defenses often bring extra pass rushers.",
+      "id" : "football-medium-15",
+      "points" : 150,
+      "prompt" : "What does 'third and long' describe?"
+    },
+    {
+      "answers" : [
+        "Protected designation of origin",
+        "A quality grade",
+        "An organic certification",
+        "An export license"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Parmigiano Reggiano and Prosciutto di Parma both carry it.",
+      "id" : "food-hard-21",
+      "points" : 250,
+      "prompt" : "What does 'DOP' on an Italian product signify?"
+    },
+    {
+      "answers" : [
+        "Concrete-hall acoustics",
+        "A vocal composition organized according to a serially ordered pitch row",
+        "Composition built from recorded natural sounds",
+        "Minimalist piano writing"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Pierre Schaeffer pioneered it in Paris in the late 1940s.",
+      "id" : "music-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'musique concrète'?"
+    },
+    {
+      "answers" : [
+        "A metal ring",
+        "A peach basket",
+        "A barrel",
+        "A wooden crate"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Naismith nailed peach baskets to the gymnasium balcony; someone had to retrieve the ball each time.",
+      "id" : "basketball-hard-1",
+      "points" : 250,
+      "prompt" : "What was basketball originally played with instead of a hoop?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-06",
+  "day" : 643,
+  "fingerprint" : "2658850643715733637",
+  "number" : 644,
+  "questions" : [
+    {
+      "answers" : [
+        "The trumpet",
+        "The saxophone",
+        "The clarinet",
+        "The piano"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Armstrong was also one of the most influential vocalists in jazz.",
+      "id" : "music-easy-16",
+      "points" : 100,
+      "prompt" : "Which instrument is Louis Armstrong best known for playing?"
+    },
+    {
+      "answers" : [
+        "Cauliflower",
+        "Cabbage",
+        "Turnip",
+        "Kale"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Shredded cabbage is salted and left to ferment in its own brine.",
+      "id" : "food-easy-15",
+      "points" : 100,
+      "prompt" : "Which vegetable is used to make sauerkraut?"
+    },
+    {
+      "answers" : [
+        "A red card",
+        "A match ending level",
+        "A penalty award",
+        "A tactical formation"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "League tables usually award one point to each team for a draw.",
+      "id" : "soccer-easy-26",
+      "points" : 100,
+      "prompt" : "What is a 'draw' in soccer?"
+    },
+    {
+      "answers" : [
+        "Zimbabwe",
+        "Namibia",
+        "Kenya",
+        "South Africa"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Nelson Mandela was released in 1990 and elected president in 1994.",
+      "id" : "history-medium-15",
+      "points" : 150,
+      "prompt" : "Which country was ruled by apartheid until the early 1990s?"
+    },
+    {
+      "answers" : [
+        "CryEngine",
+        "Source 2 Engine",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Epic Games builds Fortnite on its own Unreal Engine, which it also licenses to other studios.",
+      "id" : "videoGames-medium-46",
+      "points" : 150,
+      "prompt" : "Which game engine from Epic Games powers Fortnite?"
+    },
+    {
+      "answers" : [
+        "The brown bear",
+        "The garter snake",
+        "The arctic hare",
+        "The wood frog"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A wood frog lets much of its body freeze each winter, then thaws back to life.",
+      "id" : "animals-medium-42",
+      "points" : 150,
+      "prompt" : "Which amphibian survives winter by letting its body freeze?"
+    },
+    {
+      "answers" : [
+        "Slovenia",
+        "Panama",
+        "Uganda",
+        "Jordan"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Panama Canal allows ships to cross between the Atlantic and Pacific oceans.",
+      "flag" : "flag-pa",
+      "id" : "flags-medium-pa",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A connected chain of high mountains crossing northern Africa",
+        "A low-lying fertile plain bordering the Atlantic coast of Africa",
+        "A network of rivers and drainage basins in central Africa",
+        "A semi-arid belt south of the Sahara"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It forms a transition zone between the desert and the savanna.",
+      "id" : "geography-hard-17",
+      "points" : 250,
+      "prompt" : "What is the Sahel?"
+    },
+    {
+      "answers" : [
+        "Macondo",
+        "Comala",
+        "Ciudad Mier",
+        "Santa Teresa"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Santa Teresa is Bolaño's fictional counterpart to Ciudad Juárez and connects the novel's major sections.",
+      "id" : "literature-hard-13",
+      "points" : 250,
+      "prompt" : "What fictional Mexican city dominates the final section of Roberto Bolaño's 2666?"
+    },
+    {
+      "answers" : [
+        "Seven",
+        "Nine",
+        "Twelve",
+        "Three"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Nine Muses presided over the arts and sciences in classical Greek tradition.",
+      "id" : "mythology-hard-14",
+      "points" : 250,
+      "prompt" : "How many Muses were there in classical Greek tradition?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-30",
+  "day" : 453,
+  "fingerprint" : "787935159236251672",
+  "number" : 454,
+  "questions" : [
+    {
+      "answers" : [
+        "6",
+        "2",
+        "1",
+        "3"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Kicking the ball through the uprights from scrimmage scores three points.",
+      "id" : "football-easy-6",
+      "points" : 100,
+      "prompt" : "How many points is a field goal worth?"
+    },
+    {
+      "answers" : [
+        "Both meat and plants",
+        "Insects only",
+        "Meat",
+        "Plants"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Carnivores eat meat and omnivores eat both.",
+      "id" : "animals-easy-19",
+      "points" : 100,
+      "prompt" : "What do herbivores eat?"
+    },
+    {
+      "answers" : [
+        "A skip pass",
+        "A full-court outlet pass",
+        "A bounce pass",
+        "An inbound pass"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The inbounder must release the ball onto the court within the allowed count.",
+      "id" : "basketball-easy-40",
+      "points" : 100,
+      "prompt" : "What is the pass used to resume play from outside the boundary called?"
+    },
+    {
+      "answers" : [
+        "Controlled high heat",
+        "Continuous flowing water",
+        "Pressurized cold air",
+        "Ultraviolet light"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A kiln fires clay and glazes at controlled temperatures to create durable ceramic material.",
+      "id" : "art-medium-40",
+      "points" : 150,
+      "prompt" : "What does a kiln provide for ceramics?"
+    },
+    {
+      "answers" : [
+        "Concentrated saltwater used to preserve fish before smoking",
+        "The cooking liquid from chickpeas or other legumes",
+        "Fermented rice vinegar",
+        "Clarified butter"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Its dissolved starches and proteins let it foam and emulsify, so it can replace egg white in some recipes.",
+      "id" : "food-medium-39",
+      "points" : 150,
+      "prompt" : "What is aquafaba?"
+    },
+    {
+      "answers" : [
+        "Social realism",
+        "Magical realism",
+        "Documentary prose",
+        "Naturalism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "Zimbabwe",
+        "Liechtenstein",
+        "Malaysia",
+        "Singapore"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The stone ruins of Great Zimbabwe gave the modern country its name.",
+      "flag" : "flag-zw",
+      "id" : "flags-medium-zw",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Justinian I",
+        "Constantine I",
+        "Heraclius",
+        "Basil II"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Corpus Juris Civilis shaped legal systems across Europe for centuries.",
+      "id" : "history-hard-2",
+      "points" : 250,
+      "prompt" : "Who was the Byzantine emperor who codified Roman law in the sixth century?"
+    },
+    {
+      "answers" : [
+        "The tonic directly",
+        "The dominant",
+        "The mediant",
+        "The subdominant"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Italian, French, and German are the three standard varieties.",
+      "id" : "music-hard-17",
+      "points" : 250,
+      "prompt" : "What is an 'augmented sixth chord' typically used to approach?"
+    },
+    {
+      "answers" : [
+        "John Carmack",
+        "Adrian Carmack",
+        "Tom Hall",
+        "John Romero"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "John Carmack wrote the engines behind Doom and Quake at id Software.",
+      "id" : "videoGames-hard-9",
+      "points" : 250,
+      "prompt" : "Which programmer was id Software's lead engine developer?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-11",
+  "day" : 526,
+  "fingerprint" : "4542265768221676454",
+  "number" : 527,
+  "questions" : [
+    {
+      "answers" : [
+        "CONCACAF",
+        "UEFA",
+        "IOC",
+        "FIFA"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "FIFA organizes the World Cup and oversees the regional confederations.",
+      "id" : "soccer-easy-11",
+      "points" : 100,
+      "prompt" : "Which body governs world soccer?"
+    },
+    {
+      "answers" : [
+        "Its tail",
+        "Its ear",
+        "Its tusk",
+        "Its trunk"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An elephant's trunk is a muscular fusion of its nose and upper lip.",
+      "id" : "animals-easy-40",
+      "points" : 100,
+      "prompt" : "Which structure does an elephant use to smell, drink, and grasp objects?"
+    },
+    {
+      "answers" : [
+        "King Kong",
+        "Donkey Kong",
+        "Congo Bongo",
+        "Rampage"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Donkey Kong is the barrel-throwing ape from the 1981 arcade game of that name.",
+      "id" : "videoGames-easy-9",
+      "points" : 100,
+      "prompt" : "Which large ape is the title character of a classic arcade game?"
+    },
+    {
+      "answers" : [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Robert Hooke",
+        "Christiaan Huygens"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Isaac Newton published the three laws of motion and universal gravitation in the Principia.",
+      "id" : "science-medium-44",
+      "points" : 150,
+      "prompt" : "Which scientist formulated the three laws of motion?"
+    },
+    {
+      "answers" : [
+        "19 feet",
+        "24 feet",
+        "16 feet",
+        "12 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The NBA lane is sixteen feet wide; college uses twelve.",
+      "id" : "basketball-medium-19",
+      "points" : 150,
+      "prompt" : "What is the width of the NBA lane, or key?"
+    },
+    {
+      "answers" : [
+        "Pompey the Great",
+        "Sulla",
+        "Julius Caesar",
+        "Mark Antony"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Julius Caesar crossed the Rubicon with his army in 49 BC, starting a civil war.",
+      "id" : "history-medium-47",
+      "points" : 150,
+      "prompt" : "Which Roman general crossed the Rubicon in 49 BC?"
+    },
+    {
+      "answers" : [
+        "A twelve-string guitar",
+        "A vocal range",
+        "A recurring organizing rhythm",
+        "A type of brass mute"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Two-bar patterns such as son clave guide the relationship among percussion, bass, and melody.",
+      "id" : "music-medium-38",
+      "points" : 150,
+      "prompt" : "What is clave in Afro-Cuban music?"
+    },
+    {
+      "answers" : [
+        "The Elder Edda",
+        "The Kalevala",
+        "The Nibelungenlied",
+        "The Mabinogion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Mabinogion is the Welsh collection preserving the earliest British prose legends.",
+      "id" : "mythology-hard-38",
+      "points" : 250,
+      "prompt" : "Which Welsh collection preserves early British legends?"
+    },
+    {
+      "answers" : [
+        "Arranging cameras along a semicircular track surrounding the performers",
+        "Playing exposed film backwards so that movement appears to reverse on screen",
+        "Keeping the camera on one side of an imaginary axis between subjects",
+        "Turning the camera through a complete circle during one uninterrupted shot"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Crossing the line can make screen direction confusing for the audience.",
+      "id" : "movies-hard-16",
+      "points" : 250,
+      "prompt" : "What is 'the 180-degree rule'?"
+    },
+    {
+      "answers" : [
+        "El Lissitzky",
+        "Alexander Rodchenko",
+        "Wassily Kandinsky",
+        "Kazimir Malevich"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Kazimir Malevich made Black Square an emblem of his Suprematist movement.",
+      "id" : "art-hard-6",
+      "points" : 250,
+      "prompt" : "Which artist created Black Square?"
+    }
+  ]
+}

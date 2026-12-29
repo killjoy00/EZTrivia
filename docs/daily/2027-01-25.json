@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-25",
+  "day" : 389,
+  "fingerprint" : "3216704381612748029",
+  "number" : 390,
+  "questions" : [
+    {
+      "answers" : [
+        "The Golden Globe",
+        "The Oscar",
+        "The Tony",
+        "The Emmy"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Emmy honors excellence in American television programming.",
+      "id" : "tv-easy-45",
+      "points" : 100,
+      "prompt" : "Which award honors excellence in American television?"
+    },
+    {
+      "answers" : [
+        "Rice",
+        "Oats",
+        "Rye",
+        "Barley"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Short- or medium-grain varieties such as Arborio release starch as they cook, creating a creamy texture.",
+      "id" : "food-easy-34",
+      "points" : 100,
+      "prompt" : "Which grain is the base of risotto?"
+    },
+    {
+      "answers" : [
+        "An understudy",
+        "A narrator",
+        "An antagonist",
+        "A confidant"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "An antagonist creates opposition for the protagonist and need not necessarily be a villain.",
+      "id" : "literature-easy-34",
+      "points" : 100,
+      "prompt" : "What is a character who opposes the protagonist called?"
+    },
+    {
+      "answers" : [
+        "Naughty Dog",
+        "Insomniac",
+        "Sucker Punch",
+        "Guerrilla"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Naughty Dog created both Uncharted and The Last of Us.",
+      "id" : "videoGames-medium-38",
+      "points" : 150,
+      "prompt" : "Which studio created the Uncharted and Last of Us series?"
+    },
+    {
+      "answers" : [
+        "Tlaloc",
+        "Huitzilopochtli",
+        "Quetzalcoatl",
+        "Tezcatlipoca"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Quetzalcoatl, the feathered serpent, was linked to wind, learning, and creation.",
+      "id" : "mythology-medium-28",
+      "points" : 150,
+      "prompt" : "Which feathered serpent god appears in Mesoamerican myth?"
+    },
+    {
+      "answers" : [
+        "Kazakhstan",
+        "Namibia",
+        "Oman",
+        "Yemen"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Namib is one of the world's oldest deserts.",
+      "flag" : "flag-na",
+      "id" : "flags-medium-na",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Hip hop",
+        "Bluegrass",
+        "Ska",
+        "Grunge"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "DJ Kool Herc's block parties are often cited as a starting point.",
+      "id" : "music-medium-19",
+      "points" : 150,
+      "prompt" : "Which genre emerged in the Bronx in the 1970s?"
+    },
+    {
+      "answers" : [
+        "A half-court game",
+        "A youth format",
+        "Using a reduced-size basketball designed for youth competition",
+        "Playing without a traditional center for speed and spacing"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It trades rim protection and rebounding for shooting and quickness.",
+      "id" : "basketball-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'small ball'?"
+    },
+    {
+      "answers" : [
+        "A glacial moraine",
+        "A continuous chain of folded mountains along a plate collision",
+        "A continental divergence zone in East Africa",
+        "A shallow submerged platform bordering the edge of a continent"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The African plate is slowly splitting along it.",
+      "id" : "geography-hard-7",
+      "points" : 250,
+      "prompt" : "What geological feature is the Great Rift Valley?"
+    },
+    {
+      "answers" : [
+        "Rashomon",
+        "Ran",
+        "Yojimbo",
+        "Seven Samurai"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Akira Kurosawa's film was remade in the United States as The Magnificent Seven.",
+      "id" : "movies-hard-25",
+      "points" : 250,
+      "prompt" : "Which 1954 Japanese film follows villagers hiring warriors for protection?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-21",
+  "day" : 658,
+  "fingerprint" : "16672737444558118277",
+  "number" : 659,
+  "questions" : [
+    {
+      "answers" : [
+        "Prince",
+        "Michael Jackson",
+        "James Brown",
+        "Elvis Presley"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The nickname became attached to Jackson in the 1980s after Thriller.",
+      "id" : "music-easy-6",
+      "points" : 100,
+      "prompt" : "Who is known as the King of Pop?"
+    },
+    {
+      "answers" : [
+        "India",
+        "United States",
+        "Indonesia",
+        "China"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "India passed China as the most populous country in 2023.",
+      "id" : "geography-easy-9",
+      "points" : 100,
+      "prompt" : "Which country has the most people?"
+    },
+    {
+      "answers" : [
+        "Small forward",
+        "Point guard",
+        "Center",
+        "Power forward"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The point guard brings the ball up the floor and organizes the set.",
+      "id" : "basketball-easy-6",
+      "points" : 100,
+      "prompt" : "Which player typically directs the offense?"
+    },
+    {
+      "answers" : [
+        "The Combine",
+        "The Draft",
+        "The Senior Bowl",
+        "Free agency"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The draft order is generally the reverse of the previous season's standings.",
+      "id" : "football-medium-27",
+      "points" : 150,
+      "prompt" : "What is the annual event where teams select new college players called?"
+    },
+    {
+      "answers" : [
+        "Free indirect discourse",
+        "Stream of consciousness",
+        "Dramatic monologue",
+        "Omniscient narration"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Stream of consciousness imitates the movement and association of thought.",
+      "id" : "literature-medium-32",
+      "points" : 150,
+      "prompt" : "Which technique attempts to reproduce a character's associative flow of thought?"
+    },
+    {
+      "answers" : [
+        "Cu Chulainn",
+        "Fionn mac Cumhaill",
+        "Bran",
+        "Oisin"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Cu Chulainn was the Irish hero whose battle frenzy made him unstoppable in combat.",
+      "id" : "mythology-medium-40",
+      "points" : 150,
+      "prompt" : "Which Irish hero is known for his battle frenzy?"
+    },
+    {
+      "answers" : [
+        "Montenegro",
+        "Uzbekistan",
+        "Andorra",
+        "Brunei"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Montenegro's Bay of Kotor winds between steep mountains like a fjord.",
+      "flag" : "flag-me",
+      "id" : "flags-medium-me",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Fermenting sugar into alcohol",
+        "Air incorporated by beating solid fat with crystalline sugar",
+        "Breaking starch into shorter chains with dry heat",
+        "Coagulating milk with acid"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Dry heating can produce dextrins that contribute color, flavor, and crisp texture.",
+      "id" : "food-hard-40",
+      "points" : 250,
+      "prompt" : "What is dextrinization?"
+    },
+    {
+      "answers" : [
+        "Fisher & Sons Funeral Home",
+        "Diaz Family Mortuary",
+        "Westwood Eternal Care",
+        "Rosewood Memorial Chapel"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Fishers live above and operate their Los Angeles funeral home.",
+      "id" : "tv-hard-28",
+      "points" : 250,
+      "prompt" : "What is the name of the Fisher family's business in Six Feet Under?"
+    },
+    {
+      "answers" : [
+        "Its history of ownership",
+        "Its chemical pigment recipe",
+        "Its original lighting design",
+        "Its frame's decorative pattern"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Provenance traces ownership and custody and can help establish authenticity and legal title.",
+      "id" : "art-hard-27",
+      "points" : 250,
+      "prompt" : "What does an artwork's provenance document?"
+    }
+  ]
+}

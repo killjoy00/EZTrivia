@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-29",
+  "day" : 697,
+  "fingerprint" : "7425404101501898981",
+  "number" : 698,
+  "questions" : [
+    {
+      "answers" : [
+        "A fire lizard",
+        "A stone lion",
+        "A winged horse",
+        "A giant serpent"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pegasus is a winged horse that sprang from Medusa's blood in Greek myth.",
+      "id" : "mythology-easy-6",
+      "points" : 100,
+      "prompt" : "What kind of creature is Pegasus?"
+    },
+    {
+      "answers" : [
+        "The Conference Finals",
+        "The NBA Finals",
+        "The NBA Cup Final",
+        "The Play-In Tournament"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The NBA Finals decide the league champion each season in a best-of-seven series.",
+      "id" : "basketball-easy-43",
+      "points" : 100,
+      "prompt" : "What is the NBA championship series called?"
+    },
+    {
+      "answers" : [
+        "Donatello",
+        "Bernini",
+        "Ghiberti",
+        "Michelangelo"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Michelangelo carved David from a single block of marble in the early sixteenth century.",
+      "id" : "art-easy-5",
+      "points" : 100,
+      "prompt" : "Who sculpted the Renaissance marble David in Florence?"
+    },
+    {
+      "answers" : [
+        "A touchback",
+        "A deliberately short squib kick",
+        "A fair catch",
+        "An onside kick"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "An onside kick sacrifices distance to give the kicking team a chance to recover and retain possession.",
+      "id" : "football-medium-19",
+      "points" : 150,
+      "prompt" : "What kickoff is deliberately shortened because the kicking team hopes to recover it?"
+    },
+    {
+      "answers" : [
+        "Energy cannot be created or destroyed",
+        "Every action has an equal and opposite reaction",
+        "Objects in motion stay in motion",
+        "Force equals mass times acceleration"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Forces always occur in pairs acting on different objects.",
+      "id" : "science-medium-13",
+      "points" : 150,
+      "prompt" : "What is Newton's third law of motion?"
+    },
+    {
+      "answers" : [
+        "CD Projekt Red",
+        "Owlcat Games",
+        "Larian Studios",
+        "Warhorse Studios"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "CD Projekt Red adapted the Witcher novels in Poland and later made Cyberpunk 2077.",
+      "id" : "videoGames-medium-50",
+      "points" : 150,
+      "prompt" : "Which Polish studio developed The Witcher games?"
+    },
+    {
+      "answers" : [
+        "Terry Gilliam",
+        "Terry Jones",
+        "Michael Palin",
+        "Eric Idle"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Gilliam, born in Minnesota, made the troupe's cut-out animations before becoming a film director.",
+      "id" : "tv-medium-31",
+      "points" : 150,
+      "prompt" : "Which member of Monty Python was American-born?"
+    },
+    {
+      "answers" : [
+        "Stadium capacity only",
+        "Club solvency, financial stability, and squad costs",
+        "The maximum amount clubs may charge for general-admission tickets",
+        "National-team selection"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The current framework evolved from Financial Fair Play and includes solvency, stability, and squad-cost controls.",
+      "id" : "soccer-hard-15",
+      "points" : 250,
+      "prompt" : "What do UEFA's financial sustainability regulations govern?"
+    },
+    {
+      "answers" : [
+        "Montage",
+        "Suture",
+        "The Kuleshov effect",
+        "The gaze"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Laura Mulvey's account of the male gaze is a prominent example; suture more specifically concerns how editing positions viewers within a film.",
+      "id" : "movies-hard-28",
+      "points" : 250,
+      "prompt" : "Which film-theory concept examines how looking is structured by power, identity, and representation?"
+    },
+    {
+      "answers" : [
+        "A Mediterranean fault line",
+        "A zone of crustal stretching running through eastern Africa",
+        "A belt of volcanoes and earthquakes around the Pacific",
+        "A submarine mountain chain extending down the middle of the Atlantic"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Around three quarters of the world's active volcanoes lie along it.",
+      "id" : "geography-hard-15",
+      "points" : 250,
+      "prompt" : "What is the Ring of Fire?"
+    }
+  ]
+}

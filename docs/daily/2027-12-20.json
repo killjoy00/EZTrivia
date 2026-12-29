@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-20",
+  "day" : 718,
+  "fingerprint" : "1716772642986834233",
+  "number" : 719,
+  "questions" : [
+    {
+      "answers" : [
+        "Ganon",
+        "Link",
+        "Sheik",
+        "Impa"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Link is the green-clad hero of The Legend of Zelda, despite the series title.",
+      "id" : "videoGames-easy-3",
+      "points" : 100,
+      "prompt" : "Who is the hero of The Legend of Zelda series?"
+    },
+    {
+      "answers" : [
+        "The protagonist",
+        "The editor",
+        "The publisher",
+        "The narrator"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The protagonist is the principal character whose goals usually drive the story.",
+      "id" : "literature-easy-33",
+      "points" : 100,
+      "prompt" : "What is the main character of a story called?"
+    },
+    {
+      "answers" : [
+        "Cream cheese",
+        "Yogurt",
+        "Cheese",
+        "Butter"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Churning separates butterfat from the buttermilk.",
+      "id" : "food-easy-25",
+      "points" : 100,
+      "prompt" : "Which food is made by churning cream?"
+    },
+    {
+      "answers" : [
+        "Boca Juniors and River Plate",
+        "Celtic and Rangers",
+        "Real Madrid and Barcelona",
+        "Milan and Inter"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "El Clasico is the meeting of Real Madrid and Barcelona, Spanish soccer's biggest fixture.",
+      "id" : "soccer-medium-47",
+      "points" : 150,
+      "prompt" : "Which clubs contest El Clasico?"
+    },
+    {
+      "answers" : [
+        "Gradually get louder",
+        "Speed up",
+        "Gradually get quieter",
+        "Stop"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Diminuendo, or decrescendo, is the opposite.",
+      "id" : "music-medium-15",
+      "points" : 150,
+      "prompt" : "What does 'crescendo' instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "Thermal energy",
+        "Chemical energy",
+        "Potential energy",
+        "Kinetic energy"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Kinetic energy scales with the square of speed, so doubling speed quadruples it.",
+      "id" : "science-medium-14",
+      "points" : 150,
+      "prompt" : "What kind of energy does a moving object have?"
+    },
+    {
+      "answers" : [
+        "Mozambique",
+        "Namibia",
+        "Madagascar",
+        "South Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It lies on the Cape Peninsula south of Cape Town, though Cape Agulhas is Africa's southernmost point.",
+      "id" : "geography-medium-40",
+      "points" : 150,
+      "prompt" : "The Cape of Good Hope is in which country?"
+    },
+    {
+      "answers" : [
+        "The canines",
+        "The premolars",
+        "The incisors",
+        "All teeth"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Continuous gnawing wears rodent incisors down as they grow.",
+      "id" : "animals-hard-14",
+      "points" : 250,
+      "prompt" : "Which teeth grow continuously in rodents?"
+    },
+    {
+      "answers" : [
+        "A replay review of whether a shot left the hand before time expired",
+        "A timeout for cooling down",
+        "A temperature rule",
+        "A difficult shot taken after several makes in a row"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The term describes a player testing whether a hot streak is still running.",
+      "id" : "basketball-hard-24",
+      "points" : 250,
+      "prompt" : "What is a 'heat check'?"
+    },
+    {
+      "answers" : [
+        "Lion, goat, and serpent",
+        "Horse, hawk, and boar",
+        "Bear, stag, and crow",
+        "Bull, eagle, and ram"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Chimera was a fire-breathing mixture of lion, goat, and serpent.",
+      "id" : "mythology-hard-16",
+      "points" : 250,
+      "prompt" : "What animals combine to form the Chimera?"
+    }
+  ]
+}

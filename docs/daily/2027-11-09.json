@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-09",
+  "day" : 677,
+  "fingerprint" : "18027935243149822738",
+  "number" : 678,
+  "questions" : [
+    {
+      "answers" : [
+        "Six",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The human heart has four chambers: two atria on top and two ventricles below.",
+      "id" : "science-easy-41",
+      "points" : 100,
+      "prompt" : "How many chambers does the human heart have?"
+    },
+    {
+      "answers" : [
+        "Toad Treasure",
+        "Leap Day",
+        "Frogger",
+        "Crossy Road"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Frogger has players guide a frog across traffic and a river to reach safety.",
+      "id" : "videoGames-easy-33",
+      "points" : 100,
+      "prompt" : "Which game has players guide a frog across a busy road?"
+    },
+    {
+      "answers" : [
+        "The head or neck",
+        "The foot or ankle",
+        "The chest or back",
+        "The hand or arm"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Laws of the Game define the relevant area as the hand or arm, with the arm's upper boundary at the bottom of the armpit.",
+      "id" : "soccer-easy-12",
+      "points" : 100,
+      "prompt" : "Which body area can cause a handball offense when an outfield player handles the ball unlawfully?"
+    },
+    {
+      "answers" : [
+        "A recurring musical idea associated with a character, place, or concept",
+        "The concluding harmony that resolves each movement of an entire symphony to the tonic",
+        "A spontaneous instrumental passage performed before the main composed theme begins",
+        "A short percussion figure repeated after every phrase to mark its rhythmic ending"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Richard Wagner used interconnected leitmotifs extensively in his operas.",
+      "id" : "music-medium-31",
+      "points" : 150,
+      "prompt" : "What is a leitmotif?"
+    },
+    {
+      "answers" : [
+        "Idomeneus",
+        "Ajax",
+        "Perseus",
+        "Diomedes"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Perseus beheaded Medusa using a polished shield so he never met her gaze directly.",
+      "id" : "mythology-medium-11",
+      "points" : 150,
+      "prompt" : "Which hero beheaded Medusa?"
+    },
+    {
+      "answers" : [
+        "The gaffer",
+        "The cinematographer",
+        "The editor",
+        "The producer"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Also called the director of photography, or DP.",
+      "id" : "movies-medium-4",
+      "points" : 150,
+      "prompt" : "What is the term for the person who oversees a film's visual look and camera work?"
+    },
+    {
+      "answers" : [
+        "Pepper",
+        "Nutmeg",
+        "Clove",
+        "Cinnamon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Cloves are flower buds and nutmeg is a seed.",
+      "id" : "food-medium-8",
+      "points" : 150,
+      "prompt" : "Which spice comes from the bark of a tree?"
+    },
+    {
+      "answers" : [
+        "A peninsula",
+        "A delta",
+        "A cape",
+        "An isthmus"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Isthmus of Panama is the best-known example.",
+      "id" : "geography-hard-21",
+      "points" : 250,
+      "prompt" : "What is the term for a narrow strip of land connecting two larger landmasses?"
+    },
+    {
+      "answers" : [
+        "A political and economic union binding together the states of postwar Europe",
+        "A global organization for collective diplomacy and international peacekeeping",
+        "A military alliance linking North America with the nations of western Europe",
+        "The postwar international monetary system"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It created the IMF and the institution that became the World Bank.",
+      "id" : "history-hard-24",
+      "points" : 250,
+      "prompt" : "What did the Bretton Woods conference establish in 1944?"
+    },
+    {
+      "answers" : [
+        "An added tax rate applied to players earning above the league average",
+        "A salary cap tool for signing a free agent above the minimum",
+        "A restriction requiring teams to match salaries in every player trade",
+        "A draft position awarded to the team in the middle of the standings"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It lets teams over the cap add a player at roughly the league average salary.",
+      "id" : "basketball-hard-14",
+      "points" : 250,
+      "prompt" : "What is 'the mid-level exception' in NBA contracts?"
+    }
+  ]
+}

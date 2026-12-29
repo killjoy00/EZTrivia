@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-03",
+  "day" : 671,
+  "fingerprint" : "12990491870270973842",
+  "number" : 672,
+  "questions" : [
+    {
+      "answers" : [
+        "Ammonia",
+        "Sugar",
+        "Salt",
+        "Water"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Two hydrogen atoms bonded to one oxygen atom.",
+      "id" : "science-easy-15",
+      "points" : 100,
+      "prompt" : "What is H2O commonly known as?"
+    },
+    {
+      "answers" : [
+        "Peregrin Took",
+        "Frodo Baggins",
+        "Samwise Gamgee",
+        "Bilbo Baggins"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Frodo inherits the Ring from Bilbo at the start of The Fellowship of the Ring.",
+      "id" : "movies-easy-17",
+      "points" : 100,
+      "prompt" : "What is the name of the hobbit who carries the One Ring to Mordor?"
+    },
+    {
+      "answers" : [
+        "Brazil",
+        "Norway",
+        "Poland",
+        "Israel"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Astronomer Nicolaus Copernicus was born in the Polish city of Toruń.",
+      "flag" : "flag-pl",
+      "id" : "flags-easy-pl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A defensive player recovering the ball and carrying it into the end zone",
+        "A dead ball awarded to the receiving team at a rules-designated spot",
+        "A punt controlled by a player from the team that originally kicked it",
+        "A completed pass caught by a receiver positioned behind the quarterback"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Touchbacks commonly occur when a kick enters the receiving team's end zone and is not returned.",
+      "id" : "football-medium-36",
+      "points" : 150,
+      "prompt" : "What is a touchback?"
+    },
+    {
+      "answers" : [
+        "The video assistant referee",
+        "The senior assistant referee",
+        "The fourth official",
+        "The team captain"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The fourth official also manages the technical areas and assists with administrative duties.",
+      "id" : "soccer-medium-38",
+      "points" : 150,
+      "prompt" : "Which official usually displays the electronic board for substitutions and added time?"
+    },
+    {
+      "answers" : [
+        "Lake Tanganyika",
+        "Lake Victoria",
+        "Lake Turkana",
+        "Lake Chad"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The White Nile leaves Lake Victoria at Jinja in Uganda; its most distant headwaters lie farther south.",
+      "id" : "geography-medium-13",
+      "points" : 150,
+      "prompt" : "Which lake is the main reservoir feeding the White Nile?"
+    },
+    {
+      "answers" : [
+        "Dissolving the browned bits",
+        "Cooling the pan quickly",
+        "Removing excess fat",
+        "Seasoning the metal surface"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Splashing in wine or stock dissolves the browned bits stuck to the pan into a sauce.",
+      "id" : "food-medium-46",
+      "points" : 150,
+      "prompt" : "What is the point of deglazing a pan?"
+    },
+    {
+      "answers" : [
+        "Ted Dabney",
+        "Al Alcorn",
+        "Jerry Lawson",
+        "Ralph Baer"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ralph Baer designed the prototype that became the Magnavox Odyssey, earning him the title father of video games.",
+      "id" : "videoGames-hard-5",
+      "points" : 250,
+      "prompt" : "Who is credited with designing the Magnavox Odyssey?"
+    },
+    {
+      "answers" : [
+        "The Ancestral Pueblo culture",
+        "The Dorset culture",
+        "The Clovis culture",
+        "The Mississippian culture"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Its great earthen mounds rose near the Mississippi River across from present-day St. Louis.",
+      "id" : "history-hard-38",
+      "points" : 250,
+      "prompt" : "Cahokia was the largest known urban center of which North American culture?"
+    },
+    {
+      "answers" : [
+        "A handwritten scroll from antiquity",
+        "A European book printed before 1501",
+        "A book banned by a royal court",
+        "An author's corrected proof copy"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Incunabula are works printed during Europe's earliest period of movable-type printing, through 1500.",
+      "id" : "literature-hard-32",
+      "points" : 250,
+      "prompt" : "What is an incunabulum?"
+    }
+  ]
+}

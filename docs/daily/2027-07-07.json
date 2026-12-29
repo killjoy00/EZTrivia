@@ -1,0 +1,158 @@
+{
+  "date" : "2027-07-07",
+  "day" : 552,
+  "fingerprint" : "2903667822445218610",
+  "number" : 553,
+  "questions" : [
+    {
+      "answers" : [
+        "Elsa's",
+        "Riley's",
+        "Moana's",
+        "Boo's"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Joy, Sadness, Fear, Anger, and Disgust operate inside eleven-year-old Riley's mind.",
+      "id" : "movies-easy-39",
+      "points" : 100,
+      "prompt" : "Whose emotions are the central characters in Inside Out?"
+    },
+    {
+      "answers" : [
+        "The sparrow",
+        "The pigeon",
+        "The kingfisher",
+        "The parrot"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The parrot can mimic human speech and a wide range of other sounds.",
+      "id" : "animals-easy-43",
+      "points" : 100,
+      "prompt" : "Which bird is known for its ability to mimic speech?"
+    },
+    {
+      "answers" : [
+        "Seven",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Three bears return to find their porridge tasted, their chairs used, and Goldilocks asleep upstairs.",
+      "id" : "literature-easy-43",
+      "points" : 100,
+      "prompt" : "How many bears live in the house Goldilocks enters?"
+    },
+    {
+      "answers" : [
+        "The Descent of Inanna",
+        "The Epic of Gilgamesh",
+        "The Iliad",
+        "The Enuma Elish"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Gilgamesh mourns Enkidu and travels far seeking eternal life, then returns having accepted his mortality.",
+      "id" : "mythology-medium-46",
+      "points" : 150,
+      "prompt" : "Which Mesopotamian epic follows a king's search for immortality?"
+    },
+    {
+      "answers" : [
+        "Political history",
+        "Moral philosophy",
+        "Economics",
+        "Linguistics"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Chidi's knowledge of ethics becomes central to the group's attempts to become better people.",
+      "id" : "tv-medium-24",
+      "points" : 150,
+      "prompt" : "What academic subject does Chidi teach in The Good Place?"
+    },
+    {
+      "answers" : [
+        "The Cold War",
+        "The Sino-Japanese War",
+        "The Korean War",
+        "The Vietnam War"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Korean War ended in 1953 with an armistice that left the peninsula divided.",
+      "id" : "history-medium-43",
+      "points" : 150,
+      "prompt" : "Which conflict left Korea divided at the 38th parallel?"
+    },
+    {
+      "answers" : [
+        "Lake Michigan",
+        "Lake Superior",
+        "Lake Baikal",
+        "Lake Victoria"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Lake Baikal holds more water but Lake Superior covers more surface.",
+      "id" : "geography-medium-14",
+      "points" : 150,
+      "prompt" : "What is the largest freshwater lake by surface area?"
+    },
+    {
+      "answers" : [
+        "Sugar crystallizing on the surface",
+        "Liquid separating from the solid network",
+        "Fat turning rancid",
+        "Air becoming trapped during whipping"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The network contracts and expels liquid, as when whey collects on yogurt.",
+      "id" : "food-hard-37",
+      "points" : 250,
+      "prompt" : "What is syneresis in a gel or cultured dairy product?"
+    },
+    {
+      "answers" : [
+        "Arts and Crafts",
+        "Deconstructivism",
+        "Beaux-Arts",
+        "Palladianism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Deconstructivist architecture uses apparent instability, collision, distortion, and fragmented geometry.",
+      "id" : "art-hard-37",
+      "points" : 250,
+      "prompt" : "Which movement favors fragmented, non-rectilinear architectural forms?"
+    },
+    {
+      "answers" : [
+        "Requiring electronic sensors to verify whether the ball crossed the goal line",
+        "Allowing players to move freely at contract expiry",
+        "Prohibiting outside investors from owning part of a player's transfer rights",
+        "Restructuring Europe's leading club tournament as the Champions League"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The 1995 European Court decision transformed the transfer market.",
+      "id" : "soccer-hard-5",
+      "points" : 250,
+      "prompt" : "What is the 'Bosman ruling' known for?"
+    }
+  ]
+}

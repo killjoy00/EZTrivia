@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-25",
+  "day" : 662,
+  "fingerprint" : "13261901307425372804",
+  "number" : 663,
+  "questions" : [
+    {
+      "answers" : [
+        "Five",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A trilogy is a set of three connected novels, plays, films, or other works.",
+      "id" : "literature-easy-28",
+      "points" : 100,
+      "prompt" : "How many works make up a trilogy?"
+    },
+    {
+      "answers" : [
+        "The rack tom",
+        "The bass drum",
+        "The snare drum",
+        "The floor tom"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The kick pedal drives a beater into the bass-drum head; a separate foot pedal commonly operates the hi-hat.",
+      "id" : "music-easy-12",
+      "points" : 100,
+      "prompt" : "Which drum is struck by the beater attached to a kick pedal?"
+    },
+    {
+      "answers" : [
+        "Ireland",
+        "Nigeria",
+        "Japan",
+        "Sweden"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Japan introduced the world's first high-speed bullet-train line in 1964.",
+      "flag" : "flag-jp",
+      "id" : "flags-easy-jp",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Chile",
+        "Brazil",
+        "Bolivia",
+        "Ecuador"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The high-altitude lake sits in the Andes at more than 3,800 meters above sea level.",
+      "id" : "geography-medium-36",
+      "points" : 150,
+      "prompt" : "Lake Titicaca lies on the border of Peru and which country?"
+    },
+    {
+      "answers" : [
+        "Archduke Franz Ferdinand",
+        "Kaiser Wilhelm II",
+        "King Peter I",
+        "Tsar Nicholas II"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "His killing set off the chain of alliances that produced the First World War.",
+      "id" : "history-medium-10",
+      "points" : 150,
+      "prompt" : "Who was assassinated in Sarajevo in 1914?"
+    },
+    {
+      "answers" : [
+        "Citric acid",
+        "Malic acid",
+        "Acetic acid",
+        "Lactic acid"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Bacteria convert milk sugars into lactic acid, which lowers the pH and gives the tangy flavor.",
+      "id" : "food-medium-42",
+      "points" : 150,
+      "prompt" : "Which acid gives yogurt its characteristic tang?"
+    },
+    {
+      "answers" : [
+        "Portunus",
+        "Faunus",
+        "Silvanus",
+        "Janus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Janus faced both forward and back, presiding over doorways and beginnings.",
+      "id" : "mythology-medium-15",
+      "points" : 150,
+      "prompt" : "Which Roman god has two faces looking opposite ways?"
+    },
+    {
+      "answers" : [
+        "The video game crash",
+        "The arcade freeze",
+        "The software panic",
+        "The console embargo"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The video game crash of 1983 wiped out much of the North American console market.",
+      "id" : "videoGames-hard-6",
+      "points" : 250,
+      "prompt" : "Which market collapse struck the North American game industry in 1983?"
+    },
+    {
+      "answers" : [
+        "Walter De Maria",
+        "Robert Smithson",
+        "Michael Heizer",
+        "Richard Long"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Robert Smithson built Spiral Jetty from basalt and earth in Utah's Great Salt Lake.",
+      "id" : "art-hard-10",
+      "points" : 250,
+      "prompt" : "Who created the earthwork Spiral Jetty?"
+    },
+    {
+      "answers" : [
+        "Relying on external heat",
+        "Generating body heat internally",
+        "Being nocturnal",
+        "Living underground"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Mammals and birds are endotherms; most reptiles are ectotherms.",
+      "id" : "animals-hard-12",
+      "points" : 250,
+      "prompt" : "What does 'endothermic' mean?"
+    }
+  ]
+}

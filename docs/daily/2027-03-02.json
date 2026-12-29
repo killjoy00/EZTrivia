@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-02",
+  "day" : 425,
+  "fingerprint" : "7122754264594106962",
+  "number" : 426,
+  "questions" : [
+    {
+      "answers" : [
+        "George Lucas",
+        "Martin Scorsese",
+        "James Cameron",
+        "Steven Spielberg"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "It was Spielberg's second theatrical feature and is often called the first summer blockbuster.",
+      "id" : "movies-easy-1",
+      "points" : 100,
+      "prompt" : "Who directed the 1975 thriller Jaws?"
+    },
+    {
+      "answers" : [
+        "Cows",
+        "Buffalo",
+        "Camels",
+        "Sheep"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Traditional Greek feta is made from sheep milk, with goat milk allowed only as a smaller part of the blend.",
+      "id" : "food-easy-42",
+      "points" : 100,
+      "prompt" : "Which animal's milk must make up most or all traditional Greek feta?"
+    },
+    {
+      "answers" : [
+        "Shel Silverstein",
+        "Dr. Seuss",
+        "E. B. White",
+        "Maurice Sendak"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Dr. Seuss wrote Green Eggs and Ham using a famously limited vocabulary.",
+      "id" : "literature-easy-4",
+      "points" : 100,
+      "prompt" : "Who wrote Green Eggs and Ham?"
+    },
+    {
+      "answers" : [
+        "10 minutes",
+        "12 minutes",
+        "8 minutes",
+        "15 minutes"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Twelve minutes per quarter; international FIBA games use ten.",
+      "id" : "basketball-medium-1",
+      "points" : 150,
+      "prompt" : "How long is a quarter in an NBA game?"
+    },
+    {
+      "answers" : [
+        "The salt",
+        "The container",
+        "The dissolved ions only",
+        "The water"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The solvent is the component that dissolves the solute and is usually present in greater amount.",
+      "id" : "science-medium-40",
+      "points" : 150,
+      "prompt" : "In a saltwater solution, what is the solvent?"
+    },
+    {
+      "answers" : [
+        "Characters from another show",
+        "A canceled pilot script",
+        "An unused film screenplay",
+        "A rival network's competing format"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A spin-off takes characters from another show and gives them their own series.",
+      "id" : "tv-medium-48",
+      "points" : 150,
+      "prompt" : "What is a spin-off series built from?"
+    },
+    {
+      "answers" : [
+        "The end of the world",
+        "A wedding feast",
+        "The first sunrise of all",
+        "The great migration south"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Ragnarok is the foretold battle that destroys the Norse gods and the world.",
+      "id" : "mythology-medium-20",
+      "points" : 150,
+      "prompt" : "What does Ragnarok describe in Norse myth?"
+    },
+    {
+      "answers" : [
+        "All teeth",
+        "The premolars",
+        "The canines",
+        "The incisors"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Continuous gnawing wears rodent incisors down as they grow.",
+      "id" : "animals-hard-14",
+      "points" : 250,
+      "prompt" : "Which teeth grow continuously in rodents?"
+    },
+    {
+      "answers" : [
+        "A team's positional system for organizing possession and defense",
+        "A large choreographed supporters' display",
+        "A contractual provision setting the payment required to release a player",
+        "A type of free-kick restart awarded after a specified defensive offense"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The word comes from Italian supporter culture and spread across Europe.",
+      "id" : "soccer-hard-17",
+      "points" : 250,
+      "prompt" : "What is a 'tifo'?"
+    },
+    {
+      "answers" : [
+        "A graduated numerical scale indicating the intended performance tempo",
+        "A tuning standard",
+        "A German copyright code",
+        "A catalogue number for Mozart's works"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ludwig von Köchel compiled the chronological catalogue in 1862.",
+      "id" : "music-hard-5",
+      "points" : 250,
+      "prompt" : "What does 'Köchel number' identify?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-31",
+  "day" : 576,
+  "fingerprint" : "16782464563802236858",
+  "number" : 577,
+  "questions" : [
+    {
+      "answers" : [
+        "Jupiter",
+        "Earth",
+        "Saturn",
+        "Neptune"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Roald Dahl",
+        "C. S. Lewis",
+        "Kenneth Grahame",
+        "J. M. Barrie"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Roald Dahl's novel follows Charlie Bucket through Willy Wonka's extraordinary factory.",
+      "id" : "literature-easy-32",
+      "points" : 100,
+      "prompt" : "Who wrote Charlie and the Chocolate Factory?"
+    },
+    {
+      "answers" : [
+        "The 1960s",
+        "The 1950s",
+        "The 1970s",
+        "The 1990s"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Disco dominated dance floors in the second half of the 1970s.",
+      "id" : "music-easy-23",
+      "points" : 100,
+      "prompt" : "Which decade is disco most associated with?"
+    },
+    {
+      "answers" : [
+        "Estonia",
+        "Libya",
+        "Georgia",
+        "Honduras"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Sahara covers most of Libya, leaving the population concentrated near the Mediterranean.",
+      "flag" : "flag-ly",
+      "id" : "flags-medium-ly",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A quarterback kneel",
+        "A punt",
+        "A field-goal attempt",
+        "A pass play"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The initial pass protection encourages defenders to rush upfield before the delayed handoff or run.",
+      "id" : "football-medium-39",
+      "points" : 150,
+      "prompt" : "What is a draw play designed to resemble at first?"
+    },
+    {
+      "answers" : [
+        "Far Cry",
+        "Uncharted",
+        "Tomb Raider",
+        "Just Cause"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Uncharted follows Nathan Drake, a treasure hunter pursuing historical mysteries.",
+      "id" : "videoGames-medium-19",
+      "points" : 150,
+      "prompt" : "Which series features the treasure hunter Nathan Drake?"
+    },
+    {
+      "answers" : [
+        "Ten minutes",
+        "Fifteen minutes",
+        "Twenty-five minutes",
+        "Thirty minutes"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Extra time runs two halves of fifteen minutes each before a penalty shootout decides matters.",
+      "id" : "soccer-medium-41",
+      "points" : 150,
+      "prompt" : "How long is each period of extra time in a knockout match?"
+    },
+    {
+      "answers" : [
+        "Animated sequences created entirely without recorded dialogue or footage of real people and events",
+        "Physical comedy staged on artificial sets with silent performers and carefully planned camera positions",
+        "Carefully constructed studio spectacle relying on controlled lighting, sets, and rehearsed performers",
+        "Direct engagement with real people and events using lightweight documentary methods"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The approach emerged alongside portable synchronized-sound equipment and often acknowledges the camera's presence.",
+      "id" : "movies-hard-39",
+      "points" : 250,
+      "prompt" : "What does cinéma vérité seek to emphasize?"
+    },
+    {
+      "answers" : [
+        "A sugar substitute",
+        "Powdered sugar",
+        "Unrefined cane sugar that retains some of its natural molasses",
+        "Sucrose split into glucose and fructose"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It resists crystallisation, which is useful in confectionery and syrups.",
+      "id" : "food-hard-18",
+      "points" : 250,
+      "prompt" : "What is 'invert sugar'?"
+    },
+    {
+      "answers" : [
+        "The Song",
+        "The Qing",
+        "The Yuan",
+        "The Tang"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Yuan was the Mongol dynasty founded by Kublai Khan.",
+      "id" : "history-hard-10",
+      "points" : 250,
+      "prompt" : "Which dynasty preceded the Ming in China?"
+    }
+  ]
+}

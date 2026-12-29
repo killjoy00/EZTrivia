@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-13",
+  "day" : 408,
+  "fingerprint" : "9397100279883349811",
+  "number" : 409,
+  "questions" : [
+    {
+      "answers" : [
+        "Nintendo",
+        "Konami",
+        "Sega",
+        "Capcom"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nintendo created Super Mario, and the character became the company's mascot.",
+      "id" : "videoGames-easy-1",
+      "points" : 100,
+      "prompt" : "Which company created the Super Mario series?"
+    },
+    {
+      "answers" : [
+        "Egypt",
+        "Mexico",
+        "Denmark",
+        "Morocco"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "LEGO was invented in the Danish town of Billund.",
+      "flag" : "flag-dk",
+      "id" : "flags-easy-dk",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Captains",
+        "Substitutes",
+        "Officials",
+        "Screeners"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Substitutes sit on the bench until they legally check into the game.",
+      "id" : "basketball-easy-37",
+      "points" : 100,
+      "prompt" : "What are players waiting off the court to enter the game commonly called?"
+    },
+    {
+      "answers" : [
+        "Ono no Komachi",
+        "Murasaki Shikibu",
+        "Sei Shōnagon",
+        "Izumi Shikibu"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Murasaki Shikibu composed The Tale of Genji at Japan's Heian court.",
+      "id" : "literature-medium-21",
+      "points" : 150,
+      "prompt" : "Who is traditionally credited with writing The Tale of Genji?"
+    },
+    {
+      "answers" : [
+        "14",
+        "10",
+        "0",
+        "7"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Below 7 is acidic and above 7 is basic.",
+      "id" : "science-medium-5",
+      "points" : 150,
+      "prompt" : "What is the pH of a neutral solution at room temperature?"
+    },
+    {
+      "answers" : [
+        "Bread baked twice for crispness",
+        "Meat preserved in its own fat",
+        "Fish cured in citrus juice",
+        "Fruit boiled down to jam"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Duck legs are salted, cooked slowly in fat, then stored under that fat to keep.",
+      "id" : "food-medium-44",
+      "points" : 150,
+      "prompt" : "What does confit traditionally mean?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Indonesia",
+        "Canada",
+        "Australia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Canada's Arctic archipelago accounts for much of its enormous coastline.",
+      "id" : "geography-medium-6",
+      "points" : 150,
+      "prompt" : "Which country has the longest coastline?"
+    },
+    {
+      "answers" : [
+        "The Seven Years' War",
+        "The Hussite Wars",
+        "The Great Northern War",
+        "The Thirty Years' War"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Officials were thrown from a castle window in 1618, opening a devastating European war.",
+      "id" : "history-hard-3",
+      "points" : 250,
+      "prompt" : "The Defenestration of Prague helped trigger which conflict?"
+    },
+    {
+      "answers" : [
+        "The weak-side linebacker",
+        "The middle linebacker",
+        "The edge cornerback",
+        "The strong-side linebacker"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Traditional terminology labels the middle, strong-side, and weak-side linebackers Mike, Sam, and Will.",
+      "id" : "football-hard-33",
+      "points" : 250,
+      "prompt" : "Which linebacker is traditionally called the 'Mike'?"
+    },
+    {
+      "answers" : [
+        "The Intercontinental Cup",
+        "The UEFA Cup",
+        "The Cup Winners' Cup",
+        "The European Cup"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Real Madrid won the first five European Cups from 1956 to 1960.",
+      "id" : "soccer-hard-16",
+      "points" : 250,
+      "prompt" : "Which club competition did Real Madrid win in each of the first five seasons?"
+    }
+  ]
+}

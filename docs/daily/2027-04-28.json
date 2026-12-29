@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-28",
+  "day" : 482,
+  "fingerprint" : "13441198872653650973",
+  "number" : 483,
+  "questions" : [
+    {
+      "answers" : [
+        "Game Gear",
+        "Neo Geo Pocket",
+        "Game Boy",
+        "Lynx"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Game Boy was Nintendo's 1989 handheld and sold for years on its battery life.",
+      "id" : "videoGames-easy-18",
+      "points" : 100,
+      "prompt" : "Which handheld console did Nintendo release in 1989?"
+    },
+    {
+      "answers" : [
+        "Second",
+        "First",
+        "Fourth",
+        "Third"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Punting on fourth down gives the ball away, but pins the opponent farther from the end zone.",
+      "id" : "football-easy-28",
+      "points" : 100,
+      "prompt" : "On which down does a team usually punt?"
+    },
+    {
+      "answers" : [
+        "Montana",
+        "Texas",
+        "Alaska",
+        "California"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Alaska is more than twice the size of Texas.",
+      "id" : "geography-easy-15",
+      "points" : 100,
+      "prompt" : "Which US state is the largest by area?"
+    },
+    {
+      "answers" : [
+        "The first additional period played after regulation ends in a tie",
+        "A basket that gives one team exactly a one-point advantage",
+        "A single technical foul assessed without any accompanying ejection",
+        "A basket plus a foul, earning one free throw"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The shot counts and the shooter gets one attempt to complete a three-point play.",
+      "id" : "basketball-medium-20",
+      "points" : 150,
+      "prompt" : "What is an 'and-one'?"
+    },
+    {
+      "answers" : [
+        "Comala",
+        "Yoknapatawpha",
+        "Macondo",
+        "Santa María"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Buendía family founds Macondo, where generations repeat patterns of ambition and solitude.",
+      "id" : "literature-medium-3",
+      "points" : 150,
+      "prompt" : "What is the fictional town in One Hundred Years of Solitude?"
+    },
+    {
+      "answers" : [
+        "Sports Night",
+        "Studio 60 on the Sunset Strip",
+        "The Girlie Show",
+        "TGS with Tracy Jordan"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Jack Donaghy rebrands The Girlie Show as TGS with Tracy Jordan after casting Tracy.",
+      "id" : "tv-medium-12",
+      "points" : 150,
+      "prompt" : "On 30 Rock, what is Liz Lemon's sketch show renamed after Jack adds a new star?"
+    },
+    {
+      "answers" : [
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Joseph Haydn",
+        "Georg Philipp Telemann"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Johann Sebastian Bach dedicated the six Brandenburg Concertos to a margrave who apparently never had them played.",
+      "id" : "music-medium-42",
+      "points" : 150,
+      "prompt" : "Which composer wrote the Brandenburg Concertos?"
+    },
+    {
+      "answers" : [
+        "It dissolves shells",
+        "It produces body heat",
+        "It conserves water",
+        "It stores oxygen"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Uric acid can leave the body as a concentrated paste, requiring less water than urea or ammonia.",
+      "id" : "animals-hard-35",
+      "points" : 250,
+      "prompt" : "Why do many birds and reptiles excrete nitrogen mainly as uric acid?"
+    },
+    {
+      "answers" : [
+        "Egg yolk",
+        "Linseed oil",
+        "Wet lime plaster",
+        "Heated wax"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Encaustic painting suspends pigment in heated wax that hardens as it cools.",
+      "id" : "art-hard-23",
+      "points" : 250,
+      "prompt" : "Which binder is used in encaustic painting?"
+    },
+    {
+      "answers" : [
+        "Equatorial Guinea",
+        "Åland Islands",
+        "Tonga",
+        "Mauritania"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Åland is an autonomous, demilitarized, Swedish-speaking region of Finland.",
+      "flag" : "flag-ax",
+      "id" : "flags-hard-ax",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-01",
+  "day" : 485,
+  "fingerprint" : "198221559433836338",
+  "number" : 486,
+  "questions" : [
+    {
+      "answers" : [
+        "Yam",
+        "Potato",
+        "Parsnip",
+        "Sweet potato"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "They are cut, usually soaked, and fried, often twice for crispness.",
+      "id" : "food-easy-20",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in french fries?"
+    },
+    {
+      "answers" : [
+        "An almanac",
+        "A biography",
+        "An anthology",
+        "An autobiography"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An autobiography is written by its subject; a biography is written by someone else.",
+      "id" : "literature-easy-26",
+      "points" : 100,
+      "prompt" : "What kind of book tells the author's own life story?"
+    },
+    {
+      "answers" : [
+        "Eight",
+        "Seven",
+        "Five",
+        "Six"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Most English-language teaching counts seven continents, from Africa and Asia through to South America.",
+      "id" : "geography-easy-45",
+      "points" : 100,
+      "prompt" : "How many continents are usually counted?"
+    },
+    {
+      "answers" : [
+        "To mark breeding status",
+        "To reflect moonlight",
+        "To attract prey",
+        "For camouflage and insulation"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its dense seasonal coat blends with snow and reduces heat loss; the summer coat is usually darker.",
+      "id" : "animals-medium-39",
+      "points" : 150,
+      "prompt" : "Why does an arctic fox grow a white winter coat in snowy regions?"
+    },
+    {
+      "answers" : [
+        "Organize the defensive line",
+        "Mark the opposing striker",
+        "Defend set pieces",
+        "Create chances for others"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A playmaker creates chances for others, dictating tempo from midfield or just behind.",
+      "id" : "soccer-medium-48",
+      "points" : 150,
+      "prompt" : "What is a playmaker expected to do?"
+    },
+    {
+      "answers" : [
+        "Commedia dell'arte",
+        "Method acting",
+        "Viewpoints",
+        "Presentational acting"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Strasberg's Method adapted ideas from Stanislavski but is only one branch of the broader family of approaches often called method acting.",
+      "id" : "movies-medium-9",
+      "points" : 150,
+      "prompt" : "Which acting approach associated with Lee Strasberg uses affective memory and personal experience?"
+    },
+    {
+      "answers" : [
+        "Pepin the Short",
+        "Charlemagne",
+        "Charles Martel",
+        "Clovis I"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Charles Martel's victory strengthened his family's power in the Frankish kingdoms.",
+      "id" : "history-medium-39",
+      "points" : 150,
+      "prompt" : "Which Frankish leader defeated an Umayyad army near Tours in 732?"
+    },
+    {
+      "answers" : [
+        "1978 Pittsburgh Steelers",
+        "1972 Miami Dolphins",
+        "1985 Chicago Bears",
+        "2007 New England Patriots"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Miami finished 17-0. New England went 18-0 in 2007 before losing the Super Bowl.",
+      "id" : "football-hard-4",
+      "points" : 250,
+      "prompt" : "Which team was the first to complete a perfect season including the Super Bowl?"
+    },
+    {
+      "answers" : [
+        "One name",
+        "One eye",
+        "One throne",
+        "One cloak"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Graeae shared a single eye and a single tooth, which Perseus seized from them.",
+      "id" : "mythology-hard-15",
+      "points" : 250,
+      "prompt" : "What did the three Graeae share among them?"
+    },
+    {
+      "answers" : [
+        "Breaking down damaged macromolecules inside cellular compartments",
+        "Converting energy from nutrients into ATP that a cell can use",
+        "Assembling proteins from amino acids",
+        "Storing genetic material"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "They read messenger RNA and link amino acids in the specified order.",
+      "id" : "science-hard-13",
+      "points" : 250,
+      "prompt" : "What is the function of ribosomes?"
+    }
+  ]
+}

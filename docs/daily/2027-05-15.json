@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-15",
+  "day" : 499,
+  "fingerprint" : "13330330914231764947",
+  "number" : 500,
+  "questions" : [
+    {
+      "answers" : [
+        "An anthology",
+        "An epilogue",
+        "A sequel",
+        "A prequel"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A prequel is created later but takes place before the previously released story.",
+      "id" : "literature-easy-37",
+      "points" : 100,
+      "prompt" : "What is a story set before an earlier work called?"
+    },
+    {
+      "answers" : [
+        "Milk",
+        "Cream",
+        "Oil",
+        "Honey"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A vinaigrette whisks oil into vinegar, usually about three parts oil to one part vinegar.",
+      "id" : "food-easy-48",
+      "points" : 100,
+      "prompt" : "Which liquid joins vinegar in a basic vinaigrette?"
+    },
+    {
+      "answers" : [
+        "Brass",
+        "Percussion",
+        "Woodwind",
+        "Strings"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Brass instruments are sounded by buzzing the lips into a mouthpiece.",
+      "id" : "music-easy-8",
+      "points" : 100,
+      "prompt" : "Which instrument family does the trumpet belong to?"
+    },
+    {
+      "answers" : [
+        "The Bill of Rights",
+        "Magna Carta",
+        "The Act of Union",
+        "The Petition of Right"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Magna Carta bound King John to law in 1215 and became a touchstone for later constitutions.",
+      "id" : "history-medium-41",
+      "points" : 150,
+      "prompt" : "Which 1215 charter limited the English king's power?"
+    },
+    {
+      "answers" : [
+        "The Durrells",
+        "The Crawleys",
+        "The Forsytes",
+        "The Featheringtons"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The aristocratic Crawley family lives at Downton with its household staff.",
+      "id" : "tv-medium-22",
+      "points" : 150,
+      "prompt" : "Which family owns Downton Abbey in the series?"
+    },
+    {
+      "answers" : [
+        "Iceland",
+        "Madagascar",
+        "Greenland",
+        "Australia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Australia is both a country and a continental landmass.",
+      "id" : "geography-medium-19",
+      "points" : 150,
+      "prompt" : "Which country is the only one to occupy an entire continent?"
+    },
+    {
+      "answers" : [
+        "Lorna Simpson",
+        "Faith Ringgold",
+        "Alma Thomas",
+        "Betye Saar"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Faith Ringgold combined painted images, fabric, and text in story quilts about history and identity.",
+      "id" : "art-medium-15",
+      "points" : 150,
+      "prompt" : "Which artist is especially known for narrative story quilts?"
+    },
+    {
+      "answers" : [
+        "The weaver ant",
+        "The silkworm",
+        "Darwin's bark spider",
+        "The caddisfly"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Darwin's bark-spider silk absorbs exceptional energy before breaking, a property called toughness.",
+      "id" : "animals-hard-21",
+      "points" : 250,
+      "prompt" : "Which animal produces natural silk noted for exceptional toughness?"
+    },
+    {
+      "answers" : [
+        "Outfield players arranged from defense to attack",
+        "Substitutions available by position",
+        "The dimensions of the penalty area",
+        "Expected goals in each half"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The goalkeeper is omitted, so 4-2-3-1 describes four defenders, two deeper midfielders, three attacking midfielders, and one forward.",
+      "id" : "soccer-hard-40",
+      "points" : 250,
+      "prompt" : "What do the numbers in a formation such as 4-2-3-1 represent?"
+    },
+    {
+      "answers" : [
+        "A famous deflected catch by Franco Harris",
+        "A safety scored on the final play to decide a championship game",
+        "A special-teams play that blocked a potential game-winning field goal",
+        "A record punt return"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The 1972 playoff play remains one of the most debated in league history.",
+      "id" : "football-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'the Immaculate Reception' remembered as?"
+    }
+  ]
+}

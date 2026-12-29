@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-05",
+  "day" : 459,
+  "fingerprint" : "18080250223981198682",
+  "number" : 460,
+  "questions" : [
+    {
+      "answers" : [
+        "A plasma",
+        "A liquid",
+        "A gas",
+        "A solid"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Particles in a solid remain in closely packed positions while vibrating in place.",
+      "id" : "science-easy-33",
+      "points" : 100,
+      "prompt" : "Which state of matter has both a definite shape and a definite volume?"
+    },
+    {
+      "answers" : [
+        "A whistle",
+        "An armband",
+        "A colored card",
+        "A different shirt number"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The captain wears an armband and serves as a team representative, but has no special authority under the Laws.",
+      "id" : "soccer-easy-32",
+      "points" : 100,
+      "prompt" : "What usually identifies a team's captain on the field?"
+    },
+    {
+      "answers" : [
+        "Courgette",
+        "Avocado",
+        "Broccoli",
+        "Pea"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Lime, onion, and coriander are common additions.",
+      "id" : "food-easy-2",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in guacamole?"
+    },
+    {
+      "answers" : [
+        "The Puerto Rico Trench",
+        "The Mariana Trench",
+        "Horizon Deep",
+        "Challenger Deep"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Challenger Deep lies within the Mariana Trench, nearly eleven kilometers below sea level.",
+      "id" : "geography-medium-4",
+      "points" : 150,
+      "prompt" : "What is the deepest known point in the ocean called?"
+    },
+    {
+      "answers" : [
+        "A marble carving",
+        "A bronze cast",
+        "A fired clay pot",
+        "A woodcut print"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Molten bronze replaces a melted wax model, so the cast copies every detail the sculptor shaped.",
+      "id" : "art-medium-46",
+      "points" : 150,
+      "prompt" : "What does the lost-wax process produce?"
+    },
+    {
+      "answers" : [
+        "Age of Empires",
+        "Total War",
+        "Anno",
+        "Civilization"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Civilization has players guide a nation from ancient settlement to the space age.",
+      "id" : "videoGames-medium-15",
+      "points" : 150,
+      "prompt" : "Which strategy series asks players to build a civilization across history?"
+    },
+    {
+      "answers" : [
+        "Billy Pilgrim",
+        "Roland Weary",
+        "Kilgore Trout",
+        "Bertram Copeland Rumfoord"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Billy Pilgrim experiences episodes of his life out of sequence, including the bombing of Dresden.",
+      "id" : "literature-medium-10",
+      "points" : 150,
+      "prompt" : "Which character becomes 'unstuck in time' in Slaughterhouse-Five?"
+    },
+    {
+      "answers" : [
+        "Guinea-Bissau",
+        "Central African Republic",
+        "Burkina Faso",
+        "Eswatini"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Bijagós Archipelago is a UNESCO biosphere reserve of islands and mangroves.",
+      "flag" : "flag-gw",
+      "id" : "flags-hard-gw",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "German colonies in Africa",
+        "The Balkans",
+        "Central Asia",
+        "Ottoman territories in the Middle East"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The secret 1916 plan influenced later settlements, but mandates, wars, and subsequent agreements produced the region's final borders.",
+      "id" : "history-hard-18",
+      "points" : 250,
+      "prompt" : "The Sykes-Picot Agreement proposed dividing which territories into British and French spheres?"
+    },
+    {
+      "answers" : [
+        "Seven yards behind center with no running back anywhere behind",
+        "Directly under center with one running back aligned on either side",
+        "At wide receiver while another offensive player receives the snap",
+        "A few yards behind center with a running back directly behind"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The pistol combines some downhill running angles of an under-center offense with shotgun-style space.",
+      "id" : "football-hard-31",
+      "points" : 250,
+      "prompt" : "Where does the quarterback align in a pistol formation?"
+    }
+  ]
+}

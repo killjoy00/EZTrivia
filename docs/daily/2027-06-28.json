@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-28",
+  "day" : 543,
+  "fingerprint" : "17147792816089419629",
+  "number" : 544,
+  "questions" : [
+    {
+      "answers" : [
+        "China",
+        "Canada",
+        "United States",
+        "Russia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Russia spans eleven time zones and two continents.",
+      "id" : "geography-easy-6",
+      "points" : 100,
+      "prompt" : "What is the largest country by land area?"
+    },
+    {
+      "answers" : [
+        "Luring sailors with song",
+        "Stealing gold",
+        "Reading minds",
+        "Controlling storms"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Sirens lured passing sailors onto the rocks with irresistible singing.",
+      "id" : "mythology-easy-39",
+      "points" : 100,
+      "prompt" : "What are the Sirens known for?"
+    },
+    {
+      "answers" : [
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Edgar Degas",
+        "Paul Cézanne"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Vincent van Gogh painted The Starry Night in 1889 while staying at Saint-Rémy.",
+      "id" : "art-easy-2",
+      "points" : 100,
+      "prompt" : "Who painted The Starry Night?"
+    },
+    {
+      "answers" : [
+        "10 yards",
+        "8 yards",
+        "12 yards",
+        "6 yards"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Eight yards wide and eight feet high.",
+      "id" : "soccer-medium-6",
+      "points" : 150,
+      "prompt" : "How wide must a regulation goal be?"
+    },
+    {
+      "answers" : [
+        "Diary entries",
+        "Letters",
+        "Court transcripts",
+        "Newspaper reports"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Alice Walker's novel is largely epistolary, told through Celie's letters.",
+      "id" : "literature-medium-14",
+      "points" : 150,
+      "prompt" : "Which form does much of The Color Purple use?"
+    },
+    {
+      "answers" : [
+        "Star Fox",
+        "Steel Diver",
+        "F-Zero",
+        "Sin and Punishment"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Star Fox follows Fox McCloud and his squadron of animal pilots in space combat.",
+      "id" : "videoGames-medium-29",
+      "points" : 150,
+      "prompt" : "Which Nintendo series features a squadron of animal pilots?"
+    },
+    {
+      "answers" : [
+        "A change in a wave's direction as its speed changes between media",
+        "The production of an electric charge",
+        "The complete absorption of a wave",
+        "The splitting of an atomic nucleus"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Light bends at an interface because it travels at different speeds in the two materials.",
+      "id" : "science-medium-38",
+      "points" : 150,
+      "prompt" : "What is refraction?"
+    },
+    {
+      "answers" : [
+        "Filming exterior scenes only during the hours between sunset and sunrise",
+        "Filming in daylight and treating it to look like night",
+        "Returning to the same location on the following day to repeat a scene",
+        "Illuminating a set exclusively with naturally reflected moonlight"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Underexposure and filtration create the effect; the French title of a Truffaut film refers to it.",
+      "id" : "movies-hard-11",
+      "points" : 250,
+      "prompt" : "What is 'day for night' shooting?"
+    },
+    {
+      "answers" : [
+        "A three-point shot from the corner",
+        "Two lateral steps to avoid a defender after picking up the dribble",
+        "A zone alignment assigning one defender to each side of the free-throw lane",
+        "A sideways screen set by a wing to free the ball handler near the sideline"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It is legal because the steps come after the dribble ends, within the allowed gather.",
+      "id" : "basketball-hard-4",
+      "points" : 250,
+      "prompt" : "What is a 'Euro step'?"
+    },
+    {
+      "answers" : [
+        "Jacobson's organs",
+        "Lateral-line canals",
+        "Tympanic membranes",
+        "Ampullae of Lorenzini"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The ampullae of Lorenzini are jelly-filled pores that detect faint electrical fields produced by muscle activity.",
+      "id" : "animals-hard-7",
+      "points" : 250,
+      "prompt" : "Which sensory structures let sharks detect weak electrical fields?"
+    }
+  ]
+}

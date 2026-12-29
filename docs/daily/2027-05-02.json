@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-02",
+  "day" : 486,
+  "fingerprint" : "4683996655817843785",
+  "number" : 487,
+  "questions" : [
+    {
+      "answers" : [
+        "Cuba",
+        "Jamaica",
+        "Brazil",
+        "Trinidad"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Reggae developed in Jamaica in the 1960s from ska and rocksteady.",
+      "id" : "music-easy-10",
+      "points" : 100,
+      "prompt" : "Which country is reggae music most associated with?"
+    },
+    {
+      "answers" : [
+        "Bloodhound",
+        "Saint Bernard",
+        "German shepherd",
+        "Great Dane"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Scooby is an unusually expressive Great Dane who travels with Mystery Inc.",
+      "id" : "tv-easy-11",
+      "points" : 100,
+      "prompt" : "What breed of dog is Scooby-Doo?"
+    },
+    {
+      "answers" : [
+        "The badger",
+        "The tapir",
+        "The zebra",
+        "The okapi"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Every zebra's stripe pattern is unique.",
+      "id" : "animals-easy-20",
+      "points" : 100,
+      "prompt" : "Which animal is known for its black and white stripes?"
+    },
+    {
+      "answers" : [
+        "The Strait of Hormuz",
+        "The Strait of Malacca",
+        "The Bering Strait",
+        "The Bosphorus"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "At its narrowest the Bering Strait is about fifty-five miles wide.",
+      "id" : "geography-medium-3",
+      "points" : 150,
+      "prompt" : "Which strait separates Asia from North America?"
+    },
+    {
+      "answers" : [
+        "Grapes",
+        "Plums",
+        "Figs",
+        "Apples"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Cooked grape must is aged in a series of wooden barrels.",
+      "id" : "food-medium-26",
+      "points" : 150,
+      "prompt" : "Which fruit is used to make traditional balsamic vinegar?"
+    },
+    {
+      "answers" : [
+        "Metro",
+        "Wasteland",
+        "Rage",
+        "Fallout"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Fallout is set in a post-nuclear America styled after mid-century visions of the future.",
+      "id" : "videoGames-medium-2",
+      "points" : 150,
+      "prompt" : "Which game series is set in the post-nuclear American wasteland?"
+    },
+    {
+      "answers" : [
+        "Anne Truitt",
+        "Beverly Pepper",
+        "Maya Lin",
+        "Louise Nevelson"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Maya Lin's design uses two polished black-granite walls inscribed with the names of the dead.",
+      "id" : "art-medium-22",
+      "points" : 150,
+      "prompt" : "Who designed the Vietnam Veterans Memorial in Washington, D.C.?"
+    },
+    {
+      "answers" : [
+        "Brigid",
+        "Danu",
+        "The Morrigan",
+        "Aine"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Morrigan is the Irish war goddess who appears over battlefields as a crow.",
+      "id" : "mythology-hard-36",
+      "points" : 250,
+      "prompt" : "Which Irish goddess of war appears as a crow?"
+    },
+    {
+      "answers" : [
+        "Pitcairn Islands",
+        "Timor-Leste",
+        "Wallis and Futuna",
+        "Seychelles"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "This is a locally used flag of Wallis and Futuna rather than the official French tricolour. Wallis and Futuna maintains three customary Polynesian kingdoms alongside French administration.",
+      "flag" : "flag-wf",
+      "id" : "flags-hard-wf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A rule about closing out",
+        "A defender must switch every three seconds",
+        "A defender cannot stay in the lane without guarding someone",
+        "The offense must attempt a shot within three seconds of crossing midcourt"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Introduced in 2001, it discourages parking a shot blocker under the rim.",
+      "id" : "basketball-hard-3",
+      "points" : 250,
+      "prompt" : "What is the 'defensive three seconds' rule?"
+    }
+  ]
+}

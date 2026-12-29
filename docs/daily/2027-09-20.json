@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-20",
+  "day" : 627,
+  "fingerprint" : "15549450386308484605",
+  "number" : 628,
+  "questions" : [
+    {
+      "answers" : [
+        "Musical scores",
+        "Buildings and spaces",
+        "Printed novels",
+        "Costumes only"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Architects plan buildings and spaces while balancing structure, use, materials, and appearance.",
+      "id" : "art-easy-35",
+      "points" : 100,
+      "prompt" : "What does an architect design?"
+    },
+    {
+      "answers" : [
+        "Utah",
+        "Wyoming",
+        "Montana",
+        "Colorado"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The fictional mountain town of South Park is located in Colorado.",
+      "id" : "tv-easy-26",
+      "points" : 100,
+      "prompt" : "In which U.S. state is South Park set?"
+    },
+    {
+      "answers" : [
+        "A byline",
+        "A subtitle",
+        "A dedication",
+        "A pen name"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A pen name, also called a pseudonym, lets an author publish under another identity.",
+      "id" : "literature-easy-27",
+      "points" : 100,
+      "prompt" : "What is another name an author writes under?"
+    },
+    {
+      "answers" : [
+        "Hebe",
+        "Iris",
+        "Nemesis",
+        "Hestia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hestia tended the hearth fire at the center of every Greek home and city.",
+      "id" : "mythology-medium-41",
+      "points" : 150,
+      "prompt" : "Which Greek goddess tended the sacred hearth fire?"
+    },
+    {
+      "answers" : [
+        "Playing three complete overtime periods in the same contest",
+        "Committing three team fouls during a single offensive possession",
+        "Double figures in three statistical categories",
+        "Making three consecutive three-point field goals without a miss"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Points, rebounds, and assists is the most common combination.",
+      "id" : "basketball-medium-3",
+      "points" : 150,
+      "prompt" : "What is a 'triple-double'?"
+    },
+    {
+      "answers" : [
+        "Christiaan Huygens",
+        "Galileo Galilei",
+        "Robert Hooke",
+        "Isaac Newton"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Isaac Newton published the three laws of motion and universal gravitation in the Principia.",
+      "id" : "science-medium-44",
+      "points" : 150,
+      "prompt" : "Which scientist formulated the three laws of motion?"
+    },
+    {
+      "answers" : [
+        "Celeste",
+        "Getting Over It",
+        "Jump King",
+        "Grow Home"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Celeste follows Madeline as she climbs a mountain, with assist options for accessibility.",
+      "id" : "videoGames-medium-26",
+      "points" : 150,
+      "prompt" : "Which platformer follows a climber ascending a mountain?"
+    },
+    {
+      "answers" : [
+        "Canton, Ohio",
+        "Cooperstown, New York",
+        "Springfield, Massachusetts",
+        "Chicago, Illinois"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Canton hosted the 1920 meeting where the league that became the NFL was organized.",
+      "id" : "football-hard-14",
+      "points" : 250,
+      "prompt" : "Where is the Pro Football Hall of Fame located?"
+    },
+    {
+      "answers" : [
+        "Placing fruit under vacuum so a flavored liquid enters its cells",
+        "Forming liquid into spheres with a gelled skin",
+        "Freezing ingredients instantly in liquid nitrogen to make a powder",
+        "Incorporating tiny air bubbles into a sauce to lighten its texture"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Sodium alginate and a calcium bath produce the membrane.",
+      "id" : "food-hard-2",
+      "points" : 250,
+      "prompt" : "What is 'spherification' in modernist cooking?"
+    },
+    {
+      "answers" : [
+        "Feudal land tenure",
+        "The legal regulation of crafts and commerce by powerful urban guilds",
+        "The renewal of discipline and doctrine inside European monasteries",
+        "Reason, science, and individual rights"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Eighteenth-century thinkers challenged inherited authority in politics and religion.",
+      "id" : "history-hard-29",
+      "points" : 250,
+      "prompt" : "What was the Enlightenment principally concerned with?"
+    }
+  ]
+}

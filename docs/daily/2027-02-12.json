@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-12",
+  "day" : 407,
+  "fingerprint" : "8077276601488558824",
+  "number" : 408,
+  "questions" : [
+    {
+      "answers" : [
+        "Jupiter",
+        "Neptune",
+        "Saturn",
+        "Earth"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "A thread",
+        "A carved map",
+        "A tame bird",
+        "A burning torch"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Ariadne gave him a thread to unwind on the way in and follow back out.",
+      "id" : "mythology-easy-49",
+      "points" : 100,
+      "prompt" : "What did Theseus use to find his way out of the Labyrinth?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "Russia",
+        "China",
+        "Canada"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Russia spans eleven time zones and two continents.",
+      "id" : "geography-easy-6",
+      "points" : 100,
+      "prompt" : "What is the largest country by land area?"
+    },
+    {
+      "answers" : [
+        "Number One",
+        "Number Six",
+        "Number Nine",
+        "Number Twelve"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The imprisoned former agent insists that he is a free man, not merely Number Six.",
+      "id" : "tv-medium-38",
+      "points" : 150,
+      "prompt" : "By what designation is the protagonist known in The Prisoner?"
+    },
+    {
+      "answers" : [
+        "16 inches",
+        "20 inches",
+        "24 inches",
+        "18 inches"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Eighteen inches, which is a little under twice the diameter of the ball.",
+      "id" : "basketball-medium-30",
+      "points" : 150,
+      "prompt" : "What is the diameter of a regulation basketball hoop?"
+    },
+    {
+      "answers" : [
+        "Toni Morrison",
+        "Gloria Naylor",
+        "Maya Angelou",
+        "Alice Walker"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Toni Morrison's Beloved confronts the lasting trauma of American slavery.",
+      "id" : "literature-medium-6",
+      "points" : 150,
+      "prompt" : "Who wrote Beloved?"
+    },
+    {
+      "answers" : [
+        "A performer occupying the third position within an ensemble",
+        "An interval of three semitones",
+        "A third movement",
+        "A meter that organizes musical pulses into repeating groups of three"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A major third spans four semitones.",
+      "id" : "music-medium-22",
+      "points" : 150,
+      "prompt" : "What does 'a minor third' refer to?"
+    },
+    {
+      "answers" : [
+        "GoldenEye 007",
+        "Ocarina of Time",
+        "Perfect Dark",
+        "Banjo-Kazooie"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ocarina of Time arrived in 1998 and is routinely placed among the finest games made.",
+      "id" : "videoGames-hard-31",
+      "points" : 250,
+      "prompt" : "Which 1998 Nintendo 64 release is often cited among the finest games made?"
+    },
+    {
+      "answers" : [
+        "Djibouti",
+        "Martinique",
+        "Niue",
+        "Guadeloupe"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Niue is one of the world's largest raised coral islands.",
+      "flag" : "flag-nu",
+      "id" : "flags-hard-nu",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A business that acquired screening rights and supplied films to theaters",
+        "A single film studio created to compete with the established companies",
+        "A film festival",
+        "A period of director-driven American filmmaking from the late 1960s"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Coppola, Scorsese, Altman, and Bogdanovich were among its central figures.",
+      "id" : "movies-hard-29",
+      "points" : 250,
+      "prompt" : "What was 'New Hollywood'?"
+    }
+  ]
+}

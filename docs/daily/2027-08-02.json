@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-02",
+  "day" : 578,
+  "fingerprint" : "5006060249986835568",
+  "number" : 579,
+  "questions" : [
+    {
+      "answers" : [
+        "Reptiles",
+        "Amphibians",
+        "Mammals",
+        "Invertebrates"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Frogs are amphibians, starting life in water as tadpoles before breathing air as adults.",
+      "id" : "science-easy-43",
+      "points" : 100,
+      "prompt" : "Which animal group do frogs belong to?"
+    },
+    {
+      "answers" : [
+        "The editor",
+        "The narrator",
+        "The publisher",
+        "The protagonist"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The protagonist is the principal character whose goals usually drive the story.",
+      "id" : "literature-easy-33",
+      "points" : 100,
+      "prompt" : "What is the main character of a story called?"
+    },
+    {
+      "answers" : [
+        "A giant caught him",
+        "He flew too near the sun",
+        "He lost his nerve",
+        "A storm struck him"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Icarus flew too near the sun, the wax in his wings melted, and he fell into the sea.",
+      "id" : "mythology-easy-24",
+      "points" : 100,
+      "prompt" : "Why did Icarus fall from the sky?"
+    },
+    {
+      "answers" : [
+        "AFC and NFC",
+        "National and American League",
+        "East and West",
+        "Premier and Championship"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The American and National Football Conferences date from the 1970 merger.",
+      "id" : "football-medium-7",
+      "points" : 150,
+      "prompt" : "Which two conferences make up the NFL?"
+    },
+    {
+      "answers" : [
+        "The maximum number of players a team may register in its squad",
+        "A wage restriction",
+        "The maximum transfer fee that a club is permitted to pay",
+        "An appearance for the national team"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The term comes from the caps once presented to players for each appearance.",
+      "id" : "soccer-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'cap' in international soccer?"
+    },
+    {
+      "answers" : [
+        "Giza",
+        "Luxor",
+        "Cairo",
+        "Alexandria"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Cairo is the largest city in the Arab world.",
+      "id" : "geography-medium-16",
+      "points" : 150,
+      "prompt" : "What is the capital of Egypt?"
+    },
+    {
+      "answers" : [
+        "Joel and Ethan Coen",
+        "Paul Thomas Anderson",
+        "Sam Mendes",
+        "David Fincher"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Coen brothers adapted Cormac McCarthy's novel and shared the directing credit.",
+      "id" : "movies-medium-34",
+      "points" : 150,
+      "prompt" : "Who directed No Country for Old Men?"
+    },
+    {
+      "answers" : [
+        "The Qing",
+        "The Tang",
+        "The Song",
+        "The Yuan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Yuan was the Mongol dynasty founded by Kublai Khan.",
+      "id" : "history-hard-10",
+      "points" : 250,
+      "prompt" : "Which dynasty preceded the Ming in China?"
+    },
+    {
+      "answers" : [
+        "A youth format",
+        "A half-court game",
+        "Playing without a traditional center for speed and spacing",
+        "Using a reduced-size basketball designed for youth competition"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It trades rim protection and rebounding for shooting and quickness.",
+      "id" : "basketball-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'small ball'?"
+    },
+    {
+      "answers" : [
+        "The relationship between independent simultaneous melodies",
+        "A vocal method that changes the resonance and placement of the voice",
+        "A deliberate stress placed on a weak beat or rhythmic subdivision",
+        "A rearrangement of chord tones that places a non-root note in the bass"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Species counterpoint is the traditional method of teaching it.",
+      "id" : "music-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'counterpoint'?"
+    }
+  ]
+}

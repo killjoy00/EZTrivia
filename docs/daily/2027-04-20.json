@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-20",
+  "day" : 474,
+  "fingerprint" : "5344260359755895742",
+  "number" : 475,
+  "questions" : [
+    {
+      "answers" : [
+        "Eight",
+        "Ten",
+        "Seven",
+        "Nine"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Pluto was reclassified as a dwarf planet in 2006, leaving eight.",
+      "id" : "science-easy-28",
+      "points" : 100,
+      "prompt" : "How many planets are in the solar system?"
+    },
+    {
+      "answers" : [
+        "Gems",
+        "Coins",
+        "Stars",
+        "Rings"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mario collects coins, and gathering one hundred traditionally earns an extra life.",
+      "id" : "videoGames-easy-23",
+      "points" : 100,
+      "prompt" : "What does Mario collect throughout his games?"
+    },
+    {
+      "answers" : [
+        "Greenland",
+        "Madagascar",
+        "Borneo",
+        "New Guinea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Australia is larger but is classed as a continental landmass.",
+      "id" : "geography-easy-24",
+      "points" : 100,
+      "prompt" : "What is the largest island in the world?"
+    },
+    {
+      "answers" : [
+        "Bomba",
+        "Jasmine",
+        "Basmati",
+        "Arborio"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Arborio grains hold enough starch to make risotto creamy while keeping a firm center.",
+      "id" : "food-medium-50",
+      "points" : 150,
+      "prompt" : "Which rice variety is most often used for risotto?"
+    },
+    {
+      "answers" : [
+        "Zimbabwe",
+        "South Africa",
+        "Kenya",
+        "Namibia"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Nelson Mandela was released in 1990 and elected president in 1994.",
+      "id" : "history-medium-15",
+      "points" : 150,
+      "prompt" : "Which country was ruled by apartheid until the early 1990s?"
+    },
+    {
+      "answers" : [
+        "Defenders cover fixed areas",
+        "Defenders rotate every possession",
+        "All five defenders press the ball",
+        "Each defender guards one opponent"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "In man-to-man defense each defender guards one assigned opponent rather than an area.",
+      "id" : "basketball-medium-48",
+      "points" : 150,
+      "prompt" : "What defines man-to-man defense?"
+    },
+    {
+      "answers" : [
+        "No more than five defenders in any professional league match",
+        "There is no fixed limit",
+        "Exactly three defenders in competitions that use video assistance",
+        "Ten"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "There is no fixed maximum; when a wall has three or more defenders, attacking players must remain at least one meter away until the ball is in play.",
+      "id" : "soccer-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum number of defenders allowed in a free-kick wall?"
+    },
+    {
+      "answers" : [
+        "A catalogue number for Mozart's works",
+        "A tuning standard",
+        "A graduated numerical scale indicating the intended performance tempo",
+        "A German copyright code"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Ludwig von Köchel compiled the chronological catalogue in 1862.",
+      "id" : "music-hard-5",
+      "points" : 250,
+      "prompt" : "What does 'Köchel number' identify?"
+    },
+    {
+      "answers" : [
+        "Linseed oil",
+        "Heated wax",
+        "Wet lime plaster",
+        "Egg yolk"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Encaustic painting suspends pigment in heated wax that hardens as it cools.",
+      "id" : "art-hard-23",
+      "points" : 250,
+      "prompt" : "Which binder is used in encaustic painting?"
+    },
+    {
+      "answers" : [
+        "French Guiana",
+        "American Samoa",
+        "Hong Kong",
+        "Dominica"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Dominica's volcanic landscape includes the steaming Boiling Lake.",
+      "flag" : "flag-dm",
+      "id" : "flags-hard-dm",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

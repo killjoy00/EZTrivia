@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-28",
+  "day" : 726,
+  "fingerprint" : "3193241760719248956",
+  "number" : 727,
+  "questions" : [
+    {
+      "answers" : [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "Supper"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The word literally means breaking the overnight fast.",
+      "id" : "food-easy-13",
+      "points" : 100,
+      "prompt" : "Which meal is traditionally eaten in the morning?"
+    },
+    {
+      "answers" : [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Four twelve-minute quarters, for forty-eight minutes of regulation.",
+      "id" : "basketball-easy-7",
+      "points" : 100,
+      "prompt" : "How many quarters are in an NBA game?"
+    },
+    {
+      "answers" : [
+        "A liquid",
+        "A gas",
+        "A plasma",
+        "A solid"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A liquid keeps nearly the same volume while flowing to match the shape of its container.",
+      "id" : "science-easy-17",
+      "points" : 100,
+      "prompt" : "Which state of matter has a definite volume but takes the shape of its container?"
+    },
+    {
+      "answers" : [
+        "A team completing three matches without conceding a single goal",
+        "Winning three major trophies in one season",
+        "Scoring three goals",
+        "Three consecutive titles"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The classic treble is the domestic league, the domestic cup, and the European title.",
+      "id" : "soccer-medium-15",
+      "points" : 150,
+      "prompt" : "What does the term 'the treble' mean for a club?"
+    },
+    {
+      "answers" : [
+        "Giza",
+        "Alexandria",
+        "Cairo",
+        "Luxor"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Cairo is the largest city in the Arab world.",
+      "id" : "geography-medium-16",
+      "points" : 150,
+      "prompt" : "What is the capital of Egypt?"
+    },
+    {
+      "answers" : [
+        "Uganda",
+        "Laos",
+        "Bangladesh",
+        "Paraguay"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The White Nile flows north from Lake Victoria through Uganda.",
+      "flag" : "flag-ug",
+      "id" : "flags-medium-ug",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Write the screenplay",
+        "Assemble shots into the finished sequence",
+        "Design the sets",
+        "Cast the actors"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Editing shapes pacing, performance, and often the meaning of a scene.",
+      "id" : "movies-medium-27",
+      "points" : 150,
+      "prompt" : "What does a film 'editor' do?"
+    },
+    {
+      "answers" : [
+        "Hatshepsut",
+        "Nefertari",
+        "Nefertiti",
+        "Cleopatra VII"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Hatshepsut ruled for roughly two decades and was often depicted in male regalia.",
+      "id" : "history-hard-6",
+      "points" : 250,
+      "prompt" : "Who was the Egyptian queen who ruled as pharaoh in the fifteenth century BC?"
+    },
+    {
+      "answers" : [
+        "George Eliot",
+        "Thomas Hardy",
+        "Elizabeth Gaskell",
+        "Anthony Trollope"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "George Eliot published Middlemarch in installments in 1871 and 1872.",
+      "id" : "literature-hard-1",
+      "points" : 250,
+      "prompt" : "Who wrote Middlemarch?"
+    },
+    {
+      "answers" : [
+        "A vocal delivery between speaking and singing",
+        "A melodic line performed in the reverse of its written note order",
+        "A sustained roll played on the bass drum beneath an orchestral crescendo",
+        "A marked passage in which a choir remains silent for a prescribed number of bars"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The performer follows notated contours but leaves pitches in a speech-like manner.",
+      "id" : "music-hard-37",
+      "points" : 250,
+      "prompt" : "What is Sprechstimme?"
+    }
+  ]
+}

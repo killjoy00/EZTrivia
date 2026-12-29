@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-29",
+  "day" : 727,
+  "fingerprint" : "6108174607945315026",
+  "number" : 728,
+  "questions" : [
+    {
+      "answers" : [
+        "The Gettysburg Address",
+        "The Declaration of Independence",
+        "The United States Constitution",
+        "The Bill of Rights"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Preamble opens the Constitution, ratified in 1788.",
+      "id" : "history-easy-30",
+      "points" : 100,
+      "prompt" : "Which document begins 'We the People'?"
+    },
+    {
+      "answers" : [
+        "Turin",
+        "Rome",
+        "Milan",
+        "Naples"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Vatican City is an independent state entirely within Rome.",
+      "id" : "geography-easy-21",
+      "points" : 100,
+      "prompt" : "What is the capital of Italy?"
+    },
+    {
+      "answers" : [
+        "Return of the Jedi",
+        "The Empire Strikes Back",
+        "A New Hope",
+        "The Phantom Menace"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "Fire",
+        "Bread",
+        "Iron",
+        "Language"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Prometheus stole fire from the gods and gave it to people, and was punished for it.",
+      "id" : "mythology-medium-7",
+      "points" : 150,
+      "prompt" : "What did Prometheus steal for humanity?"
+    },
+    {
+      "answers" : [
+        "Ecuador",
+        "Uganda",
+        "Andorra",
+        "Tunisia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The ruins of ancient Carthage stand near modern Tunis.",
+      "flag" : "flag-tn",
+      "id" : "flags-medium-tn",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "21 feet",
+        "25 feet",
+        "22 feet",
+        "23 feet 9 inches"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It shortens to 22 feet in the corners, which is why corner threes are prized.",
+      "id" : "basketball-medium-2",
+      "points" : 150,
+      "prompt" : "How far is the NBA three-point line at the top of the arc?"
+    },
+    {
+      "answers" : [
+        "Sula Peace",
+        "Janie Crawford",
+        "Celie Harris",
+        "Sethe Suggs"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Janie Crawford recounts her search for independence, love, and her own voice.",
+      "id" : "literature-medium-13",
+      "points" : 150,
+      "prompt" : "Who is the central heroine of Their Eyes Were Watching God?"
+    },
+    {
+      "answers" : [
+        "Emperor Wu of Han",
+        "Qin Shi Huang",
+        "Emperor Taizong",
+        "Kublai Khan"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Thousands of terracotta figures were buried near the mausoleum of China's first emperor, Qin Shi Huang.",
+      "id" : "art-hard-18",
+      "points" : 250,
+      "prompt" : "Which ruler's tomb was guarded by the Terracotta Army?"
+    },
+    {
+      "answers" : [
+        "1970",
+        "1967",
+        "1963",
+        "1975"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It was played in January 1967 following the 1966 season and was retroactively named Super Bowl I.",
+      "id" : "football-hard-1",
+      "points" : 250,
+      "prompt" : "In what year was the first AFL–NFL World Championship Game played?"
+    },
+    {
+      "answers" : [
+        "A repeating rhythmic pattern applied to a melodic sequence",
+        "A freely improvised performance with no recurring pulse or meter",
+        "Two choirs singing in different keys",
+        "A dance whose sections alternate between two contrasting tempos"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Composers combined a repeating rhythm called the talea with a repeating pitch sequence called the color.",
+      "id" : "music-hard-35",
+      "points" : 250,
+      "prompt" : "What is isorhythm in medieval music?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-21",
+  "day" : 385,
+  "fingerprint" : "16785693603572987767",
+  "number" : 386,
+  "questions" : [
+    {
+      "answers" : [
+        "Ares",
+        "Nereus",
+        "Zephyrus",
+        "Hypnos"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Ares was the god of war, known for the violence of battle rather than its strategy.",
+      "id" : "mythology-easy-35",
+      "points" : 100,
+      "prompt" : "Which Greek god represents war?"
+    },
+    {
+      "answers" : [
+        "IOC",
+        "FIFA",
+        "CONCACAF",
+        "UEFA"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "FIFA organizes the World Cup and oversees the regional confederations.",
+      "id" : "soccer-easy-11",
+      "points" : 100,
+      "prompt" : "Which body governs world soccer?"
+    },
+    {
+      "answers" : [
+        "Painting portraits",
+        "Baking cakes",
+        "Playing football",
+        "Reading books"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Matilda loves reading, working through the library's books long before she is old enough for school.",
+      "id" : "literature-easy-46",
+      "points" : 100,
+      "prompt" : "What does the title character of Matilda love most?"
+    },
+    {
+      "answers" : [
+        "A carved wood block",
+        "An engraved copper plate",
+        "A flat stone",
+        "A silk screen"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Traditional lithography uses the repulsion of grease and water on a flat limestone surface.",
+      "id" : "art-medium-39",
+      "points" : 150,
+      "prompt" : "Which surface is traditionally used for lithography?"
+    },
+    {
+      "answers" : [
+        "Egypt",
+        "Turkey",
+        "Morocco",
+        "Lebanon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A tagine takes its name from the conical earthenware pot used across Morocco.",
+      "id" : "food-medium-43",
+      "points" : 150,
+      "prompt" : "Which country is the dish tagine most associated with?"
+    },
+    {
+      "answers" : [
+        "Undertale",
+        "Hollow Knight",
+        "Ori",
+        "Celeste"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Undertale follows a child who falls underground and may spare every monster met.",
+      "id" : "videoGames-medium-11",
+      "points" : 150,
+      "prompt" : "Which indie game features a child fallen into a monster-filled underground?"
+    },
+    {
+      "answers" : [
+        "Mamoru Hosoda",
+        "Makoto Shinkai",
+        "Hayao Miyazaki",
+        "Isao Takahata"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It won the Academy Award for Best Animated Feature in 2003.",
+      "id" : "movies-medium-6",
+      "points" : 150,
+      "prompt" : "Who directed Spirited Away?"
+    },
+    {
+      "answers" : [
+        "A transitional stage in which a larva sheds its outer covering",
+        "A seasonal movement from one habitat to another for reproduction",
+        "A suspended development state during harsh conditions",
+        "An elaborate courtship display performed before insects mate"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It lets a species wait out winter or drought at a fixed life stage.",
+      "id" : "animals-hard-20",
+      "points" : 250,
+      "prompt" : "What is 'diapause' in insects?"
+    },
+    {
+      "answers" : [
+        "A punt returned for a touchdown",
+        "A low, bouncing kickoff deliberately driven along the surface of the field",
+        "A deliberately short, high punt intended to limit a return",
+        "A punt kicked after crossing the line"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It sacrifices distance for placement and hang time, often when a full punt might reach the end zone.",
+      "id" : "football-hard-39",
+      "points" : 250,
+      "prompt" : "What is a pooch punt?"
+    },
+    {
+      "answers" : [
+        "A vocal composition organized according to a serially ordered pitch row",
+        "Minimalist piano writing",
+        "Concrete-hall acoustics",
+        "Composition built from recorded natural sounds"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Pierre Schaeffer pioneered it in Paris in the late 1940s.",
+      "id" : "music-hard-9",
+      "points" : 250,
+      "prompt" : "What is 'musique concrète'?"
+    }
+  ]
+}

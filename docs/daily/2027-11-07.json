@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-07",
+  "day" : 675,
+  "fingerprint" : "12684299922813858927",
+  "number" : 676,
+  "questions" : [
+    {
+      "answers" : [
+        "Avocado",
+        "Courgette",
+        "Pea",
+        "Broccoli"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Lime, onion, and coriander are common additions.",
+      "id" : "food-easy-2",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in guacamole?"
+    },
+    {
+      "answers" : [
+        "Bengaluru",
+        "Kolkata",
+        "Mumbai",
+        "New Delhi"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "New Delhi forms part of the larger National Capital Territory of Delhi.",
+      "id" : "geography-easy-35",
+      "points" : 100,
+      "prompt" : "What is the capital of India?"
+    },
+    {
+      "answers" : [
+        "Airline pilot",
+        "Sportswriter",
+        "Police officer",
+        "Bandleader"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Ricky sings and leads an orchestra at the Tropicana nightclub.",
+      "id" : "tv-easy-33",
+      "points" : 100,
+      "prompt" : "What is Ricky Ricardo's profession in I Love Lucy?"
+    },
+    {
+      "answers" : [
+        "Mercury",
+        "Jupiter",
+        "Mars",
+        "Venus"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect.",
+      "id" : "science-medium-22",
+      "points" : 150,
+      "prompt" : "What is the hottest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Scoring straight off an offensive rebound",
+        "Passing backward to restart the play",
+        "Resetting the offense after a full timeout",
+        "Returning the ball to the guard"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A putback scores immediately off an offensive rebound without bringing the ball out.",
+      "id" : "basketball-medium-49",
+      "points" : 150,
+      "prompt" : "What is a putback in basketball?"
+    },
+    {
+      "answers" : [
+        "Warhorse Studios",
+        "Owlcat Games",
+        "CD Projekt Red",
+        "Larian Studios"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "CD Projekt Red adapted the Witcher novels in Poland and later made Cyberpunk 2077.",
+      "id" : "videoGames-medium-50",
+      "points" : 150,
+      "prompt" : "Which Polish studio developed The Witcher games?"
+    },
+    {
+      "answers" : [
+        "The Corn Laws",
+        "The Slave Trade Act",
+        "The Reform Act",
+        "The Navigation Ordinance"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Slave Trade Act of 1807 ended British participation in the transatlantic slave trade.",
+      "id" : "history-medium-49",
+      "points" : 150,
+      "prompt" : "Which act of Parliament abolished the slave trade in Britain in 1807?"
+    },
+    {
+      "answers" : [
+        "Ashurbanipal",
+        "Hammurabi",
+        "Sargon",
+        "Gilgamesh"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Gilgamesh, king of Uruk, is the subject of the oldest surviving long epic poem.",
+      "id" : "mythology-hard-28",
+      "points" : 250,
+      "prompt" : "Which Mesopotamian king is the subject of the oldest known epic?"
+    },
+    {
+      "answers" : [
+        "A transaction exchanging a future draft selection for a current player",
+        "A commemorative patch displaying the club's logo on every jersey",
+        "A sponsorship agreement granting a company the naming rights to a stadium",
+        "A one-year contract designation for a pending free agent"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It keeps a player under contract for a season at a salary tied to the top players at his position.",
+      "id" : "football-hard-21",
+      "points" : 250,
+      "prompt" : "What is the 'franchise tag'?"
+    },
+    {
+      "answers" : [
+        "Carrie Mae Weems",
+        "Lorna Simpson",
+        "Kara Walker",
+        "Kerry James Marshall"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    }
+  ]
+}

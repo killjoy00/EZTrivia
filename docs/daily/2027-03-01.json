@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-01",
+  "day" : 424,
+  "fingerprint" : "16475684372267094201",
+  "number" : 425,
+  "questions" : [
+    {
+      "answers" : [
+        "Assist",
+        "Block",
+        "Rebound",
+        "Steal"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Rebounds are tracked as offensive or defensive depending on which team grabs them.",
+      "id" : "basketball-easy-8",
+      "points" : 100,
+      "prompt" : "What is it called when a player grabs the ball after a missed shot?"
+    },
+    {
+      "answers" : [
+        "A drop ball",
+        "A throw-in",
+        "A penalty",
+        "A goal kick"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The team that did not touch it last takes the throw-in.",
+      "id" : "soccer-easy-5",
+      "points" : 100,
+      "prompt" : "What restarts play when the ball crosses the touchline?"
+    },
+    {
+      "answers" : [
+        "Henry Jekyll",
+        "Jonathan Harker",
+        "Abraham Van Helsing",
+        "Victor Frankenstein"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Victor Frankenstein is the scientist; the novel does not give his creature a personal name.",
+      "id" : "literature-easy-16",
+      "points" : 100,
+      "prompt" : "Who brings Frankenstein's creature to life?"
+    },
+    {
+      "answers" : [
+        "The Persian Empire",
+        "The Carthaginian Empire",
+        "The Holy Roman Empire",
+        "The Byzantine Empire"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It survived until the Ottoman conquest of Constantinople in 1453.",
+      "id" : "history-medium-7",
+      "points" : 150,
+      "prompt" : "Which empire was centered on Constantinople after Rome's western collapse?"
+    },
+    {
+      "answers" : [
+        "John Dalton",
+        "Robert Boyle",
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "An orange marker at each end-zone corner",
+        "A sideline camera mount",
+        "A padded base wrapped around each goalpost",
+        "A yard-line indicator"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pylon is the orange marker standing at each corner of the end zone.",
+      "id" : "football-medium-46",
+      "points" : 150,
+      "prompt" : "What is a pylon on a football field?"
+    },
+    {
+      "answers" : [
+        "Renzo Piano",
+        "Philip Johnson",
+        "I. M. Pei",
+        "Norman Foster"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "I. M. Pei's glass-and-metal pyramid opened as the Louvre's main entrance in 1989.",
+      "id" : "art-medium-23",
+      "points" : 150,
+      "prompt" : "Who designed the glass pyramid at the Louvre?"
+    },
+    {
+      "answers" : [
+        "Milk and gelatin",
+        "Egg and flour",
+        "Butter and sugar",
+        "Chocolate and cream"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The ratio determines whether it sets as a glaze, filling, or truffle.",
+      "id" : "food-hard-14",
+      "points" : 250,
+      "prompt" : "What is 'ganache' made from?"
+    },
+    {
+      "answers" : [
+        "Westgroup Energy",
+        "Cardiff Electric",
+        "NeXT Computer",
+        "Mutiny"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "At Cardiff Electric, they attempt to reverse-engineer an IBM PC and build a competing computer.",
+      "id" : "tv-hard-32",
+      "points" : 250,
+      "prompt" : "What company employs Joe MacMillan and Gordon Clark at the beginning of Halt and Catch Fire?"
+    },
+    {
+      "answers" : [
+        "Latency",
+        "Draw distance",
+        "Bitrate",
+        "Texture depth"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Latency measures the delay between an input and its effect, and competitive players prize low latency.",
+      "id" : "videoGames-hard-40",
+      "points" : 250,
+      "prompt" : "Which input delay measure matters most to competitive players?"
+    }
+  ]
+}

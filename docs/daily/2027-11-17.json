@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-17",
+  "day" : 685,
+  "fingerprint" : "3840962538052186783",
+  "number" : 686,
+  "questions" : [
+    {
+      "answers" : [
+        "Greece",
+        "Babylon",
+        "Egypt",
+        "Persia"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pharaoh was the title of ancient Egypt's ruler for roughly three thousand years.",
+      "id" : "history-easy-12",
+      "points" : 100,
+      "prompt" : "Which country was ruled by pharaohs?"
+    },
+    {
+      "answers" : [
+        "Juno",
+        "Diana",
+        "Minerva",
+        "Venus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Romans worshipped Venus in the role Greeks gave Aphrodite, goddess of love and beauty.",
+      "id" : "mythology-easy-50",
+      "points" : 100,
+      "prompt" : "Which Roman goddess matches the Greek goddess Aphrodite?"
+    },
+    {
+      "answers" : [
+        "Monsters University",
+        "Coco",
+        "Bolt",
+        "Ratatouille"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Ratatouille follows Remy, a rat with a refined palate, cooking in a Paris restaurant.",
+      "id" : "movies-easy-47",
+      "points" : 100,
+      "prompt" : "Which Pixar film features a rat who wants to cook?"
+    },
+    {
+      "answers" : [
+        "Johannesburg",
+        "Durban",
+        "Cape Town",
+        "Pretoria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein.",
+      "id" : "geography-medium-25",
+      "points" : 150,
+      "prompt" : "What is the capital of South Africa where the executive branch sits?"
+    },
+    {
+      "answers" : [
+        "8 yards",
+        "12 yards",
+        "6 yards",
+        "10 yards"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Eight yards wide and eight feet high.",
+      "id" : "soccer-medium-6",
+      "points" : 150,
+      "prompt" : "How wide must a regulation goal be?"
+    },
+    {
+      "answers" : [
+        "The first additional period played after regulation ends in a tie",
+        "A single technical foul assessed without any accompanying ejection",
+        "A basket that gives one team exactly a one-point advantage",
+        "A basket plus a foul, earning one free throw"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The shot counts and the shooter gets one attempt to complete a three-point play.",
+      "id" : "basketball-medium-20",
+      "points" : 150,
+      "prompt" : "What is an 'and-one'?"
+    },
+    {
+      "answers" : [
+        "Chickpea flour",
+        "Rice flour",
+        "Buckwheat",
+        "Semolina"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Soba noodles are made from buckwheat, which gives them a nutty flavor and grayish color.",
+      "id" : "food-medium-45",
+      "points" : 150,
+      "prompt" : "Which flour gives soba noodles their character?"
+    },
+    {
+      "answers" : [
+        "A major chord built on the flattened second degree",
+        "A four-note dissonant chord constructed from stacked minor thirds",
+        "A chord in which the expected third is temporarily replaced by a fourth",
+        "A dominant harmony with its chord tones rearranged above a new bass"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It typically appears in first inversion, moving toward the dominant.",
+      "id" : "music-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'Neapolitan sixth' chord?"
+    },
+    {
+      "answers" : [
+        "The process is thermodynamically spontaneous",
+        "The process cannot take place under any possible physical conditions",
+        "The system is unable to exchange either heat or work with its surroundings",
+        "The total entropy of the system and its surroundings must decrease"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A negative ΔG means the process is favourable under the specified conditions, not necessarily that it occurs quickly.",
+      "id" : "science-hard-37",
+      "points" : 250,
+      "prompt" : "For a process at constant temperature and pressure, what does a negative change in Gibbs free energy indicate?"
+    },
+    {
+      "answers" : [
+        "Sega Master System",
+        "Nintendo Entertainment System",
+        "The Commodore 64 home computer",
+        "Atari 7800"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Nintendo Entertainment System revived the American console market after the 1983 crash.",
+      "id" : "videoGames-hard-7",
+      "points" : 250,
+      "prompt" : "Which console revived the American market after 1983?"
+    }
+  ]
+}

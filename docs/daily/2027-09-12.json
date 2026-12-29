@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-12",
+  "day" : 619,
+  "fingerprint" : "13657171586762366550",
+  "number" : 620,
+  "questions" : [
+    {
+      "answers" : [
+        "Gram",
+        "Durendal",
+        "Tyrfing",
+        "Excalibur"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Excalibur was King Arthur's sword and the emblem of his right to rule.",
+      "id" : "mythology-easy-27",
+      "points" : 100,
+      "prompt" : "What was the name of King Arthur's sword?"
+    },
+    {
+      "answers" : [
+        "The King's Highway",
+        "The Great North Road",
+        "The Emerald Path",
+        "The Yellow Brick Road"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Dorothy follows the Yellow Brick Road toward the Emerald City and the Wizard of Oz.",
+      "id" : "literature-easy-19",
+      "points" : 100,
+      "prompt" : "Which road does Dorothy follow in The Wonderful Wizard of Oz?"
+    },
+    {
+      "answers" : [
+        "National Federation of Leagues",
+        "National Football League",
+        "National Field League",
+        "Northern Football League"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The National Football League has operated under that name since 1922.",
+      "id" : "football-easy-41",
+      "points" : 100,
+      "prompt" : "What does NFL stand for?"
+    },
+    {
+      "answers" : [
+        "The porcupine",
+        "The beaver",
+        "The capybara",
+        "The muskrat"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Capybaras are native to South America and are semi-aquatic.",
+      "id" : "animals-medium-29",
+      "points" : 150,
+      "prompt" : "What is the largest rodent in the world?"
+    },
+    {
+      "answers" : [
+        "South Africa",
+        "Mozambique",
+        "Namibia",
+        "Madagascar"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It lies on the Cape Peninsula south of Cape Town, though Cape Agulhas is Africa's southernmost point.",
+      "id" : "geography-medium-40",
+      "points" : 150,
+      "prompt" : "The Cape of Good Hope is in which country?"
+    },
+    {
+      "answers" : [
+        "Early morning programming",
+        "Peak evening viewing hours",
+        "Overnight repeat broadcasts",
+        "Weekend afternoon slots"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Prime time is the peak evening viewing block when audiences are largest.",
+      "id" : "tv-medium-49",
+      "points" : 150,
+      "prompt" : "What does prime time refer to?"
+    },
+    {
+      "answers" : [
+        "Moldova",
+        "Papua New Guinea",
+        "Slovakia",
+        "Libya"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Moldova's Mileștii Mici wine cellar has galleries stretching for many kilometers.",
+      "flag" : "flag-md",
+      "id" : "flags-medium-md",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "An extended credit roll",
+        "A slow-motion sequence",
+        "An unbroken shot of extended duration",
+        "A lengthy screenplay"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Films such as Children of Men and 1917 are known for elaborate long takes.",
+      "id" : "movies-hard-21",
+      "points" : 250,
+      "prompt" : "What is a 'long take'?"
+    },
+    {
+      "answers" : [
+        "Using three ball-handling guards together on every offensive possession",
+        "Dividing the half court into three fixed zones that players must occupy",
+        "Generating open shots by keeping three players beyond the three-point arc",
+        "Spacing formed by three players on one side of the floor"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The system emphasizes reading the defense rather than running set plays.",
+      "id" : "basketball-hard-16",
+      "points" : 250,
+      "prompt" : "What is 'the triangle offense' built around?"
+    },
+    {
+      "answers" : [
+        "Counter-attacking only",
+        "Immediate forward passes and aerial balls intended to bypass midfield",
+        "Short passing and sustained possession",
+        "Assigning each defender to follow one particular opponent around the field"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is associated with Barcelona and the Spanish national side of the late 2000s.",
+      "id" : "soccer-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'tiki-taka' characterized by?"
+    }
+  ]
+}

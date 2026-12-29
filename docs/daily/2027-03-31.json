@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-31",
+  "day" : 454,
+  "fingerprint" : "13880613689158458458",
+  "number" : 455,
+  "questions" : [
+    {
+      "answers" : [
+        "Loki",
+        "Bragi",
+        "Njord",
+        "Forseti"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Loki was the shape-shifting trickster whose schemes repeatedly endangered the Norse gods.",
+      "id" : "mythology-easy-11",
+      "points" : 100,
+      "prompt" : "Which trickster god appears in Norse mythology?"
+    },
+    {
+      "answers" : [
+        "A foreign-language remake",
+        "A shortened version",
+        "A film shown before the main feature",
+        "A film continuing an earlier story"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A prequel, by contrast, is set before the events of the original.",
+      "id" : "movies-easy-28",
+      "points" : 100,
+      "prompt" : "What is a film's 'sequel'?"
+    },
+    {
+      "answers" : [
+        "The clarinet",
+        "The flute",
+        "The harp",
+        "The drum"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A drum produces sound when its stretched membrane is struck by sticks, mallets, or hands.",
+      "id" : "music-easy-47",
+      "points" : 100,
+      "prompt" : "Which instrument typically has a stretched membrane over a hollow shell?"
+    },
+    {
+      "answers" : [
+        "Keep the ball in the air",
+        "Defend only inside one's own penalty area",
+        "Delay every restart",
+        "Win the ball near the opponent's goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Attackers close down defenders and passing lanes as the opponent tries to build from the back.",
+      "id" : "soccer-medium-35",
+      "points" : 150,
+      "prompt" : "What does a high press attempt to do?"
+    },
+    {
+      "answers" : [
+        "Namibia",
+        "Myanmar",
+        "Bangladesh",
+        "Bahrain"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Bangladesh sits on the vast delta formed by the Ganges, Brahmaputra, and Meghna rivers.",
+      "flag" : "flag-bd",
+      "id" : "flags-medium-bd",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Under center",
+        "The wildcat",
+        "The shotgun",
+        "The pistol"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The shotgun gives the passer a head start reading the defense before the rush arrives.",
+      "id" : "football-medium-4",
+      "points" : 150,
+      "prompt" : "What is the offensive formation with the quarterback a few yards behind center called?"
+    },
+    {
+      "answers" : [
+        "The audience knows more than a character",
+        "Two words contradict each other",
+        "A speaker exaggerates for comic effect",
+        "A plot ends without resolution"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dramatic irony arises when readers or viewers understand something a character does not.",
+      "id" : "literature-medium-33",
+      "points" : 150,
+      "prompt" : "What is dramatic irony?"
+    },
+    {
+      "answers" : [
+        "Carrying young in a pouch",
+        "Giving live birth",
+        "Reproducing asexually",
+        "Producing young by laying eggs"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Viviparous animals give birth to live young.",
+      "id" : "animals-hard-30",
+      "points" : 250,
+      "prompt" : "What does 'oviparous' mean?"
+    },
+    {
+      "answers" : [
+        "Up, up, down, down",
+        "Down, down, left, right",
+        "A, B, A, B, start",
+        "Left, right, left, right"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Konami Code begins up, up, down, down and continues with left, right, left, right, B, A.",
+      "id" : "videoGames-hard-24",
+      "points" : 250,
+      "prompt" : "Which button sequence is known as the Konami Code?"
+    },
+    {
+      "answers" : [
+        "The Persian Gulf and the Arabian Sea",
+        "The Black Sea and the Mediterranean",
+        "The Baltic Sea and the North Sea",
+        "The Red Sea and the Gulf of Aden"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The strait narrows the sea route between the Indian Ocean and the Suez Canal.",
+      "id" : "geography-hard-38",
+      "points" : 250,
+      "prompt" : "What bodies of water does the Bab-el-Mandeb strait connect?"
+    }
+  ]
+}

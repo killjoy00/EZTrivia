@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-30",
+  "day" : 698,
+  "fingerprint" : "12416030210420464662",
+  "number" : 699,
+  "questions" : [
+    {
+      "answers" : [
+        "Odin",
+        "Vidar",
+        "Hodr",
+        "Ullr"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Odin, called the Allfather, gave an eye in exchange for wisdom.",
+      "id" : "mythology-easy-12",
+      "points" : 100,
+      "prompt" : "Who leads the Norse gods as the Allfather?"
+    },
+    {
+      "answers" : [
+        "A tie",
+        "A shared victory",
+        "A void",
+        "A double forfeit"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A tie is recorded when regulation and overtime both end with the score level.",
+      "id" : "football-easy-50",
+      "points" : 100,
+      "prompt" : "What is the result when an NFL game ends with the score level?"
+    },
+    {
+      "answers" : [
+        "Mojang",
+        "Ubisoft",
+        "Rockstar",
+        "Valve"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mojang, founded in Sweden by Markus Persson, built Minecraft before Microsoft bought the studio.",
+      "id" : "videoGames-easy-42",
+      "points" : 100,
+      "prompt" : "Which studio created Minecraft?"
+    },
+    {
+      "answers" : [
+        "Vienna",
+        "Budapest",
+        "Prague",
+        "Berlin"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The wall separated East and West Berlin for twenty-eight years.",
+      "id" : "history-medium-29",
+      "points" : 150,
+      "prompt" : "Which city was divided by a wall from 1961 to 1989?"
+    },
+    {
+      "answers" : [
+        "A protective wax coating",
+        "A thin chrome plating",
+        "A baked-on oil layer",
+        "A layer of salt"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Repeated heating bakes thin oil films into a hard nonstick layer bonded to the iron.",
+      "id" : "food-medium-49",
+      "points" : 150,
+      "prompt" : "What does seasoning a cast-iron pan build up?"
+    },
+    {
+      "answers" : [
+        "Morgan Freeman",
+        "Brian Cox",
+        "Werner Herzog",
+        "David Attenborough"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Attenborough's narration accompanies the BBC nature series' global wildlife footage.",
+      "id" : "tv-medium-40",
+      "points" : 150,
+      "prompt" : "Who narrates the original BBC version of Planet Earth?"
+    },
+    {
+      "answers" : [
+        "Repeating a written passage",
+        "Transposing to another key",
+        "Composing while performing",
+        "Rehearsing without an audience"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Improvisation means composing while performing, central to jazz and many traditions.",
+      "id" : "music-medium-49",
+      "points" : 150,
+      "prompt" : "What is improvisation in music?"
+    },
+    {
+      "answers" : [
+        "A referee responsible for registration",
+        "A deep-lying playmaker",
+        "A purely defensive full-back",
+        "A wide target forward"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A regista controls tempo and distribution from a position in front of the defense.",
+      "id" : "soccer-hard-37",
+      "points" : 250,
+      "prompt" : "What is a regista?"
+    },
+    {
+      "answers" : [
+        "An added tax rate applied to players earning above the league average",
+        "A restriction requiring teams to match salaries in every player trade",
+        "A salary cap tool for signing a free agent above the minimum",
+        "A draft position awarded to the team in the middle of the standings"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It lets teams over the cap add a player at roughly the league average salary.",
+      "id" : "basketball-hard-14",
+      "points" : 250,
+      "prompt" : "What is 'the mid-level exception' in NBA contracts?"
+    },
+    {
+      "answers" : [
+        "710 million years",
+        "5,730 years",
+        "1,600 years",
+        "24,000 years"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "That half-life makes it useful for dating organic material up to roughly 50,000 years old.",
+      "id" : "science-hard-9",
+      "points" : 250,
+      "prompt" : "What is the half-life of carbon-14, approximately?"
+    }
+  ]
+}

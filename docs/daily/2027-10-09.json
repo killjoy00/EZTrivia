@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-09",
+  "day" : 646,
+  "fingerprint" : "4530871688717775588",
+  "number" : 647,
+  "questions" : [
+    {
+      "answers" : [
+        "United Kingdom",
+        "Peru",
+        "Turkey",
+        "South Korea"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The historic Greenwich meridian is marked at the Royal Observatory in London.",
+      "flag" : "flag-gb",
+      "id" : "flags-easy-gb",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "South Park",
+        "Arlen",
+        "Quahog",
+        "Springfield"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The show deliberately leaves Springfield's state unspecified.",
+      "id" : "tv-easy-2",
+      "points" : 100,
+      "prompt" : "In which town does The Simpsons take place?"
+    },
+    {
+      "answers" : [
+        "The moth",
+        "The cricket",
+        "The beetle",
+        "The spider"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A spider spins silk into a web and waits for insects to become trapped in it.",
+      "id" : "animals-easy-48",
+      "points" : 100,
+      "prompt" : "Which creature spins a silk web to catch its prey?"
+    },
+    {
+      "answers" : [
+        "Middle English",
+        "Old English",
+        "Latin",
+        "Old Norse"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Beowulf is the longest surviving heroic poem in Old English.",
+      "id" : "literature-medium-26",
+      "points" : 150,
+      "prompt" : "In which language was Beowulf composed?"
+    },
+    {
+      "answers" : [
+        "Stone fruits",
+        "Legumes",
+        "Tree nuts",
+        "Cereal grains"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Peanuts grow in pods and are relatives of beans and peas, despite their culinary treatment as nuts.",
+      "id" : "food-medium-40",
+      "points" : 150,
+      "prompt" : "Botanically, which group does the peanut belong to?"
+    },
+    {
+      "answers" : [
+        "Lake Chad",
+        "Lake Victoria",
+        "Lake Tanganyika",
+        "Lake Turkana"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The White Nile leaves Lake Victoria at Jinja in Uganda; its most distant headwaters lie farther south.",
+      "id" : "geography-medium-13",
+      "points" : 150,
+      "prompt" : "Which lake is the main reservoir feeding the White Nile?"
+    },
+    {
+      "answers" : [
+        "15 yards",
+        "12 yards",
+        "18 yards",
+        "10 yards"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Twelve yards, or roughly eleven meters.",
+      "id" : "soccer-medium-2",
+      "points" : 150,
+      "prompt" : "How far from the goal line is the penalty mark?"
+    },
+    {
+      "answers" : [
+        "Edgar Degas",
+        "Édouard Manet",
+        "Gustave Courbet",
+        "Henri Fantin-Latour"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Édouard Manet's confrontational modern nude provoked controversy at the 1865 Salon.",
+      "id" : "art-hard-2",
+      "points" : 250,
+      "prompt" : "Who painted Olympia, first exhibited at the 1865 Paris Salon?"
+    },
+    {
+      "answers" : [
+        "Along the baseline just outside the lane",
+        "At the center-circle logo",
+        "At the top of the three-point arc",
+        "At the free-throw-line elbow"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A player stationed there can cut behind the defense for a close finish without crowding the paint.",
+      "id" : "basketball-hard-37",
+      "points" : 250,
+      "prompt" : "Where is the offensive 'dunker spot'?"
+    },
+    {
+      "answers" : [
+        "Rieko Kodama",
+        "Hirokazu Yasuhara",
+        "Yu Suzuki",
+        "Yuji Naka"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Yuji Naka led the programming on the original Sonic the Hedgehog at Sega.",
+      "id" : "videoGames-hard-17",
+      "points" : 250,
+      "prompt" : "Who led development of the original Sonic the Hedgehog?"
+    }
+  ]
+}

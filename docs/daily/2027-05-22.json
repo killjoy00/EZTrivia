@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-22",
+  "day" : 506,
+  "fingerprint" : "7513769747406389279",
+  "number" : 507,
+  "questions" : [
+    {
+      "answers" : [
+        "Babylon",
+        "Eden",
+        "Sheba",
+        "Canaan"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Garden of Eden is where Adam and Eve lived before their expulsion.",
+      "id" : "mythology-easy-40",
+      "points" : 100,
+      "prompt" : "Which garden did Adam and Eve inhabit in the Bible?"
+    },
+    {
+      "answers" : [
+        "Turnip",
+        "Cauliflower",
+        "Kale",
+        "Cabbage"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Shredded cabbage is salted and left to ferment in its own brine.",
+      "id" : "food-easy-15",
+      "points" : 100,
+      "prompt" : "Which vegetable is used to make sauerkraut?"
+    },
+    {
+      "answers" : [
+        "Colorado",
+        "Montana",
+        "Wyoming",
+        "Utah"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The fictional mountain town of South Park is located in Colorado.",
+      "id" : "tv-easy-26",
+      "points" : 100,
+      "prompt" : "In which U.S. state is South Park set?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Korea",
+        "Vietnam",
+        "Japan"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Ukiyo-e prints of actors, courtesans, and landscapes flourished in Japan during the Edo period.",
+      "id" : "art-medium-48",
+      "points" : 150,
+      "prompt" : "In which country did the woodblock print style ukiyo-e develop?"
+    },
+    {
+      "answers" : [
+        "Amplifying the sound",
+        "Tuning the low E",
+        "Raising the pitch of all strings",
+        "Muting the strings"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It clamps across a fret, effectively shortening every string at once.",
+      "id" : "music-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'capo' used for on a guitar?"
+    },
+    {
+      "answers" : [
+        "Sudan",
+        "Democratic Republic of the Congo",
+        "Algeria",
+        "Chad"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Algeria became Africa's largest country by area after South Sudan's independence divided Sudan in 2011.",
+      "id" : "geography-medium-45",
+      "points" : 150,
+      "prompt" : "Which is the largest African country by area?"
+    },
+    {
+      "answers" : [
+        "The aorta",
+        "The femoral artery",
+        "The carotid",
+        "The vena cava"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The aorta carries oxygenated blood out of the left ventricle to the rest of the body.",
+      "id" : "science-medium-48",
+      "points" : 150,
+      "prompt" : "What is the largest artery in the human body?"
+    },
+    {
+      "answers" : [
+        "A syrinx",
+        "A stridulating wing",
+        "A resonating beak",
+        "A tymbal"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Muscles rapidly buckle ribbed membranes called tymbals on the abdomen.",
+      "id" : "animals-hard-36",
+      "points" : 250,
+      "prompt" : "Which organ produces the loud calling sound of most cicadas?"
+    },
+    {
+      "answers" : [
+        "NetHack",
+        "Rogue",
+        "Moria",
+        "Angband"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Rogue, released around 1980, gave the roguelike genre its name and its permadeath.",
+      "id" : "videoGames-hard-23",
+      "points" : 250,
+      "prompt" : "Which 1980 game is the ancestor of the roguelike genre?"
+    },
+    {
+      "answers" : [
+        "False start",
+        "Roughing the passer",
+        "Offensive holding",
+        "Delay of game"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Roughing the passer normally costs fifteen yards and awards the offense an automatic first down.",
+      "id" : "football-hard-20",
+      "points" : 250,
+      "prompt" : "Which NFL foul normally carries both a 15-yard penalty and an automatic first down?"
+    }
+  ]
+}

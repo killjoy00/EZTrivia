@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-30",
+  "day" : 606,
+  "fingerprint" : "11152512203073239442",
+  "number" : 607,
+  "questions" : [
+    {
+      "answers" : [
+        "Bristol",
+        "Birmingham",
+        "Liverpool",
+        "Manchester"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "John Lennon, Paul McCartney, George Harrison, and Ringo Starr all came from Liverpool.",
+      "id" : "music-easy-37",
+      "points" : 100,
+      "prompt" : "Which English city are the Beatles most associated with?"
+    },
+    {
+      "answers" : [
+        "Mount Kilimanjaro",
+        "Mount Kenya",
+        "Mount Elgon",
+        "The Rwenzori Mountains"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mount Kilimanjaro rises about 5,895 meters in Tanzania, the highest free-standing mountain in Africa.",
+      "id" : "geography-easy-47",
+      "points" : 100,
+      "prompt" : "Which mountain is the highest in Africa?"
+    },
+    {
+      "answers" : [
+        "Layers of transparent fabric",
+        "One continuous sheet of metal",
+        "Lines scratched into wet clay",
+        "Small pieces joined into an image"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Mosaics arrange small pieces of stone, glass, ceramic, or other material into a design.",
+      "id" : "art-easy-29",
+      "points" : 100,
+      "prompt" : "What is a mosaic made from?"
+    },
+    {
+      "answers" : [
+        "Nintendo Land",
+        "Splatoon",
+        "Pikmin",
+        "Arms"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Splatoon has squid-like teams spread colored ink to claim territory.",
+      "id" : "videoGames-medium-13",
+      "points" : 150,
+      "prompt" : "Which Nintendo game has teams cover a map in colored ink?"
+    },
+    {
+      "answers" : [
+        "CNN",
+        "MSNBC",
+        "C-SPAN",
+        "CNBC"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "CNN began broadcasting in June 1980 with a schedule devoted to news around the clock.",
+      "id" : "tv-medium-34",
+      "points" : 150,
+      "prompt" : "Which cable news channel launched in 1980 with a 24-hour news format?"
+    },
+    {
+      "answers" : [
+        "A pass play",
+        "A field-goal attempt",
+        "A punt",
+        "A quarterback kneel"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The initial pass protection encourages defenders to rush upfield before the delayed handoff or run.",
+      "id" : "football-medium-39",
+      "points" : 150,
+      "prompt" : "What is a draw play designed to resemble at first?"
+    },
+    {
+      "answers" : [
+        "Two goals by one player",
+        "Two clean sheets",
+        "Two yellow cards",
+        "Two substitutions"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Three goals is a hat-trick; two is a brace.",
+      "id" : "soccer-medium-3",
+      "points" : 150,
+      "prompt" : "What is a 'brace'?"
+    },
+    {
+      "answers" : [
+        "Varuna",
+        "Indra",
+        "Kartikeya",
+        "Ganesha"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ganesha, the elephant-headed deity, is invoked as the remover of obstacles.",
+      "id" : "mythology-hard-25",
+      "points" : 250,
+      "prompt" : "Which Hindu deity is depicted with an elephant head?"
+    },
+    {
+      "answers" : [
+        "Gravitational effects that visible matter cannot explain",
+        "Neutrino detectors counting particles produced by the decay of dark matter",
+        "Characteristic radio waves emitted by atoms that compose dark matter",
+        "Direct telescope photographs showing dark particles blocking distant stars"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Galaxy rotation curves and gravitational lensing both point to unseen mass.",
+      "id" : "science-hard-30",
+      "points" : 250,
+      "prompt" : "What is dark matter inferred from?"
+    },
+    {
+      "answers" : [
+        "Malawi",
+        "Mauritius",
+        "Cayman Islands",
+        "Palau"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The extinct dodo lived only on Mauritius.",
+      "flag" : "flag-mu",
+      "id" : "flags-hard-mu",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

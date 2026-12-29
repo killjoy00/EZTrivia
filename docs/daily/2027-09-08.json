@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-08",
+  "day" : 615,
+  "fingerprint" : "7256721196141633663",
+  "number" : 616,
+  "questions" : [
+    {
+      "answers" : [
+        "The swan",
+        "The turkey",
+        "The pheasant",
+        "The peacock"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A male peacock fans a long train of iridescent feathers to attract a peahen.",
+      "id" : "animals-easy-50",
+      "points" : 100,
+      "prompt" : "Which bird fans a colorful train of feathers to display?"
+    },
+    {
+      "answers" : [
+        "Best Picture",
+        "Best Feature",
+        "Best Production",
+        "Best Director"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Best Picture recognizes the film as a whole, and the named recipients are its eligible producers.",
+      "id" : "movies-easy-19",
+      "points" : 100,
+      "prompt" : "Which Academy Award honors a film as a whole and is presented to its producers?"
+    },
+    {
+      "answers" : [
+        "Vidar",
+        "Odin",
+        "Ullr",
+        "Hodr"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Odin, called the Allfather, gave an eye in exchange for wisdom.",
+      "id" : "mythology-easy-12",
+      "points" : 100,
+      "prompt" : "Who leads the Norse gods as the Allfather?"
+    },
+    {
+      "answers" : [
+        "All five defenders press the ball",
+        "Each defender guards one opponent",
+        "Defenders cover fixed areas",
+        "Defenders rotate every possession"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "In man-to-man defense each defender guards one assigned opponent rather than an area.",
+      "id" : "basketball-medium-48",
+      "points" : 150,
+      "prompt" : "What defines man-to-man defense?"
+    },
+    {
+      "answers" : [
+        "Germany",
+        "The Netherlands",
+        "Austria",
+        "Switzerland"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Walter Gropius founded the Bauhaus school in Weimar, Germany, in 1919.",
+      "id" : "art-medium-8",
+      "points" : 150,
+      "prompt" : "In which country was the Bauhaus founded?"
+    },
+    {
+      "answers" : [
+        "Extracting most of the cocoa butter from the chocolate mixture",
+        "Melting it faster",
+        "Increasing the sugar content by blending in syrup or sweetener",
+        "Producing a glossy finish and clean snap"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Controlled heating and cooling forms the right cocoa butter crystal structure.",
+      "id" : "food-medium-17",
+      "points" : 150,
+      "prompt" : "What is 'tempering' chocolate for?"
+    },
+    {
+      "answers" : [
+        "Diner Dash",
+        "Cooking Mama",
+        "Overcooked",
+        "PlateUp"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Overcooked has teams prepare and serve meals in kitchens that fall apart around them.",
+      "id" : "videoGames-medium-39",
+      "points" : 150,
+      "prompt" : "Which cooperative game has players prepare meals under time pressure?"
+    },
+    {
+      "answers" : [
+        "The Tropic of Capricorn",
+        "180 degrees longitude",
+        "The prime meridian",
+        "The equator"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It deviates around territories so that neighboring islands share a date.",
+      "id" : "geography-hard-5",
+      "points" : 250,
+      "prompt" : "Which line does the international date line roughly follow?"
+    },
+    {
+      "answers" : [
+        "A network of Italian banking families financing monarchs and popes",
+        "A medieval northern European trading confederation",
+        "A coalition of Crusader states coordinating campaigns in the eastern Mediterranean",
+        "A Byzantine military order"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Merchant guilds and market towns dominated Baltic and North Sea trade for centuries.",
+      "id" : "history-hard-16",
+      "points" : 250,
+      "prompt" : "What was the Hanseatic League?"
+    },
+    {
+      "answers" : [
+        "It passes inside the teammate with the ball",
+        "It is made only by a goalkeeper",
+        "It moves behind the team's own goal",
+        "It always begins from an offside position"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "An underlap attacks an interior channel while an overlap goes around the outside.",
+      "id" : "soccer-hard-33",
+      "points" : 250,
+      "prompt" : "How does an underlapping run differ from an overlap?"
+    }
+  ]
+}

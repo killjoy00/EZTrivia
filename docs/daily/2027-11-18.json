@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-18",
+  "day" : 686,
+  "fingerprint" : "9719283802498047755",
+  "number" : 687,
+  "questions" : [
+    {
+      "answers" : [
+        "The winger",
+        "The libero",
+        "The goalkeeper",
+        "The sweeper"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The goalkeeper wears a different shirt color from every other player on the field.",
+      "id" : "soccer-easy-16",
+      "points" : 100,
+      "prompt" : "What is the name of the player who defends the goal?"
+    },
+    {
+      "answers" : [
+        "Tom Selleck",
+        "Mel Gibson",
+        "Harrison Ford",
+        "Kurt Russell"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tom Selleck was originally considered but was committed to a television series.",
+      "id" : "movies-easy-15",
+      "points" : 100,
+      "prompt" : "Who plays the title role in the Indiana Jones films?"
+    },
+    {
+      "answers" : [
+        "Physicists",
+        "Architects",
+        "Surgeons",
+        "Lawyers"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Both work as physicists at Caltech, though in different specialties.",
+      "id" : "tv-easy-19",
+      "points" : 100,
+      "prompt" : "What profession do Sheldon and Leonard share in The Big Bang Theory?"
+    },
+    {
+      "answers" : [
+        "Did Not Play",
+        "Drive Not Permitted",
+        "Defensive Net Points",
+        "Defensive Non-Participant"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It usually appears alongside a reason, such as coach's decision or injury.",
+      "id" : "basketball-medium-29",
+      "points" : 150,
+      "prompt" : "What does 'DNP' mean on a box score?"
+    },
+    {
+      "answers" : [
+        "The Inca",
+        "The Maya",
+        "The Taíno",
+        "The Aztec"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The K'iche' Maya Popol Vuh recounts creation, heroic twins, and dynastic origins.",
+      "id" : "literature-medium-22",
+      "points" : 150,
+      "prompt" : "The Popol Vuh preserves traditions of which people?"
+    },
+    {
+      "answers" : [
+        "Georg Philipp Telemann",
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Joseph Haydn"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Johann Sebastian Bach dedicated the six Brandenburg Concertos to a margrave who apparently never had them played.",
+      "id" : "music-medium-42",
+      "points" : 150,
+      "prompt" : "Which composer wrote the Brandenburg Concertos?"
+    },
+    {
+      "answers" : [
+        "The 16th",
+        "The 17th",
+        "The 14th",
+        "The 12th"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The pandemic peaked between 1347 and 1351 and killed a large share of Europe's population.",
+      "id" : "history-medium-4",
+      "points" : 150,
+      "prompt" : "The Black Death swept Europe in which century?"
+    },
+    {
+      "answers" : [
+        "A spear",
+        "A drinking horn",
+        "A shield",
+        "A helm"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Gungnir is Odin's spear, said never to miss the target it is thrown at.",
+      "id" : "mythology-hard-3",
+      "points" : 250,
+      "prompt" : "What is Gungnir in Norse mythology?"
+    },
+    {
+      "answers" : [
+        "A slight swelling in a column shaft",
+        "A recessed panel in a ceiling",
+        "A triangular temple pediment",
+        "A carved band above a doorway"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Entasis subtly curves a column's profile and counters the illusion of inward concavity.",
+      "id" : "art-hard-31",
+      "points" : 250,
+      "prompt" : "What is entasis in classical architecture?"
+    },
+    {
+      "answers" : [
+        "Blending an animal's outline into its surrounding habitat",
+        "Mimicking a mate",
+        "Warning coloration signaling that prey is dangerous",
+        "Remaining motionless to resemble an animal that has died"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Poison dart frogs and monarch butterflies both advertise their toxicity.",
+      "id" : "animals-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'aposematism'?"
+    }
+  ]
+}

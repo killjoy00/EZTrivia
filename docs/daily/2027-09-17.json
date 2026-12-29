@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-17",
+  "day" : 624,
+  "fingerprint" : "18295029914408789529",
+  "number" : 625,
+  "questions" : [
+    {
+      "answers" : [
+        "Kenya",
+        "Argentina",
+        "Brazil",
+        "Nigeria"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tango developed along the Río de la Plata in Buenos Aires and neighboring Montevideo.",
+      "flag" : "flag-ar",
+      "id" : "flags-easy-ar",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A timeout",
+        "A scored basket",
+        "A substitution",
+        "Losing possession to the other team"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Turnovers come from steals, bad passes, and violations.",
+      "id" : "basketball-easy-28",
+      "points" : 100,
+      "prompt" : "What is a 'turnover'?"
+    },
+    {
+      "answers" : [
+        "The Paraná",
+        "The Orinoco",
+        "The Magdalena",
+        "The Amazon"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Amazon also carries more water than any other river on Earth.",
+      "id" : "geography-easy-4",
+      "points" : 100,
+      "prompt" : "What is the longest river in South America?"
+    },
+    {
+      "answers" : [
+        "Two substitutions",
+        "Two goals by one player",
+        "Two yellow cards",
+        "Two clean sheets"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Three goals is a hat-trick; two is a brace.",
+      "id" : "soccer-medium-3",
+      "points" : 150,
+      "prompt" : "What is a 'brace'?"
+    },
+    {
+      "answers" : [
+        "The premiere print",
+        "The closing scene",
+        "The contractual right to approve the finished edit",
+        "The trailer's final shot"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Final cut is the finished version; final cut privilege is the authority to approve or control that version.",
+      "id" : "movies-medium-18",
+      "points" : 150,
+      "prompt" : "What is 'final cut privilege' in film production?"
+    },
+    {
+      "answers" : [
+        "Rehearsing without an audience",
+        "Transposing to another key",
+        "Composing while performing",
+        "Repeating a written passage"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Improvisation means composing while performing, central to jazz and many traditions.",
+      "id" : "music-medium-49",
+      "points" : 150,
+      "prompt" : "What is improvisation in music?"
+    },
+    {
+      "answers" : [
+        "Iris",
+        "Hebe",
+        "Nemesis",
+        "Hestia"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hestia tended the hearth fire at the center of every Greek home and city.",
+      "id" : "mythology-medium-41",
+      "points" : 150,
+      "prompt" : "Which Greek goddess tended the sacred hearth fire?"
+    },
+    {
+      "answers" : [
+        "Three alternate futures",
+        "Exactly one decade",
+        "Several centuries",
+        "A single afternoon"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Orlando lives for centuries, changes sex, and moves through successive periods of English history.",
+      "id" : "literature-hard-14",
+      "points" : 250,
+      "prompt" : "What unusual span does the title character's life cover in Virginia Woolf's Orlando?"
+    },
+    {
+      "answers" : [
+        "The total oven time calculated in relation to the finished loaf weight",
+        "The mass of the completed dough including flour, water, salt, and yeast",
+        "The amount of yeast calculated as a percentage of the flour weight",
+        "Water weight as a percentage of flour weight"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "High-hydration doughs are wetter and produce a more open crumb.",
+      "id" : "food-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'hydration' in bread baking expressed as?"
+    },
+    {
+      "answers" : [
+        "Impasto",
+        "Frottage",
+        "Hatching",
+        "Sfumato"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Sfumato layers subtle tones to blur edges, a technique strongly associated with Leonardo.",
+      "id" : "art-hard-20",
+      "points" : 250,
+      "prompt" : "Which technique creates soft, smoky transitions without hard outlines?"
+    }
+  ]
+}

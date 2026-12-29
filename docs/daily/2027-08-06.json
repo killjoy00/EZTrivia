@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-06",
+  "day" : 582,
+  "fingerprint" : "13730115621574648500",
+  "number" : 583,
+  "questions" : [
+    {
+      "answers" : [
+        "Rice",
+        "Soybeans",
+        "Chickpeas",
+        "Lentils"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Soy milk is curdled and pressed into blocks, much like cheesemaking.",
+      "id" : "food-easy-6",
+      "points" : 100,
+      "prompt" : "What is tofu made from?"
+    },
+    {
+      "answers" : [
+        "A stanza",
+        "A chapter",
+        "A scene",
+        "An index"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A stanza groups lines in a poem, much as a paragraph groups sentences in prose.",
+      "id" : "literature-easy-25",
+      "points" : 100,
+      "prompt" : "What is a group of lines in a poem called?"
+    },
+    {
+      "answers" : [
+        "Polaris",
+        "Sirius",
+        "The Sun",
+        "Proxima Centauri"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Sun is about 93 million miles away; the next nearest star is over four light years off.",
+      "id" : "science-easy-25",
+      "points" : 100,
+      "prompt" : "What is the closest star to Earth?"
+    },
+    {
+      "answers" : [
+        "The Golden Palm",
+        "The Silver Bear",
+        "The Golden Bear",
+        "The Golden Lion"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Berlin awards the Golden Bear, while Venice gives the Golden Lion and Cannes the Palme d'Or.",
+      "id" : "movies-medium-49",
+      "points" : 150,
+      "prompt" : "Which prize does the Berlin International Film Festival award?"
+    },
+    {
+      "answers" : [
+        "Senegal",
+        "Zambia",
+        "Myanmar",
+        "Albania"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Victoria Falls lies on the Zambezi River between Zambia and Zimbabwe.",
+      "flag" : "flag-zm",
+      "id" : "flags-medium-zm",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A press across the whole court",
+        "Five defenders in man coverage",
+        "Two zones stacked at the arc",
+        "Four in zone, one in man"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A box-and-one puts four defenders in zone and one in man coverage on a scorer.",
+      "id" : "basketball-medium-45",
+      "points" : 150,
+      "prompt" : "What is a box-and-one defense?"
+    },
+    {
+      "answers" : [
+        "Repeating a phrase",
+        "Slowing gradually",
+        "Playing very quietly",
+        "Emphasis on normally weak beats"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It is fundamental to jazz, funk, and much popular music.",
+      "id" : "music-medium-9",
+      "points" : 150,
+      "prompt" : "What is 'syncopation'?"
+    },
+    {
+      "answers" : [
+        "Man Ray",
+        "Jean Arp",
+        "Marcel Duchamp",
+        "Francis Picabia"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Marcel Duchamp submitted the readymade Fountain under the name R. Mutt.",
+      "id" : "art-hard-7",
+      "points" : 250,
+      "prompt" : "Which artist exhibited a urinal titled Fountain in 1917?"
+    },
+    {
+      "answers" : [
+        "A belt of volcanoes and earthquakes around the Pacific",
+        "A Mediterranean fault line",
+        "A zone of crustal stretching running through eastern Africa",
+        "A submarine mountain chain extending down the middle of the Atlantic"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Around three quarters of the world's active volcanoes lie along it.",
+      "id" : "geography-hard-15",
+      "points" : 250,
+      "prompt" : "What is the Ring of Fire?"
+    },
+    {
+      "answers" : [
+        "A floating island",
+        "A deep abyss",
+        "A mountain forge",
+        "A sacred grove"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Tartarus is the deep abyss below the underworld where the Titans were imprisoned.",
+      "id" : "mythology-hard-12",
+      "points" : 250,
+      "prompt" : "What is Tartarus in Greek cosmology?"
+    }
+  ]
+}

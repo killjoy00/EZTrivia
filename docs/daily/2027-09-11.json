@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-11",
+  "day" : 618,
+  "fingerprint" : "13393116810513605025",
+  "number" : 619,
+  "questions" : [
+    {
+      "answers" : [
+        "Sylvester Stallone",
+        "Burt Reynolds",
+        "Arnold Schwarzenegger",
+        "Bruce Willis"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Stallone wrote the screenplay in a few days and insisted on playing the lead.",
+      "id" : "movies-easy-6",
+      "points" : 100,
+      "prompt" : "Which actor wrote and starred in the 1976 film Rocky?"
+    },
+    {
+      "answers" : [
+        "Two players scoring twenty",
+        "Reaching double figures in two statistical categories",
+        "Two technical fouls",
+        "Two overtimes"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Ten or more in two categories, most often points and rebounds.",
+      "id" : "basketball-easy-24",
+      "points" : 100,
+      "prompt" : "What is a 'double-double'?"
+    },
+    {
+      "answers" : [
+        "The 1990s",
+        "The 1960s",
+        "The 1950s",
+        "The 1970s"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Disco dominated dance floors in the second half of the 1970s.",
+      "id" : "music-easy-23",
+      "points" : 100,
+      "prompt" : "Which decade is disco most associated with?"
+    },
+    {
+      "answers" : [
+        "Franz",
+        "Karl",
+        "Gregor",
+        "Josef"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Josef K. is arrested and prosecuted by an inaccessible authority without learning a clear charge.",
+      "id" : "literature-medium-20",
+      "points" : 150,
+      "prompt" : "What is the first name of the accused protagonist in Kafka's The Trial?"
+    },
+    {
+      "answers" : [
+        "Pinot Noir",
+        "Riesling",
+        "Sauvignon Blanc",
+        "Cabernet Sauvignon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Champagne blends Chardonnay with Pinot Noir and Pinot Meunier, the region's three main permitted grapes.",
+      "id" : "food-medium-47",
+      "points" : 150,
+      "prompt" : "Which red grape is a principal variety in Champagne?"
+    },
+    {
+      "answers" : [
+        "The Gold Cup",
+        "The Copa Libertadores",
+        "The Nations League",
+        "The Copa América"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Copa Libertadores is the equivalent club competition.",
+      "id" : "soccer-medium-10",
+      "points" : 150,
+      "prompt" : "Which tournament is South America's national-team championship?"
+    },
+    {
+      "answers" : [
+        "Joining metal without heat",
+        "Modeling with light and shadow",
+        "Painting with unmixed dots",
+        "Carving into colored stone"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Chiaroscuro uses transitions between light and dark to model volume and create drama.",
+      "id" : "art-medium-36",
+      "points" : 150,
+      "prompt" : "What is chiaroscuro?"
+    },
+    {
+      "answers" : [
+        "Atlus",
+        "Capcom",
+        "Platinum",
+        "FromSoftware"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "FromSoftware developed the Souls series and Elden Ring under director Hidetaka Miyazaki.",
+      "id" : "videoGames-hard-36",
+      "points" : 250,
+      "prompt" : "Which company developed the Souls series and Elden Ring?"
+    },
+    {
+      "answers" : [
+        "Chipping",
+        "Pulling",
+        "Stunting",
+        "Shading"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A pulling guard leaves his gap and leads the play around the edge.",
+      "id" : "football-hard-13",
+      "points" : 250,
+      "prompt" : "What is the term for an offensive lineman pulling across the formation to block?"
+    },
+    {
+      "answers" : [
+        "Actors negotiate each episode's dialogue",
+        "Critics vote on the year's Emmy nominees",
+        "Advertisers preview the network's upcoming schedule",
+        "Affiliate stations test their emergency broadcast equipment"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Networks traditionally use upfronts to promote coming programs and sell advertising commitments.",
+      "id" : "tv-hard-20",
+      "points" : 250,
+      "prompt" : "What happens at a television network's upfront presentation?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-05",
+  "day" : 581,
+  "fingerprint" : "5305646249254564509",
+  "number" : 582,
+  "questions" : [
+    {
+      "answers" : [
+        "The inner core",
+        "The mantle",
+        "The outer core",
+        "The crust"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The crust is Earth's thin rocky shell, floating on the far thicker mantle beneath.",
+      "id" : "science-easy-44",
+      "points" : 100,
+      "prompt" : "What is the outermost layer of Earth called?"
+    },
+    {
+      "answers" : [
+        "Austria",
+        "Portugal",
+        "Thailand",
+        "Poland"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Astronomer Nicolaus Copernicus was born in the Polish city of Toruń.",
+      "flag" : "flag-pl",
+      "id" : "flags-easy-pl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Tablature",
+        "Percussion clef",
+        "Bass clef",
+        "Treble clef"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Treble clef places G above middle C on the second line of the staff.",
+      "id" : "music-easy-39",
+      "points" : 100,
+      "prompt" : "Which clef is normally used for higher-pitched notes?"
+    },
+    {
+      "answers" : [
+        "Spanish",
+        "Greek",
+        "French",
+        "Italian"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Moussaka has many regional forms, but the layered aubergine-and-béchamel version is especially associated with Greece.",
+      "id" : "food-medium-20",
+      "points" : 150,
+      "prompt" : "The modern layered moussaka topped with béchamel is most associated with which cuisine?"
+    },
+    {
+      "answers" : [
+        "The Inca Empire",
+        "The Aztec Empire",
+        "The Maya city-states",
+        "The Olmec Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Hernan Cortes and allied peoples brought down the Aztec Empire and its capital in 1521.",
+      "id" : "history-medium-42",
+      "points" : 150,
+      "prompt" : "Which empire did Hernan Cortes overthrow in Mexico?"
+    },
+    {
+      "answers" : [
+        "Venom is swallowed, while poison must enter through a bite or sting",
+        "Poison is produced only by plants",
+        "Venom is delivered into tissue by a bite or sting",
+        "Venom is harmless when injected"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Hitting the quarterback after he throws",
+        "Crossing the line early",
+        "Blocking below the waist",
+        "Holding a receiver well beyond the line"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Roughing the passer penalizes hitting the quarterback after he has released the ball.",
+      "id" : "football-medium-44",
+      "points" : 150,
+      "prompt" : "What does roughing the passer penalize?"
+    },
+    {
+      "answers" : [
+        "The screener slips immediately without contacting the on-ball defender",
+        "Two guards set consecutive screens for the same low-post player",
+        "The action begins from a sideline inbound rather than from a live dribble",
+        "A third offensive player back-screens the roll defender"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The back screen complicates the defense's coverage of both the rolling big and the perimeter shooter.",
+      "id" : "basketball-hard-31",
+      "points" : 250,
+      "prompt" : "What makes a 'Spain pick-and-roll' different from a basic pick-and-roll?"
+    },
+    {
+      "answers" : [
+        "EverQuest",
+        "Ultima Online",
+        "Meridian 59",
+        "Asheron's Call"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ultima Online launched in 1997 and brought the graphical MMORPG to a wide audience.",
+      "id" : "videoGames-hard-25",
+      "points" : 250,
+      "prompt" : "Which 1997 game is credited with popularizing the graphical MMORPG?"
+    },
+    {
+      "answers" : [
+        "A river troll",
+        "A wind demon",
+        "A fox spirit",
+        "A stone guardian"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A kitsune is a fox spirit said to gain wisdom and extra tails as it ages.",
+      "id" : "mythology-hard-33",
+      "points" : 250,
+      "prompt" : "What is a kitsune in Japanese folklore?"
+    }
+  ]
+}

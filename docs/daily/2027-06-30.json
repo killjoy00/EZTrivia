@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-30",
+  "day" : 545,
+  "fingerprint" : "15817115271339806860",
+  "number" : 546,
+  "questions" : [
+    {
+      "answers" : [
+        "East and west faces",
+        "North and south poles",
+        "Positive and negative cells",
+        "Anode and cathode"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Opposite magnetic poles attract, while like poles repel.",
+      "id" : "science-easy-40",
+      "points" : 100,
+      "prompt" : "What are the two ends of a magnet called?"
+    },
+    {
+      "answers" : [
+        "Joan Miró",
+        "René Magritte",
+        "Max Ernst",
+        "Salvador Dalí"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Salvador Dalí's small Surrealist painting places soft watches in an uncanny landscape.",
+      "id" : "art-easy-3",
+      "points" : 100,
+      "prompt" : "Which artist painted melting clocks in The Persistence of Memory?"
+    },
+    {
+      "answers" : [
+        "A hammer and strings",
+        "A keyboard",
+        "A reed and a bag of air",
+        "A bow"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The bag maintains steady pressure so the sound never stops for breath.",
+      "id" : "music-easy-27",
+      "points" : 100,
+      "prompt" : "Which instrument is central to a bagpipe's sound?"
+    },
+    {
+      "answers" : [
+        "Magni",
+        "Modi",
+        "Heimdall",
+        "Hodr"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Heimdall watched the Bifrost bridge and would sound his horn at the coming of Ragnarok.",
+      "id" : "mythology-medium-17",
+      "points" : 150,
+      "prompt" : "Which Norse god guards the Bifrost bridge?"
+    },
+    {
+      "answers" : [
+        "The hippopotamus",
+        "The giraffe",
+        "The rhinoceros",
+        "The elephant"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "African elephants carry their young for about twenty-two months.",
+      "id" : "animals-medium-1",
+      "points" : 150,
+      "prompt" : "Which animal has the longest gestation period among land mammals?"
+    },
+    {
+      "answers" : [
+        "The editor",
+        "The cinematographer",
+        "The gaffer",
+        "The producer"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Also called the director of photography, or DP.",
+      "id" : "movies-medium-4",
+      "points" : 150,
+      "prompt" : "What is the term for the person who oversees a film's visual look and camera work?"
+    },
+    {
+      "answers" : [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Most soccer leagues give three points for a win, one for a draw, and none for a loss; two points for a win was common in the past.",
+      "id" : "soccer-medium-12",
+      "points" : 150,
+      "prompt" : "In soccer, how many points does a win earn in most league tables?"
+    },
+    {
+      "answers" : [
+        "Using deliberately faulty logic",
+        "Ending a poem with a question",
+        "Giving nature human feelings",
+        "Mocking a tragic hero"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The pathetic fallacy attributes human emotion or intention to weather, landscape, or other natural things.",
+      "id" : "literature-hard-24",
+      "points" : 250,
+      "prompt" : "What does the term pathetic fallacy describe?"
+    },
+    {
+      "answers" : [
+        "Read the quarterback and jump routes in an intermediate zone",
+        "Follow the running back in man coverage only",
+        "Cover the deepest half of the field",
+        "Rush from the edge on every play"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A robber often lurks beneath deeper coverage, looking to undercut crossing or in-breaking routes.",
+      "id" : "football-hard-40",
+      "points" : 250,
+      "prompt" : "What is a 'robber' defender assigned to do in pass coverage?"
+    },
+    {
+      "answers" : [
+        "Playing without a traditional center for speed and spacing",
+        "A youth format",
+        "Using a reduced-size basketball designed for youth competition",
+        "A half-court game"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It trades rim protection and rebounding for shooting and quickness.",
+      "id" : "basketball-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'small ball'?"
+    }
+  ]
+}

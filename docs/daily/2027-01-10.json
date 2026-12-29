@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-10",
+  "day" : 374,
+  "fingerprint" : "4976986946011976630",
+  "number" : 375,
+  "questions" : [
+    {
+      "answers" : [
+        "James Cook",
+        "Marco Polo",
+        "Christopher Columbus",
+        "Ferdinand Magellan"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Magellan died in the Philippines; Juan Sebastián Elcano completed the voyage in 1522.",
+      "id" : "history-easy-26",
+      "points" : 100,
+      "prompt" : "Which explorer's expedition first sailed around the world?"
+    },
+    {
+      "answers" : [
+        "Duat",
+        "Asphodel",
+        "Valhalla",
+        "Avalon"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Valhalla is Odin's hall, where warriors killed in battle feast until Ragnarok.",
+      "id" : "mythology-easy-26",
+      "points" : 100,
+      "prompt" : "Where do slain Norse warriors feast in the afterlife?"
+    },
+    {
+      "answers" : [
+        "Australia",
+        "Japan",
+        "Jamaica",
+        "Sweden"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Celsius temperature scale is named for Swedish astronomer Anders Celsius.",
+      "flag" : "flag-se",
+      "id" : "flags-easy-se",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "They play with one fewer player",
+        "A substitute replaces them",
+        "They lose a goal",
+        "The match is abandoned"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The sent-off player cannot be replaced, so the team is down to ten.",
+      "id" : "soccer-medium-8",
+      "points" : 150,
+      "prompt" : "What happens to a team whose player is sent off?"
+    },
+    {
+      "answers" : [
+        "A parliament",
+        "A conspiracy",
+        "A council",
+        "A congress"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "English collective nouns call a group of owls a parliament, a term from medieval literature.",
+      "id" : "animals-medium-43",
+      "points" : 150,
+      "prompt" : "What is a group of owls called?"
+    },
+    {
+      "answers" : [
+        "An engraved copper plate",
+        "A silk screen",
+        "A carved wood block",
+        "A flat stone"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Traditional lithography uses the repulsion of grease and water on a flat limestone surface.",
+      "id" : "art-medium-39",
+      "points" : 150,
+      "prompt" : "Which surface is traditionally used for lithography?"
+    },
+    {
+      "answers" : [
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venus is hotter than Mercury despite being farther out, because of a runaway greenhouse effect.",
+      "id" : "science-medium-22",
+      "points" : 150,
+      "prompt" : "What is the hottest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Virtual Boy",
+        "64DD",
+        "Satellaview",
+        "e-Reader"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Virtual Boy was pulled within a year of its 1995 release after poor sales.",
+      "id" : "videoGames-hard-13",
+      "points" : 250,
+      "prompt" : "Which Nintendo console failed commercially after its 1995 release?"
+    },
+    {
+      "answers" : [
+        "The wireless remote control",
+        "The image orthicon camera tube",
+        "The cathode-ray picture tube",
+        "The videotape recorder"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Immy was a nickname for the image orthicon camera; it was changed to Emmy for the statuette.",
+      "id" : "tv-hard-1",
+      "points" : 250,
+      "prompt" : "The name Emmy developed from a nickname for which early television device?"
+    },
+    {
+      "answers" : [
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Superior",
+        "Lake Tanganyika"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Baikal is also the world's deepest lake, at over 1,600 meters.",
+      "id" : "geography-hard-6",
+      "points" : 250,
+      "prompt" : "Which lake holds the largest volume of fresh water?"
+    }
+  ]
+}

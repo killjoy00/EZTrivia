@@ -1,0 +1,159 @@
+{
+  "date" : "2026-12-29",
+  "day" : 362,
+  "fingerprint" : "12637692886297222477",
+  "number" : 363,
+  "questions" : [
+    {
+      "answers" : [
+        "Monterrey",
+        "Guadalajara",
+        "Mexico City",
+        "Cancún"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Mexico City was built around the site of the Aztec capital Tenochtitlan.",
+      "id" : "geography-easy-32",
+      "points" : 100,
+      "prompt" : "What is the capital of Mexico?"
+    },
+    {
+      "answers" : [
+        "Merlin",
+        "Galahad",
+        "Bedivere",
+        "Gawain"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Merlin was the wizard who guided King Arthur from boyhood through his reign.",
+      "id" : "mythology-easy-28",
+      "points" : 100,
+      "prompt" : "Who is the wizard who advises King Arthur?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "France",
+        "England",
+        "Germany"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "King John sealed it at Runnymede in 1215 under pressure from rebellious barons.",
+      "id" : "history-easy-4",
+      "points" : 100,
+      "prompt" : "The Magna Carta was sealed in which country?"
+    },
+    {
+      "answers" : [
+        "Molho",
+        "Roquentin",
+        "Tarrou",
+        "Meursault"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Meursault narrates Albert Camus's novel in a spare voice marked by emotional detachment.",
+      "id" : "literature-medium-12",
+      "points" : 150,
+      "prompt" : "Who is the emotionally detached narrator of The Stranger?"
+    },
+    {
+      "answers" : [
+        "North Macedonia",
+        "Uzbekistan",
+        "Ghana",
+        "Andorra"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Lake Ohrid is one of Europe's oldest and deepest lakes.",
+      "flag" : "flag-mk",
+      "id" : "flags-medium-mk",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Ori",
+        "Blasphemous",
+        "Axiom Verge",
+        "Hollow Knight"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hollow Knight explores Hallownest, a fallen underground kingdom of insects.",
+      "id" : "videoGames-medium-27",
+      "points" : 150,
+      "prompt" : "Which insect-filled game explores the ruined kingdom of Hallownest?"
+    },
+    {
+      "answers" : [
+        "A hat trick",
+        "A double play",
+        "A pick six",
+        "A grand slam"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The name comes from the six points the return is worth.",
+      "id" : "football-medium-11",
+      "points" : 150,
+      "prompt" : "What is it called when the defense scores by returning an interception to the end zone?"
+    },
+    {
+      "answers" : [
+        "A reserve goalkeeper selected as a substitute in the match squad",
+        "A winger who begins near the touchline and cuts inward toward goal",
+        "A holding midfielder",
+        "A sweeper who plays behind the defensive line"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The role was central to Italian catenaccio and to some German sides of the 1970s.",
+      "id" : "soccer-hard-7",
+      "points" : 250,
+      "prompt" : "What is a 'libero'?"
+    },
+    {
+      "answers" : [
+        "Northwestern University",
+        "The University of Southern California",
+        "The University of Georgia",
+        "Columbia University"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The awards recognize distinguished work in broadcasting, audio, and digital media.",
+      "id" : "tv-hard-3",
+      "points" : 250,
+      "prompt" : "Which university administers the Peabody Awards?"
+    },
+    {
+      "answers" : [
+        "A studio's collective commercial decisions are what primarily shape a film",
+        "The editor's construction of the sequence determines the film's authorship",
+        "The screenwriter owns the work",
+        "The director is the primary creative author of a film"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It emerged from French criticism in the 1950s, notably in Cahiers du Cinéma.",
+      "id" : "movies-hard-13",
+      "points" : 250,
+      "prompt" : "What does the term 'auteur theory' propose?"
+    }
+  ]
+}

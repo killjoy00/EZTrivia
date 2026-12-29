@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-26",
+  "day" : 571,
+  "fingerprint" : "7290428077372969932",
+  "number" : 572,
+  "questions" : [
+    {
+      "answers" : [
+        "The donkey",
+        "The camel",
+        "The llama",
+        "The dromedary horse"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The camel is called the ship of the desert for carrying loads across sand.",
+      "id" : "animals-easy-45",
+      "points" : 100,
+      "prompt" : "Which animal is known as the ship of the desert?"
+    },
+    {
+      "answers" : [
+        "A photograph",
+        "A print",
+        "A sculpture",
+        "A drawing"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Sculpture occupies three-dimensional space and may be carved, modeled, cast, or assembled.",
+      "id" : "art-easy-34",
+      "points" : 100,
+      "prompt" : "Which kind of artwork has three physical dimensions?"
+    },
+    {
+      "answers" : [
+        "Tangled",
+        "Frozen",
+        "Brave",
+        "Moana"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Arendelle is the home of sisters Anna and Elsa.",
+      "id" : "movies-easy-2",
+      "points" : 100,
+      "prompt" : "Which animated film features the kingdom of Arendelle?"
+    },
+    {
+      "answers" : [
+        "A concert grand piano retuned separately before each movement according to its changing key",
+        "An acoustic piano manufactured without damper, sustain, or soft pedals anywhere on it",
+        "An electronic keyboard whose output is sent exclusively to the performer's private headphones",
+        "A piano whose sound is altered by objects placed on or between its strings"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "John Cage made the technique famous by using screws, bolts, rubber, and other materials.",
+      "id" : "music-medium-35",
+      "points" : 150,
+      "prompt" : "What is a prepared piano?"
+    },
+    {
+      "answers" : [
+        "The Dakota",
+        "The Ansonia",
+        "The Belnord",
+        "The Arconia"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Three residents of the fictional Arconia investigate deaths while recording a true-crime podcast.",
+      "id" : "tv-medium-26",
+      "points" : 150,
+      "prompt" : "What is the name of the apartment building in Only Murders in the Building?"
+    },
+    {
+      "answers" : [
+        "Kyrgyzstan",
+        "Luxembourg",
+        "Dominican Republic",
+        "Cambodia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Angkor Wat is the world's largest religious monument.",
+      "flag" : "flag-kh",
+      "id" : "flags-medium-kh",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Anna Karenina",
+        "Dead Souls",
+        "Fathers and Sons",
+        "Doctor Zhivago"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Tolstoy's Anna Karenina sets that ruinous affair against Levin's quieter search for a meaningful life.",
+      "id" : "literature-medium-44",
+      "points" : 150,
+      "prompt" : "Which Russian novel follows Anna's affair with Count Vronsky?"
+    },
+    {
+      "answers" : [
+        "The mass of the completed dough including flour, water, salt, and yeast",
+        "The total oven time calculated in relation to the finished loaf weight",
+        "Water weight as a percentage of flour weight",
+        "The amount of yeast calculated as a percentage of the flour weight"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "High-hydration doughs are wetter and produce a more open crumb.",
+      "id" : "food-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'hydration' in bread baking expressed as?"
+    },
+    {
+      "answers" : [
+        "Barbarian invasions",
+        "The division of the empire",
+        "Roman tax policy",
+        "Disputes over Christian doctrine"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the Nicene Creed and addressed the Arian controversy.",
+      "id" : "history-hard-14",
+      "points" : 250,
+      "prompt" : "The Council of Nicaea in AD 325 was convened to address what?"
+    },
+    {
+      "answers" : [
+        "Ammit the devourer",
+        "Eternal sleep",
+        "A second trial",
+        "Rebirth as animals"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Ammit the devourer consumed hearts that weighed heavier than the feather of Ma'at.",
+      "id" : "mythology-hard-23",
+      "points" : 250,
+      "prompt" : "What awaited hearts that failed the Egyptian weighing ceremony?"
+    }
+  ]
+}

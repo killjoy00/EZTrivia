@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-17",
+  "day" : 381,
+  "fingerprint" : "10108048220250628097",
+  "number" : 382,
+  "questions" : [
+    {
+      "answers" : [
+        "Saturn",
+        "Earth",
+        "Jupiter",
+        "Neptune"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Red and blue",
+        "Black and white",
+        "Green and gold",
+        "Silver and bronze"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The classic ball is black and white, a pattern chosen to show clearly on television.",
+      "id" : "soccer-easy-45",
+      "points" : 100,
+      "prompt" : "What are the traditional colors of a classic soccer ball?"
+    },
+    {
+      "answers" : [
+        "Peru",
+        "Ireland",
+        "India",
+        "Australia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The game of chess developed from an early Indian game called chaturanga.",
+      "flag" : "flag-in",
+      "id" : "flags-easy-in",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Deus Group",
+        "fsociety",
+        "Lizard Squad",
+        "Cicada 3301"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Elliot is recruited by fsociety for a plan to erase consumer debt records.",
+      "id" : "tv-medium-29",
+      "points" : 150,
+      "prompt" : "Which hacker group recruits Elliot to help erase E Corp's debt records in Mr. Robot?"
+    },
+    {
+      "answers" : [
+        "Hayao Miyazaki",
+        "Makoto Shinkai",
+        "Isao Takahata",
+        "Mamoru Hosoda"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It won the Academy Award for Best Animated Feature in 2003.",
+      "id" : "movies-medium-6",
+      "points" : 150,
+      "prompt" : "Who directed Spirited Away?"
+    },
+    {
+      "answers" : [
+        "That the offense is running the ball",
+        "That the offense called timeout",
+        "That a punt is coming",
+        "That the quarterback will spike the ball"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A convincing run fake can draw defenders forward and open passing lanes behind them.",
+      "id" : "football-medium-32",
+      "points" : 150,
+      "prompt" : "What does play-action attempt to make the defense believe?"
+    },
+    {
+      "answers" : [
+        "Berlin",
+        "Mexico City",
+        "New York",
+        "Paris"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Abstract Expressionism shifted the international art world's focus toward postwar New York.",
+      "id" : "art-medium-9",
+      "points" : 150,
+      "prompt" : "Which city became the center of Abstract Expressionism?"
+    },
+    {
+      "answers" : [
+        "Dark above and light below to reduce visibility",
+        "Bright warning colors",
+        "Iridescent patterning",
+        "Replacing a coat or plumage to match a different season"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It counteracts the shadow cast by overhead light, flattening an animal's outline.",
+      "id" : "animals-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'countershading'?"
+    },
+    {
+      "answers" : [
+        "At the center-circle logo",
+        "At the top of the three-point arc",
+        "At the free-throw-line elbow",
+        "Along the baseline just outside the lane"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A player stationed there can cut behind the defense for a close finish without crowding the paint.",
+      "id" : "basketball-hard-37",
+      "points" : 250,
+      "prompt" : "Where is the offensive 'dunker spot'?"
+    },
+    {
+      "answers" : [
+        "Ustream",
+        "Caffeine",
+        "Mixer",
+        "Twitch"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Twitch became the primary platform for streaming games to a live audience.",
+      "id" : "videoGames-hard-30",
+      "points" : 250,
+      "prompt" : "Which live streaming service became the main home of game broadcasting?"
+    }
+  ]
+}

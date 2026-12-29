@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-04",
+  "day" : 702,
+  "fingerprint" : "14762389904371047145",
+  "number" : 703,
+  "questions" : [
+    {
+      "answers" : [
+        "A huddle",
+        "An interception",
+        "A fumble",
+        "A sack"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A sack costs the offense yardage and counts against its passing total.",
+      "id" : "football-easy-9",
+      "points" : 100,
+      "prompt" : "What is it called when the quarterback is tackled behind the line of scrimmage?"
+    },
+    {
+      "answers" : [
+        "The Atlantic Ocean",
+        "The Indian Ocean",
+        "The Arctic Ocean",
+        "The Pacific Ocean"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Indian Ocean is bounded by Africa to the west and Australia to the east.",
+      "id" : "geography-easy-36",
+      "points" : 100,
+      "prompt" : "Which ocean lies between Africa, Asia, and Australia?"
+    },
+    {
+      "answers" : [
+        "Tarragon",
+        "Dill",
+        "Chervil",
+        "Basil"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Pesto alla genovese combines basil with pine nuts, garlic, cheese, and olive oil.",
+      "id" : "food-easy-23",
+      "points" : 100,
+      "prompt" : "Which herb is a defining ingredient in pesto alla genovese?"
+    },
+    {
+      "answers" : [
+        "Pyrrhus",
+        "Scipio",
+        "Hannibal",
+        "Hasdrubal"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Hannibal's crossing in 218 BC opened the Second Punic War in Italy.",
+      "id" : "history-medium-14",
+      "points" : 150,
+      "prompt" : "Who was the Carthaginian general who crossed the Alps with elephants?"
+    },
+    {
+      "answers" : [
+        "Latin",
+        "Old English",
+        "Old Norse",
+        "Middle English"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Beowulf is the longest surviving heroic poem in Old English.",
+      "id" : "literature-medium-26",
+      "points" : 150,
+      "prompt" : "In which language was Beowulf composed?"
+    },
+    {
+      "answers" : [
+        "The Stone of Scone",
+        "The Spear of Lugh",
+        "The Holy Grail",
+        "The Horn of Roland"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The knights of the Round Table set out on a quest for the Holy Grail.",
+      "id" : "mythology-medium-39",
+      "points" : 150,
+      "prompt" : "Which object did Arthur's knights famously seek?"
+    },
+    {
+      "answers" : [
+        "Chess",
+        "Motown",
+        "Stax",
+        "Atlantic"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Berry Gordy founded it in 1959.",
+      "id" : "music-medium-10",
+      "points" : 150,
+      "prompt" : "Which record label was founded in Detroit and shaped 1960s soul?"
+    },
+    {
+      "answers" : [
+        "Hilma af Klint",
+        "Hanna Pauli",
+        "Agnes Cleve",
+        "Sigrid Hjertén"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Hilma af Klint created large abstract cycles years before abstraction became internationally prominent.",
+      "id" : "art-hard-15",
+      "points" : 250,
+      "prompt" : "Which Swedish artist made early abstract series intended for a future temple?"
+    },
+    {
+      "answers" : [
+        "A contractual provision setting the payment required to release a player",
+        "A type of free-kick restart awarded after a specified defensive offense",
+        "A large choreographed supporters' display",
+        "A team's positional system for organizing possession and defense"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The word comes from Italian supporter culture and spread across Europe.",
+      "id" : "soccer-hard-17",
+      "points" : 250,
+      "prompt" : "What is a 'tifo'?"
+    },
+    {
+      "answers" : [
+        "Two percent",
+        "Twenty-five percent",
+        "Ten percent",
+        "Half"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "About 140 million people disappear without explanation on October 14.",
+      "id" : "tv-hard-36",
+      "points" : 250,
+      "prompt" : "In The Leftovers, approximately what share of the world's population vanishes in the Sudden Departure?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-10",
+  "day" : 405,
+  "fingerprint" : "6200195996990391034",
+  "number" : 406,
+  "questions" : [
+    {
+      "answers" : [
+        "Bandleader",
+        "Airline pilot",
+        "Police officer",
+        "Sportswriter"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Ricky sings and leads an orchestra at the Tropicana nightclub.",
+      "id" : "tv-easy-33",
+      "points" : 100,
+      "prompt" : "What is Ricky Ricardo's profession in I Love Lucy?"
+    },
+    {
+      "answers" : [
+        "Echo",
+        "Calypso",
+        "Circe",
+        "Medusa"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Medusa was a Gorgon whose snake-covered head turned anyone who looked at her to stone.",
+      "id" : "mythology-easy-3",
+      "points" : 100,
+      "prompt" : "Whose gaze turned onlookers to stone?"
+    },
+    {
+      "answers" : [
+        "The albatross",
+        "The puffin",
+        "The seagull",
+        "The penguin"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Penguins use their wings as flippers to swim rather than fly.",
+      "id" : "animals-easy-6",
+      "points" : 100,
+      "prompt" : "Which bird is famous for being unable to fly and living in Antarctica?"
+    },
+    {
+      "answers" : [
+        "Austria",
+        "Switzerland",
+        "The Netherlands",
+        "Germany"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Walter Gropius founded the Bauhaus school in Weimar, Germany, in 1919.",
+      "id" : "art-medium-8",
+      "points" : 150,
+      "prompt" : "In which country was the Bauhaus founded?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Indonesia",
+        "Canada",
+        "Australia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Canada's Arctic archipelago accounts for much of its enormous coastline.",
+      "id" : "geography-medium-6",
+      "points" : 150,
+      "prompt" : "Which country has the longest coastline?"
+    },
+    {
+      "answers" : [
+        "Defenders rotate every possession",
+        "Each defender guards one opponent",
+        "Defenders cover fixed areas",
+        "All five defenders press the ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "In man-to-man defense each defender guards one assigned opponent rather than an area.",
+      "id" : "basketball-medium-48",
+      "points" : 150,
+      "prompt" : "What defines man-to-man defense?"
+    },
+    {
+      "answers" : [
+        "Janie Crawford",
+        "Sula Peace",
+        "Celie Harris",
+        "Sethe Suggs"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Janie Crawford recounts her search for independence, love, and her own voice.",
+      "id" : "literature-medium-13",
+      "points" : 150,
+      "prompt" : "Who is the central heroine of Their Eyes Were Watching God?"
+    },
+    {
+      "answers" : [
+        "A Byzantine military order",
+        "A medieval northern European trading confederation",
+        "A coalition of Crusader states coordinating campaigns in the eastern Mediterranean",
+        "A network of Italian banking families financing monarchs and popes"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Merchant guilds and market towns dominated Baltic and North Sea trade for centuries.",
+      "id" : "history-hard-16",
+      "points" : 250,
+      "prompt" : "What was the Hanseatic League?"
+    },
+    {
+      "answers" : [
+        "Saint Pierre and Miquelon",
+        "Rwanda",
+        "Tuvalu",
+        "Montserrat"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Eruptions of the Soufrière Hills volcano buried much of Montserrat's former capital, Plymouth.",
+      "flag" : "flag-ms",
+      "id" : "flags-hard-ms",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Raven",
+        "3D Realms",
+        "id Software",
+        "Epic"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "id Software created Doom and Quake, defining the early first-person shooter.",
+      "id" : "videoGames-hard-8",
+      "points" : 250,
+      "prompt" : "Which studio created Doom and Quake?"
+    }
+  ]
+}

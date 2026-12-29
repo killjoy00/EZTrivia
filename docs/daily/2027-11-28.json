@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-28",
+  "day" : 696,
+  "fingerprint" : "14959710175066670687",
+  "number" : 697,
+  "questions" : [
+    {
+      "answers" : [
+        "Stand outside the court",
+        "Turn to pass or shoot",
+        "Take unlimited steps",
+        "Begin a second dribble"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The player may rotate around the pivot foot without committing a traveling violation.",
+      "id" : "basketball-easy-35",
+      "points" : 100,
+      "prompt" : "What may a player do while keeping one pivot foot planted?"
+    },
+    {
+      "answers" : [
+        "The hyena",
+        "The wolf",
+        "The mongoose",
+        "The meerkat"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Wolves belong to Canidae, the same family as dogs, foxes, and jackals.",
+      "id" : "animals-easy-39",
+      "points" : 100,
+      "prompt" : "Which of these animals belongs to the canine family?"
+    },
+    {
+      "answers" : [
+        "The Phantom Menace",
+        "Return of the Jedi",
+        "A New Hope",
+        "The Empire Strikes Back"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "Futurism",
+        "Symbolism",
+        "Dada",
+        "Neoclassicism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dada answered the war's senselessness with nonsense, chance, and readymades that mocked the idea of masterpieces.",
+      "id" : "art-medium-42",
+      "points" : 150,
+      "prompt" : "Which movement answered World War I with deliberately absurd, anti-art works?"
+    },
+    {
+      "answers" : [
+        "California",
+        "Texas",
+        "Alaska",
+        "Florida"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Alaska's coastline exceeds that of all other states combined.",
+      "id" : "geography-medium-21",
+      "points" : 150,
+      "prompt" : "Which US state has the most coastline?"
+    },
+    {
+      "answers" : [
+        "Hrunting",
+        "The sword in the stone",
+        "Joyeuse",
+        "Naegling"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur proved his kingship by drawing the sword in the stone, which no one else could move.",
+      "id" : "mythology-medium-37",
+      "points" : 150,
+      "prompt" : "Which sword did Arthur draw from a stone?"
+    },
+    {
+      "answers" : [
+        "A thin chrome plating",
+        "A baked-on oil layer",
+        "A layer of salt",
+        "A protective wax coating"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Repeated heating bakes thin oil films into a hard nonstick layer bonded to the iron.",
+      "id" : "food-medium-49",
+      "points" : 150,
+      "prompt" : "What does seasoning a cast-iron pan build up?"
+    },
+    {
+      "answers" : [
+        "Being multicellular",
+        "Having two nuclei",
+        "The presence of chloroplasts",
+        "The absence of a membrane-bound nucleus"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Bacteria and archaea are prokaryotes; plants, animals, and fungi are eukaryotes.",
+      "id" : "science-hard-7",
+      "points" : 250,
+      "prompt" : "What are prokaryotic cells distinguished by?"
+    },
+    {
+      "answers" : [
+        "Definitions of uncommon words",
+        "Details of a book's production",
+        "A list of cited passages",
+        "Corrections added after printing"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A colophon records production information such as printer, place, date, typeface, or edition.",
+      "id" : "literature-hard-34",
+      "points" : 250,
+      "prompt" : "What information does a traditional colophon provide?"
+    },
+    {
+      "answers" : [
+        "Ralph Baer",
+        "Jerry Lawson",
+        "Ted Dabney",
+        "Al Alcorn"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Ralph Baer designed the prototype that became the Magnavox Odyssey, earning him the title father of video games.",
+      "id" : "videoGames-hard-5",
+      "points" : 250,
+      "prompt" : "Who is credited with designing the Magnavox Odyssey?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-15",
+  "day" : 379,
+  "fingerprint" : "17524143123437953219",
+  "number" : 380,
+  "questions" : [
+    {
+      "answers" : [
+        "Four",
+        "Ten",
+        "Six",
+        "Eight"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Six legs and three body segments define insects.",
+      "id" : "animals-easy-15",
+      "points" : 100,
+      "prompt" : "How many legs does an insect have?"
+    },
+    {
+      "answers" : [
+        "The djed",
+        "The ankh",
+        "The scarab",
+        "The was scepter"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The ankh appears in Egyptian art as a sign of life, held by gods and pharaohs.",
+      "id" : "mythology-easy-43",
+      "points" : 100,
+      "prompt" : "Which Egyptian symbol of life is a cross topped with a loop?"
+    },
+    {
+      "answers" : [
+        "Boston",
+        "San Francisco",
+        "New York City",
+        "Washington, D.C."
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Jerry and his friends live on Manhattan's Upper West Side.",
+      "id" : "tv-easy-16",
+      "points" : 100,
+      "prompt" : "Which city is the main setting of Seinfeld?"
+    },
+    {
+      "answers" : [
+        "The player releases the ball with both hands at the same moment",
+        "The pass travels through the air without first bouncing on the court",
+        "The passer looks away from the intended receiver",
+        "The ball crosses behind the baseline before reaching the receiver"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Looking elsewhere can misdirect defenders while the pass goes to the actual target.",
+      "id" : "basketball-medium-34",
+      "points" : 150,
+      "prompt" : "What distinguishes a no-look pass?"
+    },
+    {
+      "answers" : [
+        "Paul Thomas Anderson",
+        "Sam Mendes",
+        "Joel and Ethan Coen",
+        "David Fincher"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Coen brothers adapted Cormac McCarthy's novel and shared the directing credit.",
+      "id" : "movies-medium-34",
+      "points" : 150,
+      "prompt" : "Who directed No Country for Old Men?"
+    },
+    {
+      "answers" : [
+        "Killzone",
+        "Halo",
+        "Destiny",
+        "Gears of War"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Halo pits humanity against the Covenant, an alliance of alien species.",
+      "id" : "videoGames-medium-35",
+      "points" : 150,
+      "prompt" : "Which shooter series features the Covenant as enemies?"
+    },
+    {
+      "answers" : [
+        "Veins",
+        "Lymphatic vessels",
+        "Capillaries",
+        "Arteries"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Pulmonary arteries carry oxygen-poor blood, showing that direction rather than oxygen content defines an artery.",
+      "id" : "science-medium-33",
+      "points" : 150,
+      "prompt" : "Which blood vessels generally carry blood away from the heart?"
+    },
+    {
+      "answers" : [
+        "A rhythmic regrouping that sets two groups of three against three groups of two",
+        "A vertical sonority constructed from exactly six different notes sounding at the same time",
+        "A closing progression that pauses on dominant harmony rather than returning to the tonic",
+        "A melodic line repeated one octave above its original pitch without any rhythmic alteration"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Hemiola temporarily changes the perceived pulse without necessarily changing the written meter.",
+      "id" : "music-hard-31",
+      "points" : 250,
+      "prompt" : "What is a hemiola?"
+    },
+    {
+      "answers" : [
+        "The Barents Sea",
+        "The Timor Sea",
+        "The Coral Sea",
+        "The Sargasso Sea"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is bounded by ocean currents rather than land.",
+      "id" : "geography-hard-2",
+      "points" : 250,
+      "prompt" : "What is the only sea without a coastline?"
+    },
+    {
+      "answers" : [
+        "Montserrat",
+        "Åland Islands",
+        "Gibraltar",
+        "Dominica"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Eruptions of the Soufrière Hills volcano buried much of Montserrat's former capital, Plymouth.",
+      "flag" : "flag-ms",
+      "id" : "flags-hard-ms",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

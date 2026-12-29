@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-12",
+  "day" : 710,
+  "fingerprint" : "1268937278878818838",
+  "number" : 711,
+  "questions" : [
+    {
+      "answers" : [
+        "Changing difficulty",
+        "Buying new items",
+        "Storing progress",
+        "Ending the game"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A save point stores progress so the player can quit and resume from the same spot.",
+      "id" : "videoGames-easy-49",
+      "points" : 100,
+      "prompt" : "What is a save point used for?"
+    },
+    {
+      "answers" : [
+        "The apple",
+        "The rock",
+        "The pigskin",
+        "The oval"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The nickname survives from an era of animal-bladder balls, though modern footballs are cowhide.",
+      "id" : "football-easy-17",
+      "points" : 100,
+      "prompt" : "What is the long-standing nickname for the football itself?"
+    },
+    {
+      "answers" : [
+        "Screeners",
+        "Captains",
+        "Substitutes",
+        "Officials"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Substitutes sit on the bench until they legally check into the game.",
+      "id" : "basketball-easy-37",
+      "points" : 100,
+      "prompt" : "What are players waiting off the court to enter the game commonly called?"
+    },
+    {
+      "answers" : [
+        "The joule",
+        "The newton",
+        "The pascal",
+        "The watt"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "One newton accelerates a one-kilogram mass at one meter per second squared.",
+      "id" : "science-medium-32",
+      "points" : 150,
+      "prompt" : "What is the SI unit of force?"
+    },
+    {
+      "answers" : [
+        "Roasted almonds",
+        "Ground sesame seeds",
+        "Ground chickpeas",
+        "Crushed olives"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Tahini adds a rich sesame flavor to hummus, sauces, and sweets.",
+      "id" : "food-medium-35",
+      "points" : 150,
+      "prompt" : "What is tahini made from?"
+    },
+    {
+      "answers" : [
+        "The Malay Peninsula and Sumatra",
+        "India and Sri Lanka",
+        "Java and Borneo",
+        "Arabia and Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The narrow route links the Indian Ocean with the South China Sea and is a major shipping corridor.",
+      "id" : "geography-medium-35",
+      "points" : 150,
+      "prompt" : "What landforms does the Strait of Malacca separate?"
+    },
+    {
+      "answers" : [
+        "Elizabeth Barrett Browning",
+        "Christina Rossetti",
+        "Emily Dickinson",
+        "Marianne Moore"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Emily Dickinson left bundles of hand-sewn poems that her sister discovered and published posthumously.",
+      "id" : "literature-medium-49",
+      "points" : 150,
+      "prompt" : "Which poet left nearly 1,800 short poems found mostly after her death?"
+    },
+    {
+      "answers" : [
+        "Utah Territory",
+        "Oregon Territory",
+        "Dakota Territory",
+        "New Mexico Territory"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The mining camp of Deadwood lies in the Black Hills before South Dakota became a state.",
+      "id" : "tv-hard-29",
+      "points" : 250,
+      "prompt" : "Deadwood is set in which nineteenth-century U.S. territory?"
+    },
+    {
+      "answers" : [
+        "Gefjon",
+        "Ran",
+        "Hel",
+        "Skadi"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hel, a daughter of Loki, rules the realm of the dead that carries her name.",
+      "id" : "mythology-hard-6",
+      "points" : 250,
+      "prompt" : "Who rules the Norse realm of the dishonored dead?"
+    },
+    {
+      "answers" : [
+        "Solomon Islands",
+        "Tuvalu",
+        "Seychelles",
+        "Wallis and Futuna"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Solomon Islands were named by an explorer who hoped they held King Solomon's legendary gold.",
+      "flag" : "flag-sb",
+      "id" : "flags-hard-sb",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

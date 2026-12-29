@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-25",
+  "day" : 540,
+  "fingerprint" : "15291984893422781506",
+  "number" : 541,
+  "questions" : [
+    {
+      "answers" : [
+        "The eagle",
+        "The raven",
+        "The owl",
+        "The peacock"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The owl accompanies Athena as a sign of watchfulness and wisdom, and appeared on Athenian coins.",
+      "id" : "mythology-easy-44",
+      "points" : 100,
+      "prompt" : "Which bird is the symbol of the Greek goddess Athena?"
+    },
+    {
+      "answers" : [
+        "The Mediterranean Sea",
+        "The Black Sea",
+        "The Baltic Sea",
+        "The Red Sea"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Strait of Gibraltar is only about nine miles wide at its narrowest.",
+      "id" : "geography-easy-12",
+      "points" : 100,
+      "prompt" : "Which sea separates Europe from Africa?"
+    },
+    {
+      "answers" : [
+        "A tackle using both feet",
+        "A pass sent from a wide area toward the goalmouth",
+        "A shot taken from the center circle",
+        "A backwards throw-in"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Crosses aim to find attackers in or around the penalty area.",
+      "id" : "soccer-easy-36",
+      "points" : 100,
+      "prompt" : "What is a cross?"
+    },
+    {
+      "answers" : [
+        "Bertram Copeland Rumfoord",
+        "Kilgore Trout",
+        "Billy Pilgrim",
+        "Roland Weary"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Billy Pilgrim experiences episodes of his life out of sequence, including the bombing of Dresden.",
+      "id" : "literature-medium-10",
+      "points" : 150,
+      "prompt" : "Which character becomes 'unstuck in time' in Slaughterhouse-Five?"
+    },
+    {
+      "answers" : [
+        "Estonia",
+        "Malta",
+        "Venezuela",
+        "Uruguay"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Malta's megalithic temples are older than the Egyptian pyramids.",
+      "flag" : "flag-mt",
+      "id" : "flags-medium-mt",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Futurism",
+        "Symbolism",
+        "Neoclassicism",
+        "Dada"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Dada answered the war's senselessness with nonsense, chance, and readymades that mocked the idea of masterpieces.",
+      "id" : "art-medium-42",
+      "points" : 150,
+      "prompt" : "Which movement answered World War I with deliberately absurd, anti-art works?"
+    },
+    {
+      "answers" : [
+        "Osmosis",
+        "Meiosis",
+        "Mitosis",
+        "Diffusion"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Meiosis is the different process that produces sex cells.",
+      "id" : "science-medium-20",
+      "points" : 150,
+      "prompt" : "What process do cells use to divide for growth and repair?"
+    },
+    {
+      "answers" : [
+        "It cannot be recovered",
+        "It automatically scores two points",
+        "The returner never established possession",
+        "It happens only in overtime"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A muff occurs before possession is established. Either team may recover it; the receiving team may advance its recovery, while the kicking team generally may not advance a recovered scrimmage kick.",
+      "id" : "football-hard-8",
+      "points" : 250,
+      "prompt" : "How is a muffed punt different from a fumble?"
+    },
+    {
+      "answers" : [
+        "At the center-circle logo",
+        "At the free-throw-line elbow",
+        "At the top of the three-point arc",
+        "Along the baseline just outside the lane"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A player stationed there can cut behind the defense for a close finish without crowding the paint.",
+      "id" : "basketball-hard-37",
+      "points" : 250,
+      "prompt" : "Where is the offensive 'dunker spot'?"
+    },
+    {
+      "answers" : [
+        "Sergei Eisenstein",
+        "Federico Fellini",
+        "Satyajit Ray",
+        "Ingmar Bergman"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Eisenstein argued that collision between edited shots could create ideas not present in either image alone.",
+      "id" : "movies-hard-32",
+      "points" : 250,
+      "prompt" : "Which filmmaker is most associated with developing Soviet montage theory?"
+    }
+  ]
+}

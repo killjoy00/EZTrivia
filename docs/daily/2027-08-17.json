@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-17",
+  "day" : 593,
+  "fingerprint" : "15281845376938229360",
+  "number" : 594,
+  "questions" : [
+    {
+      "answers" : [
+        "Nairobi",
+        "Kisumu",
+        "Nakuru",
+        "Mombasa"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nairobi grew from a railway depot into Kenya's capital and largest city.",
+      "id" : "geography-easy-48",
+      "points" : 100,
+      "prompt" : "What is the capital of Kenya?"
+    },
+    {
+      "answers" : [
+        "Raphael",
+        "Michelangelo",
+        "Caravaggio",
+        "Titian"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512.",
+      "id" : "art-easy-13",
+      "points" : 100,
+      "prompt" : "Who painted the ceiling of the Sistine Chapel?"
+    },
+    {
+      "answers" : [
+        "The Austrian Empire",
+        "The Persian Empire",
+        "The Russian Empire",
+        "The Ottoman Empire"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tsars ruled the Russian Empire until the revolution of 1917 removed Nicholas the Second.",
+      "id" : "history-easy-43",
+      "points" : 100,
+      "prompt" : "Which empire did the tsars rule?"
+    },
+    {
+      "answers" : [
+        "They lose a goal",
+        "They play with one fewer player",
+        "A substitute replaces them",
+        "The match is abandoned"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The sent-off player cannot be replaced, so the team is down to ten.",
+      "id" : "soccer-medium-8",
+      "points" : 150,
+      "prompt" : "What happens to a team whose player is sent off?"
+    },
+    {
+      "answers" : [
+        "Joseph Haydn",
+        "George Frideric Handel",
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The four violin concertos were published around 1725.",
+      "id" : "music-medium-3",
+      "points" : 150,
+      "prompt" : "Which composer wrote The Four Seasons?"
+    },
+    {
+      "answers" : [
+        "The line to gain for a first down",
+        "The width of the field",
+        "The remaining game time",
+        "The height of the goalposts"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The two poles are connected by a ten-yard chain used when a close first-down measurement is needed.",
+      "id" : "football-medium-37",
+      "points" : 150,
+      "prompt" : "What does the chain crew measure?"
+    },
+    {
+      "answers" : [
+        "Meursault",
+        "Tarrou",
+        "Roquentin",
+        "Molho"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Meursault narrates Albert Camus's novel in a spare voice marked by emotional detachment.",
+      "id" : "literature-medium-12",
+      "points" : 150,
+      "prompt" : "Who is the emotionally detached narrator of The Stranger?"
+    },
+    {
+      "answers" : [
+        "The screenwriter owns the work",
+        "The editor's construction of the sequence determines the film's authorship",
+        "A studio's collective commercial decisions are what primarily shape a film",
+        "The director is the primary creative author of a film"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It emerged from French criticism in the 1950s, notably in Cahiers du Cinéma.",
+      "id" : "movies-hard-13",
+      "points" : 250,
+      "prompt" : "What does the term 'auteur theory' propose?"
+    },
+    {
+      "answers" : [
+        "Cooking in batches",
+        "Continued cooking from residual heat after removal",
+        "Reheating leftovers",
+        "Maintaining completed dishes at a stable temperature before service"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Large roasts can rise several degrees after leaving the oven.",
+      "id" : "food-hard-16",
+      "points" : 250,
+      "prompt" : "What does 'carryover cooking' describe?"
+    },
+    {
+      "answers" : [
+        "A wooden crate",
+        "A peach basket",
+        "A barrel",
+        "A metal ring"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Naismith nailed peach baskets to the gymnasium balcony; someone had to retrieve the ball each time.",
+      "id" : "basketball-hard-1",
+      "points" : 250,
+      "prompt" : "What was basketball originally played with instead of a hoop?"
+    }
+  ]
+}

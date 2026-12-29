@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-11",
+  "day" : 375,
+  "fingerprint" : "17593265278505691574",
+  "number" : 376,
+  "questions" : [
+    {
+      "answers" : [
+        "The flat",
+        "The box",
+        "The pocket",
+        "The gap"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Offensive linemen form the pocket to give the passer time to throw.",
+      "id" : "football-easy-29",
+      "points" : 100,
+      "prompt" : "What is the protected area a quarterback drops back into called?"
+    },
+    {
+      "answers" : [
+        "Brazil",
+        "Jamaica",
+        "Cuba",
+        "Trinidad"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Reggae developed in Jamaica in the 1960s from ska and rocksteady.",
+      "id" : "music-easy-10",
+      "points" : 100,
+      "prompt" : "Which country is reggae music most associated with?"
+    },
+    {
+      "answers" : [
+        "A photograph",
+        "A print",
+        "A sculpture",
+        "A drawing"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Sculpture occupies three-dimensional space and may be carved, modeled, cast, or assembled.",
+      "id" : "art-easy-34",
+      "points" : 100,
+      "prompt" : "Which kind of artwork has three physical dimensions?"
+    },
+    {
+      "answers" : [
+        "Teams making more substitutions than the competition rules permit",
+        "Players deliberately delaying restarts in order to consume playing time",
+        "Defenders using careless or dangerous force when challenging an opponent",
+        "Goal hanging near the opponent's goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "At the relevant moment, an attacker in the opponents' half is in an offside position only if nearer the goal line than both the ball and the second-last opponent; an offense also requires involvement in play.",
+      "id" : "soccer-medium-1",
+      "points" : 150,
+      "prompt" : "What is the offside rule primarily designed to prevent?"
+    },
+    {
+      "answers" : [
+        "Kim Ki-duk",
+        "Lee Chang-dong",
+        "Park Chan-wook",
+        "Bong Joon-ho"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Parasite won four Academy Awards in 2020, including Best Director.",
+      "id" : "movies-medium-20",
+      "points" : 150,
+      "prompt" : "Who directed Parasite, the first non-English-language Best Picture winner?"
+    },
+    {
+      "answers" : [
+        "Jordan",
+        "San Marino",
+        "Costa Rica",
+        "Barbados"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "More than a quarter of Costa Rica's land is protected in parks or reserves.",
+      "flag" : "flag-cr",
+      "id" : "flags-medium-cr",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The swift",
+        "The kingfisher",
+        "The sparrow",
+        "The hummingbird"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its figure-eight wing motion generates lift on both strokes.",
+      "id" : "animals-medium-7",
+      "points" : 150,
+      "prompt" : "Which bird can fly backwards?"
+    },
+    {
+      "answers" : [
+        "Akkadian",
+        "Aramaic",
+        "Hittite",
+        "Sumerian"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The standard Babylonian version is Akkadian, although earlier Gilgamesh poems survive in Sumerian.",
+      "id" : "literature-hard-37",
+      "points" : 250,
+      "prompt" : "In which ancient language is the standard Babylonian Epic of Gilgamesh written?"
+    },
+    {
+      "answers" : [
+        "The live-switched edit made during recording",
+        "A rehearsal recorded using only one camera",
+        "A list of dialogue removed by censors",
+        "A script shortened to accommodate commercial breaks"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A director calls camera changes in real time, creating an immediate edit that can guide post-production.",
+      "id" : "tv-hard-14",
+      "points" : 250,
+      "prompt" : "What is a line cut in multi-camera television production?"
+    },
+    {
+      "answers" : [
+        "Incorporating tiny air bubbles into a sauce to lighten its texture",
+        "Placing fruit under vacuum so a flavored liquid enters its cells",
+        "Freezing ingredients instantly in liquid nitrogen to make a powder",
+        "Forming liquid into spheres with a gelled skin"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Sodium alginate and a calcium bath produce the membrane.",
+      "id" : "food-hard-2",
+      "points" : 250,
+      "prompt" : "What is 'spherification' in modernist cooking?"
+    }
+  ]
+}

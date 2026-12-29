@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-08",
+  "day" : 403,
+  "fingerprint" : "9224414550215041048",
+  "number" : 404,
+  "questions" : [
+    {
+      "answers" : [
+        "East and west faces",
+        "Anode and cathode",
+        "Positive and negative cells",
+        "North and south poles"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Opposite magnetic poles attract, while like poles repel.",
+      "id" : "science-easy-40",
+      "points" : 100,
+      "prompt" : "What are the two ends of a magnet called?"
+    },
+    {
+      "answers" : [
+        "A koala",
+        "A dog",
+        "A rabbit",
+        "A cat"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Bluey is an Australian blue heeler puppy, also called an Australian cattle dog.",
+      "id" : "tv-easy-21",
+      "points" : 100,
+      "prompt" : "What kind of animal is Bluey?"
+    },
+    {
+      "answers" : [
+        "The violin",
+        "The clarinet",
+        "The piano",
+        "The oboe"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Orchestras tune to the oboe because its reed holds a stable, clearly audible pitch.",
+      "id" : "music-easy-50",
+      "points" : 100,
+      "prompt" : "Which instrument does an orchestra tune to before a concert?"
+    },
+    {
+      "answers" : [
+        "48 players",
+        "47 players",
+        "53 players",
+        "46 players"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The game-day Active List may contain forty-eight players when eight offensive linemen are active; otherwise the limit is forty-seven.",
+      "id" : "football-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum NFL game-day Active List size when at least eight offensive linemen are active?"
+    },
+    {
+      "answers" : [
+        "Mario Tennis",
+        "Mario Strikers",
+        "Mario Party",
+        "Mario Golf"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mario Party turns the Mushroom Kingdom into a board game punctuated by minigames.",
+      "id" : "videoGames-medium-34",
+      "points" : 150,
+      "prompt" : "Which game series is set in the Mushroom Kingdom's board-game spinoffs?"
+    },
+    {
+      "answers" : [
+        "Growing rapidly during warm months and stopping completely each winter",
+        "Becoming progressively smaller as stored energy is used during aging",
+        "Continuing to grow slowly throughout adult life",
+        "Reaching a genetically fixed adult size and then ceasing all growth"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mammals and birds, by contrast, stop growing once they reach adult size.",
+      "id" : "animals-medium-10",
+      "points" : 150,
+      "prompt" : "What is 'indeterminate growth', seen in many reptiles and fish?"
+    },
+    {
+      "answers" : [
+        "Mongolia",
+        "Georgia",
+        "Kazakhstan",
+        "Jordan"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Kazakhstan is the world's largest landlocked country.",
+      "flag" : "flag-kz",
+      "id" : "flags-medium-kz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Basketball Association of America",
+        "The American Basketball Association",
+        "The American Basketball League",
+        "The Continental Basketball League"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The BAA and NBL combined in 1949, and the merged organization adopted the National Basketball Association name.",
+      "id" : "basketball-hard-7",
+      "points" : 250,
+      "prompt" : "Which league merged with the National Basketball League in 1949 to form the NBA?"
+    },
+    {
+      "answers" : [
+        "The Compsons",
+        "The Bundrens",
+        "The Sartorises",
+        "The Sutpens"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Four sections trace the decline of the Compson family through sharply different perspectives.",
+      "id" : "literature-hard-3",
+      "points" : 250,
+      "prompt" : "Which family is at the center of The Sound and the Fury?"
+    },
+    {
+      "answers" : [
+        "Beaux-Arts",
+        "Palladianism",
+        "Arts and Crafts",
+        "Deconstructivism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Deconstructivist architecture uses apparent instability, collision, distortion, and fragmented geometry.",
+      "id" : "art-hard-37",
+      "points" : 250,
+      "prompt" : "Which movement favors fragmented, non-rectilinear architectural forms?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-23",
+  "day" : 568,
+  "fingerprint" : "5766044337561631082",
+  "number" : 569,
+  "questions" : [
+    {
+      "answers" : [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mercury completes an orbit in just 88 Earth days.",
+      "id" : "science-easy-16",
+      "points" : 100,
+      "prompt" : "Which planet is closest to the Sun?"
+    },
+    {
+      "answers" : [
+        "The jaguar",
+        "The leopard",
+        "The lion",
+        "The tiger"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Siberian tigers are the largest of all.",
+      "id" : "animals-easy-8",
+      "points" : 100,
+      "prompt" : "Which animal is the largest big cat?"
+    },
+    {
+      "answers" : [
+        "Colombia",
+        "South Africa",
+        "Peru",
+        "Australia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Machu Picchu was built by the Inca high in the Andes.",
+      "flag" : "flag-pe",
+      "id" : "flags-easy-pe",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Defending an opponent too closely without allowing room to turn",
+        "Fouling in the backcourt",
+        "An illegal inbound",
+        "Returning the ball behind midcourt after crossing it"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Also called over-and-back, it hands possession to the other team.",
+      "id" : "basketball-medium-23",
+      "points" : 150,
+      "prompt" : "What is a 'backcourt violation'?"
+    },
+    {
+      "answers" : [
+        "Navigation",
+        "Metalworking",
+        "Glassmaking",
+        "Printing"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Movable metal type made books far cheaper and helped spread the Reformation.",
+      "id" : "history-medium-16",
+      "points" : 150,
+      "prompt" : "What did the Gutenberg press revolutionize in the fifteenth century?"
+    },
+    {
+      "answers" : [
+        "Dead by Daylight",
+        "Five Nights at Freddy's",
+        "Bendy",
+        "Poppy Playtime"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Five Nights at Freddy's has players survive night shifts watching hostile animatronics.",
+      "id" : "videoGames-medium-36",
+      "points" : 150,
+      "prompt" : "Which game has players survive nights against animatronic characters?"
+    },
+    {
+      "answers" : [
+        "A blue-veined aged cheese",
+        "A stretched-curd cheese",
+        "A fresh acid-set cheese",
+        "A washed-rind cheese"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Acid curdles hot milk, and the curds are drained and pressed without using rennet.",
+      "id" : "food-medium-34",
+      "points" : 150,
+      "prompt" : "What kind of cheese is paneer?"
+    },
+    {
+      "answers" : [
+        "Dividing the octave into twelve equal semitones",
+        "Tuning every interval according to exact whole-number acoustic ratios",
+        "A written symbol instructing a performer to change the dynamic level",
+        "A system that organizes named tempo categories from slow to fast"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It makes every key usable at the cost of slightly impure intervals.",
+      "id" : "music-hard-4",
+      "points" : 250,
+      "prompt" : "What is 'equal temperament'?"
+    },
+    {
+      "answers" : [
+        "Twelve",
+        "Ten",
+        "Six",
+        "Eight"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Sleipnir, Odin's horse, has eight legs and can travel between the Norse worlds.",
+      "id" : "mythology-hard-2",
+      "points" : 250,
+      "prompt" : "How many legs does Odin's horse Sleipnir have?"
+    },
+    {
+      "answers" : [
+        "Coach's designation only",
+        "Height",
+        "Jersey number and position on the line",
+        "Seniority"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Numbering rules and whether a player is on the end of the line or in the backfield decide eligibility.",
+      "id" : "football-hard-30",
+      "points" : 250,
+      "prompt" : "What is an 'eligible receiver' determined by?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-20",
+  "day" : 504,
+  "fingerprint" : "7168165306695250591",
+  "number" : 505,
+  "questions" : [
+    {
+      "answers" : [
+        "A restaurant",
+        "A television studio",
+        "A newspaper office",
+        "A police station"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Carmy returns to Chicago to run his family's struggling restaurant kitchen.",
+      "id" : "tv-easy-23",
+      "points" : 100,
+      "prompt" : "What type of workplace is central to The Bear?"
+    },
+    {
+      "answers" : [
+        "The liver",
+        "The heart",
+        "The kidneys",
+        "The lungs"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The heart beats roughly 100,000 times a day in an average adult.",
+      "id" : "science-easy-9",
+      "points" : 100,
+      "prompt" : "Which organ pumps blood around the body?"
+    },
+    {
+      "answers" : [
+        "1781",
+        "1789",
+        "1774",
+        "1776"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Continental Congress adopted it on 4 July 1776.",
+      "id" : "history-easy-11",
+      "points" : 100,
+      "prompt" : "The Declaration of Independence was adopted in which year?"
+    },
+    {
+      "answers" : [
+        "Slovenia",
+        "Turkmenistan",
+        "Nepal",
+        "Kuwait"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Kuwait City grew around a natural harbor that supported regional sea trade.",
+      "flag" : "flag-kw",
+      "id" : "flags-medium-kw",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Scheduling practices",
+        "Setting the halftime length",
+        "Using time strategically late in a half",
+        "Timing the play clock"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Spiking the ball, running out of bounds, and calling timeouts all bend the game clock.",
+      "id" : "football-medium-25",
+      "points" : 150,
+      "prompt" : "What is 'clock management' primarily about?"
+    },
+    {
+      "answers" : [
+        "The Finals",
+        "Apex Legends",
+        "Valorant",
+        "Rainbow Six Siege"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Valorant blends tactical gunplay with hero abilities, and Riot released it worldwide in June 2020.",
+      "id" : "videoGames-medium-45",
+      "points" : 150,
+      "prompt" : "Which tactical shooter did Riot Games release in 2020?"
+    },
+    {
+      "answers" : [
+        "Playing the ball through an opponent's legs",
+        "A defensive clearance",
+        "A shot struck from a position well outside the opponent's penalty area",
+        "A header attempted while the player is diving forward through the air"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It is one of the game's most celebrated pieces of individual skill.",
+      "id" : "soccer-medium-11",
+      "points" : 150,
+      "prompt" : "What is a 'nutmeg'?"
+    },
+    {
+      "answers" : [
+        "Cleanth Brooks",
+        "T. S. Eliot",
+        "I. A. Richards",
+        "Northrop Frye"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "T. S. Eliot used the term for external facts or events that evoke a particular emotion.",
+      "id" : "literature-hard-25",
+      "points" : 250,
+      "prompt" : "Which critic popularized the term objective correlative?"
+    },
+    {
+      "answers" : [
+        "The Pecos",
+        "The Colorado",
+        "The Gila",
+        "The Rio Grande"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Mexico calls it the Río Bravo del Norte.",
+      "id" : "geography-hard-14",
+      "points" : 250,
+      "prompt" : "Which river forms much of the border between the United States and Mexico?"
+    },
+    {
+      "answers" : [
+        "An unbroken shot of extended duration",
+        "An extended credit roll",
+        "A lengthy screenplay",
+        "A slow-motion sequence"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Films such as Children of Men and 1917 are known for elaborate long takes.",
+      "id" : "movies-hard-21",
+      "points" : 250,
+      "prompt" : "What is a 'long take'?"
+    }
+  ]
+}

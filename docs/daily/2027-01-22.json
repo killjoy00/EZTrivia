@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-22",
+  "day" : 386,
+  "fingerprint" : "7617273373976525263",
+  "number" : 387,
+  "questions" : [
+    {
+      "answers" : [
+        "Cover wide receivers",
+        "Return the kick",
+        "Call penalties",
+        "Protect the quarterback"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The linemen form a pocket and block defenders trying to reach the passer.",
+      "id" : "football-easy-33",
+      "points" : 100,
+      "prompt" : "What is the offensive line's main job on a passing play?"
+    },
+    {
+      "answers" : [
+        "Warzone",
+        "Apex Legends",
+        "PUBG",
+        "Fortnite"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Fortnite pairs battle royale combat with the ability to build walls and ramps.",
+      "id" : "videoGames-easy-11",
+      "points" : 100,
+      "prompt" : "Which battle royale game features building structures?"
+    },
+    {
+      "answers" : [
+        "A bow",
+        "A pick",
+        "A mallet",
+        "A reed"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The bow is strung with horsehair treated with rosin.",
+      "id" : "music-easy-22",
+      "points" : 100,
+      "prompt" : "Which instrument does a violinist use to produce sound?"
+    },
+    {
+      "answers" : [
+        "The frigatebird",
+        "The peregrine falcon",
+        "The common swift",
+        "The albatross"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The common swift holds the record for level flight, distinct from the peregrine's diving speed.",
+      "id" : "animals-medium-50",
+      "points" : 150,
+      "prompt" : "Which bird is fastest in level flight?"
+    },
+    {
+      "answers" : [
+        "Four twelve-minute quarters",
+        "Three fifteen-minute periods",
+        "Two twenty-minute halves",
+        "Four ten-minute quarters"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The men's college game uses two twenty-minute halves, unlike the quarter format used by many other leagues.",
+      "id" : "basketball-medium-39",
+      "points" : 150,
+      "prompt" : "How is regulation time divided in NCAA men's basketball?"
+    },
+    {
+      "answers" : [
+        "Overnight repeat broadcasts",
+        "Early morning programming",
+        "Peak evening viewing hours",
+        "Weekend afternoon slots"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Prime time is the peak evening viewing block when audiences are largest.",
+      "id" : "tv-medium-49",
+      "points" : 150,
+      "prompt" : "What does prime time refer to?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Japan",
+        "Vietnam",
+        "Mongolia"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Farmers digging a well near Xi'an uncovered the figures in 1974.",
+      "id" : "history-medium-28",
+      "points" : 150,
+      "prompt" : "The Terracotta Army was discovered in which country?"
+    },
+    {
+      "answers" : [
+        "A cartouche",
+        "A craquelure",
+        "A pentimento",
+        "A watermark"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A pentimento appears when an underlying change in the composition becomes visible.",
+      "id" : "art-hard-26",
+      "points" : 250,
+      "prompt" : "What is evidence of an artist's earlier alteration beneath a painting called?"
+    },
+    {
+      "answers" : [
+        "ABBAACCA",
+        "AABCCBDD",
+        "ABABABCC",
+        "ABCABCAB"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ottava rima uses eight hendecasyllabic or iambic lines rhyming ABABABCC.",
+      "id" : "literature-hard-19",
+      "points" : 250,
+      "prompt" : "Which rhyme scheme is characteristic of ottava rima?"
+    },
+    {
+      "answers" : [
+        "Copying a selected DNA segment into millions of laboratory duplicates",
+        "Determining the order of amino acids in a completed protein",
+        "Growing a population of bacteria in a controlled nutrient medium",
+        "Editing genes at specific sequences"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The technique adapts a bacterial immune mechanism into a precise editing tool.",
+      "id" : "science-hard-16",
+      "points" : 250,
+      "prompt" : "What is CRISPR primarily used for?"
+    }
+  ]
+}

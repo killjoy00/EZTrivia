@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-30",
+  "day" : 514,
+  "fingerprint" : "3351564479172626574",
+  "number" : 515,
+  "questions" : [
+    {
+      "answers" : [
+        "The Maya",
+        "The Aztec",
+        "The Inca",
+        "The Olmec"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Inca built the Andean estate in the fifteenth century, probably for the ruler Pachacuti.",
+      "id" : "history-easy-3",
+      "points" : 100,
+      "prompt" : "Which civilization built Machu Picchu?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Brazil",
+        "Saudi Arabia",
+        "United States"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Yellowstone, established in 1872, is widely regarded as the world's first national park.",
+      "flag" : "flag-us",
+      "id" : "flags-easy-us",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Saint Bernard",
+        "Bloodhound",
+        "Great Dane",
+        "German shepherd"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Scooby is an unusually expressive Great Dane who travels with Mystery Inc.",
+      "id" : "tv-easy-11",
+      "points" : 100,
+      "prompt" : "What breed of dog is Scooby-Doo?"
+    },
+    {
+      "answers" : [
+        "The battle between the lines",
+        "The end-zone pylons",
+        "The sideline coaching and equipment area",
+        "The locker room tunnel"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The trenches describe the battle between offensive and defensive lines at the scrimmage.",
+      "id" : "football-medium-49",
+      "points" : 150,
+      "prompt" : "What does the term trenches describe in football?"
+    },
+    {
+      "answers" : [
+        "The splitting of an atomic nucleus",
+        "The production of an electric charge",
+        "The complete absorption of a wave",
+        "A change in a wave's direction as its speed changes between media"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Light bends at an interface because it travels at different speeds in the two materials.",
+      "id" : "science-medium-38",
+      "points" : 150,
+      "prompt" : "What is refraction?"
+    },
+    {
+      "answers" : [
+        "A police station",
+        "A jury room",
+        "A prison cell",
+        "A courtroom"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The jurors debate a murder verdict in a confined room during a hot day in New York.",
+      "id" : "movies-medium-31",
+      "points" : 150,
+      "prompt" : "Where does most of 12 Angry Men take place?"
+    },
+    {
+      "answers" : [
+        "The bald eagle",
+        "The osprey",
+        "The stork",
+        "The sociable weaver"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A bald eagle pair adds to the same nest yearly until it weighs over a ton.",
+      "id" : "animals-medium-48",
+      "points" : 150,
+      "prompt" : "Which bird builds the heaviest nest of any species?"
+    },
+    {
+      "answers" : [
+        "Creating every musical section spontaneously at a keyboard during one live performance",
+        "Sustaining one unchanging harmony as the foundation of the entire composition from beginning to end",
+        "Using new music for successive sections rather than repeating one stanza's music",
+        "Scoring the work exclusively for a complete symphony orchestra without voices or soloists"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Through-composed works can repeat motives or passages, but they do not follow a simple repeated strophic setting.",
+      "id" : "music-hard-18",
+      "points" : 250,
+      "prompt" : "What does through-composed mean?"
+    },
+    {
+      "answers" : [
+        "Hovertank",
+        "Wolfenstein 3D",
+        "Rise of the Triad",
+        "Catacomb"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Wolfenstein 3D arrived in 1992 and set the template Doom would refine.",
+      "id" : "videoGames-hard-10",
+      "points" : 250,
+      "prompt" : "Which 1992 id Software game preceded Doom?"
+    },
+    {
+      "answers" : [
+        "Ten",
+        "Eight",
+        "Six",
+        "Twelve"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Sleipnir, Odin's horse, has eight legs and can travel between the Norse worlds.",
+      "id" : "mythology-hard-2",
+      "points" : 250,
+      "prompt" : "How many legs does Odin's horse Sleipnir have?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-10-28",
+  "day" : 665,
+  "fingerprint" : "17489805636252942589",
+  "number" : 666,
+  "questions" : [
+    {
+      "answers" : [
+        "Sensurround",
+        "IMAX",
+        "Dolby Atmos",
+        "Technicolor"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "IMAX was developed as a large-format motion-picture system and is commonly presented on especially large screens.",
+      "id" : "movies-easy-25",
+      "points" : 100,
+      "prompt" : "Which cinema format is associated with especially large screens and a larger film frame than standard 35 mm?"
+    },
+    {
+      "answers" : [
+        "A will-o'-the-wisp",
+        "A troll",
+        "A leprechaun",
+        "A brownie"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Irish folklore places a leprechaun's hidden gold at the rainbow's end, guarded by a shoemaker.",
+      "id" : "mythology-easy-45",
+      "points" : 100,
+      "prompt" : "Which creature guards a pot of gold at the rainbow's end?"
+    },
+    {
+      "answers" : [
+        "Cover wide receivers",
+        "Protect the quarterback",
+        "Call penalties",
+        "Return the kick"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The linemen form a pocket and block defenders trying to reach the passer.",
+      "id" : "football-easy-33",
+      "points" : 100,
+      "prompt" : "What is the offensive line's main job on a passing play?"
+    },
+    {
+      "answers" : [
+        "Archaeology",
+        "Paleontology",
+        "Geology",
+        "Anthropology"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeology studies human artifacts; paleontology studies ancient life.",
+      "id" : "science-medium-9",
+      "points" : 150,
+      "prompt" : "What is the study of fossils called?"
+    },
+    {
+      "answers" : [
+        "The Anatolian Peninsula",
+        "The Balkan Peninsula",
+        "The Italian Peninsula",
+        "The Crimean Peninsula"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Italian Peninsula reaches southeast into the Mediterranean, carrying Rome, Naples, and the Apennine mountains.",
+      "id" : "geography-medium-49",
+      "points" : 150,
+      "prompt" : "Which peninsula reaches into the Mediterranean and contains Rome?"
+    },
+    {
+      "answers" : [
+        "Bajor",
+        "Cardassia Prime",
+        "Vulcan",
+        "Qo'noS"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The station guards a stable wormhole near Bajor and becomes a center of diplomacy and conflict.",
+      "id" : "tv-medium-39",
+      "points" : 150,
+      "prompt" : "The space station in Star Trek: Deep Space Nine is located near which planet?"
+    },
+    {
+      "answers" : [
+        "Katamari Damacy",
+        "Super Monkey Ball",
+        "Marble Madness",
+        "Rock of Ages"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Katamari Damacy has players roll a ball that collects ever larger objects.",
+      "id" : "videoGames-medium-24",
+      "points" : 150,
+      "prompt" : "Which rolling game has players gather objects into a growing ball?"
+    },
+    {
+      "answers" : [
+        "Jusepe de Ribera",
+        "Bartolomé Murillo",
+        "Francisco de Zurbarán",
+        "Diego Velázquez"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Diego Velázquez placed himself, the royal family, and the viewer in a complex play of sightlines.",
+      "id" : "art-hard-1",
+      "points" : 250,
+      "prompt" : "Who painted Las Meninas?"
+    },
+    {
+      "answers" : [
+        "Using new music for successive sections rather than repeating one stanza's music",
+        "Creating every musical section spontaneously at a keyboard during one live performance",
+        "Scoring the work exclusively for a complete symphony orchestra without voices or soloists",
+        "Sustaining one unchanging harmony as the foundation of the entire composition from beginning to end"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Through-composed works can repeat motives or passages, but they do not follow a simple repeated strophic setting.",
+      "id" : "music-hard-18",
+      "points" : 250,
+      "prompt" : "What does through-composed mean?"
+    },
+    {
+      "answers" : [
+        "A membrane over the ear",
+        "A specialized skin gland that releases chemicals used in marking",
+        "A facial organ that detects infrared radiation from warm prey",
+        "A reflective layer behind the retina"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It reflects light back through the retina, improving dim-light vision and causing eyeshine.",
+      "id" : "animals-hard-40",
+      "points" : 250,
+      "prompt" : "What is the tapetum lucidum found in many nocturnal animals?"
+    }
+  ]
+}

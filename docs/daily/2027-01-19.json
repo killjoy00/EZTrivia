@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-19",
+  "day" : 383,
+  "fingerprint" : "763637901079781953",
+  "number" : 384,
+  "questions" : [
+    {
+      "answers" : [
+        "Small forward",
+        "Power forward",
+        "Point guard",
+        "Center"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The point guard brings the ball up the floor and organizes the set.",
+      "id" : "basketball-easy-6",
+      "points" : 100,
+      "prompt" : "Which player typically directs the offense?"
+    },
+    {
+      "answers" : [
+        "A dedication",
+        "A subtitle",
+        "A byline",
+        "A pen name"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A pen name, also called a pseudonym, lets an author publish under another identity.",
+      "id" : "literature-easy-27",
+      "points" : 100,
+      "prompt" : "What is another name an author writes under?"
+    },
+    {
+      "answers" : [
+        "A coordinated end-zone celebration performed after a team scores",
+        "A pile formed after every tackle",
+        "A brief gathering where players receive the play call",
+        "The officials' replay review"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback usually relays the play and snap count before the players approach the line.",
+      "id" : "football-easy-34",
+      "points" : 100,
+      "prompt" : "What is a huddle?"
+    },
+    {
+      "answers" : [
+        "The Netherlands",
+        "France",
+        "Spain",
+        "Scotland"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It ran, with interruptions, from 1337 to 1453.",
+      "id" : "history-medium-20",
+      "points" : 150,
+      "prompt" : "The Hundred Years' War was fought between England and which country?"
+    },
+    {
+      "answers" : [
+        "Nicaragua",
+        "Syria",
+        "Liechtenstein",
+        "Zambia"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The ancient caravan city of Palmyra linked Mediterranean and Asian trade routes.",
+      "flag" : "flag-sy",
+      "id" : "flags-medium-sy",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Oceanic 224",
+        "Oceanic 815",
+        "Oceanic 407",
+        "Oceanic 108"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The survivors were traveling from Sydney to Los Angeles aboard Oceanic Flight 815.",
+      "id" : "tv-medium-5",
+      "points" : 150,
+      "prompt" : "What is the flight number of the plane that crashes at the beginning of Lost?"
+    },
+    {
+      "answers" : [
+        "Buenos Aires",
+        "Mendoza",
+        "Córdoba",
+        "Rosario"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Buenos Aires sits on the estuary of the Río de la Plata.",
+      "id" : "geography-medium-11",
+      "points" : 150,
+      "prompt" : "What is the capital of Argentina?"
+    },
+    {
+      "answers" : [
+        "The use of icons in computer interfaces",
+        "The copying of ancient architectural orders",
+        "The study of signatures on paintings",
+        "The destruction or rejection of sacred images"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Religious or political iconoclasm attacks images considered improper, dangerous, or idolatrous.",
+      "id" : "art-hard-28",
+      "points" : 250,
+      "prompt" : "What is iconoclasm?"
+    },
+    {
+      "answers" : [
+        "The tardigrade",
+        "The earthworm",
+        "The snail",
+        "The newt"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Tardigrades enter a dormant state called cryptobiosis.",
+      "id" : "animals-hard-5",
+      "points" : 250,
+      "prompt" : "Which animal can survive being completely dried out and rehydrated?"
+    },
+    {
+      "answers" : [
+        "The point where a planet's atmosphere ends",
+        "The center of a galaxy",
+        "A location where a small object can orbit in a constant pattern with two larger bodies",
+        "The closest point in any elliptical orbit to the Sun regardless of the body being orbited"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The five Lagrange points arise where gravity and orbital motion balance in a rotating two-body system.",
+      "id" : "science-hard-32",
+      "points" : 250,
+      "prompt" : "What is a Lagrange point in orbital mechanics?"
+    }
+  ]
+}

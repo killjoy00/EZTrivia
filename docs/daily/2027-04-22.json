@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-22",
+  "day" : 476,
+  "fingerprint" : "7254668345879558632",
+  "number" : 477,
+  "questions" : [
+    {
+      "answers" : [
+        "The NES",
+        "The Wii U",
+        "The GameCube",
+        "The Switch"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The NES revived home gaming in North America after 1985 and made Nintendo a household name.",
+      "id" : "videoGames-easy-48",
+      "points" : 100,
+      "prompt" : "Which Nintendo console launched in North America in 1985?"
+    },
+    {
+      "answers" : [
+        "Red, from sunlight",
+        "Pink, from pigments in their food",
+        "White, from their feathers",
+        "Gray, from age"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Carotenoids in algae and shrimp turn their feathers pink over time.",
+      "id" : "animals-easy-30",
+      "points" : 100,
+      "prompt" : "What color are most flamingos, and why?"
+    },
+    {
+      "answers" : [
+        "Philadelphia",
+        "Detroit",
+        "Baltimore",
+        "New York City"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Will leaves West Philadelphia to live with relatives in Bel-Air, Los Angeles.",
+      "id" : "tv-easy-32",
+      "points" : 100,
+      "prompt" : "From which city does Will move in The Fresh Prince of Bel-Air?"
+    },
+    {
+      "answers" : [
+        "Josef",
+        "Gregor",
+        "Karl",
+        "Franz"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Josef K. is arrested and prosecuted by an inaccessible authority without learning a clear charge.",
+      "id" : "literature-medium-20",
+      "points" : 150,
+      "prompt" : "What is the first name of the accused protagonist in Kafka's The Trial?"
+    },
+    {
+      "answers" : [
+        "The inner core",
+        "The crust",
+        "The outer core",
+        "The mantle"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The mantle makes up roughly 84 percent of Earth's volume.",
+      "id" : "science-medium-15",
+      "points" : 150,
+      "prompt" : "Which layer of Earth is the thickest?"
+    },
+    {
+      "answers" : [
+        "A lateral during a kickoff return",
+        "A designed handoff to the fullback",
+        "An improvised run after a pass play breaks down",
+        "A quarterback kneeling immediately after the snap to end the game"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The quarterback leaves the intended passing structure to evade pressure or exploit open space.",
+      "id" : "football-medium-38",
+      "points" : 150,
+      "prompt" : "What is a quarterback scramble?"
+    },
+    {
+      "answers" : [
+        "One Flew Over the Cuckoo's Nest",
+        "Escape from Alcatraz",
+        "Cool Hand Luke",
+        "The Shawshank Redemption"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Shawshank Redemption follows Andy Dufresne's decades inside and his patient plan to escape.",
+      "id" : "movies-medium-43",
+      "points" : 150,
+      "prompt" : "Which 1994 film is set largely inside Shawshank prison?"
+    },
+    {
+      "answers" : [
+        "Immediate forward passes and aerial balls intended to bypass midfield",
+        "Assigning each defender to follow one particular opponent around the field",
+        "Short passing and sustained possession",
+        "Counter-attacking only"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is associated with Barcelona and the Spanish national side of the late 2000s.",
+      "id" : "soccer-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'tiki-taka' characterized by?"
+    },
+    {
+      "answers" : [
+        "The Nara period",
+        "The Meiji period",
+        "The Heian period",
+        "The Edo period"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The sakoku policy restricted foreign contact from the 1630s until the 1850s.",
+      "id" : "history-hard-19",
+      "points" : 250,
+      "prompt" : "Which Japanese period was marked by isolation from most foreign contact?"
+    },
+    {
+      "answers" : [
+        "Suriname",
+        "Antigua and Barbuda",
+        "Wallis and Futuna",
+        "Saint Barthélemy"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Barbuda hosts one of the Caribbean's largest magnificent frigatebird colonies.",
+      "flag" : "flag-ag",
+      "id" : "flags-hard-ag",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-21",
+  "day" : 628,
+  "fingerprint" : "13708275613782906335",
+  "number" : 629,
+  "questions" : [
+    {
+      "answers" : [
+        "Cast Away",
+        "The Green Mile",
+        "Forrest Gump",
+        "Big Fish"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Tom Hanks won the Academy Award for Best Actor for the role.",
+      "id" : "movies-easy-20",
+      "points" : 100,
+      "prompt" : "Which film features the character Forrest Gump?"
+    },
+    {
+      "answers" : [
+        "Konami",
+        "Capcom",
+        "Sega",
+        "Nintendo"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Nintendo created Super Mario, and the character became the company's mascot.",
+      "id" : "videoGames-easy-1",
+      "points" : 100,
+      "prompt" : "Which company created the Super Mario series?"
+    },
+    {
+      "answers" : [
+        "Six",
+        "Eight",
+        "Five",
+        "Seven"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Seven distinct notes, with the eighth repeating the first an octave higher.",
+      "id" : "music-easy-15",
+      "points" : 100,
+      "prompt" : "How many notes are in a standard major scale before repeating?"
+    },
+    {
+      "answers" : [
+        "Mongolia",
+        "Oman",
+        "Libya",
+        "Kazakhstan"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Oman was a major center of the ancient frankincense trade.",
+      "flag" : "flag-om",
+      "id" : "flags-medium-om",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Secretary of State",
+        "Senate majority leader",
+        "White House chief of staff",
+        "Vice President"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The series begins with Selina frustrated by the limited influence of the vice presidency.",
+      "id" : "tv-medium-16",
+      "points" : 150,
+      "prompt" : "Which office does Selina Meyer hold when Veep begins?"
+    },
+    {
+      "answers" : [
+        "The tiger shark",
+        "The basking shark",
+        "The whale shark",
+        "The great white"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Whale sharks are filter feeders that eat plankton and small fish.",
+      "id" : "animals-medium-8",
+      "points" : 150,
+      "prompt" : "What is the largest species of shark?"
+    },
+    {
+      "answers" : [
+        "Defenders using careless or dangerous force when challenging an opponent",
+        "Goal hanging near the opponent's goal",
+        "Players deliberately delaying restarts in order to consume playing time",
+        "Teams making more substitutions than the competition rules permit"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "At the relevant moment, an attacker in the opponents' half is in an offside position only if nearer the goal line than both the ball and the second-last opponent; an offense also requires involvement in play.",
+      "id" : "soccer-medium-1",
+      "points" : 150,
+      "prompt" : "What is the offside rule primarily designed to prevent?"
+    },
+    {
+      "answers" : [
+        "No two can occupy the same quantum state simultaneously",
+        "The energy possessed by an individual fermion can never change",
+        "Identical fermions always exert an attractive force on one another",
+        "Every identical fermion must possess exactly zero rest mass"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The principle shapes electron configurations and the structure of the periodic table.",
+      "id" : "science-hard-35",
+      "points" : 250,
+      "prompt" : "What does the Pauli exclusion principle state for identical fermions?"
+    },
+    {
+      "answers" : [
+        "Tiered ornamental niches",
+        "Walled palace gardens",
+        "Freestanding prayer towers",
+        "Painted ceramic floor tiles"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Muqarnas form intricate, tiered transitions in domes, vaults, portals, and cornices in Islamic architecture.",
+      "id" : "art-hard-34",
+      "points" : 250,
+      "prompt" : "What are muqarnas?"
+    },
+    {
+      "answers" : [
+        "Guinea-Bissau",
+        "Burkina Faso",
+        "Niger",
+        "Benin"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The name changed in 1984 and means 'land of upright people'.",
+      "id" : "geography-hard-22",
+      "points" : 250,
+      "prompt" : "Which country was formerly known as Upper Volta?"
+    }
+  ]
+}

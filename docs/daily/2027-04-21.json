@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-21",
+  "day" : 475,
+  "fingerprint" : "5424354388287624280",
+  "number" : 476,
+  "questions" : [
+    {
+      "answers" : [
+        "Sublimation",
+        "Precipitation",
+        "Evaporation",
+        "Condensation"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Condensation is the reverse, when vapor cools back into liquid.",
+      "id" : "science-easy-18",
+      "points" : 100,
+      "prompt" : "What is the process by which water turns into vapor?"
+    },
+    {
+      "answers" : [
+        "The Ottoman Empire",
+        "The Persian Empire",
+        "The Roman Empire",
+        "The Mughal Empire"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The saying that all roads lead to Rome reflects a genuine radial network.",
+      "id" : "history-easy-9",
+      "points" : 100,
+      "prompt" : "Which empire built a road network centered on Rome?"
+    },
+    {
+      "answers" : [
+        "The Zambezi",
+        "The Niger",
+        "The Congo",
+        "The Nile"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Nile runs north through northeast Africa into the Mediterranean, the continent's longest river.",
+      "id" : "geography-easy-43",
+      "points" : 100,
+      "prompt" : "Which river is the longest in Africa?"
+    },
+    {
+      "answers" : [
+        "Bangladesh",
+        "Hungary",
+        "Kazakhstan",
+        "Ecuador"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Ecuador takes its name from the Spanish word for equator.",
+      "flag" : "flag-ec",
+      "id" : "flags-medium-ec",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "F-Zero",
+        "Sin and Punishment",
+        "Steel Diver",
+        "Star Fox"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Star Fox follows Fox McCloud and his squadron of animal pilots in space combat.",
+      "id" : "videoGames-medium-29",
+      "points" : 150,
+      "prompt" : "Which Nintendo series features a squadron of animal pilots?"
+    },
+    {
+      "answers" : [
+        "Camera movement speed",
+        "Script reading pace",
+        "Broadcast signal strength",
+        "Local audience viewing"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Sweeps used Nielsen viewing diaries during selected periods to estimate local audiences and help set advertising rates.",
+      "id" : "tv-medium-46",
+      "points" : 150,
+      "prompt" : "What did television 'sweeps' periods traditionally measure?"
+    },
+    {
+      "answers" : [
+        "The tiger shark",
+        "The basking shark",
+        "The great white",
+        "The whale shark"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Whale sharks are filter feeders that eat plankton and small fish.",
+      "id" : "animals-medium-8",
+      "points" : 150,
+      "prompt" : "What is the largest species of shark?"
+    },
+    {
+      "answers" : [
+        "Vladimir Nabokov",
+        "Jorge Luis Borges",
+        "Milan Kundera",
+        "Italo Calvino"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Vladimir Nabokov structures Pale Fire as a 999-line poem surrounded by an editor's notes.",
+      "id" : "literature-hard-2",
+      "points" : 250,
+      "prompt" : "Which author wrote Pale Fire, a novel built around a poem and its commentary?"
+    },
+    {
+      "answers" : [
+        "Springfield, Massachusetts",
+        "Canton, Ohio",
+        "Cooperstown, New York",
+        "Chicago, Illinois"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Canton hosted the 1920 meeting where the league that became the NFL was organized.",
+      "id" : "football-hard-14",
+      "points" : 250,
+      "prompt" : "Where is the Pro Football Hall of Fame located?"
+    },
+    {
+      "answers" : [
+        "Agnes Cleve",
+        "Hilma af Klint",
+        "Hanna Pauli",
+        "Sigrid Hjertén"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Hilma af Klint created large abstract cycles years before abstraction became internationally prominent.",
+      "id" : "art-hard-15",
+      "points" : 250,
+      "prompt" : "Which Swedish artist made early abstract series intended for a future temple?"
+    }
+  ]
+}

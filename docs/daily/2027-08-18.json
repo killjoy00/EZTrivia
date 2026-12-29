@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-18",
+  "day" : 594,
+  "fingerprint" : "5660919677465396672",
+  "number" : 595,
+  "questions" : [
+    {
+      "answers" : [
+        "Organic",
+        "Containing no animal products at all",
+        "Low in fat",
+        "Containing no meat but allowing dairy"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Vegetarian diets may still include eggs and dairy.",
+      "id" : "food-easy-22",
+      "points" : 100,
+      "prompt" : "What does 'vegan' mean in food terms?"
+    },
+    {
+      "answers" : [
+        "Jupiter",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Earth orbits between Venus and Mars at an average distance of about 150 million kilometers from the Sun.",
+      "id" : "science-easy-32",
+      "points" : 100,
+      "prompt" : "Which planet is third from the Sun?"
+    },
+    {
+      "answers" : [
+        "Pauline",
+        "Peach",
+        "Rosalina",
+        "Daisy"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Princess Peach rules the Mushroom Kingdom and is the one Mario most often rescues.",
+      "id" : "videoGames-easy-40",
+      "points" : 100,
+      "prompt" : "Which princess does Mario most often rescue?"
+    },
+    {
+      "answers" : [
+        "The tiger shark",
+        "The basking shark",
+        "The whale shark",
+        "The great white"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Whale sharks are filter feeders that eat plankton and small fish.",
+      "id" : "animals-medium-8",
+      "points" : 150,
+      "prompt" : "What is the largest species of shark?"
+    },
+    {
+      "answers" : [
+        "Five",
+        "Ten",
+        "Eight",
+        "Six"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Eight seconds in the NBA; the college and FIBA rules differ slightly.",
+      "id" : "basketball-medium-22",
+      "points" : 150,
+      "prompt" : "How many seconds does a team have to advance the ball past midcourt?"
+    },
+    {
+      "answers" : [
+        "South American soccer",
+        "The national teams and club competitions throughout Asia",
+        "The national teams and club competitions across Africa",
+        "North and Central American and Caribbean soccer"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "CONMEBOL covers South America; CAF covers Africa.",
+      "id" : "soccer-medium-30",
+      "points" : 150,
+      "prompt" : "What does 'CONCACAF' govern?"
+    },
+    {
+      "answers" : [
+        "Philadelphia",
+        "Detroit",
+        "Chicago",
+        "Baltimore"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The mockumentary follows teachers at an underfunded Philadelphia elementary school.",
+      "id" : "tv-medium-27",
+      "points" : 150,
+      "prompt" : "Abbott Elementary is set in a public school in which city?"
+    },
+    {
+      "answers" : [
+        "Day-and-date releasing",
+        "Long-term option contracts",
+        "Four-walling",
+        "Negative pickup deals"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Under the contract system, studios could repeatedly exercise options that kept performers under exclusive control.",
+      "id" : "movies-hard-20",
+      "points" : 250,
+      "prompt" : "Which studio-era practice tied actors to one company through long exclusive deals?"
+    },
+    {
+      "answers" : [
+        "Elizabeth Gaskell",
+        "George Eliot",
+        "Anthony Trollope",
+        "Thomas Hardy"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "George Eliot published Middlemarch in installments in 1871 and 1872.",
+      "id" : "literature-hard-1",
+      "points" : 250,
+      "prompt" : "Who wrote Middlemarch?"
+    },
+    {
+      "answers" : [
+        "Man coverage with no deep safety help",
+        "A deep zone alignment designed to prevent a late long completion",
+        "A zone coverage combined with an unexpected rush by a linebacker",
+        "A goal-line stand"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "With every defender in man coverage, an all-out blitz has no safety net behind it.",
+      "id" : "football-hard-22",
+      "points" : 250,
+      "prompt" : "What is 'Cover 0'?"
+    }
+  ]
+}

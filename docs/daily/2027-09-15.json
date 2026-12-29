@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-15",
+  "day" : 622,
+  "fingerprint" : "2567339715923324553",
+  "number" : 623,
+  "questions" : [
+    {
+      "answers" : [
+        "A different shirt number",
+        "A whistle",
+        "An armband",
+        "A colored card"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The captain wears an armband and serves as a team representative, but has no special authority under the Laws.",
+      "id" : "soccer-easy-32",
+      "points" : 100,
+      "prompt" : "What usually identifies a team's captain on the field?"
+    },
+    {
+      "answers" : [
+        "The leopard",
+        "The jaguar",
+        "The tiger",
+        "The lion"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Siberian tigers are the largest of all.",
+      "id" : "animals-easy-8",
+      "points" : 100,
+      "prompt" : "Which animal is the largest big cat?"
+    },
+    {
+      "answers" : [
+        "The Wizard of Oz",
+        "The NeverEnding Story",
+        "Alice in Wonderland",
+        "Mary Poppins"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The 1939 film famously shifts from sepia to Technicolor when Dorothy reaches Oz.",
+      "id" : "movies-easy-30",
+      "points" : 100,
+      "prompt" : "Which film features a young girl named Dorothy and a yellow brick road?"
+    },
+    {
+      "answers" : [
+        "Uncharted",
+        "Just Cause",
+        "Tomb Raider",
+        "Far Cry"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Uncharted follows Nathan Drake, a treasure hunter pursuing historical mysteries.",
+      "id" : "videoGames-medium-19",
+      "points" : 150,
+      "prompt" : "Which series features the treasure hunter Nathan Drake?"
+    },
+    {
+      "answers" : [
+        "Brady",
+        "Rose",
+        "Pearson",
+        "Crane"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The formerly wealthy Rose family rebuilds its life in the town it once bought as a joke.",
+      "id" : "tv-medium-10",
+      "points" : 150,
+      "prompt" : "What is the surname of the family forced to move to Schitt's Creek?"
+    },
+    {
+      "answers" : [
+        "The Balkan Peninsula",
+        "The Anatolian Peninsula",
+        "The Italian Peninsula",
+        "The Crimean Peninsula"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Italian Peninsula reaches southeast into the Mediterranean, carrying Rome, Naples, and the Apennine mountains.",
+      "id" : "geography-medium-49",
+      "points" : 150,
+      "prompt" : "Which peninsula reaches into the Mediterranean and contains Rome?"
+    },
+    {
+      "answers" : [
+        "0.98 meters per second squared",
+        "9.8 meters per second squared",
+        "980 meters per second squared",
+        "98 meters per second squared"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The value varies slightly with latitude and elevation but is commonly rounded to 9.8 m/s².",
+      "id" : "science-medium-35",
+      "points" : 150,
+      "prompt" : "What is Earth's gravitational acceleration near sea level, approximately?"
+    },
+    {
+      "answers" : [
+        "Spain and France",
+        "England and France",
+        "Portugal and Spain",
+        "The Netherlands and Portugal"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The 1494 treaty drew a meridian dividing claims, which is why Brazil speaks Portuguese.",
+      "id" : "history-hard-1",
+      "points" : 250,
+      "prompt" : "The Treaty of Tordesillas divided newly explored lands between which two powers?"
+    },
+    {
+      "answers" : [
+        "It happens only in overtime",
+        "It cannot be recovered",
+        "The returner never established possession",
+        "It automatically scores two points"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A muff occurs before possession is established. Either team may recover it; the receiving team may advance its recovery, while the kicking team generally may not advance a recovered scrimmage kick.",
+      "id" : "football-hard-8",
+      "points" : 250,
+      "prompt" : "How is a muffed punt different from a fumble?"
+    },
+    {
+      "answers" : [
+        "Eighteen",
+        "Nine",
+        "Twenty-four",
+        "Thirteen"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Naismith's thirteen rules were posted in the gymnasium in December 1891.",
+      "id" : "basketball-hard-2",
+      "points" : 250,
+      "prompt" : "How many original rules did James Naismith write for the game?"
+    }
+  ]
+}

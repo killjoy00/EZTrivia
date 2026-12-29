@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-24",
+  "day" : 631,
+  "fingerprint" : "1898256969439474135",
+  "number" : 632,
+  "questions" : [
+    {
+      "answers" : [
+        "Two",
+        "Three",
+        "One",
+        "Seven"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A basket from behind the arc counts three points rather than the usual two.",
+      "id" : "basketball-easy-50",
+      "points" : 100,
+      "prompt" : "How many points is a basket worth if the shooter is behind the arc?"
+    },
+    {
+      "answers" : [
+        "Slinky",
+        "Rex",
+        "Buzz",
+        "Woody"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Sheriff Woody is Andy's favorite toy until Buzz Lightyear arrives.",
+      "id" : "movies-easy-7",
+      "points" : 100,
+      "prompt" : "What is the name of the cowboy doll in Toy Story?"
+    },
+    {
+      "answers" : [
+        "The coda",
+        "The verse",
+        "The refrain",
+        "The bridge"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A verse carries the changing lyrics that lead into the repeated chorus each time.",
+      "id" : "music-easy-48",
+      "points" : 100,
+      "prompt" : "What is the section carrying a song's changing lyrics called?"
+    },
+    {
+      "answers" : [
+        "A twisted ladder",
+        "A closed loop",
+        "A flat ribbon",
+        "A branching tree diagram"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "DNA forms a double helix, often described as a twisted ladder of paired bases.",
+      "id" : "science-medium-41",
+      "points" : 150,
+      "prompt" : "What does DNA's double helix structure resemble?"
+    },
+    {
+      "answers" : [
+        "Minnesota Vikings",
+        "Chicago Bears",
+        "Green Bay Packers",
+        "Detroit Lions"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Lambeau Field has been the Packers' home since 1957.",
+      "id" : "football-medium-16",
+      "points" : 150,
+      "prompt" : "Which team plays its home games at Lambeau Field?"
+    },
+    {
+      "answers" : [
+        "Nepal",
+        "Estonia",
+        "Algeria",
+        "North Macedonia"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Nepal contains eight of the world's fourteen mountains higher than 8,000 meters.",
+      "flag" : "flag-np",
+      "id" : "flags-medium-np",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Hanging Gardens",
+        "The Lighthouse of Alexandria",
+        "The Temple of Artemis",
+        "The Colossus of Rhodes"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Pharos guided ships for centuries before earthquakes destroyed it.",
+      "id" : "history-medium-21",
+      "points" : 150,
+      "prompt" : "Which ancient wonder stood in the harbor of Alexandria?"
+    },
+    {
+      "answers" : [
+        "An elaborate courtship display performed before insects mate",
+        "A suspended development state during harsh conditions",
+        "A transitional stage in which a larva sheds its outer covering",
+        "A seasonal movement from one habitat to another for reproduction"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "It lets a species wait out winter or drought at a fixed life stage.",
+      "id" : "animals-hard-20",
+      "points" : 250,
+      "prompt" : "What is 'diapause' in insects?"
+    },
+    {
+      "answers" : [
+        "A concentrated flavoring aged before it is added to finished vinegar",
+        "A bacterial culture that converts alcohol to acetic acid",
+        "A filtering agent",
+        "A yeast culture introduced to convert fruit sugars into alcohol"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Acetobacter forms the cloudy film or mass in unfiltered vinegar.",
+      "id" : "food-hard-20",
+      "points" : 250,
+      "prompt" : "What is 'mother' in vinegar production?"
+    },
+    {
+      "answers" : [
+        "A striker who withdraws into the space between the opposing lines",
+        "A wide player whose primary duty is tracking the opposing full-back",
+        "A full-back who moves into central midfield whenever their team has possession",
+        "A wide player on the opposite side to their stronger foot"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Cutting inside onto the stronger foot creates shooting angles rather than crossing angles.",
+      "id" : "soccer-hard-21",
+      "points" : 250,
+      "prompt" : "What is an 'inverted winger'?"
+    }
+  ]
+}

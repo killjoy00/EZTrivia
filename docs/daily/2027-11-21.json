@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-21",
+  "day" : 689,
+  "fingerprint" : "14843388169221544441",
+  "number" : 690,
+  "questions" : [
+    {
+      "answers" : [
+        "A dwarf",
+        "An elf",
+        "A wizard",
+        "A hobbit"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Bilbo is a comfort-loving hobbit drawn into an adventure with thirteen dwarves.",
+      "id" : "literature-easy-7",
+      "points" : 100,
+      "prompt" : "What kind of creature is Bilbo Baggins in The Hobbit?"
+    },
+    {
+      "answers" : [
+        "Electricity",
+        "Gravity",
+        "Magnetism",
+        "Friction"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Gravity pulls the planets inward while their forward motion keeps them from falling in.",
+      "id" : "science-easy-7",
+      "points" : 100,
+      "prompt" : "What force keeps the planets in orbit around the Sun?"
+    },
+    {
+      "answers" : [
+        "Greenland",
+        "Madagascar",
+        "New Guinea",
+        "Borneo"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Australia is larger but is classed as a continental landmass.",
+      "id" : "geography-easy-24",
+      "points" : 100,
+      "prompt" : "What is the largest island in the world?"
+    },
+    {
+      "answers" : [
+        "Scoring straight off an offensive rebound",
+        "Returning the ball to the guard",
+        "Passing backward to restart the play",
+        "Resetting the offense after a full timeout"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A putback scores immediately off an offensive rebound without bringing the ball out.",
+      "id" : "basketball-medium-49",
+      "points" : 150,
+      "prompt" : "What is a putback in basketball?"
+    },
+    {
+      "answers" : [
+        "Barbados",
+        "Tunisia",
+        "Vatican City",
+        "Papua New Guinea"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Vatican City is the world's smallest sovereign state by both area and population.",
+      "flag" : "flag-va",
+      "id" : "flags-medium-va",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Artemis",
+        "Hestia",
+        "Tyche",
+        "Eos"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Artemis was the goddess of the hunt and the moon, always shown with her bow.",
+      "id" : "mythology-medium-3",
+      "points" : 150,
+      "prompt" : "Which Greek goddess hunts with a bow?"
+    },
+    {
+      "answers" : [
+        "Fruit boiled down to jam",
+        "Bread baked twice for crispness",
+        "Fish cured in citrus juice",
+        "Meat preserved in its own fat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Duck legs are salted, cooked slowly in fat, then stored under that fat to keep.",
+      "id" : "food-medium-44",
+      "points" : 150,
+      "prompt" : "What does confit traditionally mean?"
+    },
+    {
+      "answers" : [
+        "Exit goals conceded",
+        "Extra minutes scheduled when a knockout match remains level after regulation",
+        "Experience grade",
+        "Expected goals from the quality of chances created"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Each shot is assigned a probability of scoring based on comparable historical attempts.",
+      "id" : "soccer-hard-6",
+      "points" : 250,
+      "prompt" : "What does 'xG' measure?"
+    },
+    {
+      "answers" : [
+        "The George Halas Trophy",
+        "The Lamar Hunt Trophy",
+        "The Vince Lombardi Trophy",
+        "The Ed Thorp Memorial Trophy"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The Halas Trophy goes to the NFC; the AFC champion receives the Lamar Hunt Trophy.",
+      "id" : "football-hard-23",
+      "points" : 250,
+      "prompt" : "Which trophy is awarded to the NFC champion?"
+    },
+    {
+      "answers" : [
+        "KQED",
+        "WJM",
+        "KACL",
+        "WKRP"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Frasier hosts a call-in psychiatry program on the fictional Seattle station KACL.",
+      "id" : "tv-hard-23",
+      "points" : 250,
+      "prompt" : "What is the call sign of the radio station where Frasier Crane works in Frasier?"
+    }
+  ]
+}

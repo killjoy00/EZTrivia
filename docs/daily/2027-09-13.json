@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-13",
+  "day" : 620,
+  "fingerprint" : "18395428467091100097",
+  "number" : 621,
+  "questions" : [
+    {
+      "answers" : [
+        "South America",
+        "Africa",
+        "Asia",
+        "North America"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Brazil occupies nearly half of South America's land area.",
+      "id" : "geography-easy-39",
+      "points" : 100,
+      "prompt" : "On which continent is Brazil located?"
+    },
+    {
+      "answers" : [
+        "Khufu",
+        "Akhenaten",
+        "Tutankhamun",
+        "Ramesses II"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The largest pyramid at Giza was built as the tomb of Pharaoh Khufu.",
+      "id" : "art-easy-20",
+      "points" : 100,
+      "prompt" : "For which pharaoh was the Great Pyramid of Giza built?"
+    },
+    {
+      "answers" : [
+        "A treble",
+        "A hat-trick",
+        "A clean sheet",
+        "A triple play"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The term was borrowed from cricket in the nineteenth century.",
+      "id" : "soccer-easy-7",
+      "points" : 100,
+      "prompt" : "What is it called when one player scores three goals in a match?"
+    },
+    {
+      "answers" : [
+        "China",
+        "Korea",
+        "Vietnam",
+        "Japan"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It refers to a family of fermented vegetable dishes, not one recipe.",
+      "id" : "food-medium-10",
+      "points" : 150,
+      "prompt" : "Which country is the origin of kimchi?"
+    },
+    {
+      "answers" : [
+        "A lob pass finished at the rim before landing",
+        "A coordinated defensive movement toward an open offensive player",
+        "A behind-the-back dribble",
+        "A long-distance field-goal attempt taken several feet beyond the arc"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The passer throws to a spot rather than to a player's hands.",
+      "id" : "basketball-medium-26",
+      "points" : 150,
+      "prompt" : "What is an 'alley-oop'?"
+    },
+    {
+      "answers" : [
+        "Forging weapons",
+        "Reading omens before battle",
+        "Choosing the slain",
+        "Guarding treasure"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Valkyries chose which slain warriors would be carried to Valhalla.",
+      "id" : "mythology-medium-21",
+      "points" : 150,
+      "prompt" : "What role do the Valkyries play?"
+    },
+    {
+      "answers" : [
+        "Dr. Lilian Thurman",
+        "Dr. Jennifer Melfi",
+        "Dr. Elliot Kupferberg",
+        "Dr. Wendy Rhoades"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Tony's sessions with Dr. Melfi frame much of the series' examination of his family and criminal life.",
+      "id" : "tv-medium-2",
+      "points" : 150,
+      "prompt" : "Who is Tony Soprano's psychiatrist in The Sopranos?"
+    },
+    {
+      "answers" : [
+        "1 January 1900",
+        "16 June 1904",
+        "11 November 1918",
+        "4 July 1910"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Ulysses follows Leopold Bloom through Dublin on 16 June 1904, now celebrated as Bloomsday.",
+      "id" : "literature-hard-4",
+      "points" : 250,
+      "prompt" : "On what date does most of James Joyce's Ulysses take place?"
+    },
+    {
+      "answers" : [
+        "Belize",
+        "Puerto Rico",
+        "Mali",
+        "Turks and Caicos Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The tiny coquí frog is a beloved symbol of Puerto Rico.",
+      "flag" : "flag-pr",
+      "id" : "flags-hard-pr",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Gravitational effects that visible matter cannot explain",
+        "Characteristic radio waves emitted by atoms that compose dark matter",
+        "Direct telescope photographs showing dark particles blocking distant stars",
+        "Neutrino detectors counting particles produced by the decay of dark matter"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Galaxy rotation curves and gravitational lensing both point to unseen mass.",
+      "id" : "science-hard-30",
+      "points" : 250,
+      "prompt" : "What is dark matter inferred from?"
+    }
+  ]
+}

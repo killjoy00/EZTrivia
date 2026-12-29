@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-22",
+  "day" : 720,
+  "fingerprint" : "9007334774583572781",
+  "number" : 721,
+  "questions" : [
+    {
+      "answers" : [
+        "A shot with the heel",
+        "Playing the ball with the head",
+        "A pass along the ground",
+        "A goalkeeper throwing the ball from their hands"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Players use headers to pass, clear, or shoot the ball.",
+      "id" : "soccer-easy-37",
+      "points" : 100,
+      "prompt" : "What is a header?"
+    },
+    {
+      "answers" : [
+        "The owl",
+        "The peacock",
+        "The raven",
+        "The eagle"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The owl accompanies Athena as a sign of watchfulness and wisdom, and appeared on Athenian coins.",
+      "id" : "mythology-easy-44",
+      "points" : 100,
+      "prompt" : "Which bird is the symbol of the Greek goddess Athena?"
+    },
+    {
+      "answers" : [
+        "A projector",
+        "A controller",
+        "A memory card",
+        "A microphone"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A controller sends button and stick input to the console so the player can act.",
+      "id" : "videoGames-easy-44",
+      "points" : 100,
+      "prompt" : "Which device do players hold to control a console game?"
+    },
+    {
+      "answers" : [
+        "A ban on immigration",
+        "A wartime rationing scheme",
+        "A tariff policy",
+        "A ban on alcohol production and sale"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It ran from 1920 to 1933 under the Eighteenth Amendment.",
+      "id" : "history-medium-27",
+      "points" : 150,
+      "prompt" : "What was Prohibition in the United States?"
+    },
+    {
+      "answers" : [
+        "Spain",
+        "Greece",
+        "Italy",
+        "France"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Mediterranean island lies southeast of mainland France and west of Italy.",
+      "id" : "geography-medium-34",
+      "points" : 150,
+      "prompt" : "The Mediterranean island of Corsica belongs to which country?"
+    },
+    {
+      "answers" : [
+        "The regular seasonal movement between feeding and breeding habitats",
+        "A reversible shift in body color caused by temperature or background",
+        "A transformation through distinct life stages",
+        "The periodic replacement of an insect's cuticle without other changes"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Butterflies undergo complete metamorphosis: egg, larva, pupa, adult.",
+      "id" : "animals-medium-17",
+      "points" : 150,
+      "prompt" : "What is metamorphosis in insects?"
+    },
+    {
+      "answers" : [
+        "A defensive slide",
+        "A pass that rolls along the floor",
+        "A soft one-handed shot over taller defenders",
+        "A shot taken after landing"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Guards often release a floater in the lane before a rim protector can challenge at full height.",
+      "id" : "basketball-medium-40",
+      "points" : 150,
+      "prompt" : "What is a 'floater' or 'runner'?"
+    },
+    {
+      "answers" : [
+        "A vocal method that changes the resonance and placement of the voice",
+        "A deliberate stress placed on a weak beat or rhythmic subdivision",
+        "A rearrangement of chord tones that places a non-root note in the bass",
+        "The relationship between independent simultaneous melodies"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Species counterpoint is the traditional method of teaching it.",
+      "id" : "music-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'counterpoint'?"
+    },
+    {
+      "answers" : [
+        "Audio from the first shot continues over the next image",
+        "Two separate sequences conclude on frames with precisely matching compositions",
+        "The picture cuts before any sound begins",
+        "The image turns through a quarter rotation while the normal audio continues"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The sound overlap smooths the visual transition and can connect a reaction to the preceding speaker.",
+      "id" : "movies-hard-36",
+      "points" : 250,
+      "prompt" : "What is an L-cut in film editing?"
+    },
+    {
+      "answers" : [
+        "Zone coverage with unexpected rushers",
+        "Two safeties blitzing",
+        "Man coverage and a blitz",
+        "A blitz on special teams"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A lineman drops into coverage while a linebacker or defensive back rushes instead.",
+      "id" : "football-hard-25",
+      "points" : 250,
+      "prompt" : "What does a 'zone blitz' combine?"
+    }
+  ]
+}

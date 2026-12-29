@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-12",
+  "day" : 466,
+  "fingerprint" : "1398218701802030291",
+  "number" : 467,
+  "questions" : [
+    {
+      "answers" : [
+        "The Soviet Union",
+        "Germany",
+        "China",
+        "Japan"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The rivalry lasted from the late 1940s until the Soviet Union dissolved in 1991.",
+      "id" : "history-easy-25",
+      "points" : 100,
+      "prompt" : "The Cold War was mainly between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "Saffron",
+        "Vanilla",
+        "Cardamom",
+        "Cinnamon"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Each saffron thread is a stigma hand-picked from a crocus flower.",
+      "id" : "food-easy-5",
+      "points" : 100,
+      "prompt" : "Which spice is the most expensive by weight?"
+    },
+    {
+      "answers" : [
+        "The UEFA Youth League",
+        "The UEFA Conference League",
+        "The UEFA Champions League",
+        "The UEFA Europa League"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The UEFA Champions League brings together leading clubs from Europe's domestic leagues.",
+      "id" : "soccer-easy-25",
+      "points" : 100,
+      "prompt" : "Which is UEFA's top men's club competition?"
+    },
+    {
+      "answers" : [
+        "An optical assembly that determines the image's angle of view and focus",
+        "A final title card identifying the last credited member of the film crew",
+        "A planned movement that carries the camera through the scene during a shot",
+        "An object that drives the plot but matters little in itself"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Hitchcock popularized the term to describe the thing everyone is chasing.",
+      "id" : "movies-medium-25",
+      "points" : 150,
+      "prompt" : "What is a 'MacGuffin'?"
+    },
+    {
+      "answers" : [
+        "The line to gain for a first down",
+        "The height of the goalposts",
+        "The remaining game time",
+        "The width of the field"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The two poles are connected by a ten-yard chain used when a close first-down measurement is needed.",
+      "id" : "football-medium-37",
+      "points" : 150,
+      "prompt" : "What does the chain crew measure?"
+    },
+    {
+      "answers" : [
+        "A performer occupying the third position within an ensemble",
+        "A meter that organizes musical pulses into repeating groups of three",
+        "A third movement",
+        "An interval of three semitones"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A major third spans four semitones.",
+      "id" : "music-medium-22",
+      "points" : 150,
+      "prompt" : "What does 'a minor third' refer to?"
+    },
+    {
+      "answers" : [
+        "A repeated consonant sound",
+        "A detailed stage direction",
+        "A deliberate contradiction",
+        "An indirect reference"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "An allusion briefly invokes another work, person, event, or cultural idea.",
+      "id" : "literature-medium-34",
+      "points" : 150,
+      "prompt" : "What is a literary allusion?"
+    },
+    {
+      "answers" : [
+        "Yu Suzuki",
+        "Yuji Naka",
+        "Hideki Sato",
+        "Toshihiro Nagoshi"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Yu Suzuki directed Virtua Fighter and Shenmue during Sega's arcade dominance.",
+      "id" : "videoGames-hard-28",
+      "points" : 250,
+      "prompt" : "Which Sega arcade designer made Virtua Fighter and Shenmue?"
+    },
+    {
+      "answers" : [
+        "Points Earned Ratio",
+        "Player Efficiency Rating",
+        "Possession Efficiency Ranking",
+        "Personal Effort Rating"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "PER condenses a player's box-score production into a single pace-adjusted number.",
+      "id" : "basketball-hard-26",
+      "points" : 250,
+      "prompt" : "What does 'PER' stand for?"
+    },
+    {
+      "answers" : [
+        "Sloths, anteaters, and armadillos",
+        "Whales, dolphins, and porpoises",
+        "Rabbits, hares, and pikas",
+        "Horses, tapirs, and rhinoceroses"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Xenarthrans share distinctive extra articulations in the lower spine.",
+      "id" : "animals-hard-39",
+      "points" : 250,
+      "prompt" : "Which animals belong to the mammalian group Xenarthra?"
+    }
+  ]
+}

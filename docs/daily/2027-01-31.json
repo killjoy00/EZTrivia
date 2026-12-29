@@ -1,0 +1,158 @@
+{
+  "date" : "2027-01-31",
+  "day" : 395,
+  "fingerprint" : "17164153995142676208",
+  "number" : 396,
+  "questions" : [
+    {
+      "answers" : [
+        "A programming block",
+        "A volume",
+        "A cycle",
+        "A season"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A season is a group of episodes released together under one production run.",
+      "id" : "tv-easy-42",
+      "points" : 100,
+      "prompt" : "What is a group of episodes released together usually called?"
+    },
+    {
+      "answers" : [
+        "The Urals",
+        "The Andes",
+        "The Alps",
+        "The Carpathians"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Urals run north to south and mark the traditional border of Europe and Asia.",
+      "id" : "geography-easy-44",
+      "points" : 100,
+      "prompt" : "Which mountain range separates Europe from Asia?"
+    },
+    {
+      "answers" : [
+        "A pride",
+        "A pod",
+        "A school",
+        "A colony"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An ant colony may contain workers, soldiers, reproductive queens, and developing young.",
+      "id" : "animals-easy-35",
+      "points" : 100,
+      "prompt" : "What is a large social group of ants called?"
+    },
+    {
+      "answers" : [
+        "Thetis",
+        "Daphne",
+        "Galatea",
+        "Echo"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Echo was cursed to repeat the last words spoken to her, and her name became the term.",
+      "id" : "mythology-medium-33",
+      "points" : 150,
+      "prompt" : "Which nymph could only repeat the words of others?"
+    },
+    {
+      "answers" : [
+        "Nanjing",
+        "Beijing",
+        "Xi'an",
+        "Hangzhou"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Forbidden City served as the imperial palace in Beijing from the Ming through Qing dynasties.",
+      "id" : "art-medium-31",
+      "points" : 150,
+      "prompt" : "Which city contains the Forbidden City palace complex?"
+    },
+    {
+      "answers" : [
+        "Rock Band",
+        "Guitar Hero",
+        "Dance Dance Revolution",
+        "Amplitude"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Guitar Hero has players match scrolling notes on a plastic guitar controller.",
+      "id" : "videoGames-medium-33",
+      "points" : 150,
+      "prompt" : "Which rhythm series has players match notes on a plastic guitar?"
+    },
+    {
+      "answers" : [
+        "Moving the ball quickly from one side of the field to the other",
+        "Changing from the home uniform to the away uniform during halftime",
+        "Moving an attacker into a defensive role while making a substitution",
+        "Replacing the current goalkeeper with another player during live play"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A switch can escape pressure and exploit space on the far side.",
+      "id" : "soccer-medium-40",
+      "points" : 150,
+      "prompt" : "What is a switch of play?"
+    },
+    {
+      "answers" : [
+        "It happens only in overtime",
+        "It automatically scores two points",
+        "It cannot be recovered",
+        "The returner never established possession"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A muff occurs before possession is established. Either team may recover it; the receiving team may advance its recovery, while the kicking team generally may not advance a recovered scrimmage kick.",
+      "id" : "football-hard-8",
+      "points" : 250,
+      "prompt" : "How is a muffed punt different from a fumble?"
+    },
+    {
+      "answers" : [
+        "Exchanging two rotation players plus draft compensation for one higher-salaried player",
+        "Assessing matching technical fouls against two opponents during the same dead ball",
+        "Awarding two free throws after one non-shooting team foul late in a period",
+        "Shooting early enough to get one more possession before a period ends"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Teams shoot with roughly thirty seconds left so they get the last shot as well.",
+      "id" : "basketball-hard-27",
+      "points" : 250,
+      "prompt" : "What is 'the two-for-one' strategy?"
+    },
+    {
+      "answers" : [
+        "More distant galaxies generally recede faster",
+        "Black holes emit visible light",
+        "Hotter stars are always larger",
+        "Planetary periods increase with mass"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A galaxy's recession speed is approximately proportional to its distance on sufficiently large scales.",
+      "id" : "science-hard-39",
+      "points" : 250,
+      "prompt" : "What relationship does the Hubble-Lemaître law describe?"
+    }
+  ]
+}

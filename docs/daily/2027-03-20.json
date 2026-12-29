@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-20",
+  "day" : 443,
+  "fingerprint" : "9742194708049112314",
+  "number" : 444,
+  "questions" : [
+    {
+      "answers" : [
+        "Constantin Brâncuși",
+        "Alberto Giacometti",
+        "Henry Moore",
+        "Auguste Rodin"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Auguste Rodin first conceived The Thinker as part of his larger Gates of Hell project.",
+      "id" : "art-easy-6",
+      "points" : 100,
+      "prompt" : "Who created the sculpture The Thinker?"
+    },
+    {
+      "answers" : [
+        "The parrot",
+        "The kingfisher",
+        "The sparrow",
+        "The pigeon"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The parrot can mimic human speech and a wide range of other sounds.",
+      "id" : "animals-easy-43",
+      "points" : 100,
+      "prompt" : "Which bird is known for its ability to mimic speech?"
+    },
+    {
+      "answers" : [
+        "With an inbound from the baseline",
+        "With a coin toss",
+        "With a free throw",
+        "With a jump ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An official tosses the ball between two opponents in the center circle for the opening tip.",
+      "id" : "basketball-easy-36",
+      "points" : 100,
+      "prompt" : "How does an NBA game begin?"
+    },
+    {
+      "answers" : [
+        "Giuseppe Verdi",
+        "Wolfgang Amadeus Mozart",
+        "Giacomo Puccini",
+        "Richard Wagner"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Mozart completed it in 1791, the year he died.",
+      "id" : "music-medium-8",
+      "points" : 150,
+      "prompt" : "Who composed the opera The Magic Flute?"
+    },
+    {
+      "answers" : [
+        "Buckwheat",
+        "Potato",
+        "Rice flour",
+        "Cornmeal"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The northern Italian dish is cooked by simmering cornmeal in liquid.",
+      "id" : "food-medium-36",
+      "points" : 150,
+      "prompt" : "What is the main ingredient in polenta?"
+    },
+    {
+      "answers" : [
+        "Vienna",
+        "Rome",
+        "Brussels",
+        "Paris"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Much of the story unfolds around the Montmartre neighborhood of Paris.",
+      "id" : "movies-medium-33",
+      "points" : 150,
+      "prompt" : "In which city is Amélie primarily set?"
+    },
+    {
+      "answers" : [
+        "The Hindu Kush",
+        "The Himalayas",
+        "The Pamirs",
+        "The Karakoram"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "K2 stands in the Karakoram range on the border between Pakistan and China.",
+      "id" : "geography-medium-48",
+      "points" : 150,
+      "prompt" : "Which mountain range contains K2?"
+    },
+    {
+      "answers" : [
+        "The Kalevala",
+        "The Elder Edda",
+        "The Nibelungenlied",
+        "The Mabinogion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The Mabinogion is the Welsh collection preserving the earliest British prose legends.",
+      "id" : "mythology-hard-38",
+      "points" : 250,
+      "prompt" : "Which Welsh collection preserves early British legends?"
+    },
+    {
+      "answers" : [
+        "It varies by competition rules",
+        "A fixed total of 45 minutes in every competition",
+        "A fixed total of 60 minutes in every competition",
+        "A fixed total of 75 minutes in every competition"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "There is no single global threshold; each competition sets its own regulations.",
+      "id" : "soccer-hard-10",
+      "points" : 250,
+      "prompt" : "How many minutes must pass before an abandoned match is usually considered for a result rather than a replay?"
+    },
+    {
+      "answers" : [
+        "Any time in the same half",
+        "Before the end of the quarter",
+        "Only during a timeout",
+        "Before the next snap"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A coach must challenge before the next snap. In the final two minutes and overtime, reviews are initiated by the replay official instead.",
+      "id" : "football-hard-26",
+      "points" : 250,
+      "prompt" : "During the normal coach-challenge window, when must the challenge flag be thrown?"
+    }
+  ]
+}

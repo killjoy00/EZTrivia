@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-16",
+  "day" : 439,
+  "fingerprint" : "2564457715579141860",
+  "number" : 440,
+  "questions" : [
+    {
+      "answers" : [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The three-point line rewards longer attempts and has reshaped modern offenses.",
+      "id" : "basketball-easy-4",
+      "points" : 100,
+      "prompt" : "How many points is a shot from beyond the arc worth?"
+    },
+    {
+      "answers" : [
+        "The Niger",
+        "The Nile",
+        "The Zambezi",
+        "The Congo"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Nile runs north through northeast Africa into the Mediterranean, the continent's longest river.",
+      "id" : "geography-easy-43",
+      "points" : 100,
+      "prompt" : "Which river is the longest in Africa?"
+    },
+    {
+      "answers" : [
+        "He flew too near the sun",
+        "A storm struck him",
+        "A giant caught him",
+        "He lost his nerve"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Icarus flew too near the sun, the wax in his wings melted, and he fell into the sea.",
+      "id" : "mythology-easy-24",
+      "points" : 100,
+      "prompt" : "Why did Icarus fall from the sky?"
+    },
+    {
+      "answers" : [
+        "A verse drama",
+        "A coming-of-age novel",
+        "A detective story",
+        "A historical romance"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A bildungsroman follows a protagonist's formative years and psychological or moral development.",
+      "id" : "literature-medium-30",
+      "points" : 150,
+      "prompt" : "What does the term bildungsroman describe?"
+    },
+    {
+      "answers" : [
+        "Unreal Engine",
+        "CryEngine",
+        "Unity",
+        "Source 2 Engine"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Epic Games builds Fortnite on its own Unreal Engine, which it also licenses to other studios.",
+      "id" : "videoGames-medium-46",
+      "points" : 150,
+      "prompt" : "Which game engine from Epic Games powers Fortnite?"
+    },
+    {
+      "answers" : [
+        "The clavichord",
+        "The harpsichord",
+        "The chamber organ",
+        "The celesta"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A harpsichord plucks its strings with quills, so it cannot vary volume the way a piano does.",
+      "id" : "music-medium-47",
+      "points" : 150,
+      "prompt" : "Which keyboard instrument plucks its strings with quills?"
+    },
+    {
+      "answers" : [
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Johannes Kepler",
+        "Tycho Brahe"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "Micronesia",
+        "Northern Mariana Islands",
+        "Niue",
+        "Saint Lucia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Niue is one of the world's largest raised coral islands.",
+      "flag" : "flag-nu",
+      "id" : "flags-hard-nu",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A political and economic union binding together the states of postwar Europe",
+        "A global organization for collective diplomacy and international peacekeeping",
+        "The postwar international monetary system",
+        "A military alliance linking North America with the nations of western Europe"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It created the IMF and the institution that became the World Bank.",
+      "id" : "history-hard-24",
+      "points" : 250,
+      "prompt" : "What did the Bretton Woods conference establish in 1944?"
+    },
+    {
+      "answers" : [
+        "A central defender who stays deepest and marks the opposing striker",
+        "A wide player with both defensive and attacking duties",
+        "The reserve goalkeeper named as the first substitute on the bench",
+        "An attacker who leaves the forward line to link play in midfield"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Wing-backs are especially common in formations with three central defenders, such as 3-5-2, but the role is not exclusive to them.",
+      "id" : "soccer-hard-27",
+      "points" : 250,
+      "prompt" : "What is a wing-back?"
+    }
+  ]
+}

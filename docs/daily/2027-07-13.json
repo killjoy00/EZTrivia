@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-13",
+  "day" : 558,
+  "fingerprint" : "10970772938113376881",
+  "number" : 559,
+  "questions" : [
+    {
+      "answers" : [
+        "The stomach",
+        "The kidneys",
+        "The pancreas",
+        "The lungs"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Gas exchange occurs across the thin walls of tiny air sacs called alveoli.",
+      "id" : "science-easy-35",
+      "points" : 100,
+      "prompt" : "Which organs exchange oxygen and carbon dioxide during human breathing?"
+    },
+    {
+      "answers" : [
+        "Norway",
+        "Poland",
+        "Indonesia",
+        "New Zealand"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Nobel Peace Prize is awarded in Oslo; the other Nobel Prizes are awarded in Stockholm.",
+      "flag" : "flag-no",
+      "id" : "flags-easy-no",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Greenland",
+        "Mexico",
+        "Canada",
+        "Russia"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Four of the five Great Lakes straddle the international boundary; Lake Michigan lies entirely within the United States.",
+      "id" : "geography-easy-38",
+      "points" : 100,
+      "prompt" : "The Great Lakes form part of the border between the United States and which country?"
+    },
+    {
+      "answers" : [
+        "Cornmeal",
+        "Rice flour",
+        "Potato",
+        "Buckwheat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The northern Italian dish is cooked by simmering cornmeal in liquid.",
+      "id" : "food-medium-36",
+      "points" : 150,
+      "prompt" : "What is the main ingredient in polenta?"
+    },
+    {
+      "answers" : [
+        "Wolfgang Amadeus Mozart",
+        "Richard Wagner",
+        "Giuseppe Verdi",
+        "Giacomo Puccini"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mozart completed it in 1791, the year he died.",
+      "id" : "music-medium-8",
+      "points" : 150,
+      "prompt" : "Who composed the opera The Magic Flute?"
+    },
+    {
+      "answers" : [
+        "There is no fixed limit",
+        "Ten",
+        "No more than five defenders in any professional league match",
+        "Exactly three defenders in competitions that use video assistance"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "There is no fixed maximum; when a wall has three or more defenders, attacking players must remain at least one meter away until the ball is in play.",
+      "id" : "soccer-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum number of defenders allowed in a free-kick wall?"
+    },
+    {
+      "answers" : [
+        "Licenses episodes to other stations or outlets",
+        "Moves production to another country",
+        "Combines it with a rival network",
+        "Recasts every regular role"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Syndication licenses a series to outlets beyond its original network or distributor, often for rerun packages.",
+      "id" : "tv-medium-43",
+      "points" : 150,
+      "prompt" : "What does syndication usually do with an existing television series?"
+    },
+    {
+      "answers" : [
+        "Ryūnosuke Akutagawa",
+        "Kōbō Abe",
+        "Natsume Sōseki",
+        "Osamu Dazai"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Natsume Sōseki's Kokoro explores isolation and generational change near the end of the Meiji era.",
+      "id" : "literature-hard-11",
+      "points" : 250,
+      "prompt" : "Which Japanese author wrote Kokoro?"
+    },
+    {
+      "answers" : [
+        "Receivers and cornerbacks",
+        "Offensive and defensive linemen",
+        "Kickers and punters",
+        "Safeties and linebackers"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The phrase describes the close-quarters blocking battle at the line of scrimmage.",
+      "id" : "football-hard-7",
+      "points" : 250,
+      "prompt" : "Which position group does the term 'the trenches' refer to?"
+    },
+    {
+      "answers" : [
+        "Rise of the Triad",
+        "Catacomb",
+        "Hovertank",
+        "Wolfenstein 3D"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Wolfenstein 3D arrived in 1992 and set the template Doom would refine.",
+      "id" : "videoGames-hard-10",
+      "points" : 250,
+      "prompt" : "Which 1992 id Software game preceded Doom?"
+    }
+  ]
+}

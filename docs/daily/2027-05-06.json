@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-06",
+  "day" : 490,
+  "fingerprint" : "15390710665410751137",
+  "number" : 491,
+  "questions" : [
+    {
+      "answers" : [
+        "To score more goals than the opponent",
+        "To keep possession longest",
+        "To win the most corners",
+        "To take the most shots"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Only goals decide the result, however one-sided the other statistics are.",
+      "id" : "soccer-easy-13",
+      "points" : 100,
+      "prompt" : "What is the object of the game?"
+    },
+    {
+      "answers" : [
+        "A Roman highway",
+        "A Viking sea route",
+        "An Egyptian canal",
+        "A trade network linking Asia and Europe"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "It carried goods, technology, religion, and disease across Eurasia for centuries.",
+      "id" : "history-easy-29",
+      "points" : 100,
+      "prompt" : "What was the Silk Road?"
+    },
+    {
+      "answers" : [
+        "Throwing a forward pass after crossing the line of scrimmage",
+        "Transferring the ball directly from one teammate to another",
+        "Kicking the ball to the opponent after the offense scores a touchdown",
+        "Snapping the ball directly from the center to the team's punter"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback commonly places the ball into a running back's arms on a rushing play.",
+      "id" : "football-easy-40",
+      "points" : 100,
+      "prompt" : "What is a handoff?"
+    },
+    {
+      "answers" : [
+        "A bloom",
+        "A cluster",
+        "A smack",
+        "A swarm"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A group of jellyfish is properly called a smack, one of the stranger English collective nouns.",
+      "id" : "animals-medium-45",
+      "points" : 150,
+      "prompt" : "What is a group of jellyfish called?"
+    },
+    {
+      "answers" : [
+        "Silvanus",
+        "Faunus",
+        "Janus",
+        "Portunus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Janus faced both forward and back, presiding over doorways and beginnings.",
+      "id" : "mythology-medium-15",
+      "points" : 150,
+      "prompt" : "Which Roman god has two faces looking opposite ways?"
+    },
+    {
+      "answers" : [
+        "Moderato",
+        "Largo",
+        "Presto",
+        "Andante"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Largo sits at the slow end of the tempo range, broader and heavier than andante.",
+      "id" : "music-medium-41",
+      "points" : 150,
+      "prompt" : "Which Italian term marks a broad, slow tempo?"
+    },
+    {
+      "answers" : [
+        "Indonesia",
+        "Australia",
+        "Russia",
+        "Canada"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Canada's Arctic archipelago accounts for much of its enormous coastline.",
+      "id" : "geography-medium-6",
+      "points" : 150,
+      "prompt" : "Which country has the longest coastline?"
+    },
+    {
+      "answers" : [
+        "Yoknapatawpha County",
+        "Thomas Hardy's Wessex",
+        "Steinbeck's Salinas Valley",
+        "Trollope's Barsetshire"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Faulkner mapped Yoknapatawpha County as the shared setting for many novels and stories.",
+      "id" : "literature-hard-15",
+      "points" : 250,
+      "prompt" : "Which fictional region appears throughout William Faulkner's work?"
+    },
+    {
+      "answers" : [
+        "Dr. Richard Daystrom",
+        "Dr. Noonien Soong",
+        "Dr. Lewis Zimmerman",
+        "Dr. Zefram Cochrane"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Soong also created related androids including Lore and B-4.",
+      "id" : "tv-hard-39",
+      "points" : 250,
+      "prompt" : "Who created the android Data in Star Trek: The Next Generation?"
+    },
+    {
+      "answers" : [
+        "Sigrid Hjertén",
+        "Agnes Cleve",
+        "Hilma af Klint",
+        "Hanna Pauli"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Hilma af Klint created large abstract cycles years before abstraction became internationally prominent.",
+      "id" : "art-hard-15",
+      "points" : 250,
+      "prompt" : "Which Swedish artist made early abstract series intended for a future temple?"
+    }
+  ]
+}

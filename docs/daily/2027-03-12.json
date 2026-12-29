@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-12",
+  "day" : 435,
+  "fingerprint" : "198396802044471303",
+  "number" : 436,
+  "questions" : [
+    {
+      "answers" : [
+        "A screw",
+        "A lever",
+        "A wedge",
+        "A pulley"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Changing the distances from the fulcrum lets a lever multiply force or movement.",
+      "id" : "science-easy-37",
+      "points" : 100,
+      "prompt" : "Which simple machine is a rigid bar that pivots around a fulcrum?"
+    },
+    {
+      "answers" : [
+        "Greece",
+        "Persia",
+        "Egypt",
+        "Babylon"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Pharaoh was the title of ancient Egypt's ruler for roughly three thousand years.",
+      "id" : "history-easy-12",
+      "points" : 100,
+      "prompt" : "Which country was ruled by pharaohs?"
+    },
+    {
+      "answers" : [
+        "Samus Aran",
+        "Zero Suit",
+        "Bayonetta",
+        "Ridley"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Samus Aran is the armored bounty hunter at the center of the Metroid series.",
+      "id" : "videoGames-easy-35",
+      "points" : 100,
+      "prompt" : "Which bounty hunter stars in the Metroid series?"
+    },
+    {
+      "answers" : [
+        "Stax",
+        "Atlantic",
+        "Motown",
+        "Chess"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Berry Gordy founded it in 1959.",
+      "id" : "music-medium-10",
+      "points" : 150,
+      "prompt" : "Which record label was founded in Detroit and shaped 1960s soul?"
+    },
+    {
+      "answers" : [
+        "Oisin",
+        "Bran",
+        "Cu Chulainn",
+        "Fionn mac Cumhaill"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Cu Chulainn was the Irish hero whose battle frenzy made him unstoppable in combat.",
+      "id" : "mythology-medium-40",
+      "points" : 150,
+      "prompt" : "Which Irish hero is known for his battle frenzy?"
+    },
+    {
+      "answers" : [
+        "Old Norse",
+        "Latin",
+        "Middle English",
+        "Old English"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Beowulf is the longest surviving heroic poem in Old English.",
+      "id" : "literature-medium-26",
+      "points" : 150,
+      "prompt" : "In which language was Beowulf composed?"
+    },
+    {
+      "answers" : [
+        "Three",
+        "Five",
+        "Nine",
+        "Seven"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Seven officials each have distinct coverage areas and responsibilities.",
+      "id" : "football-medium-14",
+      "points" : 150,
+      "prompt" : "How many officials work a standard NFL game?"
+    },
+    {
+      "answers" : [
+        "A reduction sauce",
+        "A clarified stock",
+        "A thick puree",
+        "A cold soup"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A raft of egg white and mirepoix traps particles as it cooks.",
+      "id" : "food-hard-10",
+      "points" : 250,
+      "prompt" : "What is a 'consommé'?"
+    },
+    {
+      "answers" : [
+        "Botswana",
+        "Eswatini",
+        "Zimbabwe",
+        "Lesotho"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Lesotho's highlands form part of the range, whose name means Dragon Mountains in Afrikaans.",
+      "id" : "geography-hard-32",
+      "points" : 250,
+      "prompt" : "The Drakensberg mountain range runs mainly through South Africa and which country?"
+    },
+    {
+      "answers" : [
+        "Percy Bysshe Shelley",
+        "Samuel Taylor Coleridge",
+        "Walt Whitman",
+        "William Blake"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Shelley's poem describes the ruins of a once-powerful ruler's monument.",
+      "id" : "tv-hard-24",
+      "points" : 250,
+      "prompt" : "The Breaking Bad episode title Ozymandias refers to a poem by whom?"
+    }
+  ]
+}

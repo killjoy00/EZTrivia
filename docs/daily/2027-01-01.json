@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-01",
+  "day" : 365,
+  "fingerprint" : "4864099897389026914",
+  "number" : 366,
+  "questions" : [
+    {
+      "answers" : [
+        "A dog",
+        "A fox",
+        "A cat",
+        "A bear"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tails is a two-tailed fox who can fly by spinning his tails like a propeller.",
+      "id" : "videoGames-easy-43",
+      "points" : 100,
+      "prompt" : "What kind of animal is Sonic's friend Tails?"
+    },
+    {
+      "answers" : [
+        "The Alps",
+        "The Carpathians",
+        "The Apennines",
+        "The Pyrenees"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Andorra sits high in the Pyrenees between the two countries.",
+      "id" : "geography-easy-16",
+      "points" : 100,
+      "prompt" : "Which mountain range separates France and Spain?"
+    },
+    {
+      "answers" : [
+        "32 degrees",
+        "10 degrees",
+        "100 degrees",
+        "0 degrees"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Zero degrees Celsius is the freezing point; 32 degrees is the same temperature in Fahrenheit.",
+      "id" : "science-easy-31",
+      "points" : 100,
+      "prompt" : "At standard atmospheric pressure, at what Celsius temperature does pure water freeze?"
+    },
+    {
+      "answers" : [
+        "Play continues because stopping it would benefit the offending team",
+        "The official match clock must stop and remain stopped until the next restart",
+        "The original foul is converted into a throw-in for the team in possession",
+        "The fouled team has permanently declined every possible disciplinary sanction"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The referee may return to caution or send off an offender at the next stoppage when appropriate.",
+      "id" : "soccer-medium-31",
+      "points" : 150,
+      "prompt" : "What does the referee signal by allowing advantage after a foul?"
+    },
+    {
+      "answers" : [
+        "A principal section returns between contrasting episodes",
+        "A single harmony is repeated continuously without contrasting material",
+        "Every section introduces an unrelated key and entirely new melodic material",
+        "Two themes are continuously transformed but neither one returns unchanged"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A common rondo outline is ABACA, with A serving as the recurring refrain.",
+      "id" : "music-medium-37",
+      "points" : 150,
+      "prompt" : "What structural feature defines a rondo?"
+    },
+    {
+      "answers" : [
+        "Clovis I",
+        "Charles Martel",
+        "Pepin the Short",
+        "Charlemagne"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Charles Martel's victory strengthened his family's power in the Frankish kingdoms.",
+      "id" : "history-medium-39",
+      "points" : 150,
+      "prompt" : "Which Frankish leader defeated an Umayyad army near Tours in 732?"
+    },
+    {
+      "answers" : [
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Guatemala",
+        "Côte d’Ivoire"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Kazakhstan is the world's largest landlocked country.",
+      "flag" : "flag-kz",
+      "id" : "flags-medium-kz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Mike linebacker",
+        "Edge rusher",
+        "Nickelback",
+        "Strong safety"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The nickelback enters as the fifth defensive back to match an extra receiver.",
+      "id" : "football-hard-28",
+      "points" : 250,
+      "prompt" : "What is the term for a defensive back who covers the slot receiver?"
+    },
+    {
+      "answers" : [
+        "A list of cited passages",
+        "Definitions of uncommon words",
+        "Corrections added after printing",
+        "Details of a book's production"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A colophon records production information such as printer, place, date, typeface, or edition.",
+      "id" : "literature-hard-34",
+      "points" : 250,
+      "prompt" : "What information does a traditional colophon provide?"
+    },
+    {
+      "answers" : [
+        "Airavata",
+        "Garuda",
+        "Nandi",
+        "Uchchaihshravas"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Garuda, an eagle-like being, carries Vishnu and is the enemy of serpents.",
+      "id" : "mythology-hard-27",
+      "points" : 250,
+      "prompt" : "Which bird-like being serves as the mount of Vishnu?"
+    }
+  ]
+}

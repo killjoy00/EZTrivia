@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-20",
+  "day" : 415,
+  "fingerprint" : "1872403992478266231",
+  "number" : 416,
+  "questions" : [
+    {
+      "answers" : [
+        "A chapter",
+        "An index",
+        "A stanza",
+        "A scene"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A stanza groups lines in a poem, much as a paragraph groups sentences in prose.",
+      "id" : "literature-easy-25",
+      "points" : 100,
+      "prompt" : "What is a group of lines in a poem called?"
+    },
+    {
+      "answers" : [
+        "The upper rail",
+        "The goal post",
+        "The frame stretcher",
+        "The crossbar"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The crossbar joins the two posts and completes the frame of the goal.",
+      "id" : "soccer-easy-43",
+      "points" : 100,
+      "prompt" : "What is the horizontal bar across the top of the goal called?"
+    },
+    {
+      "answers" : [
+        "Fall Guys",
+        "Among Us",
+        "Phasmophobia",
+        "Rust"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Among Us asks a crew to identify the impostors hidden among them aboard a ship.",
+      "id" : "videoGames-easy-27",
+      "points" : 100,
+      "prompt" : "Which social deduction game asks players to find impostors?"
+    },
+    {
+      "answers" : [
+        "Expressionism",
+        "Photorealism",
+        "Romanticism",
+        "Minimalism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Minimalism stripped away gesture and symbolism, leaving plain industrial forms arranged in clear repeating order.",
+      "id" : "art-medium-47",
+      "points" : 150,
+      "prompt" : "Which 1960s movement reduced artworks to simple repeated geometric units?"
+    },
+    {
+      "answers" : [
+        "The Iberian Peninsula",
+        "The Anatolian Peninsula",
+        "The Balkan Peninsula",
+        "The Apennine Peninsula"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Iberia is separated from the rest of Europe by the Pyrenees.",
+      "id" : "geography-medium-17",
+      "points" : 150,
+      "prompt" : "Which peninsula is Spain and Portugal located on?"
+    },
+    {
+      "answers" : [
+        "Two themes are continuously transformed but neither one returns unchanged",
+        "Every section introduces an unrelated key and entirely new melodic material",
+        "A single harmony is repeated continuously without contrasting material",
+        "A principal section returns between contrasting episodes"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A common rondo outline is ABACA, with A serving as the recurring refrain.",
+      "id" : "music-medium-37",
+      "points" : 150,
+      "prompt" : "What structural feature defines a rondo?"
+    },
+    {
+      "answers" : [
+        "Bellerophon",
+        "Ixion",
+        "Prometheus",
+        "Tantalus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Zeus chained Prometheus to a rock where an eagle tore at his liver each day.",
+      "id" : "mythology-medium-49",
+      "points" : 150,
+      "prompt" : "Which Titan was chained to a rock while an eagle tore his liver?"
+    },
+    {
+      "answers" : [
+        "The picture cuts before any sound begins",
+        "Two separate sequences conclude on frames with precisely matching compositions",
+        "The image turns through a quarter rotation while the normal audio continues",
+        "Audio from the first shot continues over the next image"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The sound overlap smooths the visual transition and can connect a reaction to the preceding speaker.",
+      "id" : "movies-hard-36",
+      "points" : 250,
+      "prompt" : "What is an L-cut in film editing?"
+    },
+    {
+      "answers" : [
+        "Palau",
+        "Samoa",
+        "Bermuda",
+        "Equatorial Guinea"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Samoa's traditional tattooing practice is called tatau and remains an important cultural art.",
+      "flag" : "flag-ws",
+      "id" : "flags-hard-ws",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The offense leaving its huddle with twelve players still on the field",
+        "An eligible receiver entering without first reporting an unusual jersey number",
+        "The offense failing to begin the snap before the play clock reaches zero",
+        "Too few players on the line of scrimmage"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The offense must have at least seven players on the line at the snap.",
+      "id" : "football-hard-5",
+      "points" : 250,
+      "prompt" : "What is an 'illegal formation' penalty usually caused by?"
+    }
+  ]
+}

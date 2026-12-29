@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-15",
+  "day" : 713,
+  "fingerprint" : "4862728145592729698",
+  "number" : 714,
+  "questions" : [
+    {
+      "answers" : [
+        "Paolo Veronese",
+        "Leonardo da Vinci",
+        "Domenico Ghirlandaio",
+        "Jacopo Tintoretto"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo painted The Last Supper on a wall of Santa Maria delle Grazie.",
+      "id" : "art-easy-14",
+      "points" : 100,
+      "prompt" : "Who painted The Last Supper in Milan's Santa Maria delle Grazie?"
+    },
+    {
+      "answers" : [
+        "The Great Wall",
+        "Hadrian's Wall",
+        "The Western Wall",
+        "The Berlin Wall"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Its opening on 9 November became the defining image of the Cold War's end.",
+      "id" : "history-easy-5",
+      "points" : 100,
+      "prompt" : "Which wall came down in 1989?"
+    },
+    {
+      "answers" : [
+        "The cat",
+        "The parrot",
+        "The horse",
+        "The dog"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Dogs were domesticated at least fifteen thousand years ago and are widely considered the earliest domesticated animal species.",
+      "id" : "animals-easy-4",
+      "points" : 100,
+      "prompt" : "Which animal is known as man's best friend?"
+    },
+    {
+      "answers" : [
+        "Sally Rooney",
+        "Diana Gabaldon",
+        "Julia Quinn",
+        "Hilary Mantel"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Each of Julia Quinn's Bridgerton novels centers on a different sibling's romance.",
+      "id" : "tv-medium-23",
+      "points" : 150,
+      "prompt" : "Bridgerton is based on novels by which author?"
+    },
+    {
+      "answers" : [
+        "Mario Tennis",
+        "Mario Party",
+        "Mario Strikers",
+        "Mario Golf"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Mario Party turns the Mushroom Kingdom into a board game punctuated by minigames.",
+      "id" : "videoGames-medium-34",
+      "points" : 150,
+      "prompt" : "Which game series is set in the Mushroom Kingdom's board-game spinoffs?"
+    },
+    {
+      "answers" : [
+        "The Bill Russell Trophy",
+        "The Maurice Podoloff Trophy",
+        "The Larry O'Brien Trophy",
+        "The Naismith Trophy"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Finals MVP award was renamed for Bill Russell in 2009.",
+      "id" : "basketball-medium-16",
+      "points" : 150,
+      "prompt" : "Which trophy is awarded to the NBA Finals Most Valuable Player?"
+    },
+    {
+      "answers" : [
+        "As interviews with his family",
+        "Across three stages of his life",
+        "As one continuous night",
+        "Through four alternate endings"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Different actors portray Chiron as a child, teenager, and adult.",
+      "id" : "movies-medium-35",
+      "points" : 150,
+      "prompt" : "How is the protagonist's life structured in Moonlight?"
+    },
+    {
+      "answers" : [
+        "440 Hz",
+        "415 Hz",
+        "460 Hz",
+        "432 Hz"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "A440 was adopted as an international standard in the twentieth century.",
+      "id" : "music-hard-7",
+      "points" : 250,
+      "prompt" : "Which frequency is the modern standard concert pitch for A above middle C?"
+    },
+    {
+      "answers" : [
+        "Norfolk Island",
+        "French Polynesia",
+        "Åland Islands",
+        "Cayman Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The distinctive Norfolk Island pine is native to this small Pacific island.",
+      "flag" : "flag-nf",
+      "id" : "flags-hard-nf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Haiti and the Dominican Republic",
+        "Saint Kitts and Nevis",
+        "Jamaica and the Republic of Trinidad and Tobago",
+        "The Republic of Cuba and the Commonwealth of The Bahamas"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It is the second-largest island in the Caribbean.",
+      "id" : "geography-hard-16",
+      "points" : 250,
+      "prompt" : "Which two countries share the island of Hispaniola?"
+    }
+  ]
+}

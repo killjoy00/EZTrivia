@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-30",
+  "day" : 637,
+  "fingerprint" : "8653044937443694825",
+  "number" : 638,
+  "questions" : [
+    {
+      "answers" : [
+        "Sap",
+        "Nectar",
+        "Resin",
+        "Water"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Bees convert nectar into honey and also deliberately collect pollen as a protein-rich food.",
+      "id" : "science-easy-26",
+      "points" : 100,
+      "prompt" : "Which liquid do honey bees collect from flowers and convert into honey?"
+    },
+    {
+      "answers" : [
+        "It is taken before the buzzer",
+        "It uses the backboard",
+        "It is shot with one hand",
+        "It follows a timeout"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A bank shot rebounds from the backboard into the basket.",
+      "id" : "basketball-easy-32",
+      "points" : 100,
+      "prompt" : "What makes a shot a 'bank shot'?"
+    },
+    {
+      "answers" : [
+        "Sunlight",
+        "Iron tools",
+        "Rainfall",
+        "Music"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Sunlight is dangerous or fatal to vampires in many modern stories, though that rule is not universal in older folklore.",
+      "id" : "mythology-easy-46",
+      "points" : 100,
+      "prompt" : "In many modern vampire stories, what is dangerous to vampires?"
+    },
+    {
+      "answers" : [
+        "Rice flour",
+        "Chickpea flour",
+        "Buckwheat",
+        "Semolina"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Soba noodles are made from buckwheat, which gives them a nutty flavor and grayish color.",
+      "id" : "food-medium-45",
+      "points" : 150,
+      "prompt" : "Which flour gives soba noodles their character?"
+    },
+    {
+      "answers" : [
+        "An orange marker at each end-zone corner",
+        "A padded base wrapped around each goalpost",
+        "A yard-line indicator",
+        "A sideline camera mount"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pylon is the orange marker standing at each corner of the end zone.",
+      "id" : "football-medium-46",
+      "points" : 150,
+      "prompt" : "What is a pylon on a football field?"
+    },
+    {
+      "answers" : [
+        "Bette Davis",
+        "Judi Dench",
+        "Meryl Streep",
+        "Katharine Hepburn"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Katharine Hepburn holds the record for wins, with four.",
+      "id" : "movies-medium-22",
+      "points" : 150,
+      "prompt" : "Which actress has received the most Academy Award acting nominations?"
+    },
+    {
+      "answers" : [
+        "Gospel",
+        "Jazz",
+        "Bluegrass",
+        "Ragtime"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "Ryūnosuke Akutagawa",
+        "Osamu Dazai",
+        "Kōbō Abe",
+        "Natsume Sōseki"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Natsume Sōseki's Kokoro explores isolation and generational change near the end of the Meiji era.",
+      "id" : "literature-hard-11",
+      "points" : 250,
+      "prompt" : "Which Japanese author wrote Kokoro?"
+    },
+    {
+      "answers" : [
+        "A stone gutter at a roof edge",
+        "A horizontal beam over columns",
+        "A carved capital with scrolls",
+        "A wedge-shaped block in an arch"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Voussoirs are wedge-shaped units whose compression forms a masonry arch.",
+      "id" : "art-hard-32",
+      "points" : 250,
+      "prompt" : "What is a voussoir?"
+    },
+    {
+      "answers" : [
+        "Hong Kong",
+        "Liberia",
+        "South Sudan",
+        "Comoros"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Comoros is nicknamed the Perfume Islands for fragrant crops such as ylang-ylang.",
+      "flag" : "flag-km",
+      "id" : "flags-hard-km",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    }
+  ]
+}

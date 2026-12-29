@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-03",
+  "day" : 579,
+  "fingerprint" : "12620967379090009404",
+  "number" : 580,
+  "questions" : [
+    {
+      "answers" : [
+        "The Articles of Confederation",
+        "The Declaration of Independence",
+        "The Bill of Rights",
+        "The Treaty of Paris and Versailles"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Declaration of Independence was adopted in 1776, announcing separation from Britain.",
+      "id" : "history-easy-47",
+      "points" : 100,
+      "prompt" : "Which document did American colonists adopt in 1776?"
+    },
+    {
+      "answers" : [
+        "Toon Blast",
+        "Bubble Witch",
+        "Candy Crush Saga",
+        "Gardenscapes"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Candy Crush Saga is the match-three puzzle game built around swapping colored candies.",
+      "id" : "videoGames-easy-38",
+      "points" : 100,
+      "prompt" : "Which match-three mobile game features colored candies?"
+    },
+    {
+      "answers" : [
+        "The root",
+        "The flower",
+        "The stem",
+        "The leaf"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A carrot is the swollen root the plant grows underground to store sugars for the winter.",
+      "id" : "food-easy-46",
+      "points" : 100,
+      "prompt" : "Which part of the plant do we eat when we eat a carrot?"
+    },
+    {
+      "answers" : [
+        "Hydrogen",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Respiration consumes oxygen and produces carbon dioxide.",
+      "id" : "science-medium-8",
+      "points" : 150,
+      "prompt" : "Which gas do humans exhale in greater quantity than they inhale?"
+    },
+    {
+      "answers" : [
+        "Danae",
+        "Niobe",
+        "Arachne",
+        "Semele"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Arachne was transformed into a spider after out-weaving Athena, giving arachnids their name.",
+      "id" : "mythology-medium-34",
+      "points" : 150,
+      "prompt" : "Which weaver was turned into a spider after a contest with Athena?"
+    },
+    {
+      "answers" : [
+        "Sally Rooney",
+        "Julia Quinn",
+        "Hilary Mantel",
+        "Diana Gabaldon"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Each of Julia Quinn's Bridgerton novels centers on a different sibling's romance.",
+      "id" : "tv-medium-23",
+      "points" : 150,
+      "prompt" : "Bridgerton is based on novels by which author?"
+    },
+    {
+      "answers" : [
+        "Offside",
+        "Holding",
+        "Clipping",
+        "Tripping"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "A connected chain of high mountains crossing northern Africa",
+        "A network of rivers and drainage basins in central Africa",
+        "A semi-arid belt south of the Sahara",
+        "A low-lying fertile plain bordering the Atlantic coast of Africa"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It forms a transition zone between the desert and the savanna.",
+      "id" : "geography-hard-17",
+      "points" : 250,
+      "prompt" : "What is the Sahel?"
+    },
+    {
+      "answers" : [
+        "The Compsons",
+        "The Sartorises",
+        "The Sutpens",
+        "The Bundrens"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Four sections trace the decline of the Compson family through sharply different perspectives.",
+      "id" : "literature-hard-3",
+      "points" : 250,
+      "prompt" : "Which family is at the center of The Sound and the Fury?"
+    },
+    {
+      "answers" : [
+        "Susanne Bier",
+        "Ingmar Bergman",
+        "Nicolas Winding Refn",
+        "Lars von Trier"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The manifesto banned artificial lighting, non-diegetic music, and credited directors.",
+      "id" : "movies-hard-6",
+      "points" : 250,
+      "prompt" : "Which director founded the Dogme 95 movement with Thomas Vinterberg?"
+    }
+  ]
+}

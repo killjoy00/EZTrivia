@@ -1,0 +1,158 @@
+{
+  "date" : "2027-05-23",
+  "day" : 507,
+  "fingerprint" : "18445533601845142265",
+  "number" : 508,
+  "questions" : [
+    {
+      "answers" : [
+        "Part bull, part man",
+        "Part snake, part goat",
+        "Part horse, part fish",
+        "Part eagle, part lion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A griffin joins an eagle's head and wings to a lion's body, guarding gold in legend.",
+      "id" : "mythology-easy-48",
+      "points" : 100,
+      "prompt" : "What kind of creature is a griffin?"
+    },
+    {
+      "answers" : [
+        "The neutron",
+        "The electron",
+        "The photon",
+        "The proton"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Protons are positive and neutrons carry no charge.",
+      "id" : "science-easy-12",
+      "points" : 100,
+      "prompt" : "Which subatomic particle carries a negative charge?"
+    },
+    {
+      "answers" : [
+        "Queen Mary I",
+        "Queen Victoria",
+        "Queen Anne",
+        "Queen Elizabeth II"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The series begins around Elizabeth II's marriage and accession to the throne.",
+      "id" : "tv-easy-20",
+      "points" : 100,
+      "prompt" : "Which monarch is the central figure when The Crown begins?"
+    },
+    {
+      "answers" : [
+        "That the quarterback will spike the ball",
+        "That the offense is running the ball",
+        "That the offense called timeout",
+        "That a punt is coming"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A convincing run fake can draw defenders forward and open passing lanes behind them.",
+      "id" : "football-medium-32",
+      "points" : 150,
+      "prompt" : "What does play-action attempt to make the defense believe?"
+    },
+    {
+      "answers" : [
+        "EuroLeague",
+        "FIBA",
+        "NBA",
+        "NCAA"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The NCAA Division I tournament is played each March in the United States.",
+      "id" : "basketball-medium-10",
+      "points" : 150,
+      "prompt" : "Which league does the March Madness tournament belong to?"
+    },
+    {
+      "answers" : [
+        "The 16th",
+        "The 14th",
+        "The 17th",
+        "The 12th"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The pandemic peaked between 1347 and 1351 and killed a large share of Europe's population.",
+      "id" : "history-medium-4",
+      "points" : 150,
+      "prompt" : "The Black Death swept Europe in which century?"
+    },
+    {
+      "answers" : [
+        "Through four alternate endings",
+        "As one continuous night",
+        "Across three stages of his life",
+        "As interviews with his family"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Different actors portray Chiron as a child, teenager, and adult.",
+      "id" : "movies-medium-35",
+      "points" : 150,
+      "prompt" : "How is the protagonist's life structured in Moonlight?"
+    },
+    {
+      "answers" : [
+        "The golden interval",
+        "The devil in music",
+        "The perfect gate",
+        "The lost fifth"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Its unstable sound made it a defining feature of later blues and jazz harmony.",
+      "id" : "music-hard-1",
+      "points" : 250,
+      "prompt" : "What is a 'tritone' historically nicknamed?"
+    },
+    {
+      "answers" : [
+        "A syrinx",
+        "A stridulating wing",
+        "A resonating beak",
+        "A tymbal"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Muscles rapidly buckle ribbed membranes called tymbals on the abdomen.",
+      "id" : "animals-hard-36",
+      "points" : 250,
+      "prompt" : "Which organ produces the loud calling sound of most cicadas?"
+    },
+    {
+      "answers" : [
+        "Expected goals from the quality of chances created",
+        "Extra minutes scheduled when a knockout match remains level after regulation",
+        "Exit goals conceded",
+        "Experience grade"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Each shot is assigned a probability of scoring based on comparable historical attempts.",
+      "id" : "soccer-hard-6",
+      "points" : 250,
+      "prompt" : "What does 'xG' measure?"
+    }
+  ]
+}

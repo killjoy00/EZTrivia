@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-04",
+  "day" : 427,
+  "fingerprint" : "14193672221368306968",
+  "number" : 428,
+  "questions" : [
+    {
+      "answers" : [
+        "The Moon",
+        "Phobos",
+        "Titan",
+        "Europa"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The others listed orbit Saturn, Jupiter, and Mars.",
+      "id" : "science-easy-10",
+      "points" : 100,
+      "prompt" : "What is Earth's only natural satellite?"
+    },
+    {
+      "answers" : [
+        "A tame bird",
+        "A burning torch",
+        "A thread",
+        "A carved map"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Ariadne gave him a thread to unwind on the way in and follow back out.",
+      "id" : "mythology-easy-49",
+      "points" : 100,
+      "prompt" : "What did Theseus use to find his way out of the Labyrinth?"
+    },
+    {
+      "answers" : [
+        "Hadrian's Wall",
+        "The Berlin Wall",
+        "The Western Wall",
+        "The Great Wall"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Its opening on 9 November became the defining image of the Cold War's end.",
+      "id" : "history-easy-5",
+      "points" : 100,
+      "prompt" : "Which wall came down in 1989?"
+    },
+    {
+      "answers" : [
+        "The Grand Canal",
+        "The Suez Canal",
+        "The Corinth Canal",
+        "The Kiel Canal"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Suez Canal opened in 1869, cutting the sea route from Europe to Asia dramatically.",
+      "id" : "geography-medium-47",
+      "points" : 150,
+      "prompt" : "Which canal links the Mediterranean to the Red Sea?"
+    },
+    {
+      "answers" : [
+        "Giuseppe Verdi",
+        "Richard Wagner",
+        "Wolfgang Amadeus Mozart",
+        "Giacomo Puccini"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Mozart completed it in 1791, the year he died.",
+      "id" : "music-medium-8",
+      "points" : 150,
+      "prompt" : "Who composed the opera The Magic Flute?"
+    },
+    {
+      "answers" : [
+        "Wexler",
+        "McGill",
+        "Ehrmantraut",
+        "Hamlin"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Jimmy McGill gradually remakes himself as the lawyer Saul Goodman.",
+      "id" : "tv-medium-1",
+      "points" : 150,
+      "prompt" : "What is Jimmy's surname before he adopts the professional name Saul Goodman in Better Call Saul?"
+    },
+    {
+      "answers" : [
+        "The Godfather",
+        "Scarface",
+        "Once Upon a Time in America",
+        "Casino"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It won Best Picture and its sequel won the award again two years later.",
+      "id" : "movies-medium-17",
+      "points" : 150,
+      "prompt" : "Which 1972 film centers on the Corleone family?"
+    },
+    {
+      "answers" : [
+        "Meridian 59",
+        "Asheron's Call",
+        "EverQuest",
+        "Ultima Online"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ultima Online launched in 1997 and brought the graphical MMORPG to a wide audience.",
+      "id" : "videoGames-hard-25",
+      "points" : 250,
+      "prompt" : "Which 1997 game is credited with popularizing the graphical MMORPG?"
+    },
+    {
+      "answers" : [
+        "Second person",
+        "Epistolary narration",
+        "First-person plural",
+        "Third-person objective"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Italo Calvino repeatedly addresses 'you,' the Reader, as interrupted novels accumulate.",
+      "id" : "literature-hard-6",
+      "points" : 250,
+      "prompt" : "Which narrative address is central to If on a winter's night a traveler?"
+    },
+    {
+      "answers" : [
+        "A horizontal beam over columns",
+        "A wedge-shaped block in an arch",
+        "A carved capital with scrolls",
+        "A stone gutter at a roof edge"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Voussoirs are wedge-shaped units whose compression forms a masonry arch.",
+      "id" : "art-hard-32",
+      "points" : 250,
+      "prompt" : "What is a voussoir?"
+    }
+  ]
+}

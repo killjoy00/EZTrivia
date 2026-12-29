@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-25",
+  "day" : 632,
+  "fingerprint" : "16645906457567342497",
+  "number" : 633,
+  "questions" : [
+    {
+      "answers" : [
+        "Akhenaten",
+        "Tutankhamun",
+        "Ramesses II",
+        "Khufu"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The largest pyramid at Giza was built as the tomb of Pharaoh Khufu.",
+      "id" : "art-easy-20",
+      "points" : 100,
+      "prompt" : "For which pharaoh was the Great Pyramid of Giza built?"
+    },
+    {
+      "answers" : [
+        "LPGA",
+        "WNBA",
+        "NWSL",
+        "NPB"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The WNBA began play in 1997.",
+      "id" : "basketball-easy-29",
+      "points" : 100,
+      "prompt" : "What is the women's professional league in the United States called?"
+    },
+    {
+      "answers" : [
+        "Gill",
+        "Marlin",
+        "Crush",
+        "Bruce"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Marlin crosses the ocean with Dory while searching for his son.",
+      "id" : "movies-easy-33",
+      "points" : 100,
+      "prompt" : "What is the name of Nemo's father in Finding Nemo?"
+    },
+    {
+      "answers" : [
+        "A rapid series of repeated strokes played on a snare drum",
+        "A decorative sequence of notes sung across one extended syllable",
+        "A shift from an established tonal center into a different key",
+        "The notes of a chord played in sequence"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The word comes from the Italian for harp-like.",
+      "id" : "music-medium-13",
+      "points" : 150,
+      "prompt" : "What is an 'arpeggio'?"
+    },
+    {
+      "answers" : [
+        "A pick six",
+        "A double play",
+        "A grand slam",
+        "A hat trick"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The name comes from the six points the return is worth.",
+      "id" : "football-medium-11",
+      "points" : 150,
+      "prompt" : "What is it called when the defense scores by returning an interception to the end zone?"
+    },
+    {
+      "answers" : [
+        "Crane",
+        "Rose",
+        "Pearson",
+        "Brady"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The formerly wealthy Rose family rebuilds its life in the town it once bought as a joke.",
+      "id" : "tv-medium-10",
+      "points" : 150,
+      "prompt" : "What is the surname of the family forced to move to Schitt's Creek?"
+    },
+    {
+      "answers" : [
+        "Mendoza",
+        "Córdoba",
+        "Rosario",
+        "Buenos Aires"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Buenos Aires sits on the estuary of the Río de la Plata.",
+      "id" : "geography-medium-11",
+      "points" : 150,
+      "prompt" : "What is the capital of Argentina?"
+    },
+    {
+      "answers" : [
+        "Henry Morton Stanley",
+        "John Hanning Speke",
+        "Richard Francis Burton",
+        "David Livingstone"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "David Livingstone's journeys and abolitionist reports became widely known in Victorian Britain.",
+      "id" : "history-hard-23",
+      "points" : 250,
+      "prompt" : "Which missionary-explorer named Victoria Falls for the British monarch and searched for the Nile's source?"
+    },
+    {
+      "answers" : [
+        "Gunpei Yokoi",
+        "Ken Kutaragi",
+        "Genyo Takeda",
+        "Masayuki Uemura"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Gunpei Yokoi designed the Game Boy, favoring proven cheap parts over cutting-edge ones.",
+      "id" : "videoGames-hard-18",
+      "points" : 250,
+      "prompt" : "Who designed the Game Boy for Nintendo?"
+    },
+    {
+      "answers" : [
+        "Cadmus and Harmonia",
+        "Gog and Magog",
+        "Scylla and Charybdis",
+        "Symplegades and Planctae"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Scylla and Charybdis guarded a narrow strait, forcing Odysseus to choose which to risk.",
+      "id" : "mythology-hard-17",
+      "points" : 250,
+      "prompt" : "Which pair of hazards flanked a narrow strait in the Odyssey?"
+    }
+  ]
+}

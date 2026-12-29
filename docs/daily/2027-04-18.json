@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-18",
+  "day" : 472,
+  "fingerprint" : "11716887737203603277",
+  "number" : 473,
+  "questions" : [
+    {
+      "answers" : [
+        "Half bird",
+        "Half horse",
+        "Half snake",
+        "Half fish"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A mermaid is described as half woman and half fish, living beneath the sea.",
+      "id" : "mythology-easy-20",
+      "points" : 100,
+      "prompt" : "What is a mermaid usually described as?"
+    },
+    {
+      "answers" : [
+        "Texas",
+        "Montana",
+        "Alaska",
+        "California"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Alaska is more than twice the size of Texas.",
+      "id" : "geography-easy-15",
+      "points" : 100,
+      "prompt" : "Which US state is the largest by area?"
+    },
+    {
+      "answers" : [
+        "Anode and cathode",
+        "North and south poles",
+        "Positive and negative cells",
+        "East and west faces"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Opposite magnetic poles attract, while like poles repel.",
+      "id" : "science-easy-40",
+      "points" : 100,
+      "prompt" : "What are the two ends of a magnet called?"
+    },
+    {
+      "answers" : [
+        "Bahamas",
+        "Liechtenstein",
+        "Syria",
+        "Yemen"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A colony of swimming pigs has made the Exuma islands famous.",
+      "flag" : "flag-bs",
+      "id" : "flags-medium-bs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Community Shield",
+        "The Champions League Trophy",
+        "The Premier League Trophy",
+        "The FA Cup"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The FA Cup is a separate knockout competition run by the Football Association.",
+      "id" : "soccer-medium-4",
+      "points" : 150,
+      "prompt" : "Which trophy do the English top-flight league champions receive?"
+    },
+    {
+      "answers" : [
+        "Pearson",
+        "Rose",
+        "Brady",
+        "Crane"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The formerly wealthy Rose family rebuilds its life in the town it once bought as a joke.",
+      "id" : "tv-medium-10",
+      "points" : 150,
+      "prompt" : "What is the surname of the family forced to move to Schitt's Creek?"
+    },
+    {
+      "answers" : [
+        "Pikmin",
+        "Arms",
+        "Nintendo Land",
+        "Splatoon"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Splatoon has squid-like teams spread colored ink to claim territory.",
+      "id" : "videoGames-medium-13",
+      "points" : 150,
+      "prompt" : "Which Nintendo game has teams cover a map in colored ink?"
+    },
+    {
+      "answers" : [
+        "Once",
+        "Not at all",
+        "Three times",
+        "Twice"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Folding a full sheet once creates two leaves, or four pages, in folio format.",
+      "id" : "literature-hard-33",
+      "points" : 250,
+      "prompt" : "In traditional bookmaking, how is a folio sheet folded?"
+    },
+    {
+      "answers" : [
+        "The elephant",
+        "The horse",
+        "The human",
+        "The bowhead whale"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Bowhead whales are estimated to live beyond two hundred years.",
+      "id" : "animals-hard-16",
+      "points" : 250,
+      "prompt" : "Which mammal has the longest lifespan?"
+    },
+    {
+      "answers" : [
+        "A deliberate stress placed on a weak beat or rhythmic subdivision",
+        "A vocal method that changes the resonance and placement of the voice",
+        "The relationship between independent simultaneous melodies",
+        "A rearrangement of chord tones that places a non-root note in the bass"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Species counterpoint is the traditional method of teaching it.",
+      "id" : "music-hard-15",
+      "points" : 250,
+      "prompt" : "What is 'counterpoint'?"
+    }
+  ]
+}

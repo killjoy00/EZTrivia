@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-06",
+  "day" : 551,
+  "fingerprint" : "17568180059736580680",
+  "number" : 552,
+  "questions" : [
+    {
+      "answers" : [
+        "Quarterback",
+        "Safety",
+        "Placekicker",
+        "Center"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The quarterback takes the snap and is the primary passer on almost every offense.",
+      "id" : "football-easy-5",
+      "points" : 100,
+      "prompt" : "Which position usually throws the ball?"
+    },
+    {
+      "answers" : [
+        "100 degrees",
+        "32 degrees",
+        "10 degrees",
+        "0 degrees"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Zero degrees Celsius is the freezing point; 32 degrees is the same temperature in Fahrenheit.",
+      "id" : "science-easy-31",
+      "points" : 100,
+      "prompt" : "At standard atmospheric pressure, at what Celsius temperature does pure water freeze?"
+    },
+    {
+      "answers" : [
+        "The squid",
+        "The starfish",
+        "The jellyfish",
+        "The octopus"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Squid have eight arms plus two longer tentacles.",
+      "id" : "animals-easy-10",
+      "points" : 100,
+      "prompt" : "Which sea creature has eight arms?"
+    },
+    {
+      "answers" : [
+        "Bluegrass",
+        "Ragtime",
+        "Gospel",
+        "Jazz"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Jazz grew in New Orleans from blues, ragtime, and brass band traditions around 1900.",
+      "id" : "music-medium-50",
+      "points" : 150,
+      "prompt" : "Which genre grew out of New Orleans around 1900?"
+    },
+    {
+      "answers" : [
+        "Ghana",
+        "Cambodia",
+        "Namibia",
+        "Qatar"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The Namib is one of the world's oldest deserts.",
+      "flag" : "flag-na",
+      "id" : "flags-medium-na",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Red Sea",
+        "The Arabian Sea",
+        "The Persian Gulf",
+        "The Gulf of Aden"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Suez Canal connects the Red Sea to the Mediterranean.",
+      "id" : "geography-medium-24",
+      "points" : 150,
+      "prompt" : "Which body of water lies between Saudi Arabia and Africa?"
+    },
+    {
+      "answers" : [
+        "Photorealism",
+        "Expressionism",
+        "Minimalism",
+        "Romanticism"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Minimalism stripped away gesture and symbolism, leaving plain industrial forms arranged in clear repeating order.",
+      "id" : "art-medium-47",
+      "points" : 150,
+      "prompt" : "Which 1960s movement reduced artworks to simple repeated geometric units?"
+    },
+    {
+      "answers" : [
+        "Two players screening each other",
+        "Two consecutive off-ball screens for one cutter",
+        "A screen set during a fast break",
+        "A screen followed by an intentional foul"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The cutter runs past two screeners in sequence, forcing multiple defensive decisions.",
+      "id" : "basketball-hard-39",
+      "points" : 250,
+      "prompt" : "What is a staggered screen?"
+    },
+    {
+      "answers" : [
+        "A lengthy screenplay",
+        "An unbroken shot of extended duration",
+        "An extended credit roll",
+        "A slow-motion sequence"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Films such as Children of Men and 1917 are known for elaborate long takes.",
+      "id" : "movies-hard-21",
+      "points" : 250,
+      "prompt" : "What is a 'long take'?"
+    },
+    {
+      "answers" : [
+        "Myst",
+        "Grim Fandango",
+        "The 7th Guest",
+        "Riven"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Myst was a landmark CD-ROM adventure and a driver of early disc drive adoption.",
+      "id" : "videoGames-hard-11",
+      "points" : 250,
+      "prompt" : "Which 1993 adventure game became a landmark CD-ROM release?"
+    }
+  ]
+}

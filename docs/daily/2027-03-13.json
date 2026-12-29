@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-13",
+  "day" : 436,
+  "fingerprint" : "17111016768305156451",
+  "number" : 437,
+  "questions" : [
+    {
+      "answers" : [
+        "A prequel",
+        "A sequel",
+        "An epilogue",
+        "An anthology"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A prequel is created later but takes place before the previously released story.",
+      "id" : "literature-easy-37",
+      "points" : 100,
+      "prompt" : "What is a story set before an earlier work called?"
+    },
+    {
+      "answers" : [
+        "Rapid pixel graphics",
+        "Racing power gauge",
+        "Random puzzle grid",
+        "Role-playing game"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A role-playing game lets the player take a character's part, gaining skills and choosing actions.",
+      "id" : "videoGames-easy-47",
+      "points" : 100,
+      "prompt" : "What does RPG stand for in video games?"
+    },
+    {
+      "answers" : [
+        "Nigeria",
+        "Kenya",
+        "South Africa",
+        "Ghana"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Nollywood is Nigeria's film industry, one of the largest in the world by output.",
+      "id" : "movies-easy-50",
+      "points" : 100,
+      "prompt" : "Nollywood is the film industry of which country?"
+    },
+    {
+      "answers" : [
+        "South Africa",
+        "Mozambique",
+        "Madagascar",
+        "Namibia"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It lies on the Cape Peninsula south of Cape Town, though Cape Agulhas is Africa's southernmost point.",
+      "id" : "geography-medium-40",
+      "points" : 150,
+      "prompt" : "The Cape of Good Hope is in which country?"
+    },
+    {
+      "answers" : [
+        "Dmitri Mendeleev",
+        "John Dalton",
+        "Antoine Lavoisier",
+        "Robert Boyle"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mendeleev left gaps for elements not yet discovered and predicted their properties.",
+      "id" : "science-medium-19",
+      "points" : 150,
+      "prompt" : "Which scientist developed the periodic table's early form?"
+    },
+    {
+      "answers" : [
+        "Recaps the previous season",
+        "Concludes a storyline",
+        "Tests a series concept",
+        "Introduces a spin-off character"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A pilot tests a series concept, and networks use it to decide on ordering more.",
+      "id" : "tv-medium-44",
+      "points" : 150,
+      "prompt" : "What does a pilot episode do?"
+    },
+    {
+      "answers" : [
+        "Paraguay",
+        "Taiwan",
+        "Syria",
+        "Malta"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The ancient caravan city of Palmyra linked Mediterranean and Asian trade routes.",
+      "flag" : "flag-sy",
+      "id" : "flags-medium-sy",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Danu",
+        "Brigid",
+        "The Morrigan",
+        "Aine"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Morrigan is the Irish war goddess who appears over battlefields as a crow.",
+      "id" : "mythology-hard-36",
+      "points" : 250,
+      "prompt" : "Which Irish goddess of war appears as a crow?"
+    },
+    {
+      "answers" : [
+        "A five-note scale",
+        "A minor scale with a raised sixth",
+        "A major scale with a flattened seventh",
+        "Six equal whole tones"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is common in rock, folk, and Celtic music.",
+      "id" : "music-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'the Mixolydian mode' characterized by?"
+    },
+    {
+      "answers" : [
+        "The rendered fat released from food and collected in the bottom of a pan",
+        "Overheated oil that has developed burnt flavors and must be discarded",
+        "The browned residue used to build a sauce",
+        "A concentrated liquid prepared by simmering bones and aromatics"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Deglazing dissolves it into liquid, capturing its concentrated flavor.",
+      "id" : "food-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'fond' in a pan after searing?"
+    }
+  ]
+}

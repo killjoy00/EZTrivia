@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-10",
+  "day" : 708,
+  "fingerprint" : "4445134838162413956",
+  "number" : 709,
+  "questions" : [
+    {
+      "answers" : [
+        "A great shark",
+        "A giant squid",
+        "A sea serpent",
+        "A white whale"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Captain Ahab obsessively pursues the white sperm whale called Moby Dick.",
+      "id" : "literature-easy-8",
+      "points" : 100,
+      "prompt" : "What kind of animal is pursued in Moby-Dick?"
+    },
+    {
+      "answers" : [
+        "A corner kick",
+        "An indirect free kick",
+        "A penalty kick",
+        "A dropped ball restart"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A penalty kick is awarded when a defender commits a direct-free-kick offense inside their own penalty area.",
+      "id" : "soccer-easy-49",
+      "points" : 100,
+      "prompt" : "What is awarded for a direct-free-kick foul by a defender inside their own penalty area?"
+    },
+    {
+      "answers" : [
+        "Njord",
+        "Forseti",
+        "Loki",
+        "Bragi"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Loki was the shape-shifting trickster whose schemes repeatedly endangered the Norse gods.",
+      "id" : "mythology-easy-11",
+      "points" : 100,
+      "prompt" : "Which trickster god appears in Norse mythology?"
+    },
+    {
+      "answers" : [
+        "BBC Two",
+        "Channel 4",
+        "Sky One",
+        "ITV"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Black Mirror premiered on Channel 4 in 2011 before later seasons moved to Netflix.",
+      "id" : "tv-medium-21",
+      "points" : 150,
+      "prompt" : "Which British broadcaster originally aired Black Mirror?"
+    },
+    {
+      "answers" : [
+        "To attract prey",
+        "To mark breeding status",
+        "For camouflage and insulation",
+        "To reflect moonlight"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Its dense seasonal coat blends with snow and reduces heat loss; the summer coat is usually darker.",
+      "id" : "animals-medium-39",
+      "points" : 150,
+      "prompt" : "Why does an arctic fox grow a white winter coat in snowy regions?"
+    },
+    {
+      "answers" : [
+        "Sending extra rushers at the quarterback",
+        "An offense beginning each play without gathering in a huddle",
+        "A long touchdown pass",
+        "A surprise punt attempted before the defense expects the kick"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Blitzing trades coverage defenders for pressure, so it is a calculated risk.",
+      "id" : "football-medium-28",
+      "points" : 150,
+      "prompt" : "What is a 'blitz'?"
+    },
+    {
+      "answers" : [
+        "Vietnam",
+        "China",
+        "Japan",
+        "Korea"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Ukiyo-e prints of actors, courtesans, and landscapes flourished in Japan during the Edo period.",
+      "id" : "art-medium-48",
+      "points" : 150,
+      "prompt" : "In which country did the woodblock print style ukiyo-e develop?"
+    },
+    {
+      "answers" : [
+        "The dominant",
+        "The tonic directly",
+        "The subdominant",
+        "The mediant"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Italian, French, and German are the three standard varieties.",
+      "id" : "music-hard-17",
+      "points" : 250,
+      "prompt" : "What is an 'augmented sixth chord' typically used to approach?"
+    },
+    {
+      "answers" : [
+        "The nitrogen cycle",
+        "The Calvin cycle",
+        "The urea cycle",
+        "The citric acid cycle"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The cycle is central to aerobic respiration; it occurs in mitochondria in eukaryotes and in the cytosol of prokaryotes.",
+      "id" : "science-hard-29",
+      "points" : 250,
+      "prompt" : "What is the Krebs cycle also known as?"
+    },
+    {
+      "answers" : [
+        "A method recording three color records on separate film strips",
+        "A widescreen exhibition method that used several synchronized projectors",
+        "An early optical sound system that recorded audio along the edge of the film",
+        "A high-intensity projection lamp designed to display brighter colors"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It produced the saturated look of films such as The Wizard of Oz.",
+      "id" : "movies-hard-18",
+      "points" : 250,
+      "prompt" : "What was the Technicolor three-strip process?"
+    }
+  ]
+}

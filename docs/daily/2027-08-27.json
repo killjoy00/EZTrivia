@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-27",
+  "day" : 603,
+  "fingerprint" : "5110743556760516408",
+  "number" : 604,
+  "questions" : [
+    {
+      "answers" : [
+        "Finland",
+        "Colombia",
+        "Vietnam",
+        "Saudi Arabia"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Saudi Arabia has no permanent rivers.",
+      "flag" : "flag-sa",
+      "id" : "flags-easy-sa",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Special teams",
+        "The officiating crew",
+        "The defense",
+        "The practice squad"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The defense takes the field whenever the other team has possession.",
+      "id" : "football-easy-12",
+      "points" : 100,
+      "prompt" : "Which unit tries to stop the opposing offense?"
+    },
+    {
+      "answers" : [
+        "The Roman Empire",
+        "The Persian Empire",
+        "The Mughal Empire",
+        "The Ottoman Empire"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The saying that all roads lead to Rome reflects a genuine radial network.",
+      "id" : "history-easy-9",
+      "points" : 100,
+      "prompt" : "Which empire built a road network centered on Rome?"
+    },
+    {
+      "answers" : [
+        "Jasmine",
+        "Basmati",
+        "Bomba",
+        "Arborio"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Arborio grains hold enough starch to make risotto creamy while keeping a firm center.",
+      "id" : "food-medium-50",
+      "points" : 150,
+      "prompt" : "Which rice variety is most often used for risotto?"
+    },
+    {
+      "answers" : [
+        "Frame the main doorway",
+        "Collect rainwater",
+        "Support a spiral staircase",
+        "Carry outward wall thrust"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A flying buttress transfers roof and vault forces to an exterior pier.",
+      "id" : "art-medium-34",
+      "points" : 150,
+      "prompt" : "What is the purpose of a flying buttress?"
+    },
+    {
+      "answers" : [
+        "Mario Sports",
+        "Nintendo World",
+        "Mario Party",
+        "Super Smash Bros."
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Super Smash Bros. is the crossover fighting series that gathers Nintendo characters.",
+      "id" : "videoGames-medium-14",
+      "points" : 150,
+      "prompt" : "Which crossover fighting series pits Nintendo characters together?"
+    },
+    {
+      "answers" : [
+        "Canterbury",
+        "York",
+        "Winchester",
+        "Oxford"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Chaucer's pilgrims tell stories while traveling to the shrine of Thomas Becket in Canterbury.",
+      "id" : "literature-medium-25",
+      "points" : 150,
+      "prompt" : "Where are the travelers in The Canterbury Tales headed?"
+    },
+    {
+      "answers" : [
+        "The Jazz Singer",
+        "Don Juan",
+        "Sunrise",
+        "The Lights of New York"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The 1927 film's spoken sequences helped end the silent era.",
+      "id" : "movies-hard-8",
+      "points" : 250,
+      "prompt" : "Which film is credited as the first feature-length film with synchronized dialogue?"
+    },
+    {
+      "answers" : [
+        "A quantity containing Avogadro's number of particles",
+        "An attraction that holds atoms together through shared or transferred electrons",
+        "A measure of concentration only",
+        "A unit of mass used when weighing extremely small laboratory samples"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "One mole is about 6.022 times ten to the twenty-third particles.",
+      "id" : "science-hard-21",
+      "points" : 250,
+      "prompt" : "What is a mole in chemistry?"
+    },
+    {
+      "answers" : [
+        "The Lakeshore Players",
+        "The Understudy Company",
+        "The Wheel of Fire",
+        "The Traveling Symphony"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The troupe circles the Great Lakes performing Shakespeare and music after the pandemic.",
+      "id" : "tv-hard-33",
+      "points" : 250,
+      "prompt" : "What is the name of the traveling theater and music troupe in Station Eleven?"
+    }
+  ]
+}

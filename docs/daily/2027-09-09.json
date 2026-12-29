@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-09",
+  "day" : 616,
+  "fingerprint" : "11285930790513773366",
+  "number" : 617,
+  "questions" : [
+    {
+      "answers" : [
+        "Cauliflower",
+        "Spinach",
+        "Cabbage",
+        "Broccoli"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Coleslaw is shredded raw cabbage dressed with mayonnaise or vinegar, usually served cold alongside grilled food.",
+      "id" : "food-easy-41",
+      "points" : 100,
+      "prompt" : "Which vegetable is the main ingredient in coleslaw?"
+    },
+    {
+      "answers" : [
+        "Buddy Holly",
+        "Chuck Berry",
+        "Elvis Presley",
+        "Little Richard"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Elvis Presley became known as the King of Rock and Roll during the 1950s.",
+      "id" : "music-easy-45",
+      "points" : 100,
+      "prompt" : "Which singer is known as the King of Rock and Roll?"
+    },
+    {
+      "answers" : [
+        "Ukraine",
+        "New Zealand",
+        "France",
+        "India"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Kyiv's Saint Sophia Cathedral dates to the eleventh century.",
+      "flag" : "flag-ua",
+      "id" : "flags-easy-ua",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The Commonwealth Games",
+        "The FIBA Basketball World Cup",
+        "The EuroLeague Final Four",
+        "The NBA Cup"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The FIBA Basketball World Cup is held every four years and crowns a national-team world champion.",
+      "id" : "basketball-medium-24",
+      "points" : 150,
+      "prompt" : "What is FIBA's flagship global tournament for national basketball teams?"
+    },
+    {
+      "answers" : [
+        "A crowd noise penalty",
+        "A timeout call",
+        "A referee's announcement",
+        "Changing the play at the line"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The quarterback reads the defense and calls a different play before the snap.",
+      "id" : "football-medium-22",
+      "points" : 150,
+      "prompt" : "What does the term 'audible' mean?"
+    },
+    {
+      "answers" : [
+        "The pistol shrimp",
+        "The lesser water boatman",
+        "The howler monkey",
+        "The cicada"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Male lesser water boatmen produce underwater courtship calls measured near 79 decibels despite being only a few millimeters long.",
+      "id" : "animals-medium-12",
+      "points" : 150,
+      "prompt" : "Which animal has been recorded as exceptionally loud relative to its body size?"
+    },
+    {
+      "answers" : [
+        "Vikram Seth",
+        "Salman Rushdie",
+        "Amitav Ghosh",
+        "V. S. Naipaul"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Salman Rushdie links Saleem Sinai's life to India's independence and partition.",
+      "id" : "literature-medium-15",
+      "points" : 150,
+      "prompt" : "Who wrote Midnight's Children?"
+    },
+    {
+      "answers" : [
+        "Soap manufacturers frequently sponsored them",
+        "Their earliest stories were set in laundries",
+        "They replaced radio advertisements for detergent",
+        "They were originally performed during cleaning breaks"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Consumer-goods companies marketed household products to the programs' largely daytime audiences.",
+      "id" : "tv-hard-18",
+      "points" : 250,
+      "prompt" : "Why did daytime serial dramas become known as soap operas?"
+    },
+    {
+      "answers" : [
+        "Limited rights to French Protestants",
+        "Freedom for enslaved people in French colonies",
+        "Independence to the Dutch Republic",
+        "Voting rights to French women"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Henry IV used the edict to reduce France's religious conflict; Louis XIV revoked it in 1685.",
+      "id" : "history-hard-35",
+      "points" : 250,
+      "prompt" : "What protection did the Edict of Nantes grant in 1598?"
+    },
+    {
+      "answers" : [
+        "Breaking ties in two-legged knockout matches",
+        "Awarding an additional league point whenever the visiting team scores",
+        "Setting the sequence in which players must take kicks in a penalty shoot-out",
+        "Ranking teams that finish level on points within a tournament group"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "UEFA abolished it in its club competitions from the 2021-22 season.",
+      "id" : "soccer-hard-11",
+      "points" : 250,
+      "prompt" : "What is the 'away goals rule' historically used for?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-28",
+  "day" : 635,
+  "fingerprint" : "3795463502663092237",
+  "number" : 636,
+  "questions" : [
+    {
+      "answers" : [
+        "Europa",
+        "Phobos",
+        "The Moon",
+        "Titan"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The others listed orbit Saturn, Jupiter, and Mars.",
+      "id" : "science-easy-10",
+      "points" : 100,
+      "prompt" : "What is Earth's only natural satellite?"
+    },
+    {
+      "answers" : [
+        "A coin toss",
+        "A penalty shoot-out",
+        "A replay the next day",
+        "Shared victory"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Each team takes five penalties, then sudden death if the score is still level.",
+      "id" : "soccer-easy-23",
+      "points" : 100,
+      "prompt" : "What resolves a knockout match still level after extra time?"
+    },
+    {
+      "answers" : [
+        "A New Hope",
+        "The Phantom Menace",
+        "Return of the Jedi",
+        "The Empire Strikes Back"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "A penalty for delaying the game",
+        "A mandatory equipment check before the final drive",
+        "An automatic timeout near the end of a half",
+        "A signal to begin overtime"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The two-minute warning stops the clock automatically near the end of each half.",
+      "id" : "football-medium-41",
+      "points" : 150,
+      "prompt" : "What is the two-minute warning?"
+    },
+    {
+      "answers" : [
+        "Tanzania",
+        "Zambia",
+        "Fiji",
+        "Iraq"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Mount Kilimanjaro, Africa's highest mountain, rises in Tanzania.",
+      "flag" : "flag-tz",
+      "id" : "flags-medium-tz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Ferdowsi",
+        "Rumi",
+        "Omar Khayyam",
+        "Hafez"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Poems attributed to Omar Khayyam became famous in English through Edward FitzGerald's adaptation.",
+      "id" : "literature-medium-23",
+      "points" : 150,
+      "prompt" : "Who wrote the Persian quatrains commonly known in English as the Rubáiyát?"
+    },
+    {
+      "answers" : [
+        "Peru",
+        "Chile",
+        "Argentina",
+        "Bolivia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The salt crust covers part of a high plateau left by prehistoric lakes.",
+      "id" : "geography-medium-33",
+      "points" : 150,
+      "prompt" : "Salar de Uyuni, the world's largest salt flat, is in which country?"
+    },
+    {
+      "answers" : [
+        "The destruction or rejection of sacred images",
+        "The use of icons in computer interfaces",
+        "The copying of ancient architectural orders",
+        "The study of signatures on paintings"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Religious or political iconoclasm attacks images considered improper, dangerous, or idolatrous.",
+      "id" : "art-hard-28",
+      "points" : 250,
+      "prompt" : "What is iconoclasm?"
+    },
+    {
+      "answers" : [
+        "A stridulating wing",
+        "A syrinx",
+        "A resonating beak",
+        "A tymbal"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Muscles rapidly buckle ribbed membranes called tymbals on the abdomen.",
+      "id" : "animals-hard-36",
+      "points" : 250,
+      "prompt" : "Which organ produces the loud calling sound of most cicadas?"
+    },
+    {
+      "answers" : [
+        "A second trial",
+        "Rebirth as animals",
+        "Ammit the devourer",
+        "Eternal sleep"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ammit the devourer consumed hearts that weighed heavier than the feather of Ma'at.",
+      "id" : "mythology-hard-23",
+      "points" : 250,
+      "prompt" : "What awaited hearts that failed the Egyptian weighing ceremony?"
+    }
+  ]
+}

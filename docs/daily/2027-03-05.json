@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-05",
+  "day" : 428,
+  "fingerprint" : "13186301556164726924",
+  "number" : 429,
+  "questions" : [
+    {
+      "answers" : [
+        "New York City",
+        "Baltimore",
+        "Philadelphia",
+        "Detroit"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Will leaves West Philadelphia to live with relatives in Bel-Air, Los Angeles.",
+      "id" : "tv-easy-32",
+      "points" : 100,
+      "prompt" : "From which city does Will move in The Fresh Prince of Bel-Air?"
+    },
+    {
+      "answers" : [
+        "Chicago",
+        "New York",
+        "Philadelphia",
+        "Boston"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The statue stands on Liberty Island in New York Harbor, greeting ships entering the city.",
+      "id" : "art-easy-50",
+      "points" : 100,
+      "prompt" : "Which city is home to the Statue of Liberty?"
+    },
+    {
+      "answers" : [
+        "Screening",
+        "Shielding",
+        "Trapping",
+        "Juggling"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Juggling keeps the ball airborne with repeated touches and is a common practice drill.",
+      "id" : "soccer-easy-44",
+      "points" : 100,
+      "prompt" : "What is it called to keep the ball airborne using repeated touches?"
+    },
+    {
+      "answers" : [
+        "Hafez",
+        "Omar Khayyam",
+        "Rumi",
+        "Ferdowsi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Poems attributed to Omar Khayyam became famous in English through Edward FitzGerald's adaptation.",
+      "id" : "literature-medium-23",
+      "points" : 150,
+      "prompt" : "Who wrote the Persian quatrains commonly known in English as the Rubáiyát?"
+    },
+    {
+      "answers" : [
+        "A shot taken after landing",
+        "A pass that rolls along the floor",
+        "A soft one-handed shot over taller defenders",
+        "A defensive slide"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Guards often release a floater in the lane before a rim protector can challenge at full height.",
+      "id" : "basketball-medium-40",
+      "points" : 150,
+      "prompt" : "What is a 'floater' or 'runner'?"
+    },
+    {
+      "answers" : [
+        "Abzu",
+        "Flower",
+        "Journey",
+        "Rime"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Journey sends a robed traveler toward a distant mountain without spoken dialogue.",
+      "id" : "videoGames-medium-25",
+      "points" : 150,
+      "prompt" : "Which wordless game sends players toward a distant mountain?"
+    },
+    {
+      "answers" : [
+        "The orangutan",
+        "The chimpanzee",
+        "The koala",
+        "The gorilla"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Koalas independently evolved fingertip ridges that can look remarkably similar to human fingerprints.",
+      "id" : "animals-medium-18",
+      "points" : 150,
+      "prompt" : "Which animal has fingerprints that closely resemble human fingerprints?"
+    },
+    {
+      "answers" : [
+        "Vertical format",
+        "Scope widescreen",
+        "Full frame",
+        "Academy ratio"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "A 2.39:1 image is commonly called scope; it may be created with anamorphic lenses or other capture and cropping methods.",
+      "id" : "movies-hard-4",
+      "points" : 250,
+      "prompt" : "What is a 2.39:1 theatrical image commonly called?"
+    },
+    {
+      "answers" : [
+        "Kneeling to end a game",
+        "Throwing the ball directly into the ground after the snap to stop the clock",
+        "Throwing away a pass under pressure with no eligible receiver nearby",
+        "A blocked field goal"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It costs a loss of down and yardage, though a passer outside the pocket has more latitude.",
+      "id" : "football-hard-10",
+      "points" : 250,
+      "prompt" : "What is 'intentional grounding'?"
+    },
+    {
+      "answers" : [
+        "Mass",
+        "Charge",
+        "Kinetic energy",
+        "Momentum"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Momentum is conserved in both; kinetic energy only in elastic collisions.",
+      "id" : "science-hard-28",
+      "points" : 250,
+      "prompt" : "Which quantity is conserved in an elastic collision but not an inelastic one?"
+    }
+  ]
+}

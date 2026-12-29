@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-14",
+  "day" : 468,
+  "fingerprint" : "15153281837346501353",
+  "number" : 469,
+  "questions" : [
+    {
+      "answers" : [
+        "Barcelona",
+        "Seville",
+        "Valencia",
+        "Madrid"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Madrid lies near the geographic center of mainland Spain.",
+      "id" : "geography-easy-31",
+      "points" : 100,
+      "prompt" : "What is the capital of Spain?"
+    },
+    {
+      "answers" : [
+        "Small pieces joined into an image",
+        "Lines scratched into wet clay",
+        "One continuous sheet of metal",
+        "Layers of transparent fabric"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Mosaics arrange small pieces of stone, glass, ceramic, or other material into a design.",
+      "id" : "art-easy-29",
+      "points" : 100,
+      "prompt" : "What is a mosaic made from?"
+    },
+    {
+      "answers" : [
+        "Return of the Jedi",
+        "The Phantom Menace",
+        "The Empire Strikes Back",
+        "A New Hope"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The 1977 original was later retitled Episode IV: A New Hope.",
+      "id" : "movies-easy-22",
+      "points" : 100,
+      "prompt" : "Which film introduced the character Darth Vader?"
+    },
+    {
+      "answers" : [
+        "An unscripted travel documentary",
+        "A daily continuing drama",
+        "A story told in few episodes",
+        "A weekly variety program"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "A miniseries tells a complete story across a small, fixed number of episodes.",
+      "id" : "tv-medium-50",
+      "points" : 150,
+      "prompt" : "What is a miniseries?"
+    },
+    {
+      "answers" : [
+        "Malaysia",
+        "Lithuania",
+        "Uruguay",
+        "Tajikistan"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The high Pamir Mountains dominate eastern Tajikistan.",
+      "flag" : "flag-tj",
+      "id" : "flags-medium-tj",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "AB positive",
+        "B negative",
+        "A positive",
+        "O negative"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "O negative red cells lack the A, B, and RhD antigens that trigger common reactions.",
+      "id" : "science-medium-17",
+      "points" : 150,
+      "prompt" : "Which blood type is often called the universal donor for red cells?"
+    },
+    {
+      "answers" : [
+        "The Korean War",
+        "The Second World War",
+        "The Vietnam War",
+        "The First World War"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "They established precedents in international criminal law from 1945 onward.",
+      "id" : "history-medium-24",
+      "points" : 150,
+      "prompt" : "The Nuremberg trials followed which conflict?"
+    },
+    {
+      "answers" : [
+        "Metroid Prime",
+        "Deus Ex",
+        "System Shock 2",
+        "Halo: Combat Evolved"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Halo: Combat Evolved launched with the Xbox in 2001 and introduced Cortana.",
+      "id" : "videoGames-hard-37",
+      "points" : 250,
+      "prompt" : "Which 2001 game introduced the character Cortana?"
+    },
+    {
+      "answers" : [
+        "A half-court game",
+        "Using a reduced-size basketball designed for youth competition",
+        "A youth format",
+        "Playing without a traditional center for speed and spacing"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It trades rim protection and rebounding for shooting and quickness.",
+      "id" : "basketball-hard-28",
+      "points" : 250,
+      "prompt" : "What is 'small ball'?"
+    },
+    {
+      "answers" : [
+        "1642",
+        "1623",
+        "1616",
+        "1603"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "John Heminges and Henry Condell published the First Folio in 1623, seven years after Shakespeare's death.",
+      "id" : "literature-hard-35",
+      "points" : 250,
+      "prompt" : "In what year was Shakespeare's First Folio published?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-05",
+  "day" : 489,
+  "fingerprint" : "11379684248414431403",
+  "number" : 490,
+  "questions" : [
+    {
+      "answers" : [
+        "The anteater",
+        "The sloth",
+        "The armadillo",
+        "The pangolin"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "An anteater's tongue can flick out many times a second to gather ants and termites.",
+      "id" : "animals-easy-44",
+      "points" : 100,
+      "prompt" : "Which animal uses a long sticky tongue to catch ants?"
+    },
+    {
+      "answers" : [
+        "Donkey Kong",
+        "Rampage",
+        "Congo Bongo",
+        "King Kong"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Donkey Kong is the barrel-throwing ape from the 1981 arcade game of that name.",
+      "id" : "videoGames-easy-9",
+      "points" : 100,
+      "prompt" : "Which large ape is the title character of a classic arcade game?"
+    },
+    {
+      "answers" : [
+        "The Spanish-American War",
+        "The War of 1812",
+        "The Revolutionary War",
+        "The Civil War"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The Union victory ended slavery and preserved the United States as one country.",
+      "id" : "history-easy-28",
+      "points" : 100,
+      "prompt" : "Which war was fought between the North and South in the United States?"
+    },
+    {
+      "answers" : [
+        "Adonis",
+        "Ganymede",
+        "Hyacinth",
+        "Narcissus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Narcissus fell in love with his own reflection, which is the root of the word narcissism.",
+      "id" : "mythology-medium-32",
+      "points" : 150,
+      "prompt" : "Which Greek figure fell in love with his reflection?"
+    },
+    {
+      "answers" : [
+        "Ecuador",
+        "Mozambique",
+        "Oman",
+        "Cyprus"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Oman was a major center of the ancient frankincense trade.",
+      "flag" : "flag-om",
+      "id" : "flags-medium-om",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Grinding it very finely",
+        "Storing it in the dark",
+        "Soaking it in water",
+        "Heating it in fat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Heating whole or ground spices in oil or butter releases their fat-soluble aromas before other ingredients arrive.",
+      "id" : "food-medium-48",
+      "points" : 150,
+      "prompt" : "What does blooming a spice involve?"
+    },
+    {
+      "answers" : [
+        "The Gobi",
+        "Antarctica",
+        "The Great Basin",
+        "Patagonia"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Antarctica is technically the largest desert, receiving very little precipitation each year.",
+      "id" : "geography-medium-44",
+      "points" : 150,
+      "prompt" : "Which desert is the largest cold desert on Earth?"
+    },
+    {
+      "answers" : [
+        "A punt returned for a touchdown",
+        "A punt kicked after crossing the line",
+        "A low, bouncing kickoff deliberately driven along the surface of the field",
+        "A deliberately short, high punt intended to limit a return"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It sacrifices distance for placement and hang time, often when a full punt might reach the end zone.",
+      "id" : "football-hard-39",
+      "points" : 250,
+      "prompt" : "What is a pooch punt?"
+    },
+    {
+      "answers" : [
+        "The enclosed passage connecting the dressing rooms with the playing field",
+        "The remote video room where assistant referees review possible errors",
+        "The marked zone where coaching staff may stand",
+        "The private room where match officials prepare and complete their report"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Only one person at a time may give tactical instructions from within it.",
+      "id" : "soccer-hard-29",
+      "points" : 250,
+      "prompt" : "What is the 'technical area'?"
+    },
+    {
+      "answers" : [
+        "Westgroup Energy",
+        "Cardiff Electric",
+        "NeXT Computer",
+        "Mutiny"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "At Cardiff Electric, they attempt to reverse-engineer an IBM PC and build a competing computer.",
+      "id" : "tv-hard-32",
+      "points" : 250,
+      "prompt" : "What company employs Joe MacMillan and Gordon Clark at the beginning of Halt and Catch Fire?"
+    }
+  ]
+}

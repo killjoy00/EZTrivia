@@ -1,0 +1,158 @@
+{
+  "date" : "2027-06-06",
+  "day" : 521,
+  "fingerprint" : "12060787142361189573",
+  "number" : 522,
+  "questions" : [
+    {
+      "answers" : [
+        "A goldfish",
+        "A clownfish",
+        "An angelfish",
+        "A blue tang"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Dory, who helps search for him, is a blue tang.",
+      "id" : "movies-easy-8",
+      "points" : 100,
+      "prompt" : "What kind of fish is Nemo?"
+    },
+    {
+      "answers" : [
+        "The stem",
+        "The leaves",
+        "The roots",
+        "The flower"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Root hairs greatly increase the surface area available for absorption.",
+      "id" : "science-easy-19",
+      "points" : 100,
+      "prompt" : "Which part of a plant absorbs water from the soil?"
+    },
+    {
+      "answers" : [
+        "The Seine",
+        "The Rhône",
+        "The Loire",
+        "The Rhine"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Seine divides central Paris into the Left Bank and Right Bank.",
+      "id" : "geography-easy-33",
+      "points" : 100,
+      "prompt" : "Which river flows through Paris?"
+    },
+    {
+      "answers" : [
+        "Renzo Piano",
+        "Norman Foster",
+        "Philip Johnson",
+        "I. M. Pei"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "I. M. Pei's glass-and-metal pyramid opened as the Louvre's main entrance in 1989.",
+      "id" : "art-medium-23",
+      "points" : 150,
+      "prompt" : "Who designed the glass pyramid at the Louvre?"
+    },
+    {
+      "answers" : [
+        "Sea otters",
+        "Manatees",
+        "Dolphins",
+        "Walruses"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Toothed whales such as dolphins use echolocation to navigate and hunt.",
+      "id" : "animals-medium-33",
+      "points" : 150,
+      "prompt" : "Which marine mammals use clicks and returning echoes to locate objects?"
+    },
+    {
+      "answers" : [
+        "Documentary prose",
+        "Naturalism",
+        "Social realism",
+        "Magical realism"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Magical realism treats extraordinary events as an ordinary part of everyday reality.",
+      "id" : "literature-medium-31",
+      "points" : 150,
+      "prompt" : "Which technique places fantastic events within an otherwise realistic world?"
+    },
+    {
+      "answers" : [
+        "A type of rebound",
+        "Two defenders exchanging their assigned players during a screen",
+        "A screen followed by the screener cutting to the basket",
+        "An inbounds play only"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It remains the most common action in professional basketball.",
+      "id" : "basketball-medium-9",
+      "points" : 150,
+      "prompt" : "What is a 'pick and roll'?"
+    },
+    {
+      "answers" : [
+        "Rush from the edge on every play",
+        "Cover the deepest half of the field",
+        "Follow the running back in man coverage only",
+        "Read the quarterback and jump routes in an intermediate zone"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "A robber often lurks beneath deeper coverage, looking to undercut crossing or in-breaking routes.",
+      "id" : "football-hard-40",
+      "points" : 250,
+      "prompt" : "What is a 'robber' defender assigned to do in pass coverage?"
+    },
+    {
+      "answers" : [
+        "A hinged metal mold used to shape a filled pastry",
+        "A heavy copper saucepan designed for confectionery work",
+        "A type of whisk",
+        "A water bath for gentle, even heating"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Custards and delicate sauces are cooked this way to avoid curdling.",
+      "id" : "food-hard-19",
+      "points" : 250,
+      "prompt" : "What is 'a bain-marie'?"
+    },
+    {
+      "answers" : [
+        "Athens",
+        "Thebes",
+        "Corinth",
+        "Sparta"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Spartan society organized itself around military training from early childhood.",
+      "id" : "history-hard-30",
+      "points" : 250,
+      "prompt" : "Which ancient Greek city-state was known for its military discipline?"
+    }
+  ]
+}

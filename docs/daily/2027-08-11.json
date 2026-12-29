@@ -1,0 +1,159 @@
+{
+  "date" : "2027-08-11",
+  "day" : 587,
+  "fingerprint" : "13445074038959306822",
+  "number" : 588,
+  "questions" : [
+    {
+      "answers" : [
+        "Michelangelo",
+        "Sandro Botticelli",
+        "Raphael",
+        "Leonardo da Vinci"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo da Vinci painted the Mona Lisa during the Italian Renaissance.",
+      "id" : "art-easy-1",
+      "points" : 100,
+      "prompt" : "Which Renaissance artist painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "New Zealand",
+        "Israel",
+        "Indonesia",
+        "Italy"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The shore of the Dead Sea is Earth's lowest exposed land elevation.",
+      "flag" : "flag-il",
+      "id" : "flags-easy-il",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "Canada",
+        "Russia",
+        "China"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Russia spans eleven time zones and two continents.",
+      "id" : "geography-easy-6",
+      "points" : 100,
+      "prompt" : "What is the largest country by land area?"
+    },
+    {
+      "answers" : [
+        "A shot taken after landing",
+        "A pass that rolls along the floor",
+        "A defensive slide",
+        "A soft one-handed shot over taller defenders"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Guards often release a floater in the lane before a rim protector can challenge at full height.",
+      "id" : "basketball-medium-40",
+      "points" : 150,
+      "prompt" : "What is a 'floater' or 'runner'?"
+    },
+    {
+      "answers" : [
+        "The penalty area",
+        "The corner area",
+        "The center circle",
+        "The goal area"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A goal kick may be taken from any point within the defending team's goal area, commonly called the six-yard box.",
+      "id" : "soccer-medium-13",
+      "points" : 150,
+      "prompt" : "From which marked area may a goal kick be taken?"
+    },
+    {
+      "answers" : [
+        "A late substitution",
+        "A missed blocking assignment on special teams",
+        "A defender jumping offside",
+        "An offensive player moving before the snap"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A false start is called when an offensive player moves before the snap.",
+      "id" : "football-medium-45",
+      "points" : 150,
+      "prompt" : "What does a false start penalize?"
+    },
+    {
+      "answers" : [
+        "Mamoru Hosoda",
+        "Makoto Shinkai",
+        "Hayao Miyazaki",
+        "Isao Takahata"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "It won the Academy Award for Best Animated Feature in 2003.",
+      "id" : "movies-medium-6",
+      "points" : 150,
+      "prompt" : "Who directed Spirited Away?"
+    },
+    {
+      "answers" : [
+        "Pac-Man",
+        "Pitfall",
+        "Yars' Revenge and Missile Command",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Unsold E.T. the Extra-Terrestrial cartridges were buried in a New Mexico landfill in 1983.",
+      "id" : "videoGames-hard-27",
+      "points" : 250,
+      "prompt" : "Which unsold Atari cartridges were famously buried in New Mexico?"
+    },
+    {
+      "answers" : [
+        "The outer edges of the transmitted picture were hidden",
+        "Fast movement appeared in slow motion",
+        "Black-and-white programs gained false color",
+        "Stereo audio collapsed into silence"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Because CRT displays varied, important action and titles were kept inside safe areas away from the edges.",
+      "id" : "tv-hard-16",
+      "points" : 250,
+      "prompt" : "What did overscan cause on many analog television sets?"
+    },
+    {
+      "answers" : [
+        "Exposition, development, and recapitulation",
+        "A set of variations played above a bass pattern that never changes",
+        "Alternating recurring vocal sections organized as verses and choruses",
+        "A single theme repeated"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "It became the standard first-movement structure in the classical era.",
+      "id" : "music-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'sonata form' built around?"
+    }
+  ]
+}

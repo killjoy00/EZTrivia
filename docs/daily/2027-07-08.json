@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-08",
+  "day" : 553,
+  "fingerprint" : "15786274637400833615",
+  "number" : 554,
+  "questions" : [
+    {
+      "answers" : [
+        "Neptune",
+        "Jupiter",
+        "Saturn",
+        "Earth"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "Atlantic",
+        "Pacific",
+        "Arctic",
+        "Indian"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Pacific lies to the west.",
+      "id" : "geography-easy-26",
+      "points" : 100,
+      "prompt" : "Which ocean lies east of the United States?"
+    },
+    {
+      "answers" : [
+        "Ankle plates",
+        "Knee braces",
+        "Shin guards",
+        "Padded compression sleeves"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Shin guards are required equipment, protecting the lower leg during tackles.",
+      "id" : "soccer-easy-42",
+      "points" : 100,
+      "prompt" : "What protective equipment do players wear on their lower legs?"
+    },
+    {
+      "answers" : [
+        "Mexico",
+        "Spain",
+        "Britain",
+        "France"
+      ],
+      "category" : "History",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The purchase from Napoleonic France roughly doubled the territory of the United States.",
+      "id" : "history-medium-33",
+      "points" : 150,
+      "prompt" : "From which country did the United States acquire the Louisiana Purchase in 1803?"
+    },
+    {
+      "answers" : [
+        "Barbados",
+        "Iran",
+        "Panama",
+        "Iraq"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Ancient Persian engineers used windcatchers to cool buildings without electricity.",
+      "flag" : "flag-ir",
+      "id" : "flags-medium-ir",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A chord built from eight different pitches sounding together",
+        "The interval between a note and one at double its frequency",
+        "A self-contained musical phrase that lasts for eight measures",
+        "An ensemble consisting of exactly eight performing musicians"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Notes an octave apart share a name because they sound so closely related.",
+      "id" : "music-medium-2",
+      "points" : 150,
+      "prompt" : "What does the term 'octave' describe?"
+    },
+    {
+      "answers" : [
+        "Fallout",
+        "Wasteland",
+        "Rage",
+        "Metro"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Fallout is set in a post-nuclear America styled after mid-century visions of the future.",
+      "id" : "videoGames-medium-2",
+      "points" : 150,
+      "prompt" : "Which game series is set in the post-nuclear American wasteland?"
+    },
+    {
+      "answers" : [
+        "Domes, mosaics, and gold backgrounds",
+        "Adobe walls and timber vigas",
+        "Glass, steel, and little applied ornament",
+        "Brick arches and carved gargoyles"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "International Style buildings favor simple volumes, modern materials, and minimal applied decoration.",
+      "id" : "art-hard-39",
+      "points" : 250,
+      "prompt" : "Which combination best describes the International Style?"
+    },
+    {
+      "answers" : [
+        "82",
+        "52",
+        "62",
+        "72"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Washington scored 72 against the New York Giants in 1966.",
+      "id" : "football-hard-17",
+      "points" : 250,
+      "prompt" : "How many points did the highest-scoring team in a single NFL game record?"
+    },
+    {
+      "answers" : [
+        "A concentrated liquid prepared by simmering bones and aromatics",
+        "Overheated oil that has developed burnt flavors and must be discarded",
+        "The browned residue used to build a sauce",
+        "The rendered fat released from food and collected in the bottom of a pan"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Deglazing dissolves it into liquid, capturing its concentrated flavor.",
+      "id" : "food-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'fond' in a pan after searing?"
+    }
+  ]
+}

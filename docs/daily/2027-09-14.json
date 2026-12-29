@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-14",
+  "day" : 621,
+  "fingerprint" : "6254388773141476018",
+  "number" : 622,
+  "questions" : [
+    {
+      "answers" : [
+        "Two overtimes",
+        "Two technical fouls",
+        "Two players scoring twenty",
+        "Reaching double figures in two statistical categories"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Ten or more in two categories, most often points and rebounds.",
+      "id" : "basketball-easy-24",
+      "points" : 100,
+      "prompt" : "What is a 'double-double'?"
+    },
+    {
+      "answers" : [
+        "A barrister",
+        "A detective",
+        "A journalist",
+        "A physician"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Sherlock Holmes is a consulting detective who solves cases through close observation and deduction.",
+      "id" : "literature-easy-11",
+      "points" : 100,
+      "prompt" : "What is Sherlock Holmes's profession?"
+    },
+    {
+      "answers" : [
+        "Wheat",
+        "Barley",
+        "Rice",
+        "Corn"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Steam builds inside the hard hull until the kernel ruptures and its starch expands.",
+      "id" : "food-easy-37",
+      "points" : 100,
+      "prompt" : "What kind of kernels expand to make popcorn?"
+    },
+    {
+      "answers" : [
+        "The Cold War",
+        "The Korean War",
+        "The Sino-Japanese War",
+        "The Vietnam War"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Korean War ended in 1953 with an armistice that left the peninsula divided.",
+      "id" : "history-medium-43",
+      "points" : 150,
+      "prompt" : "Which conflict left Korea divided at the 38th parallel?"
+    },
+    {
+      "answers" : [
+        "Ulaanbaatar",
+        "Tashkent",
+        "Astana",
+        "Bishkek"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Ulaanbaatar lies in the Tuul River valley and is Mongolia's dominant urban center.",
+      "id" : "geography-medium-31",
+      "points" : 150,
+      "prompt" : "What is the capital of Mongolia?"
+    },
+    {
+      "answers" : [
+        "Snaps the ball",
+        "Calls the defense",
+        "Blocks the safety",
+        "Catches the pass"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The center snaps the ball back to start every play, then blocks the defender in front.",
+      "id" : "football-medium-47",
+      "points" : 150,
+      "prompt" : "What does the center do to begin each play?"
+    },
+    {
+      "answers" : [
+        "Daisy",
+        "Rosebud",
+        "Bluebell",
+        "Snowdrop"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The word is Kane's dying utterance and the film's central mystery.",
+      "id" : "movies-medium-12",
+      "points" : 150,
+      "prompt" : "What is the name of the sled in Citizen Kane?"
+    },
+    {
+      "answers" : [
+        "National Television System Committee",
+        "Network Transmission Standards Council",
+        "New Television Signal Code",
+        "National Telecast Service Cooperative"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The committee developed analog television standards used in the United States and several other countries.",
+      "id" : "tv-hard-17",
+      "points" : 250,
+      "prompt" : "What does NTSC stand for in U.S. television history?"
+    },
+    {
+      "answers" : [
+        "Copper",
+        "Magnesium",
+        "Zinc",
+        "Iron"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Copper-containing hemocyanin gives the blood of many molluscs and arthropods a blue appearance when oxygenated.",
+      "id" : "animals-hard-34",
+      "points" : 250,
+      "prompt" : "Which metal is present in the oxygen-carrying pigment hemocyanin?"
+    },
+    {
+      "answers" : [
+        "Hecate",
+        "Ananke",
+        "Adrasteia",
+        "Enyo"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Hecate presided over witchcraft, ghosts, and crossroads in Greek religion.",
+      "id" : "mythology-hard-8",
+      "points" : 250,
+      "prompt" : "Which Greek goddess is associated with witchcraft and crossroads?"
+    }
+  ]
+}

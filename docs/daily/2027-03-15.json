@@ -1,0 +1,159 @@
+{
+  "date" : "2027-03-15",
+  "day" : 438,
+  "fingerprint" : "7986096525045793001",
+  "number" : 439,
+  "questions" : [
+    {
+      "answers" : [
+        "Rockstar",
+        "Mojang",
+        "Ubisoft",
+        "Valve"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Mojang, founded in Sweden by Markus Persson, built Minecraft before Microsoft bought the studio.",
+      "id" : "videoGames-easy-42",
+      "points" : 100,
+      "prompt" : "Which studio created Minecraft?"
+    },
+    {
+      "answers" : [
+        "Situation comedy",
+        "Situational commentary",
+        "Single-take comedy",
+        "Simulated comedy"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A sitcom builds recurring comedy around a regular cast and situation.",
+      "id" : "tv-easy-38",
+      "points" : 100,
+      "prompt" : "What does the word sitcom shorten?"
+    },
+    {
+      "answers" : [
+        "Edgar Allan Poe",
+        "Agatha Christie",
+        "Robert Louis Stevenson",
+        "Arthur Conan Doyle"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Arthur Conan Doyle introduced the detective in 1887 and wrote sixty Holmes stories in total.",
+      "id" : "literature-easy-45",
+      "points" : 100,
+      "prompt" : "Which author wrote the Sherlock Holmes stories?"
+    },
+    {
+      "answers" : [
+        "Bambi",
+        "Pinocchio",
+        "Snow White and the Seven Dwarfs",
+        "Fantasia"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Released in 1937, it was the first full-length cel-animated feature in English.",
+      "id" : "movies-medium-28",
+      "points" : 150,
+      "prompt" : "Which animated feature was the first produced by Walt Disney?"
+    },
+    {
+      "answers" : [
+        "Ethiopia",
+        "Paraguay",
+        "Mongolia",
+        "Iran"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Play very slowly",
+        "Play very softly",
+        "Play very quickly",
+        "Play very loudly"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "A relegation playoff",
+        "A match between local rivals",
+        "A cup final",
+        "A friendly match"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Derbies are often the most heated fixtures on a club's calendar.",
+      "id" : "soccer-medium-7",
+      "points" : 150,
+      "prompt" : "What is a 'derby' in soccer?"
+    },
+    {
+      "answers" : [
+        "4.5 billion years",
+        "100 billion years",
+        "13.8 billion years",
+        "500 million years"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "4.5 billion years is roughly the age of Earth, not the universe.",
+      "id" : "science-hard-17",
+      "points" : 250,
+      "prompt" : "What is the approximate age of the universe?"
+    },
+    {
+      "answers" : [
+        "Lake Tanganyika",
+        "Lake Turkana",
+        "Lake Victoria",
+        "Lake Malawi"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It is Africa's largest lake by surface area.",
+      "id" : "geography-hard-28",
+      "points" : 250,
+      "prompt" : "Which African lake is shared by Kenya, Uganda, and Tanzania?"
+    },
+    {
+      "answers" : [
+        "Shamhat",
+        "Humbaba",
+        "Enkidu",
+        "Utnapishtim"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Enkidu, created as his rival, becomes Gilgamesh's closest companion in the epic.",
+      "id" : "mythology-hard-29",
+      "points" : 250,
+      "prompt" : "Who becomes Gilgamesh's closest companion?"
+    }
+  ]
+}

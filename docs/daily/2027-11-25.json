@@ -1,0 +1,158 @@
+{
+  "date" : "2027-11-25",
+  "day" : 693,
+  "fingerprint" : "1390687771474402067",
+  "number" : 694,
+  "questions" : [
+    {
+      "answers" : [
+        "Korea",
+        "Japan",
+        "India",
+        "China"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Samurai served Japan's military elite for centuries before their legal privileges ended in the nineteenth century.",
+      "id" : "history-easy-33",
+      "points" : 100,
+      "prompt" : "The samurai were warriors associated with which country?"
+    },
+    {
+      "answers" : [
+        "Ammonia",
+        "Salt",
+        "Sugar",
+        "Water"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Two hydrogen atoms bonded to one oxygen atom.",
+      "id" : "science-easy-15",
+      "points" : 100,
+      "prompt" : "What is H2O commonly known as?"
+    },
+    {
+      "answers" : [
+        "A hexagon",
+        "A circle",
+        "A square",
+        "A triangle"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Each Egyptian pyramid rises from a square base, with four triangular faces meeting at a single point.",
+      "id" : "art-easy-49",
+      "points" : 100,
+      "prompt" : "Which shape forms the base of a traditional Egyptian pyramid?"
+    },
+    {
+      "answers" : [
+        "Catches the pass",
+        "Calls the defense",
+        "Snaps the ball",
+        "Blocks the safety"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The center snaps the ball back to start every play, then blocks the defender in front.",
+      "id" : "football-medium-47",
+      "points" : 150,
+      "prompt" : "What does the center do to begin each play?"
+    },
+    {
+      "answers" : [
+        "Delay every restart",
+        "Keep the ball in the air",
+        "Defend only inside one's own penalty area",
+        "Win the ball near the opponent's goal"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Attackers close down defenders and passing lanes as the opponent tries to build from the back.",
+      "id" : "soccer-medium-35",
+      "points" : 150,
+      "prompt" : "What does a high press attempt to do?"
+    },
+    {
+      "answers" : [
+        "An additional timeout granted after a team wins a replay challenge",
+        "A period in which every successful basket counts for twice its value",
+        "Extra points for long shots",
+        "Free throws awarded after enough team fouls"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "After the team-foul limit is reached, most later defensive fouls result in free throws; team-control fouls are an important exception.",
+      "id" : "basketball-medium-12",
+      "points" : 150,
+      "prompt" : "What is the 'bonus' or 'penalty' situation?"
+    },
+    {
+      "answers" : [
+        "Clusters of small muscular suction discs",
+        "Millions of tiny toe hairs",
+        "A thin continuous film of adhesive mucus",
+        "Dense rows of curved microscopic claws"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Branching toe hairs called setae create weak molecular attractions with the surface.",
+      "id" : "animals-medium-35",
+      "points" : 150,
+      "prompt" : "What microscopic structures help many geckos cling to smooth surfaces?"
+    },
+    {
+      "answers" : [
+        "Robert Richardson",
+        "Greig Fraser",
+        "Roger Deakins",
+        "Emmanuel Lubezki"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Greig Fraser won the Academy Award for Dune; Roger Deakins shot Blade Runner 2049.",
+      "id" : "movies-hard-10",
+      "points" : 250,
+      "prompt" : "Which cinematographer shot Dune (2021)?"
+    },
+    {
+      "answers" : [
+        "True Crime",
+        "Driver",
+        "The Getaway",
+        "Grand Theft Auto III"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Grand Theft Auto III moved the series into three dimensions and set the open-world crime template.",
+      "id" : "videoGames-hard-38",
+      "points" : 250,
+      "prompt" : "Which Rockstar game popularized the modern open-world crime template?"
+    },
+    {
+      "answers" : [
+        "Seven",
+        "Ten",
+        "Nine",
+        "Eight"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "A Spenserian stanza has eight lines of iambic pentameter followed by one alexandrine.",
+      "id" : "literature-hard-18",
+      "points" : 250,
+      "prompt" : "How many lines are in a Spenserian stanza?"
+    }
+  ]
+}

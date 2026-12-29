@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-26",
+  "day" : 390,
+  "fingerprint" : "1120667793596081864",
+  "number" : 391,
+  "questions" : [
+    {
+      "answers" : [
+        "Troy",
+        "Carthage",
+        "Pompeii",
+        "Athens"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Volcanic ash preserved streets, houses, and the shapes of victims for centuries.",
+      "id" : "history-easy-7",
+      "points" : 100,
+      "prompt" : "Which ancient city was buried by the eruption of Mount Vesuvius in AD 79?"
+    },
+    {
+      "answers" : [
+        "The Prado",
+        "The British Museum",
+        "The Louvre",
+        "The Uffizi Gallery"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Louvre in Paris has held the painting since the French Revolution, and shows it behind protective glass.",
+      "id" : "art-easy-45",
+      "points" : 100,
+      "prompt" : "In which museum is the Mona Lisa displayed?"
+    },
+    {
+      "answers" : [
+        "The narrator",
+        "The publisher",
+        "The protagonist",
+        "The editor"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The protagonist is the principal character whose goals usually drive the story.",
+      "id" : "literature-easy-33",
+      "points" : 100,
+      "prompt" : "What is the main character of a story called?"
+    },
+    {
+      "answers" : [
+        "Martin Scorsese",
+        "Brian De Palma",
+        "Michael Mann",
+        "Francis Ford Coppola"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Scorsese adapted the gangster film from Nicholas Pileggi's nonfiction book Wiseguy.",
+      "id" : "movies-medium-32",
+      "points" : 150,
+      "prompt" : "Who directed Goodfellas?"
+    },
+    {
+      "answers" : [
+        "The Elder Scrolls V",
+        "Daggerfall",
+        "Oblivion",
+        "Morrowind"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Elder Scrolls V is subtitled Skyrim and is set in that northern province.",
+      "id" : "videoGames-medium-3",
+      "points" : 150,
+      "prompt" : "Which Bethesda game is set in the province of Skyrim?"
+    },
+    {
+      "answers" : [
+        "Serbia",
+        "Georgia",
+        "El Salvador",
+        "Singapore"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Archaeological evidence in Georgia shows wine-making traditions about eight thousand years old.",
+      "flag" : "flag-ge",
+      "id" : "flags-medium-ge",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A run up the middle",
+        "A pre-snap shift by receivers",
+        "A defensive blitz call",
+        "A fake handoff before a pass"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A play-action fake handoff freezes linebackers, opening space behind them for a pass downfield.",
+      "id" : "football-medium-43",
+      "points" : 150,
+      "prompt" : "What is play action in football?"
+    },
+    {
+      "answers" : [
+        "The geographic pole toward which a magnetic compass is aligned",
+        "The greatest northern or southern latitude reached along a route",
+        "The point on Earth's surface diametrically opposite another",
+        "The coastal location experiencing the maximum height of a tide"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Most land antipodes fall in the ocean, because land is unevenly distributed.",
+      "id" : "geography-hard-27",
+      "points" : 250,
+      "prompt" : "What does 'antipode' mean?"
+    },
+    {
+      "answers" : [
+        "The Wheel of Fire",
+        "The Traveling Symphony",
+        "The Lakeshore Players",
+        "The Understudy Company"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The troupe circles the Great Lakes performing Shakespeare and music after the pandemic.",
+      "id" : "tv-hard-33",
+      "points" : 250,
+      "prompt" : "What is the name of the traveling theater and music troupe in Station Eleven?"
+    },
+    {
+      "answers" : [
+        "A melodic line performed in the reverse of its written note order",
+        "A vocal delivery between speaking and singing",
+        "A sustained roll played on the bass drum beneath an orchestral crescendo",
+        "A marked passage in which a choir remains silent for a prescribed number of bars"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The performer follows notated contours but leaves pitches in a speech-like manner.",
+      "id" : "music-hard-37",
+      "points" : 250,
+      "prompt" : "What is Sprechstimme?"
+    }
+  ]
+}

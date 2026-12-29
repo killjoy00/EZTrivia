@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-06",
+  "day" : 460,
+  "fingerprint" : "5408396059159528681",
+  "number" : 461,
+  "questions" : [
+    {
+      "answers" : [
+        "Lentils",
+        "Chickpeas",
+        "Peas",
+        "White beans"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tahini, lemon, and garlic round out the classic recipe.",
+      "id" : "food-easy-8",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in hummus?"
+    },
+    {
+      "answers" : [
+        "The team captain",
+        "An assistant referee",
+        "The fourth official",
+        "The video assistant referee"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Assistant referees help judge offside, ball-out-of-play decisions, and offenses near their touchline.",
+      "id" : "soccer-easy-35",
+      "points" : 100,
+      "prompt" : "Which official commonly patrols a touchline with a flag?"
+    },
+    {
+      "answers" : [
+        "Denmark",
+        "New Zealand",
+        "Belgium",
+        "Switzerland"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "LEGO was invented in the Danish town of Billund.",
+      "flag" : "flag-dk",
+      "id" : "flags-easy-dk",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Dr. Elliot Kupferberg",
+        "Dr. Jennifer Melfi",
+        "Dr. Wendy Rhoades",
+        "Dr. Lilian Thurman"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Tony's sessions with Dr. Melfi frame much of the series' examination of his family and criminal life.",
+      "id" : "tv-medium-2",
+      "points" : 150,
+      "prompt" : "Who is Tony Soprano's psychiatrist in The Sopranos?"
+    },
+    {
+      "answers" : [
+        "Moscow",
+        "Prague",
+        "Kyiv",
+        "St. Petersburg"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The devil and his entourage disrupt Soviet Moscow in Mikhail Bulgakov's novel.",
+      "id" : "literature-medium-19",
+      "points" : 150,
+      "prompt" : "In which city is much of The Master and Margarita set?"
+    },
+    {
+      "answers" : [
+        "Ground motion",
+        "Solar activity",
+        "Wind direction",
+        "Rainfall"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A seismograph records ground motion produced by seismic waves, including those from earthquakes.",
+      "id" : "science-medium-25",
+      "points" : 150,
+      "prompt" : "What does a seismograph directly record?"
+    },
+    {
+      "answers" : [
+        "Point guard",
+        "Center",
+        "Power forward",
+        "Shooting guard"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The shooting guard, sometimes called the two guard, works off screens for jump shots.",
+      "id" : "basketball-medium-6",
+      "points" : 150,
+      "prompt" : "Which position is traditionally the team's best outside shooter?"
+    },
+    {
+      "answers" : [
+        "Zero Dark Thirty",
+        "The Hurt Locker",
+        "Detroit",
+        "Point Break"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Bigelow became the first woman to win Best Director, in 2010.",
+      "id" : "movies-hard-17",
+      "points" : 250,
+      "prompt" : "Which film won the Academy Award for Best Picture and was directed by Kathryn Bigelow?"
+    },
+    {
+      "answers" : [
+        "Identical chords in unison",
+        "Only the bass rhythm",
+        "The beats of a drum pattern",
+        "Successive notes of a melodic line"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "The changing tone colors become part of how the melody is perceived.",
+      "id" : "music-hard-32",
+      "points" : 250,
+      "prompt" : "What does Klangfarbenmelodie distribute among instruments?"
+    },
+    {
+      "answers" : [
+        "Metroidvania",
+        "Boomer shooter",
+        "Soulslike",
+        "Roguelite"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Metroidvania combines Metroid and Castlevania, naming games built on interconnected maps.",
+      "id" : "videoGames-hard-34",
+      "points" : 250,
+      "prompt" : "Which genre name comes from combining two Nintendo series?"
+    }
+  ]
+}

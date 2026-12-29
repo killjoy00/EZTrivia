@@ -1,0 +1,159 @@
+{
+  "date" : "2027-07-25",
+  "day" : 570,
+  "fingerprint" : "8959539920885524067",
+  "number" : 571,
+  "questions" : [
+    {
+      "answers" : [
+        "Saffron",
+        "Cinnamon",
+        "Vanilla",
+        "Cardamom"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Each saffron thread is a stigma hand-picked from a crocus flower.",
+      "id" : "food-easy-5",
+      "points" : 100,
+      "prompt" : "Which spice is the most expensive by weight?"
+    },
+    {
+      "answers" : [
+        "Frogger",
+        "Crossy Road",
+        "Leap Day",
+        "Toad Treasure"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Frogger has players guide a frog across traffic and a river to reach safety.",
+      "id" : "videoGames-easy-33",
+      "points" : 100,
+      "prompt" : "Which game has players guide a frog across a busy road?"
+    },
+    {
+      "answers" : [
+        "Phobos",
+        "Europa",
+        "Titan",
+        "The Moon"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The others listed orbit Saturn, Jupiter, and Mars.",
+      "id" : "science-easy-10",
+      "points" : 100,
+      "prompt" : "What is Earth's only natural satellite?"
+    },
+    {
+      "answers" : [
+        "The Stone of Scone",
+        "The Holy Grail",
+        "The Horn of Roland",
+        "The Spear of Lugh"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The knights of the Round Table set out on a quest for the Holy Grail.",
+      "id" : "mythology-medium-39",
+      "points" : 150,
+      "prompt" : "Which object did Arthur's knights famously seek?"
+    },
+    {
+      "answers" : [
+        "Alien",
+        "The Thing",
+        "Starship Troopers",
+        "Predator"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The creature was designed by the Swiss artist H. R. Giger.",
+      "id" : "movies-medium-13",
+      "points" : 150,
+      "prompt" : "Which film franchise features the Xenomorph?"
+    },
+    {
+      "answers" : [
+        "Jordan",
+        "Ethiopia",
+        "Kazakhstan",
+        "Tanzania"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Kazakhstan is the world's largest landlocked country.",
+      "flag" : "flag-kz",
+      "id" : "flags-medium-kz",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A full-court trap",
+        "A one-on-one matchup",
+        "A four-man screen",
+        "A deliberate shot-clock violation"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "An isolation play clears space so one attacker faces a single defender one-on-one.",
+      "id" : "basketball-medium-44",
+      "points" : 150,
+      "prompt" : "What does an isolation play set up?"
+    },
+    {
+      "answers" : [
+        "Between 75 and 80 centimeters",
+        "Between 55 and 58 centimeters",
+        "Between 68 and 70 centimeters",
+        "Exactly 72 centimeters"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Laws of the Game also set weight and pressure ranges.",
+      "id" : "soccer-hard-18",
+      "points" : 250,
+      "prompt" : "How is the ball's circumference regulated for a size 5 ball?"
+    },
+    {
+      "answers" : [
+        "Boss Tweed",
+        "Enoch L. Johnson",
+        "Tom Pendergast",
+        "Frank Hague"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The fictional Nucky shares Johnson's nickname, political influence, and Prohibition-era setting.",
+      "id" : "tv-hard-30",
+      "points" : 250,
+      "prompt" : "Boardwalk Empire's Nucky Thompson was modeled partly on which Atlantic City political boss?"
+    },
+    {
+      "answers" : [
+        "Changing the tuning of each pitch unpredictably at every performance",
+        "Tuning based on simple whole-number frequency ratios",
+        "Dividing each octave into equal steps on a logarithmic frequency scale",
+        "Tuning every instrument to a reference pitch fixed at exactly A440"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Fixed just-intonation tuning produces pure intervals in selected keys but problematic intervals after distant modulation; adaptive performers can retune.",
+      "id" : "music-hard-19",
+      "points" : 250,
+      "prompt" : "What is just intonation?"
+    }
+  ]
+}

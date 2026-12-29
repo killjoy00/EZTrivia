@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-04",
+  "day" : 580,
+  "fingerprint" : "16092280328362520721",
+  "number" : 581,
+  "questions" : [
+    {
+      "answers" : [
+        "Basketball",
+        "Rugby",
+        "Soccer",
+        "Cricket"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The American football coach is hired to manage the fictional soccer club AFC Richmond.",
+      "id" : "tv-easy-28",
+      "points" : 100,
+      "prompt" : "Which sport does Ted Lasso coach in England?"
+    },
+    {
+      "answers" : [
+        "32",
+        "24",
+        "36",
+        "28"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Thirty-two clubs are split evenly between the AFC and the NFC.",
+      "id" : "football-easy-30",
+      "points" : 100,
+      "prompt" : "How many teams are in the National Football League?"
+    },
+    {
+      "answers" : [
+        "Tyrfing",
+        "Gram",
+        "Durendal",
+        "Excalibur"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Excalibur was King Arthur's sword and the emblem of his right to rule.",
+      "id" : "mythology-easy-27",
+      "points" : 100,
+      "prompt" : "What was the name of King Arthur's sword?"
+    },
+    {
+      "answers" : [
+        "Both parents in turn",
+        "The male",
+        "The female",
+        "Neither parent"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The female deposits eggs into the male's pouch, where he fertilizes and carries them.",
+      "id" : "animals-medium-32",
+      "points" : 150,
+      "prompt" : "Which parent carries developing seahorse young in a brood pouch?"
+    },
+    {
+      "answers" : [
+        "Replacing the dialogue track",
+        "Duplicating film negatives",
+        "Recording a second camera angle",
+        "Adding subtitles to prints"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dubbing replaces the dialogue track, often to present a film in another language.",
+      "id" : "movies-medium-50",
+      "points" : 150,
+      "prompt" : "What is dubbing in film production?"
+    },
+    {
+      "answers" : [
+        "Chester Himes",
+        "Ralph Ellison",
+        "Richard Wright",
+        "James Baldwin"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Ralph Ellison's unnamed narrator describes being made socially invisible by racism.",
+      "id" : "literature-medium-7",
+      "points" : 150,
+      "prompt" : "Who wrote the 1952 novel Invisible Man?"
+    },
+    {
+      "answers" : [
+        "The ribosome",
+        "The mitochondrion",
+        "The lysosome",
+        "The chloroplast"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Chloroplasts contain chlorophyll and convert light energy into chemical energy.",
+      "id" : "science-medium-31",
+      "points" : 150,
+      "prompt" : "Which organelle carries out photosynthesis in plant cells?"
+    },
+    {
+      "answers" : [
+        "Meridian 59",
+        "EverQuest",
+        "Ultima Online",
+        "Asheron's Call"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ultima Online launched in 1997 and brought the graphical MMORPG to a wide audience.",
+      "id" : "videoGames-hard-25",
+      "points" : 250,
+      "prompt" : "Which 1997 game is credited with popularizing the graphical MMORPG?"
+    },
+    {
+      "answers" : [
+        "Waterloo",
+        "Trafalgar",
+        "Austerlitz",
+        "Borodino"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The defeat in present-day Belgium led to his exile on Saint Helena.",
+      "id" : "history-hard-13",
+      "points" : 250,
+      "prompt" : "Which battle in 1815 ended Napoleon's rule?"
+    },
+    {
+      "answers" : [
+        "The browned residue used to build a sauce",
+        "The rendered fat released from food and collected in the bottom of a pan",
+        "A concentrated liquid prepared by simmering bones and aromatics",
+        "Overheated oil that has developed burnt flavors and must be discarded"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Deglazing dissolves it into liquid, capturing its concentrated flavor.",
+      "id" : "food-hard-30",
+      "points" : 250,
+      "prompt" : "What is 'fond' in a pan after searing?"
+    }
+  ]
+}

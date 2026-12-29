@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-14",
+  "day" : 378,
+  "fingerprint" : "1368589936484294674",
+  "number" : 379,
+  "questions" : [
+    {
+      "answers" : [
+        "Seven",
+        "Five",
+        "Eight",
+        "Six"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Seven distinct notes, with the eighth repeating the first an octave higher.",
+      "id" : "music-easy-15",
+      "points" : 100,
+      "prompt" : "How many notes are in a standard major scale before repeating?"
+    },
+    {
+      "answers" : [
+        "Pasta",
+        "Sausage",
+        "Cheese",
+        "Bread"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Traditional mozzarella is a stretched-curd cheese made from buffalo or cow's milk.",
+      "id" : "food-easy-38",
+      "points" : 100,
+      "prompt" : "What type of food is mozzarella?"
+    },
+    {
+      "answers" : [
+        "The Final Reckoning",
+        "Tribal Council",
+        "The Judges' Table",
+        "The Elimination Room"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Players cast secret votes at Tribal Council, where the host reveals the result.",
+      "id" : "tv-easy-36",
+      "points" : 100,
+      "prompt" : "In Survivor, what meeting usually ends with a contestant being voted out?"
+    },
+    {
+      "answers" : [
+        "Se7en",
+        "Zodiac",
+        "The Girl with the Dragon Tattoo",
+        "The Silence of the Lambs"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "It is one of only three films to win all five major Academy Awards.",
+      "id" : "movies-medium-5",
+      "points" : 150,
+      "prompt" : "Which film features the character Hannibal Lecter opposite Clarice Starling?"
+    },
+    {
+      "answers" : [
+        "A kickoff carried a long distance before the returner is tackled",
+        "Third down with many yards still needed",
+        "The final possession played before the third quarter comes to an end",
+        "A field-goal attempt taken from an unusually great distance"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It is a passing situation, so defenses often bring extra pass rushers.",
+      "id" : "football-medium-15",
+      "points" : 150,
+      "prompt" : "What does 'third and long' describe?"
+    },
+    {
+      "answers" : [
+        "Seville",
+        "Toledo",
+        "Córdoba",
+        "Granada"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The Alhambra is a palace and fortress complex overlooking Granada.",
+      "id" : "art-medium-32",
+      "points" : 150,
+      "prompt" : "In which Spanish city is the Alhambra?"
+    },
+    {
+      "answers" : [
+        "Rumi",
+        "Ferdowsi",
+        "Omar Khayyam",
+        "Hafez"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Poems attributed to Omar Khayyam became famous in English through Edward FitzGerald's adaptation.",
+      "id" : "literature-medium-23",
+      "points" : 150,
+      "prompt" : "Who wrote the Persian quatrains commonly known in English as the Rubáiyát?"
+    },
+    {
+      "answers" : [
+        "It stores oxygen",
+        "It produces body heat",
+        "It dissolves shells",
+        "It conserves water"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Uric acid can leave the body as a concentrated paste, requiring less water than urea or ammonia.",
+      "id" : "animals-hard-35",
+      "points" : 250,
+      "prompt" : "Why do many birds and reptiles excrete nitrogen mainly as uric acid?"
+    },
+    {
+      "answers" : [
+        "Comoros",
+        "Dominica",
+        "Guinea",
+        "Northern Mariana Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Comoros is nicknamed the Perfume Islands for fragrant crops such as ylang-ylang.",
+      "flag" : "flag-km",
+      "id" : "flags-hard-km",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "The minimum mass of a planet",
+        "The maximum mass of a stable white dwarf",
+        "The size of the observable universe",
+        "The speed limit of a photon"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Around 1.4 solar masses; above it a white dwarf collapses further.",
+      "id" : "science-hard-1",
+      "points" : 250,
+      "prompt" : "What is the Chandrasekhar limit?"
+    }
+  ]
+}

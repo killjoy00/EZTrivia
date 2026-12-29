@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-27",
+  "day" : 542,
+  "fingerprint" : "43161787637898067",
+  "number" : 543,
+  "questions" : [
+    {
+      "answers" : [
+        "Ferdinand Magellan",
+        "James Cook",
+        "Christopher Columbus",
+        "Marco Polo"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Magellan died in the Philippines; Juan Sebastián Elcano completed the voyage in 1522.",
+      "id" : "history-easy-26",
+      "points" : 100,
+      "prompt" : "Which explorer's expedition first sailed around the world?"
+    },
+    {
+      "answers" : [
+        "The Grammy",
+        "The Oscar",
+        "The Emmy",
+        "The Golden Bear"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Oscar, awarded by the Academy, is film's most recognized honor.",
+      "id" : "movies-easy-41",
+      "points" : 100,
+      "prompt" : "Which award is Hollywood's most famous film honor?"
+    },
+    {
+      "answers" : [
+        "Sweden",
+        "Canada",
+        "Russia",
+        "Ireland"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Celsius temperature scale is named for Swedish astronomer Anders Celsius.",
+      "flag" : "flag-se",
+      "id" : "flags-easy-se",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Keyboard",
+        "Bass guitar",
+        "Electric guitar",
+        "Drums"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "He often played a right-handed Stratocaster restrung and flipped for left hand.",
+      "id" : "music-medium-12",
+      "points" : 150,
+      "prompt" : "Which instrument did Jimi Hendrix famously play?"
+    },
+    {
+      "answers" : [
+        "Latin",
+        "Old English",
+        "Old Norse",
+        "Middle English"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Beowulf is the longest surviving heroic poem in Old English.",
+      "id" : "literature-medium-26",
+      "points" : 150,
+      "prompt" : "In which language was Beowulf composed?"
+    },
+    {
+      "answers" : [
+        "Anno",
+        "Total War",
+        "Civilization",
+        "Age of Empires"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Civilization has players guide a nation from ancient settlement to the space age.",
+      "id" : "videoGames-medium-15",
+      "points" : 150,
+      "prompt" : "Which strategy series asks players to build a civilization across history?"
+    },
+    {
+      "answers" : [
+        "Chad",
+        "Democratic Republic of the Congo",
+        "Sudan",
+        "Algeria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Algeria became Africa's largest country by area after South Sudan's independence divided Sudan in 2011.",
+      "id" : "geography-medium-45",
+      "points" : 150,
+      "prompt" : "Which is the largest African country by area?"
+    },
+    {
+      "answers" : [
+        "Momentum",
+        "Kinetic energy",
+        "Mass",
+        "Charge"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Momentum is conserved in both; kinetic energy only in elastic collisions.",
+      "id" : "science-hard-28",
+      "points" : 250,
+      "prompt" : "Which quantity is conserved in an elastic collision but not an inelastic one?"
+    },
+    {
+      "answers" : [
+        "Westwood Eternal Care",
+        "Diaz Family Mortuary",
+        "Fisher & Sons Funeral Home",
+        "Rosewood Memorial Chapel"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Fishers live above and operate their Los Angeles funeral home.",
+      "id" : "tv-hard-28",
+      "points" : 250,
+      "prompt" : "What is the name of the Fisher family's business in Six Feet Under?"
+    },
+    {
+      "answers" : [
+        "Tefnut",
+        "Sekhmet",
+        "Wadjet",
+        "Seshat"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Sekhmet, the lion-headed goddess, embodied the destructive heat of the sun.",
+      "id" : "mythology-hard-21",
+      "points" : 250,
+      "prompt" : "Which Egyptian goddess has the head of a lioness?"
+    }
+  ]
+}

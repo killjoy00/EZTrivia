@@ -1,0 +1,158 @@
+{
+  "date" : "2027-04-24",
+  "day" : 478,
+  "fingerprint" : "6356985546349528032",
+  "number" : 479,
+  "questions" : [
+    {
+      "answers" : [
+        "Aluminum",
+        "Bronze",
+        "Iron",
+        "Copper"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Thin copper sheets form the statue's exterior and have weathered to a green patina.",
+      "id" : "art-easy-25",
+      "points" : 100,
+      "prompt" : "Which metal forms the outer surface of the Statue of Liberty?"
+    },
+    {
+      "answers" : [
+        "A trailer",
+        "A prologue",
+        "A promotional insert",
+        "An epilogue"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A trailer previews a film to build interest before its release.",
+      "id" : "movies-easy-44",
+      "points" : 100,
+      "prompt" : "What is a short preview shown before a film's release called?"
+    },
+    {
+      "answers" : [
+        "Candy Crush Saga",
+        "Bubble Witch",
+        "Toon Blast",
+        "Gardenscapes"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Candy Crush Saga is the match-three puzzle game built around swapping colored candies.",
+      "id" : "videoGames-easy-38",
+      "points" : 100,
+      "prompt" : "Which match-three mobile game features colored candies?"
+    },
+    {
+      "answers" : [
+        "Chile",
+        "Iceland",
+        "Japan",
+        "Indonesia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Indonesia lies where several tectonic plates meet and contains many active volcanoes along the Sunda Arc.",
+      "id" : "geography-medium-15",
+      "points" : 150,
+      "prompt" : "Which country contains the volcanic Sunda Arc, including Krakatau and Mount Merapi?"
+    },
+    {
+      "answers" : [
+        "The match is abandoned",
+        "They play with one fewer player",
+        "They lose a goal",
+        "A substitute replaces them"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The sent-off player cannot be replaced, so the team is down to ten.",
+      "id" : "soccer-medium-8",
+      "points" : 150,
+      "prompt" : "What happens to a team whose player is sent off?"
+    },
+    {
+      "answers" : [
+        "The sideline seating area reserved for players and coaching staff",
+        "The scorer's table",
+        "The area near the basket where big men operate",
+        "The backboard support"
+      ],
+      "category" : "Basketball",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Low post is near the basket; high post is closer to the free-throw line.",
+      "id" : "basketball-medium-25",
+      "points" : 150,
+      "prompt" : "What is 'the post'?"
+    },
+    {
+      "answers" : [
+        "The lesser water boatman",
+        "The howler monkey",
+        "The pistol shrimp",
+        "The cicada"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Male lesser water boatmen produce underwater courtship calls measured near 79 decibels despite being only a few millimeters long.",
+      "id" : "animals-medium-12",
+      "points" : 150,
+      "prompt" : "Which animal has been recorded as exceptionally loud relative to its body size?"
+    },
+    {
+      "answers" : [
+        "The maximum mass of a stable white dwarf",
+        "The speed limit of a photon",
+        "The minimum mass of a planet",
+        "The size of the observable universe"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Around 1.4 solar masses; above it a white dwarf collapses further.",
+      "id" : "science-hard-1",
+      "points" : 250,
+      "prompt" : "What is the Chandrasekhar limit?"
+    },
+    {
+      "answers" : [
+        "A fade route paired with a slant",
+        "Four receivers running vertically to stretch every deep defender",
+        "Two shallow crossing routes that pass close together",
+        "A running back screen"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The intersecting routes create traffic for man defenders and settle into open areas against zone coverage.",
+      "id" : "football-hard-34",
+      "points" : 250,
+      "prompt" : "What is the core of the passing concept called 'mesh'?"
+    },
+    {
+      "answers" : [
+        "Vibhishana",
+        "Hanuman",
+        "Sugriva",
+        "Jatayu"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Hanuman is the monkey deity whose devotion to Rama drives much of the Ramayana.",
+      "id" : "mythology-hard-26",
+      "points" : 250,
+      "prompt" : "Which Hindu figure is the devoted monkey ally of Rama?"
+    }
+  ]
+}

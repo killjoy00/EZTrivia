@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-22",
+  "day" : 629,
+  "fingerprint" : "11423417574294897973",
+  "number" : 630,
+  "questions" : [
+    {
+      "answers" : [
+        "Attorney",
+        "Physician",
+        "Professor",
+        "Detective"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "House is a brilliant hospital diagnostician known for solving unusual medical cases.",
+      "id" : "tv-easy-24",
+      "points" : 100,
+      "prompt" : "What is Dr. Gregory House's profession in House?"
+    },
+    {
+      "answers" : [
+        "Horus",
+        "Thoth",
+        "Sobek",
+        "Anubis"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Anubis, shown with a jackal head, guided the dead and oversaw mummification.",
+      "id" : "mythology-easy-16",
+      "points" : 100,
+      "prompt" : "Which Egyptian god has the head of a jackal?"
+    },
+    {
+      "answers" : [
+        "A shutout kick",
+        "A blank",
+        "A clean sheet",
+        "A nil draw"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Goalkeepers and defenses take particular pride in clean-sheet records.",
+      "id" : "soccer-easy-9",
+      "points" : 100,
+      "prompt" : "What is a match in which a team concedes no goals called?"
+    },
+    {
+      "answers" : [
+        "The peregrine falcon",
+        "The frigatebird",
+        "The common swift",
+        "The albatross"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The common swift holds the record for level flight, distinct from the peregrine's diving speed.",
+      "id" : "animals-medium-50",
+      "points" : 150,
+      "prompt" : "Which bird is fastest in level flight?"
+    },
+    {
+      "answers" : [
+        "Holding",
+        "Tripping",
+        "Clipping",
+        "Offside"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "NFL defensive offside is normally a live-ball five-yard foul, so the offense may sometimes choose the result of the play instead.",
+      "id" : "football-medium-13",
+      "points" : 150,
+      "prompt" : "What is the foul when a defensive player crosses the line of scrimmage before the snap?"
+    },
+    {
+      "answers" : [
+        "The Azov Sea",
+        "The Caspian Sea",
+        "The Aral Sea",
+        "The Black Sea"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Diverting the rivers feeding the Aral Sea for cotton left most of its bed dry.",
+      "id" : "geography-medium-43",
+      "points" : 150,
+      "prompt" : "Which inland sea shrank after Soviet irrigation diverted its rivers?"
+    },
+    {
+      "answers" : [
+        "Pushing the ball upcourt before the defense sets",
+        "Calling an immediate timeout before the opponent can inbound the ball",
+        "A shot clock reset",
+        "A halftime interval"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Fast breaks convert defensive rebounds and steals into easy baskets.",
+      "id" : "basketball-medium-15",
+      "points" : 150,
+      "prompt" : "What is a 'fast break'?"
+    },
+    {
+      "answers" : [
+        "The Ancestral Pueblo culture",
+        "The Mississippian culture",
+        "The Dorset culture",
+        "The Clovis culture"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Its great earthen mounds rose near the Mississippi River across from present-day St. Louis.",
+      "id" : "history-hard-38",
+      "points" : 250,
+      "prompt" : "Cahokia was the largest known urban center of which North American culture?"
+    },
+    {
+      "answers" : [
+        "Shi Nai'an",
+        "Cao Xueqin",
+        "Wu Cheng'en",
+        "Luo Guanzhong"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Cao Xueqin is credited with the novel's first eighty chapters; its final form has a complex publication history.",
+      "id" : "literature-hard-40",
+      "points" : 250,
+      "prompt" : "Who is generally credited as the principal author of Dream of the Red Chamber?"
+    },
+    {
+      "answers" : [
+        "Hatching",
+        "Frottage",
+        "Impasto",
+        "Sfumato"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Sfumato layers subtle tones to blur edges, a technique strongly associated with Leonardo.",
+      "id" : "art-hard-20",
+      "points" : 250,
+      "prompt" : "Which technique creates soft, smoky transitions without hard outlines?"
+    }
+  ]
+}

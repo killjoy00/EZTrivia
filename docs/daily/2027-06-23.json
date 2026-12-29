@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-23",
+  "day" : 538,
+  "fingerprint" : "7879527454870328522",
+  "number" : 539,
+  "questions" : [
+    {
+      "answers" : [
+        "A puppy",
+        "A cub",
+        "A kit",
+        "A foal"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "A foal is a young horse and a kit is a young fox or rabbit.",
+      "id" : "animals-easy-21",
+      "points" : 100,
+      "prompt" : "What is a young dog called?"
+    },
+    {
+      "answers" : [
+        "5 yards",
+        "10 yards",
+        "20 yards",
+        "15 yards"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Both end zones are ten yards deep, making the full field 120 yards end to end.",
+      "id" : "football-easy-13",
+      "points" : 100,
+      "prompt" : "How deep is each end zone?"
+    },
+    {
+      "answers" : [
+        "Microsoft",
+        "Atari",
+        "Nintendo",
+        "Sony"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Microsoft makes the Xbox, which it first released in 2001.",
+      "id" : "videoGames-easy-19",
+      "points" : 100,
+      "prompt" : "Which company makes the Xbox console?"
+    },
+    {
+      "answers" : [
+        "Introducing the closing credits",
+        "Marking a flashback",
+        "Setting the scene's location",
+        "Ending a sequence quickly"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "An establishing shot opens a scene by setting its location before the camera moves closer.",
+      "id" : "movies-medium-46",
+      "points" : 150,
+      "prompt" : "What is an establishing shot for?"
+    },
+    {
+      "answers" : [
+        "For an Indian emperor",
+        "For a family village",
+        "For a Hindu festival",
+        "For a Russian writer"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Gogol Ganguli is named after Russian writer Nikolai Gogol, whose work matters to his father.",
+      "id" : "literature-medium-16",
+      "points" : 150,
+      "prompt" : "Why is the protagonist of The Namesake named Gogol?"
+    },
+    {
+      "answers" : [
+        "Bahrain",
+        "Bolivia",
+        "Armenia",
+        "Namibia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Armenia traditionally dates its adoption of Christianity as a state religion to 301.",
+      "flag" : "flag-am",
+      "id" : "flags-medium-am",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A change in a wave's direction as its speed changes between media",
+        "The splitting of an atomic nucleus",
+        "The complete absorption of a wave",
+        "The production of an electric charge"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Light bends at an interface because it travels at different speeds in the two materials.",
+      "id" : "science-medium-38",
+      "points" : 150,
+      "prompt" : "What is refraction?"
+    },
+    {
+      "answers" : [
+        "The expected storage time before the oil develops a rancid flavor",
+        "The temperature at which a liquid cooking oil becomes solid",
+        "The point at which heating makes an oil's flavor most pronounced",
+        "The temperature at which it begins to break down and smoke"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Beyond it the oil develops off flavors and releases irritating compounds.",
+      "id" : "food-hard-29",
+      "points" : 250,
+      "prompt" : "What is 'the smoke point' of an oil?"
+    },
+    {
+      "answers" : [
+        "The Italian national team and leading Italian clubs during the 1930s",
+        "England in the 1960s",
+        "The Netherlands and Ajax in the 1970s",
+        "The Brazilian national team and Santos during the 1950s"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Players interchanged positions fluidly, with Rinus Michels and Johan Cruyff its best-known figures.",
+      "id" : "soccer-hard-12",
+      "points" : 250,
+      "prompt" : "What was 'Total Football' associated with?"
+    },
+    {
+      "answers" : [
+        "Classical temple fronts",
+        "Strong horizontal lines",
+        "Mirrored curtain walls",
+        "Pointed Gothic spires"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Prairie houses use low roofs, broad eaves, open plans, and horizontal emphasis.",
+      "id" : "art-hard-38",
+      "points" : 250,
+      "prompt" : "Which feature is characteristic of Frank Lloyd Wright's Prairie style?"
+    }
+  ]
+}

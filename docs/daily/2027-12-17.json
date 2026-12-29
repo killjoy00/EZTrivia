@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-17",
+  "day" : 715,
+  "fingerprint" : "11638606415101905101",
+  "number" : 716,
+  "questions" : [
+    {
+      "answers" : [
+        "An epilogue",
+        "A prequel",
+        "A sequel",
+        "An anthology"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A prequel is created later but takes place before the previously released story.",
+      "id" : "literature-easy-37",
+      "points" : 100,
+      "prompt" : "What is a story set before an earlier work called?"
+    },
+    {
+      "answers" : [
+        "Eighteen feet",
+        "Fifteen feet",
+        "Twelve feet",
+        "Twenty-two feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The free-throw line sits fifteen feet from the backboard on every regulation court.",
+      "id" : "basketball-easy-42",
+      "points" : 100,
+      "prompt" : "How far is the free-throw line from the backboard in the NBA?"
+    },
+    {
+      "answers" : [
+        "The reunion",
+        "The finale",
+        "The pilot",
+        "The teaser"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A pilot is made to demonstrate a proposed series and help a network or distributor decide whether to order more episodes.",
+      "id" : "tv-easy-47",
+      "points" : 100,
+      "prompt" : "What is a test episode made to demonstrate a proposed television series called?"
+    },
+    {
+      "answers" : [
+        "The Strait of Malacca",
+        "The Bosphorus",
+        "The Strait of Hormuz",
+        "The Dardanelles"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The Bosphorus runs through Istanbul, separating the European and Asian sides of the city.",
+      "id" : "geography-medium-41",
+      "points" : 150,
+      "prompt" : "Which strait separates Europe from Asia at Istanbul?"
+    },
+    {
+      "answers" : [
+        "Protect the defense and link possession from deep",
+        "Take every throw-in",
+        "Stay permanently beside the opposing goalkeeper",
+        "Play only on the touchline"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Holding midfielders screen central spaces, recover loose balls, and offer a safe passing option.",
+      "id" : "soccer-medium-37",
+      "points" : 150,
+      "prompt" : "What is the main role of a holding midfielder?"
+    },
+    {
+      "answers" : [
+        "Nezha",
+        "Sun Wukong",
+        "Chang'e",
+        "The Jade Emperor"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Sun Wukong, the Monkey King, escorts the monk Tripitaka west in Journey to the West.",
+      "id" : "mythology-medium-44",
+      "points" : 150,
+      "prompt" : "Which figure of Chinese legend is the Monkey King?"
+    },
+    {
+      "answers" : [
+        "France",
+        "The Netherlands",
+        "Spain",
+        "Scotland"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It ran, with interruptions, from 1337 to 1453.",
+      "id" : "history-medium-20",
+      "points" : 150,
+      "prompt" : "The Hundred Years' War was fought between England and which country?"
+    },
+    {
+      "answers" : [
+        "Adding blue mold",
+        "Salting the rind",
+        "Coagulating milk proteins into curds",
+        "Removing lactose through evaporation"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Its enzymes destabilize casein micelles so the milk separates into curds and whey.",
+      "id" : "food-hard-39",
+      "points" : 250,
+      "prompt" : "What is rennet used for in cheesemaking?"
+    },
+    {
+      "answers" : [
+        "Shuntaro Furukawa",
+        "Tatsumi Kimishima",
+        "Satoru Iwata",
+        "Hiroshi Yamauchi"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Satoru Iwata led Nintendo from 2002 until his death in 2015, having begun as a programmer.",
+      "id" : "videoGames-hard-20",
+      "points" : 250,
+      "prompt" : "Which Nintendo president led the company from 2002 to 2015?"
+    },
+    {
+      "answers" : [
+        "Two shallow crossing routes that pass close together",
+        "A running back screen",
+        "A fade route paired with a slant",
+        "Four receivers running vertically to stretch every deep defender"
+      ],
+      "category" : "Football",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The intersecting routes create traffic for man defenders and settle into open areas against zone coverage.",
+      "id" : "football-hard-34",
+      "points" : 250,
+      "prompt" : "What is the core of the passing concept called 'mesh'?"
+    }
+  ]
+}

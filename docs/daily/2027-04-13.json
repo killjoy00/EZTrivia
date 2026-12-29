@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-13",
+  "day" : 467,
+  "fingerprint" : "5915793247031269229",
+  "number" : 468,
+  "questions" : [
+    {
+      "answers" : [
+        "The Sphinx",
+        "The Harpy",
+        "The Siren",
+        "The Gorgon"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The Sphinx asked travelers a riddle and destroyed those who answered it wrongly.",
+      "id" : "mythology-easy-31",
+      "points" : 100,
+      "prompt" : "What riddle-asking creature guarded the road to Thebes?"
+    },
+    {
+      "answers" : [
+        "Wisconsin",
+        "Iowa",
+        "Ohio",
+        "Indiana"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Pawnee is a fictional Indiana city with a famously energetic parks department.",
+      "id" : "tv-easy-17",
+      "points" : 100,
+      "prompt" : "Pawnee, the setting of Parks and Recreation, is in which state?"
+    },
+    {
+      "answers" : [
+        "White",
+        "Yellow",
+        "Blue",
+        "Green"
+      ],
+      "category" : "Video Games",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The ghosts turn blue after Pac-Man eats a power pellet, and can then be eaten.",
+      "id" : "videoGames-easy-31",
+      "points" : 100,
+      "prompt" : "What color are the ghosts chasing Pac-Man when he can eat them?"
+    },
+    {
+      "answers" : [
+        "Karl",
+        "Gregor",
+        "Franz",
+        "Josef"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Josef K. is arrested and prosecuted by an inaccessible authority without learning a clear charge.",
+      "id" : "literature-medium-20",
+      "points" : 150,
+      "prompt" : "What is the first name of the accused protagonist in Kafka's The Trial?"
+    },
+    {
+      "answers" : [
+        "A shot motion without releasing",
+        "A deliberate missed free throw",
+        "A pass behind the back",
+        "A substitution at the scorer's table"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "A pump fake is a shooting motion without releasing, meant to lift the defender.",
+      "id" : "basketball-medium-43",
+      "points" : 150,
+      "prompt" : "What is a pump fake?"
+    },
+    {
+      "answers" : [
+        "The Indus Valley",
+        "Carthage",
+        "Sumer",
+        "Phoenicia"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Sumer developed cuneiform, pressing wedge-shaped marks into clay tablets.",
+      "id" : "history-medium-50",
+      "points" : 150,
+      "prompt" : "Which civilization developed cuneiform, one of the earliest writing systems?"
+    },
+    {
+      "answers" : [
+        "A gaggle",
+        "A herd",
+        "A skein",
+        "A colony"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "On the ground the same birds are called a gaggle.",
+      "id" : "animals-medium-11",
+      "points" : 150,
+      "prompt" : "What is a group of geese in flight called?"
+    },
+    {
+      "answers" : [
+        "Sugar crystallizing on the surface",
+        "Air becoming trapped during whipping",
+        "Liquid separating from the solid network",
+        "Fat turning rancid"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The network contracts and expels liquid, as when whey collects on yogurt.",
+      "id" : "food-hard-37",
+      "points" : 250,
+      "prompt" : "What is syneresis in a gel or cultured dairy product?"
+    },
+    {
+      "answers" : [
+        "Anguilla",
+        "Turks and Caicos Islands",
+        "Tuvalu",
+        "Antigua and Barbuda"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Barbuda hosts one of the Caribbean's largest magnificent frigatebird colonies.",
+      "flag" : "flag-ag",
+      "id" : "flags-hard-ag",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A run by a player other than the passer and initial receiver",
+        "A defender leaving open play to join the required wall at a free kick",
+        "A run made after a third substitution",
+        "A goalkeeper entering the opponent's half"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The initial pass draws attention before the receiver releases the ball into the runner's path.",
+      "id" : "soccer-hard-34",
+      "points" : 250,
+      "prompt" : "What is a third-man run?"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-14",
+  "day" : 712,
+  "fingerprint" : "6265191385988445244",
+  "number" : 713,
+  "questions" : [
+    {
+      "answers" : [
+        "The water buffalo",
+        "The manatee",
+        "The rhinoceros",
+        "The hippopotamus"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The hippopotamus spends its days in African rivers and grazes on land after dark.",
+      "id" : "animals-easy-42",
+      "points" : 100,
+      "prompt" : "Which large African animal spends its days submerged in rivers?"
+    },
+    {
+      "answers" : [
+        "Atlas",
+        "Cronus",
+        "Oceanus",
+        "Hyperion"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Atlas was condemned to hold up the sky, which is why map books bear his name.",
+      "id" : "mythology-easy-21",
+      "points" : 100,
+      "prompt" : "Which Titan is said to hold up the sky?"
+    },
+    {
+      "answers" : [
+        "A caption",
+        "A citation",
+        "A blurb",
+        "A footnote"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A blurb briefly describes or recommends a book for prospective readers.",
+      "id" : "literature-easy-39",
+      "points" : 100,
+      "prompt" : "What is a short description printed on a book's cover commonly called?"
+    },
+    {
+      "answers" : [
+        "Bolivia",
+        "Barbados",
+        "Nicaragua",
+        "Bosnia and Herzegovina"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Bull sharks can travel from the Caribbean Sea into freshwater Lake Nicaragua.",
+      "flag" : "flag-ni",
+      "id" : "flags-medium-ni",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Berlin",
+        "Budapest",
+        "Vienna",
+        "Prague"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The wall separated East and West Berlin for twenty-eight years.",
+      "id" : "history-medium-29",
+      "points" : 150,
+      "prompt" : "Which city was divided by a wall from 1961 to 1989?"
+    },
+    {
+      "answers" : [
+        "The pass travels through the air without first bouncing on the court",
+        "The ball crosses behind the baseline before reaching the receiver",
+        "The player releases the ball with both hands at the same moment",
+        "The passer looks away from the intended receiver"
+      ],
+      "category" : "Basketball",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Looking elsewhere can misdirect defenders while the pass goes to the actual target.",
+      "id" : "basketball-medium-34",
+      "points" : 150,
+      "prompt" : "What distinguishes a no-look pass?"
+    },
+    {
+      "answers" : [
+        "The center circle",
+        "The goal area",
+        "The corner area",
+        "The penalty area"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A goal kick may be taken from any point within the defending team's goal area, commonly called the six-yard box.",
+      "id" : "soccer-medium-13",
+      "points" : 150,
+      "prompt" : "From which marked area may a goal kick be taken?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "Russia",
+        "China",
+        "France"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "France's overseas departments and territories spread it across a dozen zones.",
+      "id" : "geography-hard-3",
+      "points" : 250,
+      "prompt" : "Which country has the most time zones including its territories?"
+    },
+    {
+      "answers" : [
+        "A four-note dissonant chord constructed from stacked minor thirds",
+        "A chord in which the expected third is temporarily replaced by a fourth",
+        "A major chord built on the flattened second degree",
+        "A dominant harmony with its chord tones rearranged above a new bass"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It typically appears in first inversion, moving toward the dominant.",
+      "id" : "music-hard-8",
+      "points" : 250,
+      "prompt" : "What is a 'Neapolitan sixth' chord?"
+    },
+    {
+      "answers" : [
+        "At wide receiver while another offensive player receives the snap",
+        "Seven yards behind center with no running back anywhere behind",
+        "A few yards behind center with a running back directly behind",
+        "Directly under center with one running back aligned on either side"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The pistol combines some downhill running angles of an under-center offense with shotgun-style space.",
+      "id" : "football-hard-31",
+      "points" : 250,
+      "prompt" : "Where does the quarterback align in a pistol formation?"
+    }
+  ]
+}

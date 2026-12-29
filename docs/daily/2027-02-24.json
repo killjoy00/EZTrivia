@@ -1,0 +1,159 @@
+{
+  "date" : "2027-02-24",
+  "day" : 419,
+  "fingerprint" : "6332478962766522371",
+  "number" : 420,
+  "questions" : [
+    {
+      "answers" : [
+        "Pt",
+        "Ag",
+        "Au",
+        "Gd"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Au comes from aurum, the Latin word for gold. Ag is silver.",
+      "id" : "science-easy-2",
+      "points" : 100,
+      "prompt" : "What is the chemical symbol for gold?"
+    },
+    {
+      "answers" : [
+        "Bruce",
+        "Crush",
+        "Gill",
+        "Marlin"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Marlin crosses the ocean with Dory while searching for his son.",
+      "id" : "movies-easy-33",
+      "points" : 100,
+      "prompt" : "What is the name of Nemo's father in Finding Nemo?"
+    },
+    {
+      "answers" : [
+        "The Andrea Gail",
+        "The Black Pearl",
+        "The S.S. Minnow",
+        "The Orca"
+      ],
+      "category" : "TV",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A three-hour sightseeing tour aboard the S.S. Minnow ends with seven castaways marooned.",
+      "id" : "tv-easy-34",
+      "points" : 100,
+      "prompt" : "What is the name of the boat that strands the castaways in Gilligan's Island?"
+    },
+    {
+      "answers" : [
+        "The Arctic tern",
+        "The humpback whale",
+        "The caribou",
+        "The monarch butterfly"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "It flies roughly between the Arctic and the Antarctic each year.",
+      "id" : "animals-medium-24",
+      "points" : 150,
+      "prompt" : "Which animal migrates the longest distance annually?"
+    },
+    {
+      "answers" : [
+        "Cabernet Sauvignon",
+        "Pinot Noir",
+        "Sauvignon Blanc",
+        "Riesling"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Champagne blends Chardonnay with Pinot Noir and Pinot Meunier, the region's three main permitted grapes.",
+      "id" : "food-medium-47",
+      "points" : 150,
+      "prompt" : "Which red grape is a principal variety in Champagne?"
+    },
+    {
+      "answers" : [
+        "Germany",
+        "France",
+        "Italy",
+        "Brazil"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "France beat Brazil 3-0 in the final in Saint-Denis.",
+      "id" : "soccer-medium-27",
+      "points" : 150,
+      "prompt" : "Which country hosted and won the 1998 men's World Cup?"
+    },
+    {
+      "answers" : [
+        "Lina Bo Bardi",
+        "Kazuyo Sejima",
+        "Jeanne Gang",
+        "Zaha Hadid"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Zaha Hadid Architects designed the center's sweeping, continuous exterior and interior surfaces.",
+      "id" : "art-medium-26",
+      "points" : 150,
+      "prompt" : "Which architect designed the Heydar Aliyev Center in Baku?"
+    },
+    {
+      "answers" : [
+        "Cabo Verde",
+        "Wallis and Futuna",
+        "Tonga",
+        "United States Virgin Islands"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "This is a locally used flag of Wallis and Futuna rather than the official French tricolour. Wallis and Futuna maintains three customary Polynesian kingdoms alongside French administration.",
+      "flag" : "flag-wf",
+      "id" : "flags-hard-wf",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Transposing a whole piece",
+        "Switching instruments",
+        "Changing time signature",
+        "Borrowing chords from a parallel key"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Borrowing from the parallel minor is especially common in popular music.",
+      "id" : "music-hard-24",
+      "points" : 250,
+      "prompt" : "What is 'modal interchange'?"
+    },
+    {
+      "answers" : [
+        "George Eliot",
+        "Anthony Trollope",
+        "Thomas Hardy",
+        "Elizabeth Gaskell"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "George Eliot published Middlemarch in installments in 1871 and 1872.",
+      "id" : "literature-hard-1",
+      "points" : 250,
+      "prompt" : "Who wrote Middlemarch?"
+    }
+  ]
+}

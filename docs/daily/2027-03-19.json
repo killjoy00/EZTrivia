@@ -1,0 +1,158 @@
+{
+  "date" : "2027-03-19",
+  "day" : 442,
+  "fingerprint" : "9418904527129771531",
+  "number" : 443,
+  "questions" : [
+    {
+      "answers" : [
+        "It splits into gases",
+        "It expands",
+        "It stays exactly the same",
+        "It contracts"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Water expands as it freezes because its molecules form an open crystal structure, which is why ice floats.",
+      "id" : "science-easy-50",
+      "points" : 100,
+      "prompt" : "What happens to liquid water's volume when it freezes into ice?"
+    },
+    {
+      "answers" : [
+        "Raphael",
+        "Sandro Botticelli",
+        "Michelangelo",
+        "Leonardo da Vinci"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Leonardo da Vinci painted the Mona Lisa during the Italian Renaissance.",
+      "id" : "art-easy-1",
+      "points" : 100,
+      "prompt" : "Which Renaissance artist painted the Mona Lisa?"
+    },
+    {
+      "answers" : [
+        "The whale shark",
+        "The giraffe",
+        "The African elephant",
+        "The blue whale"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A blue whale can exceed thirty meters in length.",
+      "id" : "animals-easy-1",
+      "points" : 100,
+      "prompt" : "What is the largest living animal?"
+    },
+    {
+      "answers" : [
+        "KACL",
+        "WKRP",
+        "WNYX",
+        "WJM-TV"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Mary Richards produces the evening news at Minneapolis station WJM-TV.",
+      "id" : "tv-medium-36",
+      "points" : 150,
+      "prompt" : "At which fictional station does Mary work in The Mary Tyler Moore Show?"
+    },
+    {
+      "answers" : [
+        "Egypt",
+        "Ethiopia",
+        "South Africa",
+        "Nigeria"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "United Nations population estimates place Nigeria as Africa's most populous country, with well over 200 million people.",
+      "id" : "geography-medium-42",
+      "points" : 150,
+      "prompt" : "Which African country has the largest population?"
+    },
+    {
+      "answers" : [
+        "Four ten-minute quarters",
+        "Two twenty-minute halves",
+        "Four twelve-minute quarters",
+        "Three fifteen-minute periods"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The men's college game uses two twenty-minute halves, unlike the quarter format used by many other leagues.",
+      "id" : "basketball-medium-39",
+      "points" : 150,
+      "prompt" : "How is regulation time divided in NCAA men's basketball?"
+    },
+    {
+      "answers" : [
+        "Mark the opposing striker",
+        "Create chances for others",
+        "Organize the defensive line",
+        "Defend set pieces"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A playmaker creates chances for others, dictating tempo from midfield or just behind.",
+      "id" : "soccer-medium-48",
+      "points" : 150,
+      "prompt" : "What is a playmaker expected to do?"
+    },
+    {
+      "answers" : [
+        "Omoikane",
+        "Susanoo",
+        "Ninigi",
+        "Tsukuyomi"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Susanoo, the storm god, was banished after his destructive behavior offended Amaterasu.",
+      "id" : "mythology-hard-34",
+      "points" : 250,
+      "prompt" : "Which Japanese storm god was banished by Amaterasu?"
+    },
+    {
+      "answers" : [
+        "Enriching a finished sauce by stirring in cream and cold butter",
+        "Passing a cooked sauce through a fine sieve to remove all solids",
+        "Simmering to evaporate liquid and concentrate flavor",
+        "Chilling to thicken"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It thickens by concentration rather than by adding a thickener.",
+      "id" : "food-hard-25",
+      "points" : 250,
+      "prompt" : "What is 'a reduction' in sauce making?"
+    },
+    {
+      "answers" : [
+        "Banjo-Kazooie",
+        "Perfect Dark",
+        "GoldenEye 007",
+        "Ocarina of Time"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Ocarina of Time arrived in 1998 and is routinely placed among the finest games made.",
+      "id" : "videoGames-hard-31",
+      "points" : 250,
+      "prompt" : "Which 1998 Nintendo 64 release is often cited among the finest games made?"
+    }
+  ]
+}

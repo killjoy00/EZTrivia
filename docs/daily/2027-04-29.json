@@ -1,0 +1,159 @@
+{
+  "date" : "2027-04-29",
+  "day" : 483,
+  "fingerprint" : "15909443606962757211",
+  "number" : 484,
+  "questions" : [
+    {
+      "answers" : [
+        "Czechia",
+        "New Zealand",
+        "South Africa",
+        "Argentina"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "South Africa divides its national government among three capital cities.",
+      "flag" : "flag-za",
+      "id" : "flags-easy-za",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A touchback",
+        "A reception",
+        "A completion",
+        "An interception"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "An interception is an immediate change of possession, and the defender may return it.",
+      "id" : "football-easy-16",
+      "points" : 100,
+      "prompt" : "What is it called when a defender catches a pass intended for the offense?"
+    },
+    {
+      "answers" : [
+        "A round Roman arch",
+        "A horseshoe arch",
+        "A flat arch",
+        "A pointed arch"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Pointed arches help direct loads downward and are a defining feature of Gothic churches.",
+      "id" : "art-easy-26",
+      "points" : 100,
+      "prompt" : "Which type of arch is strongly associated with Gothic architecture?"
+    },
+    {
+      "answers" : [
+        "Vespasian",
+        "Nero",
+        "Hadrian",
+        "Trajan"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Hadrian ordered the wall across northern Britain that still carries his name.",
+      "id" : "history-medium-45",
+      "points" : 150,
+      "prompt" : "Which wall-building Roman emperor fortified northern Britain?"
+    },
+    {
+      "answers" : [
+        "Pretoria",
+        "Durban",
+        "Cape Town",
+        "Johannesburg"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein.",
+      "id" : "geography-medium-25",
+      "points" : 150,
+      "prompt" : "What is the capital of South Africa where the executive branch sits?"
+    },
+    {
+      "answers" : [
+        "Goaltending",
+        "A backcourt violation",
+        "A reach-in foul",
+        "A held ball"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "This is one form of defensive goaltending; professional rules also prohibit certain touches around the rim and backboard.",
+      "id" : "basketball-medium-7",
+      "points" : 150,
+      "prompt" : "Touching a shot after it begins descending toward the rim is normally called what?"
+    },
+    {
+      "answers" : [
+        "Dark Souls",
+        "Bloodborne",
+        "Nioh",
+        "Sekiro"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Dark Souls is known for punishing combat and bonfires that serve as checkpoints.",
+      "id" : "videoGames-medium-5",
+      "points" : 150,
+      "prompt" : "Which series is known for punishing difficulty and bonfires?"
+    },
+    {
+      "answers" : [
+        "Satyajit Ray",
+        "Sergei Eisenstein",
+        "Federico Fellini",
+        "Ingmar Bergman"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Eisenstein argued that collision between edited shots could create ideas not present in either image alone.",
+      "id" : "movies-hard-32",
+      "points" : 250,
+      "prompt" : "Which filmmaker is most associated with developing Soviet montage theory?"
+    },
+    {
+      "answers" : [
+        "The defensive organization adopted immediately following the halftime break",
+        "Deliberate time wasting near the corner",
+        "Squad players removed from a training exercise for a scheduled recovery period",
+        "The structure kept behind the attack to stop counterattacks"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Even during sustained possession, selected players remain positioned to control clearances and transitions.",
+      "id" : "soccer-hard-32",
+      "points" : 250,
+      "prompt" : "What does 'rest defense' describe?"
+    },
+    {
+      "answers" : [
+        "A V to I progression",
+        "A modulation",
+        "An unresolved ending",
+        "A IV to I chord progression"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "It is sometimes called the 'amen cadence' from its use in hymns.",
+      "id" : "music-hard-12",
+      "points" : 250,
+      "prompt" : "What is a 'plagal cadence'?"
+    }
+  ]
+}

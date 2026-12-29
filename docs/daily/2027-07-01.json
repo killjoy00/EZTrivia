@@ -1,0 +1,158 @@
+{
+  "date" : "2027-07-01",
+  "day" : 546,
+  "fingerprint" : "12115119628527250376",
+  "number" : 547,
+  "questions" : [
+    {
+      "answers" : [
+        "Queen Elizabeth II",
+        "Queen Mary I",
+        "Queen Anne",
+        "Queen Victoria"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The series begins around Elizabeth II's marriage and accession to the throne.",
+      "id" : "tv-easy-20",
+      "points" : 100,
+      "prompt" : "Which monarch is the central figure when The Crown begins?"
+    },
+    {
+      "answers" : [
+        "Steven Spielberg",
+        "Ron Howard",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Cameron also wrote, co-produced, and co-edited the historical romance and disaster film.",
+      "id" : "movies-easy-38",
+      "points" : 100,
+      "prompt" : "Who directed Titanic, released in 1997?"
+    },
+    {
+      "answers" : [
+        "Kisumu",
+        "Nakuru",
+        "Mombasa",
+        "Nairobi"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Nairobi grew from a railway depot into Kenya's capital and largest city.",
+      "id" : "geography-easy-48",
+      "points" : 100,
+      "prompt" : "What is the capital of Kenya?"
+    },
+    {
+      "answers" : [
+        "Poison is produced only by plants",
+        "Venom is harmless when injected",
+        "Venom is swallowed, while poison must enter through a bite or sting",
+        "Venom is delivered into tissue by a bite or sting"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Venom is actively delivered into another animal, while poison is absorbed, inhaled, or ingested.",
+      "id" : "animals-medium-22",
+      "points" : 150,
+      "prompt" : "What distinguishes venom from poison?"
+    },
+    {
+      "answers" : [
+        "Preparing and arranging ingredients before cooking",
+        "Arranging finished components decoratively on a serving plate",
+        "A named portion cut from a particular section of a beef carcass",
+        "A French sauce"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The phrase means 'putting in place' and is fundamental to professional kitchens.",
+      "id" : "food-medium-5",
+      "points" : 150,
+      "prompt" : "What is 'mise en place'?"
+    },
+    {
+      "answers" : [
+        "The clarinet",
+        "The oboe",
+        "The bassoon",
+        "The flute"
+      ],
+      "category" : "Music",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The others are all reed instruments.",
+      "id" : "music-medium-21",
+      "points" : 150,
+      "prompt" : "Which instrument produces sound by air passing over an opening rather than a reed?"
+    },
+    {
+      "answers" : [
+        "98 meters per second squared",
+        "9.8 meters per second squared",
+        "980 meters per second squared",
+        "0.98 meters per second squared"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The value varies slightly with latitude and elevation but is commonly rounded to 9.8 m/s².",
+      "id" : "science-medium-35",
+      "points" : 150,
+      "prompt" : "What is Earth's gravitational acceleration near sea level, approximately?"
+    },
+    {
+      "answers" : [
+        "Ten",
+        "Five",
+        "Eight",
+        "Three"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Five seconds, and defensive pressure on the inbounder is a common late-game tactic.",
+      "id" : "basketball-hard-10",
+      "points" : 250,
+      "prompt" : "How many seconds does a player have to inbound the ball?"
+    },
+    {
+      "answers" : [
+        "Three alternate futures",
+        "Several centuries",
+        "A single afternoon",
+        "Exactly one decade"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Orlando lives for centuries, changes sex, and moves through successive periods of English history.",
+      "id" : "literature-hard-14",
+      "points" : 250,
+      "prompt" : "What unusual span does the title character's life cover in Virginia Woolf's Orlando?"
+    },
+    {
+      "answers" : [
+        "Glass, steel, and little applied ornament",
+        "Adobe walls and timber vigas",
+        "Brick arches and carved gargoyles",
+        "Domes, mosaics, and gold backgrounds"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "International Style buildings favor simple volumes, modern materials, and minimal applied decoration.",
+      "id" : "art-hard-39",
+      "points" : 250,
+      "prompt" : "Which combination best describes the International Style?"
+    }
+  ]
+}

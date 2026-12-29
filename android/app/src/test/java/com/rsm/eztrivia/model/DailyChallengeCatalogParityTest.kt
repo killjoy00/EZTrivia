@@ -3,6 +3,11 @@ package com.rsm.eztrivia.model
 import com.rsm.eztrivia.data.QuestionCatalog
 import java.io.File
 import java.time.LocalDate
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.int
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -81,6 +86,51 @@ class DailyChallengeCatalogParityTest {
                 challenge.any { it.category == TriviaCategory.FLAGS }
         }
         assertTrue(goldenSetContainsAFlag)
+    }
+
+    /**
+     * docs/daily.html plays files written by the Swift code. Every one must be
+     * the round this app shows on that date, through the end of 2027.
+     */
+    @Test
+    fun androidMatchesEveryBrowserDailyFile() {
+        val folder = sequenceOf(File("../../docs/daily"), File("../docs/daily"), File("docs/daily"))
+            .firstOrNull(File::isDirectory)
+        requireNotNull(folder) { "docs/daily was not found" }
+        val files = folder.listFiles { file -> file.extension == "json" }.orEmpty().sortedBy(File::getName)
+        assertTrue(files.size >= 365)
+        assertEquals("2027-12-31.json", files.last().name)
+
+        val bank = bank()
+        files.forEach { file ->
+            val page = Json.parseToJsonElement(file.readText()).jsonObject
+            val day = DailyChallenge.day(LocalDate.parse(file.nameWithoutExtension))
+            assertEquals(file.name, day, page.getValue("day").jsonPrimitive.int)
+            assertEquals(file.name, DailyChallenge.displayNumber(day), page.getValue("number").jsonPrimitive.int)
+
+            val challenge = DailyChallenge.challenge(day, bank)
+            assertEquals(
+                file.name,
+                catalogFingerprint(challenge).toString(),
+                page.getValue("fingerprint").jsonPrimitive.content,
+            )
+            val shown = page.getValue("questions").jsonArray.map { element ->
+                val question = element.jsonObject
+                listOf(
+                    question.getValue("id").jsonPrimitive.content,
+                    question.getValue("category").jsonPrimitive.content,
+                    question.getValue("difficulty").jsonPrimitive.content,
+                    question.getValue("prompt").jsonPrimitive.content,
+                    question.getValue("answers").jsonArray.map { it.jsonPrimitive.content },
+                    question.getValue("correct").jsonPrimitive.int,
+                    question.getValue("explanation").jsonPrimitive.content,
+                )
+            }
+            val expected = challenge.map {
+                listOf(it.id, it.category.title, it.difficulty.title, it.prompt, it.answers, it.correctAnswerIndex, it.explanation)
+            }
+            assertEquals(file.name, expected, shown)
+        }
     }
 }
 

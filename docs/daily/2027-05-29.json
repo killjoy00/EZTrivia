@@ -1,0 +1,159 @@
+{
+  "date" : "2027-05-29",
+  "day" : 513,
+  "fingerprint" : "17854449262158509802",
+  "number" : 514,
+  "questions" : [
+    {
+      "answers" : [
+        "The Great Wall",
+        "The Terracotta Army",
+        "The Forbidden City",
+        "The Grand Canal"
+      ],
+      "category" : "History",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "It is not one continuous wall but many fortifications built across several dynasties.",
+      "id" : "history-easy-16",
+      "points" : 100,
+      "prompt" : "Which structure was built to protect ancient China from northern invasions?"
+    },
+    {
+      "answers" : [
+        "The Tennessee Titans",
+        "The Los Angeles Chargers",
+        "The Los Angeles Rams",
+        "The Indianapolis Colts"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The Los Angeles Chargers use a lightning bolt as the central element of their helmet and team branding.",
+      "id" : "football-easy-45",
+      "points" : 100,
+      "prompt" : "Which NFL team has a lightning-bolt logo on its helmets?"
+    },
+    {
+      "answers" : [
+        "John Williams",
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Howard Shore"
+      ],
+      "category" : "Movies",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Williams also scored Jaws, Jurassic Park, and the Indiana Jones films.",
+      "id" : "movies-easy-10",
+      "points" : 100,
+      "prompt" : "Who composed the score for Star Wars?"
+    },
+    {
+      "answers" : [
+        "Diary entries",
+        "Court transcripts",
+        "Letters",
+        "Newspaper reports"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Alice Walker's novel is largely epistolary, told through Celie's letters.",
+      "id" : "literature-medium-14",
+      "points" : 150,
+      "prompt" : "Which form does much of The Color Purple use?"
+    },
+    {
+      "answers" : [
+        "Freya",
+        "Nanna",
+        "Idun",
+        "Sif"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Freya was the Norse goddess of love and war, and Brisingamen was her famous necklace.",
+      "id" : "mythology-medium-16",
+      "points" : 150,
+      "prompt" : "Which Norse goddess is linked to love and the necklace Brisingamen?"
+    },
+    {
+      "answers" : [
+        "Hungary",
+        "Zimbabwe",
+        "Namibia",
+        "Bahamas"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A colony of swimming pigs has made the Exuma islands famous.",
+      "flag" : "flag-bs",
+      "id" : "flags-medium-bs",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Japan",
+        "Chile",
+        "Iceland",
+        "Indonesia"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Indonesia lies where several tectonic plates meet and contains many active volcanoes along the Sunda Arc.",
+      "id" : "geography-medium-15",
+      "points" : 150,
+      "prompt" : "Which country contains the volcanic Sunda Arc, including Krakatau and Mount Merapi?"
+    },
+    {
+      "answers" : [
+        "Tiered ornamental niches",
+        "Walled palace gardens",
+        "Painted ceramic floor tiles",
+        "Freestanding prayer towers"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Muqarnas form intricate, tiered transitions in domes, vaults, portals, and cornices in Islamic architecture.",
+      "id" : "art-hard-34",
+      "points" : 250,
+      "prompt" : "What are muqarnas?"
+    },
+    {
+      "answers" : [
+        "The area behind each goal",
+        "The zone between the penalty mark and goal line",
+        "The vertical channel between the center and a wing",
+        "One half of the center circle"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Occupying a half-space can provide central passing angles without the congestion of the middle.",
+      "id" : "soccer-hard-31",
+      "points" : 250,
+      "prompt" : "What is a half-space in soccer tactics?"
+    },
+    {
+      "answers" : [
+        "A living spacecraft",
+        "A prison planet",
+        "A wormhole weapon",
+        "A peacekeeping android"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Moya is a Leviathan, a sentient bio-mechanical ship carrying the escaped crew.",
+      "id" : "tv-hard-38",
+      "points" : 250,
+      "prompt" : "What is Moya in Farscape?"
+    }
+  ]
+}

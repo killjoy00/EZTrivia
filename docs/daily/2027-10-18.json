@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-18",
+  "day" : 655,
+  "fingerprint" : "6204693938993823521",
+  "number" : 656,
+  "questions" : [
+    {
+      "answers" : [
+        "DreamWorks",
+        "Illumination",
+        "Studio Ghibli",
+        "Pixar"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Toy Story was the first feature film animated entirely with computers.",
+      "id" : "movies-easy-16",
+      "points" : 100,
+      "prompt" : "Which animated studio made Toy Story?"
+    },
+    {
+      "answers" : [
+        "A dog",
+        "A fox",
+        "A bear",
+        "A cat"
+      ],
+      "category" : "Video Games",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Tails is a two-tailed fox who can fly by spinning his tails like a propeller.",
+      "id" : "videoGames-easy-43",
+      "points" : 100,
+      "prompt" : "What kind of animal is Sonic's friend Tails?"
+    },
+    {
+      "answers" : [
+        "6",
+        "3",
+        "2",
+        "1"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Kicking the ball through the uprights from scrimmage scores three points.",
+      "id" : "football-easy-6",
+      "points" : 100,
+      "prompt" : "How many points is a field goal worth?"
+    },
+    {
+      "answers" : [
+        "Deliberately shedding a body part",
+        "Playing dead until danger passes",
+        "Inflating the body to look larger",
+        "Changing skin color to match surroundings"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Autotomy lets an animal deliberately shed a tail or other body part, distracting a predator while it escapes.",
+      "id" : "animals-medium-47",
+      "points" : 150,
+      "prompt" : "What is autotomy, a defense used by many lizards?"
+    },
+    {
+      "answers" : [
+        "Huitzilopochtli",
+        "Tezcatlipoca",
+        "Tlaloc",
+        "Quetzalcoatl"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Quetzalcoatl, the feathered serpent, was linked to wind, learning, and creation.",
+      "id" : "mythology-medium-28",
+      "points" : 150,
+      "prompt" : "Which feathered serpent god appears in Mesoamerican myth?"
+    },
+    {
+      "answers" : [
+        "The Bluths",
+        "The Roys",
+        "The Gallaghers",
+        "The Roses"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Michael Bluth tries to hold his wealthy but dysfunctional family together.",
+      "id" : "tv-medium-9",
+      "points" : 150,
+      "prompt" : "Which family is at the center of Arrested Development?"
+    },
+    {
+      "answers" : [
+        "Belarus",
+        "North Macedonia",
+        "Latvia",
+        "Côte d’Ivoire"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Belarus shares Białowieża Forest, one of Europe's last large primeval forests, with Poland.",
+      "flag" : "flag-by",
+      "id" : "flags-medium-by",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Naming something through a related concept",
+        "Replacing a whole with one of its parts",
+        "Repeating an opening consonant",
+        "Comparing two things with like or as"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Metonymy substitutes an associated term, as 'the crown' can stand for monarchical authority.",
+      "id" : "literature-hard-26",
+      "points" : 250,
+      "prompt" : "What is metonymy?"
+    },
+    {
+      "answers" : [
+        "A pilaster",
+        "An archivolt",
+        "A clerestory",
+        "A pendentive"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Curved triangular pendentives transition from a square bay to the circular base of a dome.",
+      "id" : "art-hard-30",
+      "points" : 250,
+      "prompt" : "What architectural device supports a dome over a square room?"
+    },
+    {
+      "answers" : [
+        "Brazil",
+        "Italy",
+        "Argentina",
+        "Germany"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Brazil is the only nation to have qualified for every edition.",
+      "id" : "soccer-hard-20",
+      "points" : 250,
+      "prompt" : "Which country has appeared at every men's World Cup finals tournament?"
+    }
+  ]
+}

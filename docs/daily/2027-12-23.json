@@ -1,0 +1,159 @@
+{
+  "date" : "2027-12-23",
+  "day" : 721,
+  "fingerprint" : "7236722772456997351",
+  "number" : 722,
+  "questions" : [
+    {
+      "answers" : [
+        "A penalty",
+        "A drop ball",
+        "A goal kick",
+        "A throw-in"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The team that did not touch it last takes the throw-in.",
+      "id" : "soccer-easy-5",
+      "points" : 100,
+      "prompt" : "What restarts play when the ball crosses the touchline?"
+    },
+    {
+      "answers" : [
+        "A fish tail",
+        "Iron wings",
+        "Three heads",
+        "A single eye"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A Cyclops was a giant with a single eye set in the middle of its forehead.",
+      "id" : "mythology-easy-5",
+      "points" : 100,
+      "prompt" : "What is a Cyclops best known for having?"
+    },
+    {
+      "answers" : [
+        "Vanilla",
+        "Coffee",
+        "Cacao",
+        "Coconut"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Cacao beans are fermented, dried, roasted, and processed into cocoa solids and cocoa butter.",
+      "id" : "food-easy-36",
+      "points" : 100,
+      "prompt" : "Chocolate is produced from the seeds of which plant?"
+    },
+    {
+      "answers" : [
+        "The Durrells",
+        "The Featheringtons",
+        "The Forsytes",
+        "The Crawleys"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The aristocratic Crawley family lives at Downton with its household staff.",
+      "id" : "tv-medium-22",
+      "points" : 150,
+      "prompt" : "Which family owns Downton Abbey in the series?"
+    },
+    {
+      "answers" : [
+        "Oman",
+        "Azerbaijan",
+        "Armenia",
+        "Kyrgyzstan"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Armenia traditionally dates its adoption of Christianity as a state religion to 301.",
+      "flag" : "flag-am",
+      "id" : "flags-medium-am",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Edward Albee",
+        "Arthur Miller",
+        "Tennessee Williams",
+        "Eugene O'Neill"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Arthur Miller's 1949 play follows Willy Loman as his belief in easy success collapses.",
+      "id" : "literature-medium-43",
+      "points" : 150,
+      "prompt" : "Who wrote the play Death of a Salesman?"
+    },
+    {
+      "answers" : [
+        "A run up the middle",
+        "A defensive blitz call",
+        "A pre-snap shift by receivers",
+        "A fake handoff before a pass"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "A play-action fake handoff freezes linebackers, opening space behind them for a pass downfield.",
+      "id" : "football-medium-43",
+      "points" : 150,
+      "prompt" : "What is play action in football?"
+    },
+    {
+      "answers" : [
+        "The percentage of scheduled minutes a player remains on the court",
+        "The share of team possessions a player finishes",
+        "Shooting accuracy",
+        "An estimate of how many points a player prevents while defending"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "High-usage players end a large share of possessions with a shot, free throws, or a turnover.",
+      "id" : "basketball-hard-11",
+      "points" : 250,
+      "prompt" : "What does the term 'usage rate' estimate?"
+    },
+    {
+      "answers" : [
+        "Adobe walls and timber vigas",
+        "Brick arches and carved gargoyles",
+        "Glass, steel, and little applied ornament",
+        "Domes, mosaics, and gold backgrounds"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "International Style buildings favor simple volumes, modern materials, and minimal applied decoration.",
+      "id" : "art-hard-39",
+      "points" : 250,
+      "prompt" : "Which combination best describes the International Style?"
+    },
+    {
+      "answers" : [
+        "It dissolves shells",
+        "It conserves water",
+        "It produces body heat",
+        "It stores oxygen"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Uric acid can leave the body as a concentrated paste, requiring less water than urea or ammonia.",
+      "id" : "animals-hard-35",
+      "points" : 250,
+      "prompt" : "Why do many birds and reptiles excrete nitrogen mainly as uric acid?"
+    }
+  ]
+}

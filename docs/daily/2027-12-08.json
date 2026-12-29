@@ -1,0 +1,158 @@
+{
+  "date" : "2027-12-08",
+  "day" : 706,
+  "fingerprint" : "4342367129848251164",
+  "number" : 707,
+  "questions" : [
+    {
+      "answers" : [
+        "Lemon",
+        "Lime",
+        "Grapefruit",
+        "Orange"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Lemon juice is mixed with water and usually sweetened.",
+      "id" : "food-easy-39",
+      "points" : 100,
+      "prompt" : "Which fruit gives lemonade its name and main flavor?"
+    },
+    {
+      "answers" : [
+        "The NBA Cup Final",
+        "The All-Star Game",
+        "The Rising Stars game",
+        "The Summer League championship"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The All-Star Game brings together top players selected from the league during the regular season.",
+      "id" : "basketball-easy-48",
+      "points" : 100,
+      "prompt" : "What is the NBA's midseason exhibition of its best players called?"
+    },
+    {
+      "answers" : [
+        "120 yards",
+        "90 yards",
+        "80 yards",
+        "100 yards"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "The field of play is 100 yards. Each end zone adds another ten.",
+      "id" : "football-easy-10",
+      "points" : 100,
+      "prompt" : "How long is an NFL field between the two goal lines?"
+    },
+    {
+      "answers" : [
+        "Set construction",
+        "Color timing",
+        "Recording everyday sound effects in sync with picture",
+        "Script supervision"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Footsteps, cloth rustle, and door handles are typically foley work.",
+      "id" : "movies-medium-23",
+      "points" : 150,
+      "prompt" : "What is 'foley' in filmmaking?"
+    },
+    {
+      "answers" : [
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Johannes Kepler",
+        "Tycho Brahe"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Kepler showed the orbits are ellipses, not perfect circles.",
+      "id" : "science-medium-29",
+      "points" : 150,
+      "prompt" : "Which scientist is credited with the laws of planetary motion?"
+    },
+    {
+      "answers" : [
+        "Aeolus",
+        "Hypnos",
+        "Dionysus",
+        "Asclepius"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Dionysus was the god of wine, festivity, and theater in the Greek world.",
+      "id" : "mythology-medium-5",
+      "points" : 150,
+      "prompt" : "Which Greek god is associated with wine?"
+    },
+    {
+      "answers" : [
+        "The Holy Roman Empire",
+        "The Byzantine Empire",
+        "The Persian Empire",
+        "The Carthaginian Empire"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "It survived until the Ottoman conquest of Constantinople in 1453.",
+      "id" : "history-medium-7",
+      "points" : 150,
+      "prompt" : "Which empire was centered on Constantinople after Rome's western collapse?"
+    },
+    {
+      "answers" : [
+        "The Dardanelles",
+        "The Strait of Otranto",
+        "The Strait of Gibraltar",
+        "The Strait of Messina"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It separates Spain from Morocco at Europe's southwestern tip.",
+      "id" : "geography-hard-11",
+      "points" : 250,
+      "prompt" : "Which strait connects the Mediterranean to the Atlantic?"
+    },
+    {
+      "answers" : [
+        "Allowing players to move freely at contract expiry",
+        "Prohibiting outside investors from owning part of a player's transfer rights",
+        "Restructuring Europe's leading club tournament as the Champions League",
+        "Requiring electronic sensors to verify whether the ball crossed the goal line"
+      ],
+      "category" : "Soccer",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "The 1995 European Court decision transformed the transfer market.",
+      "id" : "soccer-hard-5",
+      "points" : 250,
+      "prompt" : "What is the 'Bosman ruling' known for?"
+    },
+    {
+      "answers" : [
+        "It is a network rerun sold only to local stations",
+        "It is made for syndication before any network run",
+        "It is distributed without local commercial breaks",
+        "Every station broadcasts it live within its market"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "First-run syndicated shows are offered directly to stations or outlets without an earlier network run.",
+      "id" : "tv-hard-13",
+      "points" : 250,
+      "prompt" : "What distinguishes first-run syndication from off-network syndication?"
+    }
+  ]
+}

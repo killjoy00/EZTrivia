@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-26",
+  "day" : 541,
+  "fingerprint" : "15350819100934262151",
+  "number" : 542,
+  "questions" : [
+    {
+      "answers" : [
+        "Boo's",
+        "Riley's",
+        "Moana's",
+        "Elsa's"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Joy, Sadness, Fear, Anger, and Disgust operate inside eleven-year-old Riley's mind.",
+      "id" : "movies-easy-39",
+      "points" : 100,
+      "prompt" : "Whose emotions are the central characters in Inside Out?"
+    },
+    {
+      "answers" : [
+        "50 feet",
+        "60 feet",
+        "70 feet",
+        "40 feet"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "An NBA court measures 94 feet by 50 feet.",
+      "id" : "basketball-easy-27",
+      "points" : 100,
+      "prompt" : "How wide is a regulation NBA court?"
+    },
+    {
+      "answers" : [
+        "Wind",
+        "Sunlight",
+        "Sound",
+        "Gravity"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Plants capture light energy and store it in chemical bonds.",
+      "id" : "science-easy-34",
+      "points" : 100,
+      "prompt" : "What supplies the energy for photosynthesis?"
+    },
+    {
+      "answers" : [
+        "Malaysia",
+        "Paraguay",
+        "Slovenia",
+        "Myanmar"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "More than half of Slovenia is covered by forest.",
+      "flag" : "flag-si",
+      "id" : "flags-medium-si",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Kilgore Trout",
+        "Roland Weary",
+        "Bertram Copeland Rumfoord",
+        "Billy Pilgrim"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Billy Pilgrim experiences episodes of his life out of sequence, including the bombing of Dresden.",
+      "id" : "literature-medium-10",
+      "points" : 150,
+      "prompt" : "Which character becomes 'unstuck in time' in Slaughterhouse-Five?"
+    },
+    {
+      "answers" : [
+        "Knees bent at equal angles",
+        "Arms raised above the head",
+        "A perfectly frontal pose",
+        "Weight shifted onto one leg"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Contrapposto shifts weight to one leg, creating an asymmetrical but balanced posture.",
+      "id" : "art-medium-35",
+      "points" : 150,
+      "prompt" : "What does contrapposto describe in a standing figure?"
+    },
+    {
+      "answers" : [
+        "Ghana",
+        "Ethiopia",
+        "Kenya",
+        "Senegal"
+      ],
+      "category" : "Geography",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Ethiopia's victory at Adwa preserved its independence during most of the Scramble for Africa, although Italy occupied it from 1936 to 1941.",
+      "id" : "geography-medium-5",
+      "points" : 150,
+      "prompt" : "Which African state defeated an Italian invasion at the Battle of Adwa in 1896?"
+    },
+    {
+      "answers" : [
+        "Alternating recurring vocal sections organized as verses and choruses",
+        "A set of variations played above a bass pattern that never changes",
+        "Exposition, development, and recapitulation",
+        "A single theme repeated"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It became the standard first-movement structure in the classical era.",
+      "id" : "music-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'sonata form' built around?"
+    },
+    {
+      "answers" : [
+        "Speedrunning",
+        "Sequence play",
+        "Ghosting",
+        "Rushing"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Speedrunning is the practice of completing a game as quickly as possible, often using glitches.",
+      "id" : "videoGames-hard-29",
+      "points" : 250,
+      "prompt" : "Which term describes completing a game as fast as possible?"
+    },
+    {
+      "answers" : [
+        "NeXT Computer",
+        "Mutiny",
+        "Westgroup Energy",
+        "Cardiff Electric"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "At Cardiff Electric, they attempt to reverse-engineer an IBM PC and build a competing computer.",
+      "id" : "tv-hard-32",
+      "points" : 250,
+      "prompt" : "What company employs Joe MacMillan and Gordon Clark at the beginning of Halt and Catch Fire?"
+    }
+  ]
+}

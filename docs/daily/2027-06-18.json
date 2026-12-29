@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-18",
+  "day" : 533,
+  "fingerprint" : "14307783097545187527",
+  "number" : 534,
+  "questions" : [
+    {
+      "answers" : [
+        "Lawyers",
+        "Physicists",
+        "Architects",
+        "Surgeons"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Both work as physicists at Caltech, though in different specialties.",
+      "id" : "tv-easy-19",
+      "points" : 100,
+      "prompt" : "What profession do Sheldon and Leonard share in The Big Bang Theory?"
+    },
+    {
+      "answers" : [
+        "The sheep",
+        "The chicken",
+        "The pig",
+        "The cow"
+      ],
+      "category" : "Animals",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Sheep supply most clothing wool; goats and alpacas also produce valuable textile fibers.",
+      "id" : "animals-easy-18",
+      "points" : 100,
+      "prompt" : "Which animal is most commonly raised for wool used in clothing?"
+    },
+    {
+      "answers" : [
+        "United States",
+        "Canada",
+        "France",
+        "United Kingdom"
+      ],
+      "category" : "Basketball",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "James Naismith, a Canadian, invented the game in Springfield, Massachusetts in 1891.",
+      "id" : "basketball-easy-22",
+      "points" : 100,
+      "prompt" : "Which country invented basketball?"
+    },
+    {
+      "answers" : [
+        "A still wide angle",
+        "A moving camera shot",
+        "An overhead crane freeze",
+        "A close-up on hands"
+      ],
+      "category" : "Movies",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "A tracking shot moves the camera alongside or behind the subject.",
+      "id" : "movies-medium-42",
+      "points" : 150,
+      "prompt" : "What is a tracking shot?"
+    },
+    {
+      "answers" : [
+        "The holder",
+        "The upback",
+        "The long snapper",
+        "The gunner"
+      ],
+      "category" : "Football",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "The long snapper makes a much longer and more difficult snap than the center does.",
+      "id" : "football-medium-24",
+      "points" : 150,
+      "prompt" : "Which position is responsible for delivering the ball on punts and field goals?"
+    },
+    {
+      "answers" : [
+        "Slovakia",
+        "Uzbekistan",
+        "Ethiopia",
+        "Zambia"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Coffee's wild ancestors originated in the highlands of Ethiopia.",
+      "flag" : "flag-et",
+      "id" : "flags-medium-et",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Monument to Balzac",
+        "The Burghers of Calais",
+        "The Age of Bronze",
+        "The Gates of Hell"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Rodin designed The Thinker to sit above the doorway of The Gates of Hell.",
+      "id" : "art-medium-16",
+      "points" : 150,
+      "prompt" : "The Thinker originated as part of which larger Rodin project?"
+    },
+    {
+      "answers" : [
+        "The coastal location experiencing the maximum height of a tide",
+        "The greatest northern or southern latitude reached along a route",
+        "The geographic pole toward which a magnetic compass is aligned",
+        "The point on Earth's surface diametrically opposite another"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Most land antipodes fall in the ocean, because land is unevenly distributed.",
+      "id" : "geography-hard-27",
+      "points" : 250,
+      "prompt" : "What does 'antipode' mean?"
+    },
+    {
+      "answers" : [
+        "A left-footed penalty",
+        "A two-touch penalty",
+        "A softly chipped kick down the middle",
+        "A powerful strike into the roof of the net"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Antonín Panenka scored one in the 1976 European Championship final shoot-out.",
+      "id" : "soccer-hard-14",
+      "points" : 250,
+      "prompt" : "What is a 'panenka' penalty?"
+    },
+    {
+      "answers" : [
+        "Yuji Naka",
+        "Hirokazu Yasuhara",
+        "Yu Suzuki",
+        "Rieko Kodama"
+      ],
+      "category" : "Video Games",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Yuji Naka led the programming on the original Sonic the Hedgehog at Sega.",
+      "id" : "videoGames-hard-17",
+      "points" : 250,
+      "prompt" : "Who led development of the original Sonic the Hedgehog?"
+    }
+  ]
+}

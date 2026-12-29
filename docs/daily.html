@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121216" media="(prefers-color-scheme: dark)">
+<title>EZ Trivia Daily: ten new questions today</title>
+<meta name="description" content="Ten trivia questions, the same for everyone, new every day. Free in your browser with no sign-up.">
+<link rel="canonical" href="https://killjoy00.github.io/EZTrivia/daily.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EZ Trivia">
+<meta property="og:title" content="EZ Trivia Daily: ten new questions today">
+<meta property="og:description" content="Same ten questions for everyone. One try a day. Play now, no sign-up.">
+<meta property="og:url" content="https://killjoy00.github.io/EZTrivia/daily.html">
+<meta property="og:image" content="https://killjoy00.github.io/EZTrivia/daily-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EZ Trivia Daily. Ten new questions every day, the same for everyone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="daily.css">
+</head>
+<body>
+<div class="wrap daily">
+  <header class="daily-top">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <strong>EZ Trivia</strong>
+    </a>
+    <h1 id="title">Daily</h1>
+  </header>
+
+  <noscript>
+    <p>The browser version needs JavaScript. You can also play today's ten in the free app:
+    <a href="https://apps.apple.com/app/id6804526553">iPhone and iPad</a> or
+    <a href="https://play.google.com/store/apps/details?id=com.rsm.eztrivia">Android</a>.</p>
+  </noscript>
+
+  <main>
+    <p id="loading" class="muted">Loading today's questions…</p>
+
+    <section id="problem" hidden>
+      <p id="problem-text"></p>
+      <button class="button" id="retry" type="button">Try again</button>
+    </section>
+
+    <section id="round" hidden>
+      <div class="round-line">
+        <span id="count"></span>
+        <span id="score"></span>
+      </div>
+      <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+      <p class="chip" id="category"></p>
+      <img id="flag" alt="Flag image for this question" hidden>
+      <h2 id="prompt" tabindex="-1"></h2>
+      <div id="answers" role="group" aria-labelledby="prompt"></div>
+      <div id="feedback" role="status"></div>
+      <div class="next-bar" id="next-bar" hidden>
+        <button class="button" id="next" type="button">Next question</button>
+      </div>
+    </section>
+
+    <section id="result" hidden>
+      <h2 id="result-title" tabindex="-1"></h2>
+      <p class="big" id="result-score"></p>
+      <p class="grid" id="result-grid" role="img"></p>
+      <dl class="stats">
+        <div><dt>points</dt><dd id="result-points"></dd></div>
+        <div><dt>day streak</dt><dd id="result-streak"></dd></div>
+      </dl>
+      <button class="button wide" id="share" type="button">Share your score</button>
+      <p id="share-note" class="muted" role="status"></p>
+      <textarea id="share-text" rows="5" readonly hidden aria-label="Your score, ready to copy"></textarea>
+
+      <div class="card next-daily">
+        <p id="countdown"></p>
+        <button class="button" id="play-new" type="button" hidden>Play today's ten</button>
+      </div>
+    </section>
+
+    <section id="apps" class="card" hidden>
+      <h2>Keep playing in the free app</h2>
+      <p>Challenge a friend to the same ten questions, play a quick round or pick a category.</p>
+      <div class="stores">
+        <a class="button" id="app-store" href="https://apps.apple.com/app/id6804526553">App Store</a>
+        <a class="button" id="play-store" href="https://play.google.com/store/apps/details?id=com.rsm.eztrivia">Google Play</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">EZ Trivia</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</div>
+<script src="daily.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+{
+  "date" : "2027-09-26",
+  "day" : 633,
+  "fingerprint" : "3774294427732068827",
+  "number" : 634,
+  "questions" : [
+    {
+      "answers" : [
+        "Butter",
+        "Cream",
+        "Olive oil",
+        "Mayonnaise"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "Olive oil with a little vinegar or lemon and oregano is typical.",
+      "id" : "food-easy-24",
+      "points" : 100,
+      "prompt" : "What is the main ingredient in a traditional Greek salad's dressing?"
+    },
+    {
+      "answers" : [
+        "Jupiter",
+        "Neptune",
+        "Earth",
+        "Saturn"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Jupiter is more massive than all the other planets combined.",
+      "id" : "science-easy-5",
+      "points" : 100,
+      "prompt" : "What is the largest planet in the solar system?"
+    },
+    {
+      "answers" : [
+        "North America",
+        "Africa",
+        "Asia",
+        "South America"
+      ],
+      "category" : "Geography",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Brazil occupies nearly half of South America's land area.",
+      "id" : "geography-easy-39",
+      "points" : 100,
+      "prompt" : "On which continent is Brazil located?"
+    },
+    {
+      "answers" : [
+        "Their young hatch from hard-shelled eggs",
+        "Their young are born with a full coat",
+        "Their young are extremely undeveloped",
+        "Their young can walk within minutes"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Most marsupials give birth after a short pregnancy to tiny, undeveloped young that continue growing while attached to a teat.",
+      "id" : "animals-medium-49",
+      "points" : 150,
+      "prompt" : "What is unusual about the way most marsupials are born?"
+    },
+    {
+      "answers" : [
+        "53 players",
+        "48 players",
+        "46 players",
+        "47 players"
+      ],
+      "category" : "Football",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The game-day Active List may contain forty-eight players when eight offensive linemen are active; otherwise the limit is forty-seven.",
+      "id" : "football-medium-18",
+      "points" : 150,
+      "prompt" : "What is the maximum NFL game-day Active List size when at least eight offensive linemen are active?"
+    },
+    {
+      "answers" : [
+        "Omar Khayyam",
+        "Ferdowsi",
+        "Hafez",
+        "Rumi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Poems attributed to Omar Khayyam became famous in English through Edward FitzGerald's adaptation.",
+      "id" : "literature-medium-23",
+      "points" : 150,
+      "prompt" : "Who wrote the Persian quatrains commonly known in English as the Rubáiyát?"
+    },
+    {
+      "answers" : [
+        "Baz Luhrmann",
+        "Peter Jackson",
+        "Neill Blomkamp",
+        "George Miller"
+      ],
+      "category" : "Movies",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Miller also co-created the original Mad Max film series in Australia.",
+      "id" : "movies-medium-37",
+      "points" : 150,
+      "prompt" : "Who directed Mad Max: Fury Road?"
+    },
+    {
+      "answers" : [
+        "A live promotional interview",
+        "A rehearsal recorded without sound",
+        "A contract granting a network the right to rerun a program",
+        "A script written for a television production"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Teleplay is the television counterpart to terms such as screenplay and stage play.",
+      "id" : "tv-hard-7",
+      "points" : 250,
+      "prompt" : "What is a teleplay?"
+    },
+    {
+      "answers" : [
+        "Recording only shoot-out goals",
+        "Adding together the league points earned across two consecutive matches",
+        "Combining the scores from both legs of a two-legged tie",
+        "Calculating season goal difference"
+      ],
+      "category" : "Soccer",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Competition rules determine whether a level aggregate tie uses extra time, goes directly to penalties, or follows another procedure.",
+      "id" : "soccer-hard-25",
+      "points" : 250,
+      "prompt" : "What is aggregate score used for?"
+    },
+    {
+      "answers" : [
+        "The Peace of Augsburg",
+        "The Treaty of Utrecht",
+        "The Treaty of Ryswick",
+        "The Treaty of Tordesillas"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Treaty of Utrecht redistributed European and colonial possessions while recognizing Philip V as king of Spain.",
+      "id" : "history-hard-21",
+      "points" : 250,
+      "prompt" : "Which 1713 treaty helped end the War of the Spanish Succession?"
+    }
+  ]
+}

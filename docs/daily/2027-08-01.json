@@ -1,0 +1,158 @@
+{
+  "date" : "2027-08-01",
+  "day" : 577,
+  "fingerprint" : "747645178062670237",
+  "number" : 578,
+  "questions" : [
+    {
+      "answers" : [
+        "Letterforms",
+        "A seated person",
+        "Household objects",
+        "Natural scenery"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Landscape art focuses on scenery such as land, water, sky, and vegetation.",
+      "id" : "art-easy-31",
+      "points" : 100,
+      "prompt" : "What does a landscape artwork primarily depict?"
+    },
+    {
+      "answers" : [
+        "Hatshepsut",
+        "Cleopatra",
+        "Queen Berenice",
+        "Nefertiti"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Cleopatra was the last active ruler of Ptolemaic Egypt and formed a political and personal alliance with Julius Caesar.",
+      "id" : "history-easy-45",
+      "points" : 100,
+      "prompt" : "Which Egyptian queen formed a political alliance with Julius Caesar?"
+    },
+    {
+      "answers" : [
+        "Size 4",
+        "Size 3",
+        "Size 6",
+        "Size 5"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Size 5 is the regulation ball for players aged twelve and up.",
+      "id" : "soccer-easy-28",
+      "points" : 100,
+      "prompt" : "What size ball is used in adult matches?"
+    },
+    {
+      "answers" : [
+        "The CIA",
+        "The U.S. Marshals Service",
+        "The NSA",
+        "The FBI"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The two FBI agents investigate unusual cases filed under X.",
+      "id" : "tv-medium-18",
+      "points" : 150,
+      "prompt" : "Which federal agency employs Mulder and Scully in The X-Files?"
+    },
+    {
+      "answers" : [
+        "Switching a defensive assignment",
+        "Sealing off a rebounder",
+        "Setting a screen on ball",
+        "Trapping in the corner"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Boxing out means sealing off an opponent with your body so you can claim the rebound.",
+      "id" : "basketball-medium-41",
+      "points" : 150,
+      "prompt" : "What does boxing out describe?"
+    },
+    {
+      "answers" : [
+        "Sokar",
+        "Thoth",
+        "Min",
+        "Heka"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Thoth was the ibis-headed god of writing, knowledge, and the measuring of time.",
+      "id" : "mythology-medium-25",
+      "points" : 150,
+      "prompt" : "Which Egyptian god is credited with writing?"
+    },
+    {
+      "answers" : [
+        "The condor",
+        "The pelican",
+        "The eagle",
+        "The wandering albatross"
+      ],
+      "category" : "Animals",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Its wingspan can exceed three meters.",
+      "id" : "animals-medium-16",
+      "points" : 150,
+      "prompt" : "Which bird has the largest wingspan?"
+    },
+    {
+      "answers" : [
+        "ABABABCC",
+        "ABBAACCA",
+        "ABCABCAB",
+        "AABCCBDD"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Ottava rima uses eight hendecasyllabic or iambic lines rhyming ABABABCC.",
+      "id" : "literature-hard-19",
+      "points" : 250,
+      "prompt" : "Which rhyme scheme is characteristic of ottava rima?"
+    },
+    {
+      "answers" : [
+        "The addition of steam to an oven to help form a thin, crisp crust",
+        "A rest after mixing flour and water before further kneading",
+        "The final fermentation undergone by shaped dough before it enters the oven",
+        "The period in which a freshly baked loaf cools before it can be sliced"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The rest hydrates flour and allows enzymes to begin modifying starch and proteins.",
+      "id" : "food-hard-35",
+      "points" : 250,
+      "prompt" : "What is an autolyse in bread making?"
+    },
+    {
+      "answers" : [
+        "A chemical reaction releases some of its energy as visible light",
+        "A molecule has no carbon atoms",
+        "A bond contains shared electrons",
+        "A structure is not superimposable on its mirror image"
+      ],
+      "category" : "Science",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Chiral molecules can exist as mirror-image forms called enantiomers.",
+      "id" : "science-hard-31",
+      "points" : 250,
+      "prompt" : "What does chirality mean in chemistry?"
+    }
+  ]
+}

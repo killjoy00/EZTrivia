@@ -1,0 +1,159 @@
+{
+  "date" : "2027-09-16",
+  "day" : 623,
+  "fingerprint" : "3796298882259830209",
+  "number" : 624,
+  "questions" : [
+    {
+      "answers" : [
+        "PUBG",
+        "Warzone",
+        "Apex Legends",
+        "Fortnite"
+      ],
+      "category" : "Video Games",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Fortnite pairs battle royale combat with the ability to build walls and ramps.",
+      "id" : "videoGames-easy-11",
+      "points" : 100,
+      "prompt" : "Which battle royale game features building structures?"
+    },
+    {
+      "answers" : [
+        "Cutting",
+        "Dribbling",
+        "Posting",
+        "Boxing out"
+      ],
+      "category" : "Basketball",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A player must dribble to move with the ball rather than carry it.",
+      "id" : "basketball-easy-12",
+      "points" : 100,
+      "prompt" : "What is bouncing the ball while moving called?"
+    },
+    {
+      "answers" : [
+        "Russia",
+        "Switzerland",
+        "Vietnam",
+        "Netherlands"
+      ],
+      "category" : "World Flags",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "Large parts of the Netherlands were reclaimed from water using dikes and pumps.",
+      "flag" : "flag-nl",
+      "id" : "flags-easy-nl",
+      "points" : 100,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A completed pass caught by a receiver positioned behind the quarterback",
+        "A defensive player recovering the ball and carrying it into the end zone",
+        "A punt controlled by a player from the team that originally kicked it",
+        "A dead ball awarded to the receiving team at a rules-designated spot"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Touchbacks commonly occur when a kick enters the receiving team's end zone and is not returned.",
+      "id" : "football-medium-36",
+      "points" : 150,
+      "prompt" : "What is a touchback?"
+    },
+    {
+      "answers" : [
+        "Vice President",
+        "Senate majority leader",
+        "White House chief of staff",
+        "Secretary of State"
+      ],
+      "category" : "TV",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The series begins with Selina frustrated by the limited influence of the vice presidency.",
+      "id" : "tv-medium-16",
+      "points" : 150,
+      "prompt" : "Which office does Selina Meyer hold when Veep begins?"
+    },
+    {
+      "answers" : [
+        "Pigment mixed with wet plaster",
+        "A print made from limestone",
+        "A drawing made with silver wire",
+        "Thickly applied paint"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Impasto leaves paint thick enough for brush or palette-knife marks to remain visible.",
+      "id" : "art-medium-37",
+      "points" : 150,
+      "prompt" : "What is impasto?"
+    },
+    {
+      "answers" : [
+        "Stock emphasizes bones; broth emphasizes meat",
+        "Broth is always thickened with starch, while stock is left unthickened",
+        "Broth is never seasoned during cooking, while stock is heavily salted",
+        "Stock is made exclusively from vegetables, while broth always uses meat"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Bones give classical stock gelatin and body, although commercial and regional uses of the terms often overlap.",
+      "id" : "food-medium-7",
+      "points" : 150,
+      "prompt" : "In classical culinary usage, how do stock and broth usually differ?"
+    },
+    {
+      "answers" : [
+        "1603",
+        "1623",
+        "1616",
+        "1642"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "John Heminges and Henry Condell published the First Folio in 1623, seven years after Shakespeare's death.",
+      "id" : "literature-hard-35",
+      "points" : 250,
+      "prompt" : "In what year was Shakespeare's First Folio published?"
+    },
+    {
+      "answers" : [
+        "Tympanic membranes",
+        "Ampullae of Lorenzini",
+        "Lateral-line canals",
+        "Jacobson's organs"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The ampullae of Lorenzini are jelly-filled pores that detect faint electrical fields produced by muscle activity.",
+      "id" : "animals-hard-7",
+      "points" : 250,
+      "prompt" : "Which sensory structures let sharks detect weak electrical fields?"
+    },
+    {
+      "answers" : [
+        "Tsukuyomi",
+        "Ninigi",
+        "Omoikane",
+        "Susanoo"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Susanoo, the storm god, was banished after his destructive behavior offended Amaterasu.",
+      "id" : "mythology-hard-34",
+      "points" : 250,
+      "prompt" : "Which Japanese storm god was banished by Amaterasu?"
+    }
+  ]
+}

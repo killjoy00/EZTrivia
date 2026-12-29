@@ -1,0 +1,159 @@
+{
+  "date" : "2027-10-10",
+  "day" : 647,
+  "fingerprint" : "2079785260850730232",
+  "number" : 648,
+  "questions" : [
+    {
+      "answers" : [
+        "A stanza",
+        "A refrain",
+        "A preface",
+        "A simile"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "A refrain returns at fixed points, giving a poem or song its familiar recurring hook.",
+      "id" : "literature-easy-48",
+      "points" : 100,
+      "prompt" : "What is a repeated line or section of a poem called?"
+    },
+    {
+      "answers" : [
+        "Fe",
+        "I",
+        "Ir",
+        "In"
+      ],
+      "category" : "Science",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Fe comes from ferrum, the Latin word for iron.",
+      "id" : "science-easy-36",
+      "points" : 100,
+      "prompt" : "What is the chemical symbol for iron?"
+    },
+    {
+      "answers" : [
+        "Four",
+        "Eight",
+        "Six",
+        "Five"
+      ],
+      "category" : "Music",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The strings are normally tuned G, D, A, and E from lowest to highest.",
+      "id" : "music-easy-34",
+      "points" : 100,
+      "prompt" : "How many strings does a standard violin have?"
+    },
+    {
+      "answers" : [
+        "CNBC",
+        "C-SPAN",
+        "MSNBC",
+        "CNN"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "CNN began broadcasting in June 1980 with a schedule devoted to news around the clock.",
+      "id" : "tv-medium-34",
+      "points" : 150,
+      "prompt" : "Which cable news channel launched in 1980 with a 24-hour news format?"
+    },
+    {
+      "answers" : [
+        "A hat trick",
+        "A grand slam",
+        "A double play",
+        "A pick six"
+      ],
+      "category" : "Football",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The name comes from the six points the return is worth.",
+      "id" : "football-medium-11",
+      "points" : 150,
+      "prompt" : "What is it called when the defense scores by returning an interception to the end zone?"
+    },
+    {
+      "answers" : [
+        "Castor and Pollux",
+        "Romulus and Remus",
+        "Otus and Ephialtes",
+        "Amphion and Zethus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Romulus and Remus, raised by a she-wolf, are the legendary founders of Rome.",
+      "id" : "mythology-medium-14",
+      "points" : 150,
+      "prompt" : "Which twins are said to have founded Rome?"
+    },
+    {
+      "answers" : [
+        "Malaysia",
+        "North Korea",
+        "Haiti",
+        "Cyprus"
+      ],
+      "category" : "World Flags",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "Malaysia's Gunung Mulu National Park contains enormous caves and limestone pinnacles.",
+      "flag" : "flag-my",
+      "id" : "flags-medium-my",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "A delta",
+        "A peninsula",
+        "An isthmus",
+        "A cape"
+      ],
+      "category" : "Geography",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "The Isthmus of Panama is the best-known example.",
+      "id" : "geography-hard-21",
+      "points" : 250,
+      "prompt" : "What is the term for a narrow strip of land connecting two larger landmasses?"
+    },
+    {
+      "answers" : [
+        "Fat coating particles of flour before any liquid is introduced",
+        "Glutenin and gliadin proteins hydrated and worked",
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Starch and water"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    },
+    {
+      "answers" : [
+        "Seals and sea lions",
+        "Sharks and rays",
+        "Whales, dolphins, and porpoises",
+        "Sea turtles, land tortoises, and freshwater terrapins"
+      ],
+      "category" : "Animals",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Cetaceans are mammals that returned fully to aquatic life.",
+      "id" : "animals-hard-9",
+      "points" : 250,
+      "prompt" : "Which animal group are cetaceans?"
+    }
+  ]
+}

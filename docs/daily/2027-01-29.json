@@ -1,0 +1,159 @@
+{
+  "date" : "2027-01-29",
+  "day" : 393,
+  "fingerprint" : "7381315465386427168",
+  "number" : 394,
+  "questions" : [
+    {
+      "answers" : [
+        "Situational commentary",
+        "Simulated comedy",
+        "Single-take comedy",
+        "Situation comedy"
+      ],
+      "category" : "TV",
+      "correct" : 3,
+      "difficulty" : "Easy",
+      "explanation" : "A sitcom builds recurring comedy around a regular cast and situation.",
+      "id" : "tv-easy-38",
+      "points" : 100,
+      "prompt" : "What does the word sitcom shorten?"
+    },
+    {
+      "answers" : [
+        "Chicago",
+        "New York",
+        "Boston",
+        "Detroit"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "The nickname's origin is debated but has been attached to Chicago since the 1800s.",
+      "id" : "geography-easy-30",
+      "points" : 100,
+      "prompt" : "Which US city is known as the Windy City?"
+    },
+    {
+      "answers" : [
+        "A byline",
+        "A dedication",
+        "A pen name",
+        "A subtitle"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "A pen name, also called a pseudonym, lets an author publish under another identity.",
+      "id" : "literature-easy-27",
+      "points" : 100,
+      "prompt" : "What is another name an author writes under?"
+    },
+    {
+      "answers" : [
+        "Filling a bottomless jar",
+        "Rolling a boulder uphill",
+        "Counting every star nightly",
+        "Chasing a stag forever"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Sisyphus must roll a boulder uphill forever, watching it roll back down each time.",
+      "id" : "mythology-medium-8",
+      "points" : 150,
+      "prompt" : "What is the endless task of Sisyphus?"
+    },
+    {
+      "answers" : [
+        "Mongolia",
+        "Liechtenstein",
+        "Paraguay",
+        "Fiji"
+      ],
+      "category" : "World Flags",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "Liechtenstein and Uzbekistan are the world's only doubly landlocked countries.",
+      "flag" : "flag-li",
+      "id" : "flags-medium-li",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Medieval devotional scenes",
+        "Ancient funerary rituals",
+        "Mass media and consumer goods",
+        "Untouched wilderness only"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pop art repurposed advertising, comics, celebrities, packaging, and other mass-culture imagery.",
+      "id" : "art-medium-10",
+      "points" : 150,
+      "prompt" : "What subject matter did Pop artists often borrow?"
+    },
+    {
+      "answers" : [
+        "Tuned percussion",
+        "Strings",
+        "Brass",
+        "Woodwind"
+      ],
+      "category" : "Music",
+      "correct" : 1,
+      "difficulty" : "Medium",
+      "explanation" : "The cello belongs to the string family and is bowed while held between the knees.",
+      "id" : "music-medium-44",
+      "points" : 150,
+      "prompt" : "Which instrument family does the cello belong to?"
+    },
+    {
+      "answers" : [
+        "A political and economic union binding together the states of postwar Europe",
+        "A military alliance linking North America with the nations of western Europe",
+        "The postwar international monetary system",
+        "A global organization for collective diplomacy and international peacekeeping"
+      ],
+      "category" : "History",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "It created the IMF and the institution that became the World Bank.",
+      "id" : "history-hard-24",
+      "points" : 250,
+      "prompt" : "What did the Bretton Woods conference establish in 1944?"
+    },
+    {
+      "answers" : [
+        "Sharing a nest cooperatively",
+        "Laying eggs in another species' nest",
+        "Eating one's own young",
+        "Living as a parasite on newly hatched nestlings"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "Cuckoos are the best-known practitioners.",
+      "id" : "animals-hard-10",
+      "points" : 250,
+      "prompt" : "What is 'brood parasitism'?"
+    },
+    {
+      "answers" : [
+        "Yeast consuming sugar and releasing carbon dioxide throughout the dough",
+        "Fat coating particles of flour before any liquid is introduced",
+        "Glutenin and gliadin proteins hydrated and worked",
+        "Starch and water"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Kneading aligns those proteins into an elastic network.",
+      "id" : "food-hard-6",
+      "points" : 250,
+      "prompt" : "What is 'gluten' formed from?"
+    }
+  ]
+}

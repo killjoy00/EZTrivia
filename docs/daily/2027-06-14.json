@@ -1,0 +1,159 @@
+{
+  "date" : "2027-06-14",
+  "day" : 529,
+  "fingerprint" : "6258791738706941334",
+  "number" : 530,
+  "questions" : [
+    {
+      "answers" : [
+        "Ireland",
+        "England",
+        "Denmark",
+        "France"
+      ],
+      "category" : "History",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "The prehistoric monument stands on Salisbury Plain in southern England.",
+      "id" : "history-easy-35",
+      "points" : 100,
+      "prompt" : "Stonehenge was built in which present-day country?"
+    },
+    {
+      "answers" : [
+        "The Jungle Book",
+        "Tarzan",
+        "The Lion King",
+        "Madagascar"
+      ],
+      "category" : "Movies",
+      "correct" : 2,
+      "difficulty" : "Easy",
+      "explanation" : "The Lion King follows Simba from cub to king after his father Mufasa dies.",
+      "id" : "movies-easy-49",
+      "points" : 100,
+      "prompt" : "Which film follows a young lion named Simba?"
+    },
+    {
+      "answers" : [
+        "Uranus",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "category" : "Science",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "All four giant planets have rings, but Saturn's are by far the brightest.",
+      "id" : "science-easy-22",
+      "points" : 100,
+      "prompt" : "Which planet has the most prominent ring system?"
+    },
+    {
+      "answers" : [
+        "Play very quickly",
+        "Play very slowly",
+        "Play very softly",
+        "Play very loudly"
+      ],
+      "category" : "Music",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Pianissimo asks the performer to play very softly, quieter than a single piano marking.",
+      "id" : "music-medium-45",
+      "points" : 150,
+      "prompt" : "What does pianissimo instruct a performer to do?"
+    },
+    {
+      "answers" : [
+        "Otus and Ephialtes",
+        "Castor and Pollux",
+        "Amphion and Zethus",
+        "Romulus and Remus"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "Romulus and Remus, raised by a she-wolf, are the legendary founders of Rome.",
+      "id" : "mythology-medium-14",
+      "points" : 150,
+      "prompt" : "Which twins are said to have founded Rome?"
+    },
+    {
+      "answers" : [
+        "Italian",
+        "Spanish",
+        "Greek",
+        "French"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Moussaka has many regional forms, but the layered aubergine-and-béchamel version is especially associated with Greece.",
+      "id" : "food-medium-20",
+      "points" : 150,
+      "prompt" : "The modern layered moussaka topped with béchamel is most associated with which cuisine?"
+    },
+    {
+      "answers" : [
+        "Bangladesh",
+        "Nicaragua",
+        "Latvia",
+        "Senegal"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Latvia's Venta Rapid is one of Europe's widest natural waterfalls.",
+      "flag" : "flag-lv",
+      "id" : "flags-medium-lv",
+      "points" : 150,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Odili",
+        "Okonkwo",
+        "Ezeulu",
+        "Obi"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Ezeulu serves Ulu and struggles with colonial authority and rivalries among the Igbo villages.",
+      "id" : "literature-hard-7",
+      "points" : 250,
+      "prompt" : "Who is the chief priest at the center of Chinua Achebe's Arrow of God?"
+    },
+    {
+      "answers" : [
+        "Two automatic substitutions",
+        "One additional substitution",
+        "Unlimited substitutions",
+        "No substitutions"
+      ],
+      "category" : "Soccer",
+      "correct" : 1,
+      "difficulty" : "Hard",
+      "explanation" : "The Laws allow competitions to authorize one additional substitute in extra time; it is an option rather than a universal entitlement.",
+      "id" : "soccer-hard-28",
+      "points" : 250,
+      "prompt" : "What extra substitution may competition rules permit during extra time?"
+    },
+    {
+      "answers" : [
+        "Kara Walker",
+        "Carrie Mae Weems",
+        "Kerry James Marshall",
+        "Lorna Simpson"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Kara Walker uses the silhouette tradition to stage unsettling scenes about slavery and power.",
+      "id" : "art-hard-14",
+      "points" : 250,
+      "prompt" : "Which artist is known for large black-paper silhouettes examining race and history?"
+    }
+  ]
+}

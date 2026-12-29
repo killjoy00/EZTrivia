@@ -1,0 +1,159 @@
+{
+  "date" : "2027-11-05",
+  "day" : 673,
+  "fingerprint" : "16503854801739980278",
+  "number" : 674,
+  "questions" : [
+    {
+      "answers" : [
+        "The parrot",
+        "The dog",
+        "The horse",
+        "The cat"
+      ],
+      "category" : "Animals",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Dogs were domesticated at least fifteen thousand years ago and are widely considered the earliest domesticated animal species.",
+      "id" : "animals-easy-4",
+      "points" : 100,
+      "prompt" : "Which animal is known as man's best friend?"
+    },
+    {
+      "answers" : [
+        "Natural scenery",
+        "Household objects",
+        "A seated person",
+        "Letterforms"
+      ],
+      "category" : "Art & Architecture",
+      "correct" : 0,
+      "difficulty" : "Easy",
+      "explanation" : "Landscape art focuses on scenery such as land, water, sky, and vegetation.",
+      "id" : "art-easy-31",
+      "points" : 100,
+      "prompt" : "What does a landscape artwork primarily depict?"
+    },
+    {
+      "answers" : [
+        "Police procedural",
+        "Reality television",
+        "Soap opera",
+        "Sketch comedy"
+      ],
+      "category" : "TV",
+      "correct" : 1,
+      "difficulty" : "Easy",
+      "explanation" : "Both programs use unscripted competition formats built around real participants.",
+      "id" : "tv-easy-40",
+      "points" : 100,
+      "prompt" : "Which genre includes competition programs such as Survivor and The Amazing Race?"
+    },
+    {
+      "answers" : [
+        "France",
+        "Greece",
+        "Spain",
+        "Italy"
+      ],
+      "category" : "Geography",
+      "correct" : 0,
+      "difficulty" : "Medium",
+      "explanation" : "The Mediterranean island lies southeast of mainland France and west of Italy.",
+      "id" : "geography-medium-34",
+      "points" : 150,
+      "prompt" : "The Mediterranean island of Corsica belongs to which country?"
+    },
+    {
+      "answers" : [
+        "Three consecutive titles",
+        "A team completing three matches without conceding a single goal",
+        "Scoring three goals",
+        "Winning three major trophies in one season"
+      ],
+      "category" : "Soccer",
+      "correct" : 3,
+      "difficulty" : "Medium",
+      "explanation" : "The classic treble is the domestic league, the domestic cup, and the European title.",
+      "id" : "soccer-medium-15",
+      "points" : 150,
+      "prompt" : "What does the term 'the treble' mean for a club?"
+    },
+    {
+      "answers" : [
+        "Molho",
+        "Tarrou",
+        "Meursault",
+        "Roquentin"
+      ],
+      "category" : "Books & Literature",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Meursault narrates Albert Camus's novel in a spare voice marked by emotional detachment.",
+      "id" : "literature-medium-12",
+      "points" : 150,
+      "prompt" : "Who is the emotionally detached narrator of The Stranger?"
+    },
+    {
+      "answers" : [
+        "Diffusion",
+        "Osmosis",
+        "Mitosis",
+        "Meiosis"
+      ],
+      "category" : "Science",
+      "correct" : 2,
+      "difficulty" : "Medium",
+      "explanation" : "Meiosis is the different process that produces sex cells.",
+      "id" : "science-medium-20",
+      "points" : 150,
+      "prompt" : "What process do cells use to divide for growth and repair?"
+    },
+    {
+      "answers" : [
+        "Flash-freezing food quickly enough to form very small ice crystals",
+        "An insulated container designed for long-term storage of frozen food",
+        "A transport contract",
+        "Unbroken refrigeration from production to consumption"
+      ],
+      "category" : "Food & Drink",
+      "correct" : 3,
+      "difficulty" : "Hard",
+      "explanation" : "Any break in it allows bacterial growth that later chilling cannot undo.",
+      "id" : "food-hard-23",
+      "points" : 250,
+      "prompt" : "What is 'the cold chain' in food safety?"
+    },
+    {
+      "answers" : [
+        "Bhutan",
+        "Bermuda",
+        "Saint Kitts and Nevis",
+        "Macau"
+      ],
+      "category" : "World Flags",
+      "correct" : 2,
+      "difficulty" : "Hard",
+      "explanation" : "Saint Kitts and Nevis is the smallest sovereign state in the Western Hemisphere.",
+      "flag" : "flag-kn",
+      "id" : "flags-hard-kn",
+      "points" : 250,
+      "prompt" : "Which country or territory does this flag represent?"
+    },
+    {
+      "answers" : [
+        "Tiamat",
+        "Ereshkigal",
+        "Nisaba",
+        "Ninhursag"
+      ],
+      "category" : "Mythology & Legends",
+      "correct" : 0,
+      "difficulty" : "Hard",
+      "explanation" : "Tiamat is the primordial saltwater goddess whose body Marduk shapes into the world.",
+      "id" : "mythology-hard-30",
+      "points" : 250,
+      "prompt" : "Which Babylonian goddess is portrayed as a primordial sea?"
+    }
+  ]
+}
